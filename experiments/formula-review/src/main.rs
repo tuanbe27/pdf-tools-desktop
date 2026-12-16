@@ -1,4 +1,6 @@
 mod ocr;
+#[cfg(windows)]
+mod resize;
 use base64::{engine::general_purpose::STANDARD, Engine};
 use serde::de::{Deserializer, Error, MapAccess, Visitor};
 use serde_json::json;
@@ -100,11 +102,12 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: 
 fn main() -> Result<()> {
     let args:Vec<_>=env::args_os().skip(1).collect();
     match args.as_slice(){
-        [verb,input,out] if verb=="ocr-vie" => ocr::text(input.as_ref(),out.as_ref()),
+        [verb,input,out] if verb=="ocr-vie" => ocr::text(input.as_ref(),out.as_ref(),false),
+        [verb,input,out,flag] if verb=="ocr-vie" && flag=="--scan" => ocr::text(input.as_ref(),out.as_ref(),true),
         [verb,pred,crops,out] if verb=="review" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,true),
         [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,false),
         [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true,false),
-        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
+        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
     }
 }
 

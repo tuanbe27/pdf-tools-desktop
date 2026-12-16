@@ -5,7 +5,7 @@ use std::{
     thread, time::{Duration, Instant},
 };
 
-pub fn text(input: &Path, output: &Path) -> Result<()> {
+pub fn text(input: &Path, output: &Path, scan: bool) -> Result<()> {
     // Deliberately use only a trusted co-installed executable and script. No PATH or shell.
     let engine = env::current_exe()?.parent().ok_or("No executable directory")?.join("ocr");
     let node = engine.join("node.exe");
@@ -13,6 +13,8 @@ pub fn text(input: &Path, output: &Path) -> Result<()> {
     if !node.is_file() || !runner.is_file() {
         return Err("Missing offline OCR sidecar. Extract the full Windows OCR package.".into());
     }
+    #[cfg(not(windows))]
+    if scan {return Err("--scan requires Windows".into());}
     let mut sources: Vec<(String, PathBuf)> = Vec::new();
     if input.is_dir() {
         for item in fs::read_dir(input)? {
@@ -54,12 +56,37 @@ pub fn text(input: &Path, output: &Path) -> Result<()> {
         fs::OpenOptions::new().write(true).create_new(true).open(&png)?.write_all(&data)?;
         items.push(json!({"id":id,"file":png}));
     }
+    #[cfg(windows)]
+    let scaled = if scan {
+        let start=Instant::now();
+        let root=output.join("scan-rasters");
+        fs::create_dir(&root)?;
+        let mut ids=Vec::with_capacity(items.len());
+        let mut total=0;
+        {
+            // Keep each scratch image sequentially bounded; release GDI+ before starting Node.
+            let gdip=super::resize::Session::start()?;
+            for item in &mut items {
+                let id=item["id"].as_str().ok_or("Missing crop ID")?.to_owned();
+                let name=format!("{id}.png");
+                let target=root.join(&name);
+                gdip.scale(&crops.join(&name),&target)?;
+                let len=fs::metadata(&target)?.len();
+                total+=len;
+                if len>(8<<20) || total>(32<<20) {return Err("Enlarged scan rasters exceed scratch storage limit".into());}
+                *item=json!({"id":id,"file":target});
+                ids.push(name);
+            }
+        }
+        println!("Scan interpolation 1.5x elapsed: {:.3} s",start.elapsed().as_secs_f64());
+        Some((root,ids))
+    } else {None};
     fs::OpenOptions::new().write(true).create_new(true).open(&manifest)?.write_all(&serde_json::to_vec(&items)?)?;
     let start = Instant::now();
     let mut cmd = Command::new(node);
     cmd.arg(runner).arg(&manifest).arg(&predictions)
         .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::inherit())
-        .env_remove("NODE_OPTIONS").env_remove("NODE_PATH");
+        .env_remove("NODE_OPTIONS").env_remove("NODE_PATH").env("GON_PDF_SCALE", if scan {"1.5"} else {"1"});
     let mut child = cmd.spawn()?;
     let status = loop {
         if let Some(status) = child.try_wait()? { break status; }
@@ -71,6 +98,11 @@ pub fn text(input: &Path, output: &Path) -> Result<()> {
         thread::sleep(Duration::from_millis(25));
     };
     fs::remove_file(manifest)?;
+    #[cfg(windows)]
+    if let Some((dir,files))=scaled {
+        for name in files {fs::remove_file(dir.join(name))?;}
+        fs::remove_dir(dir)?;
+    }
     if !status.success() { return Err(format!("OCR failed ({status})").into()); }
     println!("OCR subprocess elapsed: {:.3} s", start.elapsed().as_secs_f64());
     let page = output.join("review.html");

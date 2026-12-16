@@ -22,6 +22,11 @@ def run(tmp):
     assert not (out / 'inputs.json').exists()
     assert subprocess.run([exe, 'ocr-vie', probe, out], capture_output=True).returncode
     assert json.loads((out / 'predictions.json').read_bytes()) == predictions
+    scan = tmp / 'Bản quét'
+    subprocess.run([exe, 'ocr-vie', probe, scan, '--scan'], check=True)
+    assert json.loads((scan / 'timing.json').read_bytes())['image_scale'] == 1.5
+    assert not (scan / 'scan-rasters').exists()
+    assert (scan / 'crops' / 'manual-text-01.png').read_bytes() == probe.read_bytes()
     crops = out / 'crops'
     ident = 'A01-formula-clear'
     (crops / (ident+'.png')).write_bytes((CROPS / (ident+'.png')).read_bytes())

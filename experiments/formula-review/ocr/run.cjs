@@ -31,7 +31,7 @@ async function run() {
   fs.writeFileSync(out, JSON.stringify(outputs, null, 2)+'\n', {flag:'wx'});
   fs.writeFileSync(path.join(path.dirname(out),'timing.json'),JSON.stringify({
     engine:'Tesseract.js 7.0.0 / Tesseract.js-core 7.0.0 / vie 1.0.0 (4.0.0)',
-    node:process.version, worker_count:1, rss_sample_ms:25,
+    node:process.version, image_scale:Number(process.env.GON_PDF_SCALE), worker_count:1, rss_sample_ms:25,
     ready_ms:readyMs, total_ms:performance.now()-clock, sampled_node_peak_rss_bytes:peakBytes,
     timings
   },null,2)+'\n',{flag:'wx'});

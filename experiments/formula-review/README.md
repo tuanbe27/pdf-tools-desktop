@@ -18,7 +18,22 @@ Lệnh trên tương thích đầu vào của bản thử cũ: chỉ lấy ảnh
 
 Trong OCR mới, đầu vào là một PNG đã cắt hoặc thư mục có `*-text-*.png`. Kiểm tra thông tin PNG trước khi chạy; giới hạn 200 vùng, 8 triệu điểm ảnh và 2 MiB mỗi vùng, 32 MiB tổng, một worker. Dừng nếu tiến trình quá 300 giây. Rust dùng đường dẫn cố định tới Node và bộ OCR đi kèm, không dò chương trình trên PATH hay chạy lệnh từ nội dung tệp. Nếu lỗi, tiến trình có thể để lại thư mục kết quả mới, không ghi đè thư mục có sẵn. Mã nhận dạng có thể sai dấu hoặc ký hiệu. Chỉ xử lý ảnh/tài liệu có quyền dùng và không chia sẻ HTML hay nháp nếu chứa thông tin học sinh.
 
-## Benchmark OCR chữ, bản ZIP giải nén
+## Thử tùy chọn ảnh scan (Windows)
+
+    .\gon-pdf-ocr.exe ocr-vie "D:\Anh\dong-van-ban.png" ".\lan-2-scan" --scan
+
+Tùy chọn này thêm phóng ảnh 1,5× bằng GDI+ high-quality bicubic; không đổi mặc định. Phóng theo từng ảnh, giải phóng raster trước khi khởi động worker; dùng ảnh gốc trong trang soát và xóa ảnh phóng tạm sau OCR. Không nới giới hạn 8 triệu điểm ảnh sau phóng. Nếu ảnh đã rõ không cần bật. Nếu ảnh có ký hiệu và biểu thức, đối chiếu từng ký hiệu; công cụ không nhận dạng công thức trong đoạn chữ.
+
+| Bộ ảnh cắt | Mặc định | 1,5× (tùy chọn) |
+|---|---:|---:|
+| Bộ mẫu ban đầu, ảnh rõ | 18/18 | 18/18 |
+| Bộ mẫu ban đầu, scan mô phỏng | 16/18 | 18/18 |
+| Bộ mẫu độc lập Toán–Lý, rõ | 10/16 | 10/16 |
+| Bộ mẫu độc lập Toán–Lý, chữ nhỏ | 7/16 | 10/16 |
+
+1,5× đã được chọn sau khi thử trên bộ ban đầu, nên 36/36 không phải kết quả ngoài mẫu. Bộ độc lập đạt 20/32 sau phóng, không đạt mục tiêu 90% trên văn bản Toán–Lý đa dạng. Mười dòng chữ thường khớp ở cả hai cỡ sau phóng; sáu dòng có nhiều ký hiệu/số thập phân vẫn sai ở cả hai cỡ. Đầu ra gốc và thời gian của lượt chạy 1,5× trên bộ ban đầu ở [windows-scan-1p5](evidence/windows-scan-1p5). Thời gian đo ngoài: phóng 0,282 s trước khi Node chạy; Node child 3,334 s; đỉnh RSS **lấy mẫu** của Node 126.107.648 B (~120,27 MiB). Không cộng con số RSS của Node với đỉnh của xử lý GDI+ chạy trước đó.
+
+## Benchmark OCR chữ mặc định, bản ZIP giải nén
 
 Windows x64, Ryzen 7 8845HS; Node v24.13.1, Tesseract.js + core 7.0.0, gói vi 1.0.0, dữ liệu 4.0.0 (SHA-256 `a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e`). Một lượt trên [bộ ảnh đề tự soạn](../../benchmarks/ocr/README.md), không đọc đáp án khi nhận dạng.
 

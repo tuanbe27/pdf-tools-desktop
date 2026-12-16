@@ -20,6 +20,7 @@ def distance(a, b):
 
 
 def main():
+    sys.stdout.reconfigure(encoding='utf-8')
     here = Path(__file__).resolve().parent
     truth = json.loads((here / "expected.json").read_text(encoding="utf-8"))
     predictions = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))

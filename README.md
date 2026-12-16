@@ -36,3 +36,10 @@ Windows x64; cargo build --release --locked. Máy phải có bộ linker của R
 ## Tài liệu dự án
 
 Xem [mục lục tài liệu](docs/README.md) trong thư mục mã nguồn để biết cách dùng cho giáo viên, API, tiêu chí kiểm thử và quy trình đóng gói.
+
+## Bản thử OCR cho ảnh cắt sẵn
+
+[Gọn PDF OCR Lab](experiments/formula-review/PORTABLE.md) là EXE Windows riêng, không thay bản đọc PDF 0.1. Chạy OCR chữ Việt offline, có soát thủ công và xuất JSON, TXT, Markdown, đoạn LaTeX cho công thức nhập từ mô hình ngoài. Chưa OCR cả trang hay xuất Word.
+
+- [Hướng dẫn đóng gói và benchmark Windows](experiments/formula-review/README.md)
+- [Bộ kiểm riêng: ký hiệu Toán–Lý và số thập phân](benchmarks/ocr/vie-stem-holdout/README.md)
