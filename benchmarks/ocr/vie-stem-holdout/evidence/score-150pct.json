@@ -1,0 +1,102 @@
+{
+  "groups": {
+    "clear/all": {
+      "exact": 10,
+      "n": 16,
+      "edits": 8,
+      "chars": 620
+    },
+    "clear/ordinary": {
+      "exact": 10,
+      "n": 10,
+      "edits": 0,
+      "chars": 383
+    },
+    "clear/symbols-or-decimal": {
+      "exact": 0,
+      "n": 6,
+      "edits": 8,
+      "chars": 237
+    },
+    "scan/all": {
+      "exact": 10,
+      "n": 16,
+      "edits": 7,
+      "chars": 620
+    },
+    "scan/ordinary": {
+      "exact": 10,
+      "n": 10,
+      "edits": 0,
+      "chars": 383
+    },
+    "scan/symbols-or-decimal": {
+      "exact": 0,
+      "n": 6,
+      "edits": 7,
+      "chars": 237
+    }
+  },
+  "mismatches": [
+    {
+      "id": "H10-text-clear",
+      "expected": "Cho ─æiß╗çn trß╗ƒ R = 12 ╬⌐ v├á hiß╗çu ─æiß╗çn thß║┐ U = 6 V.",
+      "recognized": "Cho ─æiß╗çn trß╗ƒ R = 12 O v├á hiß╗çu ─æiß╗çn thß║┐U =6 V."
+    },
+    {
+      "id": "H10-text-scan",
+      "expected": "Cho ─æiß╗çn trß╗ƒ R = 12 ╬⌐ v├á hiß╗çu ─æiß╗çn thß║┐ U = 6 V.",
+      "recognized": "Cho ─æiß╗çn trß╗ƒ R = 12 ┬⌐ v├á hiß╗çu ─æiß╗çn thß╗â U = 6 V."
+    },
+    {
+      "id": "H11-text-clear",
+      "expected": "Viß║┐t kß║┐t quß║ú theo ─æ╞ín vß╗ï m/s┬▓.",
+      "recognized": "Viß║┐t kß║┐t quß║ú theo ─æ╞ín vß╗ï m/s╦å."
+    },
+    {
+      "id": "H11-text-scan",
+      "expected": "Viß║┐t kß║┐t quß║ú theo ─æ╞ín vß╗ï m/s┬▓.",
+      "recognized": "Viß║┐t kß║┐t quß║ú theo ─æ╞ín vß╗ï m/s┬░."
+    },
+    {
+      "id": "H12-text-clear",
+      "expected": "Tß║ºn sß╗æ g├│c k├╜ hiß╗çu l├á ╧ë, kh├┤ng phß║úi chß╗» w.",
+      "recognized": "Tß║ºn sß╗æ g├│c k├╜ hiß╗çu l├á ├╕, kh├┤ng phß║úi chß╗» w."
+    },
+    {
+      "id": "H12-text-scan",
+      "expected": "Tß║ºn sß╗æ g├│c k├╜ hiß╗çu l├á ╧ë, kh├┤ng phß║úi chß╗» w.",
+      "recognized": "Tß║ºn sß╗æ g├│c k├╜ hiß╗çu l├á ├╕, kh├┤ng phß║úi chß╗» w."
+    },
+    {
+      "id": "H13-text-clear",
+      "expected": "─Éo ─æ╞░ß╗¥ng k├¡nh cß╗ºa sß╗úi d├óy theo ─æ╞ín vß╗ï ┬╡m.",
+      "recognized": "─Éo ─æ╞░ß╗¥ng k├¡nh cß╗ºa sß╗úi d├óy theo ─æ╞ín vß╗ï um."
+    },
+    {
+      "id": "H13-text-scan",
+      "expected": "─Éo ─æ╞░ß╗¥ng k├¡nh cß╗ºa sß╗úi d├óy theo ─æ╞ín vß╗ï ┬╡m.",
+      "recognized": "─Éo ─æ╞░ß╗¥ng k├¡nh cß╗ºa sß╗úi d├óy theo ─æ╞ín vß╗ï um."
+    },
+    {
+      "id": "H14-text-clear",
+      "expected": "T├¡nh ─æß╗Ö biß║┐n thi├¬n nhiß╗çt ─æß╗Ö ╬öT.",
+      "recognized": "T├¡nh ─æß╗Ö biß║┐n thi├¬n nhiß╗çt ─æß╗Ö AT."
+    },
+    {
+      "id": "H14-text-scan",
+      "expected": "T├¡nh ─æß╗Ö biß║┐n thi├¬n nhiß╗çt ─æß╗Ö ╬öT.",
+      "recognized": "T├¡nh ─æß╗Ö biß║┐n thi├¬n nhiß╗çt ─æß╗Ö AT."
+    },
+    {
+      "id": "H16-text-clear",
+      "expected": "Qu├úng ─æ╞░ß╗¥ng bß║▒ng 3,5 km; thß╗¥i gian l├á 12 ph├║t.",
+      "recognized": "Qu├úng ─æ╞░ß╗¥ng bß║▒ng 3.5 km; thß╗¥i gian l├á 12 ph├║t."
+    },
+    {
+      "id": "H16-text-scan",
+      "expected": "Qu├úng ─æ╞░ß╗¥ng bß║▒ng 3,5 km; thß╗¥i gian l├á 12 ph├║t.",
+      "recognized": "Qu├úng ─æ╞░ß╗¥ng bß║▒ng 3.5 km; thß╗¥i gian l├á 12 ph├║t."
+    }
+  ]
+}
