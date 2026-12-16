@@ -1,3 +1,4 @@
+mod ocr;
 use base64::{engine::general_purpose::STANDARD, Engine};
 use serde::de::{Deserializer, Error, MapAccess, Visitor};
 use serde_json::json;
@@ -46,7 +47,14 @@ fn valid_png(bytes: &[u8]) -> bool {
     let height=u32::from_be_bytes(bytes[20..24].try_into().unwrap());
     width>0 && height>0 && width.saturating_mul(height)<=8_000_000
 }
-fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool) -> Result<()> {
+fn kind(id: &str) -> Option<&'static str> {
+    match (id.contains("-formula-"),id.contains("-text-")) {
+        (true,false)=>Some("formula"),
+        (false,true)=>Some("text"),
+        _=>None,
+    }
+}
+fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: bool) -> Result<()> {
     if output.extension().and_then(|x| x.to_str())!=Some("html") {
         return Err("Use a new .html path for output".into())
     }
@@ -57,14 +65,14 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool) -> Resu
         let item = item?;
         let path = item.path();
         let Some(id) = path.file_stem().and_then(|x| x.to_str()) else {continue};
-        if path.extension().and_then(|x| x.to_str())!=Some("png") || !id.contains("-formula-") {continue}
+        if path.extension().and_then(|x| x.to_str())!=Some("png") || !matches!(kind(id),Some("formula")) && !(mixed && kind(id)==Some("text")) {continue}
         if !item.file_type()?.is_file() || id.len()>128 || !id.bytes().all(|x| x.is_ascii_alphanumeric()||b"-_".contains(&x)) {
             return Err(format!("Invalid formula crop: {}",path.display()).into())
         }
         images.insert(id.to_owned(),path);
         if images.len()>MAX_ROWS { return Err("Too many formula crops".into()); }
     }
-    if images.is_empty(){return Err("No *-formula-*.png crops".into());}
+    if images.is_empty(){return Err("No valid formula/text crop PNGs".into());}
     let mut rows = Vec::new();
     let mut total = 0;
     let mut empty = 0;
@@ -74,10 +82,10 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool) -> Resu
         if !valid_png(&bytes) || total>32<<20 {return Err(format!("Invalid PNG header or batch too large at {id}").into())}
         let raw=predictions.remove(&id);
         if raw.as_deref().unwrap_or("").trim().is_empty(){empty+=1;}
-        rows.push(json!({"id": id, "raw": raw, "hash":format!("{:x}",Sha256::digest(&bytes)), "png": STANDARD.encode(bytes)}));
+        rows.push(json!({"id": id, "kind": kind(&id), "raw": raw, "hash":format!("{:x}",Sha256::digest(&bytes)), "png": STANDARD.encode(bytes)}));
     }
     // Allow the combined OCR template (which also includes text samples).
-    predictions.retain(|id,_| !id.contains("-text-"));
+    if !mixed { predictions.retain(|id,_| kind(id)!=Some("text")); }
     if !predictions.is_empty(){return Err(format!("{} unexpected prediction key(s) without a matching crop", predictions.len()).into())}
     let safe = json!({"demo":demo,"rows":rows}).to_string().replace('<',r"\u003c").replace('>',r"\u003e").replace('&',r"\u0026");
     let (head,tail)=PAGE.split_once("<!--DATA-->").ok_or("Missing template marker")?;
@@ -92,9 +100,11 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool) -> Resu
 fn main() -> Result<()> {
     let args:Vec<_>=env::args_os().skip(1).collect();
     match args.as_slice(){
-        [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false),
-        [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true),
-        _ => Err("Usage: formula-review predictions.json crops-dir new-review.html [--demo]".into()),
+        [verb,input,out] if verb=="ocr-vie" => ocr::text(input.as_ref(),out.as_ref()),
+        [verb,pred,crops,out] if verb=="review" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,true),
+        [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,false),
+        [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true,false),
+        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
     }
 }
 

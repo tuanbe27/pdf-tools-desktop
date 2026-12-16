@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Soát công thức · Gọn PDF</title>
+<title>Soát OCR · Gọn PDF</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#1b3544;background:#f1f5f6;font:16px/1.55 'Segoe UI',sans-serif}main{max-width:990px;margin:36px auto;padding:0 20px}
 h1{font-size:clamp(24px,4vw,32px);margin:0 0 8px;line-height:1.25}h2,label{font-size:15px;font-weight:650;display:block;margin:0 0 8px}
@@ -27,23 +27,23 @@ pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:ve
 <main>
 <div hidden id="demo">Dữ liệu giả lập để thử giao diện, không phải kết quả nhận dạng.</div>
 <strong>GỌN PDF &nbsp; / &nbsp; BẢN THỬ NGOẠI TUYẾN</strong>
-<div class="flex split"><h1>Soát công thức</h1><strong id="progress"></strong></div>
-<progress id="meter" aria-label="Số công thức đã duyệt"></progress>
+<div class="flex split"><h1>Soát kết quả OCR</h1><strong id="progress"></strong></div>
+<progress id="meter" aria-label="Số vùng đã duyệt"></progress>
 <section>
 <div class="flex split">
-<select id="choice" aria-label="Chọn công thức"></select>
+<select id="choice" aria-label="Chọn vùng"></select>
 <div class="flex"><button id="prev">← Trước</button><button id="next">Sau →</button><button id="pending">Tìm ô chưa duyệt</button></div>
 </div>
-<div class="source"><img id="crop" alt="Ảnh công thức gốc" tabindex="0" role="button" aria-label="Phóng to hoặc thu nhỏ ảnh công thức" aria-pressed="false"></div>
-<div hidden id="warning">Không đọc được ảnh gốc. Không thể xác nhận công thức này.</div>
+<div class="source"><img id="crop" alt="Ảnh vùng gốc" tabindex="0" role="button" aria-label="Phóng to hoặc thu nhỏ ảnh" aria-pressed="false"></div>
+<div hidden id="warning">Không đọc được ảnh gốc. Không thể xác nhận vùng này.</div>
 <div class="grid">
 <div><h2>Máy đọc được</h2><pre id="raw"></pre></div>
-<div><label for="edited">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
+<div><label for="edited" id="label">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
 </div>
 <div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
 <button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
 </section>
-<div class="flex"><button id="save">Lưu bản nháp</button><button id="open">Mở bản nháp</button><input id="file" type="file" accept=".json" hidden><button id="export" disabled>Xuất bản đã duyệt</button></div>
+<div class="flex"><button id="save">Lưu bản nháp</button><button id="open">Mở bản nháp</button><input id="file" type="file" accept=".json" hidden><select id="format" aria-label="Định dạng xuất"><option value="json">JSON</option><option value="txt">Văn bản UTF-8 (.txt)</option><option value="md">Markdown (.md)</option><option value="tex">Công thức LaTeX (.tex)</option></select><button id="export" disabled>Xuất bản đã duyệt</button></div>
 <p id="note" role="status"></p>
 <p>Chạm ảnh để phóng to. Lưu nháp trước khi đóng, rồi mở lại tệp JSON để tiếp tục. Chỉ xuất khi đã duyệt hết. Không ghi đè kết quả gốc.</p>
 </main>
@@ -84,6 +84,7 @@ function show(i){
   crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=false;refresh()};
   crop.src='data:image/png;base64,'+rows[i].png;
   el('raw').textContent=row().raw?.trim()?row().raw:'Chưa có kết quả';
+  el('label').textContent=rows[i].kind==='text'?'Bản của bạn · Tiếng Việt':'Bản của bạn · LaTeX';
   el('edited').value=row().edited;
   refresh();
 }
@@ -92,18 +93,38 @@ el('crop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el(
 el('choice').onchange=e=>show(e.target.selectedIndex);
 el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('pending').onclick=jump;
 function change(edited){row().edited=edited;row().checked=false;dirty=true;say('Có thay đổi chưa lưu.');refresh()}
-el('edited').oninput=e=>change(e.target.value);
+el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);
 el('reset').onclick=()=>{change(row().raw??'');el('edited').value=row().edited};
 el('accept').onclick=()=>{row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
-function download(name,payload){
+function download(name,contents,type){
   const link=document.createElement('a');
-  const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
+  const url=URL.createObjectURL(new Blob([contents],{type}));
   link.href=url;link.download=(demo?'demo-':'')+name;link.click();
   setTimeout(()=>URL.revokeObjectURL(url),30000);
   say('Đã yêu cầu tải tệp. Hãy kiểm tra thư mục tải xuống trước khi đóng.');
 }
-el('save').onclick=()=>{download('formula-draft.json',{version:1,demo,records});dirty=false};
-el('export').onclick=()=>download('formula-reviewed.json',Object.fromEntries(records.map(x=>[x.id,x.edited])));
+el('save').onclick=()=>{download('gon-pdf-draft.json',JSON.stringify({version:1,demo,records},null,2),'application/json');dirty=false};
+el('format').querySelector('[value="tex"]').disabled=!rows.some(x=>x.kind==='formula');
+el('export').onclick=()=>{
+  const format=el('format').value;
+  const mime=format==='json'?'application/json':'text/plain;charset=utf-8';
+  let contents;
+  if(format==='json'){
+    contents=JSON.stringify(Object.fromEntries(records.map(x=>[x.id,x.edited])),null,2);
+  }else if(format==='txt'){
+    contents=records.map(x=>x.id+'\n'+x.edited).join('\n\n');
+  }else if(format==='md'){
+    contents='# Kết quả đã duyệt\n\n'+records.map((x,i)=>{
+      const max=Math.max(2,...Array.from(x.edited.matchAll(/[\x60]+/g),m=>m[0].length));
+      const fence=String.fromCharCode(96).repeat(max+1);
+      return '## '+x.id+'\n\n'+fence+(rows[i].kind==='formula'?'latex':'text')+'\n'+x.edited+'\n'+fence;
+    }).join('\n\n');
+  }else if(format==='tex'){
+    if(!confirm('Tệp chỉ có các đoạn công thức bạn đã duyệt, không phải tài liệu TeX hoàn chỉnh. Chỉ biên dịch nếu tin cậy toàn bộ đầu vào. Tiếp tục?'))return;
+    contents='% Excerpts only. Review before compiling.\n'+records.filter((_,i)=>rows[i].kind==='formula').map(x=>'% '+x.id+'\n'+x.edited).join('\n\n');
+  }else{return}
+  download('gon-pdf-reviewed.'+format,contents+'\n',mime);
+};
 el('open').onclick=()=>el('file').click();
 el('file').onchange=async e=>{
   const file=e.target.files[0]; e.target.value='';
@@ -115,7 +136,7 @@ el('file').onchange=async e=>{
     const next=draft();
     next.forEach((x,i)=>{
       const r=d.records[i];
-      if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||typeof r.checked!=='boolean'||(r.checked&&!r.edited.trim()))throw Error();
+      if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||r.edited.length>16384||typeof r.checked!=='boolean'||(r.checked&&!r.edited.trim()))throw Error();
       x.edited=r.edited;x.checked=r.checked;
     });
     if(dirty&&!confirm('Mở bản nháp sẽ thay các sửa đổi chưa lưu. Tiếp tục?'))return;

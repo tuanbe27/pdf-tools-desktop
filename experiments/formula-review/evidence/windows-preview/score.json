@@ -1,0 +1,320 @@
+{
+  "version": "gon-ocr-1",
+  "scope": "text",
+  "groups": {
+    "text/clear": {
+      "n": 18,
+      "exact": 18,
+      "wrong": 0,
+      "empty": 0,
+      "missing": 0,
+      "edits": 0,
+      "chars": 1317,
+      "exact_pct": 100.0,
+      "cer_pct": 0.0
+    },
+    "text/scan": {
+      "n": 18,
+      "exact": 16,
+      "wrong": 2,
+      "empty": 0,
+      "missing": 0,
+      "edits": 2,
+      "chars": 1317,
+      "exact_pct": 88.8889,
+      "cer_pct": 0.1519
+    }
+  },
+  "cases": [
+    {
+      "id": "M01-text-clear",
+      "status": "exact",
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây.",
+      "actual": "Quy đồng mẫu số rồi tính tổng hai phân số\ndưới đây.\n",
+      "edits": 0,
+      "chars": 51
+    },
+    {
+      "id": "M02-text-clear",
+      "status": "exact",
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm.",
+      "actual": "Tính độ dài cạnh huyền của tam giác\nvuông, biết hai cạnh góc vuông dài 6 cm\nvà 8 cm.\n",
+      "edits": 0,
+      "chars": 84
+    },
+    {
+      "id": "M03-text-clear",
+      "status": "exact",
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba.",
+      "actual": "Thu gọn biểu thức rồi tính giá trị của nó tại\nx bằng âm ba.\n",
+      "edits": 0,
+      "chars": 59
+    },
+    {
+      "id": "M04-text-clear",
+      "status": "exact",
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử.",
+      "actual": "Tìm nghiệm của phương trình bằng cách\nphân tích vế trái thành nhân tử.\n",
+      "edits": 0,
+      "chars": 70
+    },
+    {
+      "id": "M05-text-clear",
+      "status": "exact",
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau.",
+      "actual": "Liệt kê các số nguyên thỏa mãn cả hai\nđiều kiện sau.\n",
+      "edits": 0,
+      "chars": 52
+    },
+    {
+      "id": "M06-text-clear",
+      "status": "exact",
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả.",
+      "actual": "Tính diện tích hình tròn có bán kính 3,5\ncm. Giữ nguyên số pi trong kết quả.\n",
+      "edits": 0,
+      "chars": 76
+    },
+    {
+      "id": "M01-text-scan",
+      "status": "exact",
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây.",
+      "actual": "Quy đồng mẫu số rồi tính tổng hai phân số\ndưới đây.\n",
+      "edits": 0,
+      "chars": 51
+    },
+    {
+      "id": "M02-text-scan",
+      "status": "exact",
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm.",
+      "actual": "Tính độ dài cạnh huyền của tam giác\nvuông, biết hai cạnh góc vuông dài 6 cm\nvà 8 cm.\n",
+      "edits": 0,
+      "chars": 84
+    },
+    {
+      "id": "M03-text-scan",
+      "status": "exact",
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba.",
+      "actual": "Thu gọn biểu thức rồi tính giá trị của nó tại\nx bằng âm ba.\n",
+      "edits": 0,
+      "chars": 59
+    },
+    {
+      "id": "M04-text-scan",
+      "status": "exact",
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử.",
+      "actual": "Tìm nghiệm của phương trình bằng cách\nphân tích vế trái thành nhân tử.\n",
+      "edits": 0,
+      "chars": 70
+    },
+    {
+      "id": "M05-text-scan",
+      "status": "exact",
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau.",
+      "actual": "Liệt kê các số nguyên thỏa mãn cả hai\nđiều kiện sau.\n",
+      "edits": 0,
+      "chars": 52
+    },
+    {
+      "id": "M06-text-scan",
+      "status": "exact",
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả.",
+      "actual": "Tính diện tích hình tròn có bán kính 3,5\ncm. Giữ nguyên số pi trong kết quả.\n",
+      "edits": 0,
+      "chars": 76
+    },
+    {
+      "id": "P01-text-clear",
+      "status": "exact",
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây.",
+      "actual": "Một xe đạp khởi hành từ trạng thái nghỉ\nvới gia tốc không đổi. Tính vận tốc sau 6\ngiây.\n",
+      "edits": 0,
+      "chars": 87
+    },
+    {
+      "id": "P02-text-clear",
+      "status": "exact",
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng.",
+      "actual": "Quả bóng có khối lượng 0,25 kg, bay với\ntốc độ 8 m/s. Tính động năng của quả\nbóng.\n",
+      "edits": 0,
+      "chars": 82
+    },
+    {
+      "id": "P03-text-clear",
+      "status": "exact",
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa.",
+      "actual": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo\ncó độ cứng 40 N/m. Tính chu kì dao động\nđiều hòa.\n",
+      "edits": 0,
+      "chars": 92
+    },
+    {
+      "id": "P04-text-clear",
+      "status": "exact",
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở.",
+      "actual": "Hiệu điện thế giữa hai đầu điện trở là 6 V.\nTính cường độ dòng điện chạy qua điện\ntrở.\n",
+      "edits": 0,
+      "chars": 86
+    },
+    {
+      "id": "P05-text-clear",
+      "status": "exact",
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?",
+      "actual": "Một sóng truyền trên dây với tốc độ 24\nm/s và tần số 6 Hz. Bước sóng dài bao\nnhiêu mét?\n",
+      "edits": 0,
+      "chars": 87
+    },
+    {
+      "id": "P06-text-clear",
+      "status": "exact",
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI.",
+      "actual": "Biết tần số của ánh sáng, hãy viết đơn vị\ncủa năng lượng một phôtôn trong hệ SI.\n",
+      "edits": 0,
+      "chars": 80
+    },
+    {
+      "id": "P01-text-scan",
+      "status": "exact",
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây.",
+      "actual": "Một xe đạp khởi hành từ trạng thái nghỉ\nvới gia tốc không đổi. Tính vận tốc sau 6\ngiây.\n",
+      "edits": 0,
+      "chars": 87
+    },
+    {
+      "id": "P02-text-scan",
+      "status": "exact",
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng.",
+      "actual": "Quả bóng có khối lượng 0,25 kg, bay với\ntốc độ 8 m/s. Tính động năng của quả\nbóng.\n",
+      "edits": 0,
+      "chars": 82
+    },
+    {
+      "id": "P03-text-scan",
+      "status": "exact",
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa.",
+      "actual": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo\ncó độ cứng 40 N/m. Tính chu kì dao động\nđiều hòa.\n",
+      "edits": 0,
+      "chars": 92
+    },
+    {
+      "id": "P04-text-scan",
+      "status": "exact",
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở.",
+      "actual": "Hiệu điện thế giữa hai đầu điện trở là 6 V.\nTính cường độ dòng điện chạy qua điện\ntrở.\n",
+      "edits": 0,
+      "chars": 86
+    },
+    {
+      "id": "P05-text-scan",
+      "status": "wrong",
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?",
+      "actual": "Một sóng truyền trên dây với tốc độ 24\nm/s và tần số 6 Hz. Bước sóng dài bao\nnhiều mét?\n",
+      "edits": 1,
+      "chars": 87
+    },
+    {
+      "id": "P06-text-scan",
+      "status": "exact",
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI.",
+      "actual": "Biết tần số của ánh sáng, hãy viết đơn vị\ncủa năng lượng một phôtôn trong hệ SI.\n",
+      "edits": 0,
+      "chars": 80
+    },
+    {
+      "id": "A01-text-clear",
+      "status": "exact",
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số.",
+      "actual": "Tính giới hạn sau bằng cách rút gọn phân\nthức trước khi thay số.\n",
+      "edits": 0,
+      "chars": 64
+    },
+    {
+      "id": "A02-text-clear",
+      "status": "exact",
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho.",
+      "actual": "Tính diện tích hình phẳng giới hạn bởi đồ\nthị hàm số dưới dấu tích phân, trục hoành\nvà hai cận đã cho.\n",
+      "edits": 0,
+      "chars": 102
+    },
+    {
+      "id": "A03-text-clear",
+      "status": "exact",
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit.",
+      "actual": "Nêu điều kiện xác định trước khi giải\nphương trình lôgarit.\n",
+      "edits": 0,
+      "chars": 59
+    },
+    {
+      "id": "A04-text-clear",
+      "status": "exact",
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ.",
+      "actual": "Tính giá trị của biểu thức sau với mọi góc\nthực. Chú ý vị trí số mũ.\n",
+      "edits": 0,
+      "chars": 68
+    },
+    {
+      "id": "A05-text-clear",
+      "status": "exact",
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực.",
+      "actual": "Viết tập nghiệm dưới dạng một đoạn trên\ntrục số thực.\n",
+      "edits": 0,
+      "chars": 53
+    },
+    {
+      "id": "A06-text-clear",
+      "status": "exact",
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát.",
+      "actual": "Tính số hạng thứ năm của dãy số được\ncho bởi công thức tổng quát.\n",
+      "edits": 0,
+      "chars": 65
+    },
+    {
+      "id": "A01-text-scan",
+      "status": "exact",
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số.",
+      "actual": "Tính giới hạn sau bằng cách rút gọn phân\nthức trước khi thay số.\n",
+      "edits": 0,
+      "chars": 64
+    },
+    {
+      "id": "A02-text-scan",
+      "status": "wrong",
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho.",
+      "actual": "Tính diện tích hình phẳng giới hạn bởi đồ.\nthị hàm số dưới dấu tích phân, trục hoành\nvà hai cận đã cho.\n",
+      "edits": 1,
+      "chars": 102
+    },
+    {
+      "id": "A03-text-scan",
+      "status": "exact",
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit.",
+      "actual": "Nêu điều kiện xác định trước khi giải\nphương trình lôgarit.\n",
+      "edits": 0,
+      "chars": 59
+    },
+    {
+      "id": "A04-text-scan",
+      "status": "exact",
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ.",
+      "actual": "Tính giá trị của biểu thức sau với mọi góc\nthực. Chú ý vị trí số mũ.\n",
+      "edits": 0,
+      "chars": 68
+    },
+    {
+      "id": "A05-text-scan",
+      "status": "exact",
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực.",
+      "actual": "Viết tập nghiệm dưới dạng một đoạn trên\ntrục số thực.\n",
+      "edits": 0,
+      "chars": 53
+    },
+    {
+      "id": "A06-text-scan",
+      "status": "exact",
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát.",
+      "actual": "Tính số hạng thứ năm của dãy số được\ncho bởi công thức tổng quát.\n",
+      "edits": 0,
+      "chars": 65
+    }
+  ],
+  "expected_sha256": "0bafed08ca36027538e16261771b9c3fdd1c5e0d319e2f2102f142a144668733",
+  "predictions_sha256": "d5fa8833be211a5cda7a5e99ec761606f56a0b51d2f9cc478bd18c055aae9d59"
+}

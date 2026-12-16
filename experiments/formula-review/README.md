@@ -1,44 +1,51 @@
-# Soát công thức · Bản thử Rust độc lập
+# Gọn PDF OCR Lab · bản thử Windows x64
 
-Chương trình này không nhận dạng ảnh. Nó ghép ảnh cắt sẵn với dự đoán từ một bộ OCR riêng, để giáo viên nhìn đối chiếu và sửa mã LaTeX. Không cần máy chủ. Không có mô hình, đáp án mẫu hay tính điểm trong chương trình. Chưa tích hợp vào Gọn PDF 0.1, chưa hiển thị công thức từ LaTeX, chưa xuất Word hay sửa trực tiếp PDF.
+Đây là công cụ riêng, chưa thay app [Gọn PDF 0.1](../../README.md). Lõi Rust chuẩn bị ảnh và trang soát; OCR chữ in tiếng Việt dùng một worker Tesseract.js. Không chạy AI API, không gửi ảnh lên mạng. Có thể nhập công thức LaTeX từ máy nhận dạng khác, nhưng EXE không nhận dạng công thức.
 
-## Dùng trên Windows
+## Dùng thử
 
-Chạy PowerShell từ thư mục gốc `pdf-tools-desktop`. Cần có tệp dự đoán do bộ OCR xuất trước:
+Xem [hướng dẫn trong ZIP](PORTABLE.md). Từ PowerShell ở thư mục đã giải nén:
 
-```powershell
-.\experiments\formula-review\target\release\formula-review.exe .\benchmarks\ocr\formula\predictions.json .\benchmarks\ocr\crops .\experiments\formula-review\review.html
-```
+    .\gon-pdf-ocr.exe ocr-vie "D:\Anh\dong-van-ban.png" ".\lan-1"
 
-1. Mở `experiments\formula-review\review.html` trong trình duyệt. Ảnh nằm ngay trong tệp. Không cần Internet. Chạm ảnh để phóng to.
-2. So từng nét với **Máy đọc được**, sửa mã trong **Bản của bạn**, chọn **Duyệt và tiếp tục**. Chỗ trống cần nhập tay; có thể chuyển sang câu khác mà không duyệt. Sửa sau khi đã duyệt sẽ bỏ dấu duyệt.
-3. **Lưu bản nháp** tải JSON có cả bản gốc, bản sửa và dấu duyệt. Không tự lưu! Hãy kiểm tra tệp tải xuống trước khi đóng. Mở lại HTML → **Mở bản nháp**. Phải khớp mã câu, SHA-256 ảnh và kết quả gốc. Đây là đối chiếu phiên bản, không phải chữ ký chống giả.
-4. **Xuất bản đã duyệt** tải JSON chỉ có mã câu và bản sửa sau khi đã duyệt đủ. Đây là kết quả **có người sửa**, không dùng để báo điểm nhận dạng tự động.
+Mở `lan-1/review.html`. Ảnh nằm sẵn trong tệp, không cần máy chủ. Chạm ảnh để phóng to; đối chiếu chữ OCR, chỉnh lại rồi chọn **Duyệt và tiếp tục**. **Lưu bản nháp** tải JSON chứa cả bản gốc, bản đã sửa, dấu duyệt. Khi mở lại phải khớp mã câu, SHA-256 ảnh và kết quả gốc. Sau khi tự duyệt hết có thể xuất JSON, TXT UTF-8, Markdown, hoặc đoạn LaTeX (chỉ các vùng công thức). Sửa sau khi duyệt sẽ bỏ dấu duyệt của vùng đó. Không sửa PDF gốc, không tự lưu nháp, không tự biên dịch LaTeX và không có DOCX/Equation.
 
-Không chia sẻ HTML hoặc JSON nếu tài liệu có thông tin cá nhân. HTML chứa toàn bộ ảnh và dự đoán; bản nháp chứa cả nội dung trước/sau khi sửa. Mã LaTeX được hiển thị như văn bản, không biên dịch hay thực thi. Luôn kiểm tra lại trước khi đưa vào công cụ biên dịch ngoài.
+Với [36 dự đoán công thức đã lưu](../../benchmarks/ocr/formula/README.md), chạy lệnh từ gốc repo với đường dẫn EXE phù hợp:
 
-## Hợp đồng và giới hạn
+    .\experiments\formula-review\target\release\formula-review.exe .\benchmarks\ocr\formula\predictions.json .\benchmarks\ocr\crops .\experiments\formula-review\soat-lai.html
 
-- JSON UTF-8: object phẳng, khóa là tên PNG bỏ đuôi, giá trị là chuỗi LaTeX nguyên gốc. Không tự sửa khoảng trắng. Từ chối khóa trùng, giá trị khác chuỗi, khóa lạ không có ảnh. Bỏ qua khóa văn bản `-text-` khi dùng mẫu chung. Ảnh có mã không có trong JSON được đánh dấu chưa có kết quả.
-- Đọc các tệp thông thường `*-formula-*.png` ngay trong thư mục, không lần theo đường dẫn do JSON chỉ định. Tên chỉ dùng chữ ASCII, số, dấu gạch dưới/ngang. Tối đa 200 ảnh, 2 MiB/ảnh, 32 MiB tổng PNG, 8 triệu điểm ảnh/ảnh; kiểm tra header trước, trình duyệt giải mã ảnh. JSON đầu vào tối đa 2 MiB, 400 cặp, 16 KiB/chuỗi; nháp nhập lại tối đa 16 MiB.
-- Đầu ra phải là đường dẫn mới có đuôi `.html`. Để chạy lại, chọn tên khác. Thêm `--demo` ở cuối lệnh nếu dữ liệu là giả lập: có cảnh báo trên trang, tệp tải xuống thêm tiền tố `demo-`.
-- Chỉ dùng với ảnh cắt từ nguồn tin cậy. Không xử lý toàn trang, không gán vị trí trở lại PDF. Tệp nháp dùng cùng thứ tự mã ảnh (sắp theo tên).
-- CSP chặn mạng, tài nguyên ảnh chỉ nhận dữ liệu nhúng. Không gửi dữ liệu đến API, không mở cổng HTTP. Đây là thử nghiệm nội bộ, không đóng gói bản phát hành.
+Lệnh trên tương thích đầu vào của bản thử cũ: chỉ lấy ảnh công thức, bỏ khóa text nếu có. Dùng lệnh **review** của gói portable để trộn hai loại vùng: tạo thư mục chứa đúng các PNG cần soát; tên có `-text-` hoặc `-formula-`; JSON phẳng tên PNG bỏ đuôi → chuỗi. Không có key ảnh vẫn đưa vào trạng thái chưa có kết quả. Có thể lưu hoặc sửa tay; không tính điểm OCR từ bản đã duyệt.
 
-## Biên dịch và thử lại
+Trong OCR mới, đầu vào là một PNG đã cắt hoặc thư mục có `*-text-*.png`. Kiểm tra thông tin PNG trước khi chạy; giới hạn 200 vùng, 8 triệu điểm ảnh và 2 MiB mỗi vùng, 32 MiB tổng, một worker. Dừng nếu tiến trình quá 300 giây. Rust dùng đường dẫn cố định tới Node và bộ OCR đi kèm, không dò chương trình trên PATH hay chạy lệnh từ nội dung tệp. Nếu lỗi, tiến trình có thể để lại thư mục kết quả mới, không ghi đè thư mục có sẵn. Mã nhận dạng có thể sai dấu hoặc ký hiệu. Chỉ xử lý ảnh/tài liệu có quyền dùng và không chia sẻ HTML hay nháp nếu chứa thông tin học sinh.
 
-Từ thư mục gốc dự án, dùng Rust GNU có sẵn. Lần đầu nếu chưa có bộ đệm, bỏ `--offline` khi build để Cargo tải thư viện theo khóa phiên bản; không cần mạng khi dùng chương trình.
+## Benchmark OCR chữ, bản ZIP giải nén
 
-```powershell
-$p = (Get-Location).Path
-$r = Join-Path $p 'experiments\formula-review'
-$env:Path = "$p\.tooling\rustup\toolchains\stable-x86_64-pc-windows-gnu\bin;$p\.tooling\msys\mingw64\bin;$env:Path"
-$env:CARGO_HOME = "$r\target\cargo-home"
-$env:CARGO_TARGET_DIR = "$r\target"
-Set-Location $r
-cargo build --locked --release --offline -j 2
-cargo test --locked --release --offline -j 2
-python tests\smoke.py
-```
+Windows x64, Ryzen 7 8845HS; Node v24.13.1, Tesseract.js + core 7.0.0, gói vi 1.0.0, dữ liệu 4.0.0 (SHA-256 `a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e`). Một lượt trên [bộ ảnh đề tự soạn](../../benchmarks/ocr/README.md), không đọc đáp án khi nhận dạng.
 
-Kiểm thử cuối cần Python có Playwright và Google Chrome, chỉ dùng bản sao của 3 ảnh mẫu trong thư mục tạm. Dự đoán giả gồm một chuỗi LaTeX lỗi có thẻ HTML, một ô trống, một ô không có trong JSON. Đo giao diện ở 1366×768, 768×1024 và 375×812 trong Chrome headless (không phải máy tính bảng hay điện thoại thật). Kiểm tra phóng ảnh, chỉnh sửa, lưu/mở nháp, từ chối nháp khác ảnh, duyệt lại sau khi sửa và xuất đúng nội dung. Không tính đây là benchmark OCR.
+| Vùng | Khớp nguyên đoạn | CER |
+|---|---:|---:|
+| 18 ảnh rõ | 18/18 (100%) | 0/1.317 = 0% |
+| 18 scan mô phỏng | 16/18 (88,89%) | 2/1.317 = 0,1519% |
+| Tổng | 34/36 (94,44%) | 2/2.634 = 0,0759% |
+
+- **Không đạt >90% cho riêng nhóm scan** và không suy ra mức 90% cho công thức hoặc đề thật. Hai lỗi P05 scan (“nhiêu” → “nhiều”) và A02 scan (“đồ thị” → “đồ. thị”).
+- Khởi tạo worker 195,42 ms, Node từ trước khởi tạo đến sau dừng worker 2,6499 s, tiến trình con theo đồng hồ của Rust 2,742 s. RSS cao nhất **đã lấy mẫu** 126.771.200 B (~120,90 MiB), tiến trình Node gồm worker, mỗi 25 ms; không phải đỉnh tuyệt đối hay tổng RAM của Rust + trình duyệt. Dữ liệu thô và cách chấm trong [evidence](evidence/windows-preview).
+- Chrome headless kiểm thử review ở 1366×768/768×1024/375×812, không kết nối HTTP(S). Kiểm thử gói ZIP đã giải nén với đường dẫn Unicode, một OCR thật và một dự đoán PP-FormulaNet-S lưu từ lượt benchmark; cả 4 tệp tải xuống đúng nội dung kiểm tra. Không mô phỏng đây là kiểm thử Word hay GUI gốc của 0.1.
+
+## Dựng lại
+
+Chạy từ gốc repo. Ví dụ với Rust GNU đã có trong thư mục riêng của dự án (hoặc thay phần PATH/CARGO_HOME bằng toolchain Rust Windows x64 đã cài):
+
+    $p = (Get-Location).Path
+    $r = Join-Path $p 'experiments\formula-review'
+    $env:Path = "$p\.tooling\rustup\toolchains\stable-x86_64-pc-windows-gnu\bin;$p\.tooling\msys\mingw64\bin;$env:Path"
+    $env:CARGO_HOME = "$r\target\cargo-home"
+    $env:CARGO_TARGET_DIR = "$r\target"
+    Set-Location $r
+    cargo build --locked --release --offline -j 2
+    cargo test --locked --release --offline -j 2
+    python tests\smoke.py
+    npm --prefix ocr ci --ignore-scripts --no-audit --no-fund
+    .\package-experiment.ps1 -NodeExe 'C:\node-v24.13.1-win-x64\node.exe' -BuildName 'Gon-PDF-OCR-Lab-my-build'
+
+Lần đầu, bỏ `--offline` để tải Rust crates; được cần mạng khi **dựng** gói, không cần khi **dùng**. Node phải là bản Windows x64 có chữ ký OpenJS và tệp LICENSE cạnh bên. Mã nguồn ngoài không bị đưa vào bản phát hành Gọn PDF 0.1. Các lưu ý: tài nguyên npm được khóa; chỉ gói model vi 4.0.0, giữ các biến thể WASM để Tesseract tự chọn theo CPU. Gói cho thử nội bộ; nếu công khai cần rà lại bản vá của phiên bản runtime, chữ ký và các thông báo giấy phép đi kèm.

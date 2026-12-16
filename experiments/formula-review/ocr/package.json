@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@tesseract.js-data/vie": "1.0.0",
+    "tesseract.js": "7.0.0",
+    "tesseract.js-core": "7.0.0"
+  }
+}
