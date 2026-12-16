@@ -43,3 +43,5 @@ Xem [mục lục tài liệu](docs/README.md) trong thư mục mã nguồn để
 
 - [Hướng dẫn đóng gói và benchmark Windows](experiments/formula-review/README.md)
 - [Bộ kiểm riêng: ký hiệu Toán–Lý và số thập phân](benchmarks/ocr/vie-stem-holdout/README.md)
+
+- [Benchmark công thức: Phiên bản S, +M và bộ kiểm riêng](benchmarks/ocr/formula/ROUND-2.md)
