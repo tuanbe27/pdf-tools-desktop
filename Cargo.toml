@@ -1,0 +1,16 @@
+[package]
+name = "pdf-tools-desktop"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1.0"
+eframe = { version = "0.32", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png","jpeg"] }
+lopdf = { version = "0.38", default-features = false }
+rfd = { version = "0.15", default-features = false }
+windows = { version = "0.58", features = ["Data_Pdf", "Foundation", "Foundation_Collections", "Graphics_Imaging", "Storage", "Storage_Streams", "Win32_System_WinRT"] }
+
+[profile.release]
+strip = "symbols"

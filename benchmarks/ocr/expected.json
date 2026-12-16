@@ -1,0 +1,1285 @@
+{
+  "version": "gon-ocr-1",
+  "source_pdf": "01-phieu-luyen-tap.pdf",
+  "scan_pdf": "02-phieu-scan.pdf",
+  "font_sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+  "bbox": "x0,y0,x1,y1; page points, origin top left; page starts at 1",
+  "size_pt": [
+    595.276,
+    841.89
+  ],
+  "dpi": {
+    "clear": 216,
+    "scan": 108
+  },
+  "reading_order": {
+    "1": [
+      "M01-text",
+      "M01-formula",
+      "M02-text",
+      "M02-formula",
+      "M03-text",
+      "M03-formula",
+      "M04-text",
+      "M04-formula",
+      "M05-text",
+      "M05-formula",
+      "M06-text",
+      "M06-formula"
+    ],
+    "2": [
+      "P01-text",
+      "P01-formula",
+      "P02-text",
+      "P02-formula",
+      "P03-text",
+      "P03-formula",
+      "P04-text",
+      "P04-formula",
+      "P05-text",
+      "P05-formula",
+      "P06-text",
+      "P06-formula"
+    ],
+    "3": [
+      "A01-text",
+      "A01-formula",
+      "A02-text",
+      "A02-formula",
+      "A03-text",
+      "A03-formula",
+      "A04-text",
+      "A04-formula",
+      "A05-text",
+      "A05-formula",
+      "A06-text",
+      "A06-formula"
+    ]
+  },
+  "cases": [
+    {
+      "id": "M01-text-clear",
+      "quality": "clear",
+      "image": "crops/M01-text-clear.png",
+      "zone": "M01-text",
+      "page": 1,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        201.0
+      ],
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây."
+    },
+    {
+      "id": "M01-formula-clear",
+      "quality": "clear",
+      "image": "crops/M01-formula-clear.png",
+      "zone": "M01-formula",
+      "page": 1,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        125.226,
+        238.0,
+        197.912,
+        294.0
+      ],
+      "expected": "\\frac{5}{8}+\\frac{7}{12}"
+    },
+    {
+      "id": "M02-text-clear",
+      "quality": "clear",
+      "image": "crops/M02-text-clear.png",
+      "zone": "M02-text",
+      "page": 1,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm."
+    },
+    {
+      "id": "M02-formula-clear",
+      "quality": "clear",
+      "image": "crops/M02-formula-clear.png",
+      "zone": "M02-formula",
+      "page": 1,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        99.514,
+        455.0,
+        223.624,
+        511.0
+      ],
+      "expected": "c=\\sqrt{6^{2}+8^{2}}"
+    },
+    {
+      "id": "M03-text-clear",
+      "quality": "clear",
+      "image": "crops/M03-text-clear.png",
+      "zone": "M03-text",
+      "page": 1,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        635.0
+      ],
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba."
+    },
+    {
+      "id": "M03-formula-clear",
+      "quality": "clear",
+      "image": "crops/M03-formula-clear.png",
+      "zone": "M03-formula",
+      "page": 1,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        101.494,
+        672.0,
+        221.644,
+        728.0
+      ],
+      "expected": "(x-2)^{2}-x^{2}"
+    },
+    {
+      "id": "M04-text-clear",
+      "quality": "clear",
+      "image": "crops/M04-text-clear.png",
+      "zone": "M04-text",
+      "page": 1,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        201.0
+      ],
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử."
+    },
+    {
+      "id": "M04-formula-clear",
+      "quality": "clear",
+      "image": "crops/M04-formula-clear.png",
+      "zone": "M04-formula",
+      "page": 1,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        360.384,
+        238.0,
+        507.03,
+        294.0
+      ],
+      "expected": "x^{2}-5x+6=0"
+    },
+    {
+      "id": "M05-text-clear",
+      "quality": "clear",
+      "image": "crops/M05-text-clear.png",
+      "zone": "M05-text",
+      "page": 1,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        418.0
+      ],
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau."
+    },
+    {
+      "id": "M05-formula-clear",
+      "quality": "clear",
+      "image": "crops/M05-formula-clear.png",
+      "zone": "M05-formula",
+      "page": 1,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        379.687,
+        455.0,
+        487.727,
+        511.0
+      ],
+      "expected": "-2\\leq x<3"
+    },
+    {
+      "id": "M06-text-clear",
+      "quality": "clear",
+      "image": "crops/M06-text-clear.png",
+      "zone": "M06-text",
+      "page": 1,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả."
+    },
+    {
+      "id": "M06-formula-clear",
+      "quality": "clear",
+      "image": "crops/M06-formula-clear.png",
+      "zone": "M06-formula",
+      "page": 1,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        397.712,
+        672.0,
+        469.701,
+        728.0
+      ],
+      "expected": "S=\\pi r^{2}"
+    },
+    {
+      "id": "M01-text-scan",
+      "quality": "scan",
+      "image": "crops/M01-text-scan.png",
+      "zone": "M01-text",
+      "page": 1,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        201.0
+      ],
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây."
+    },
+    {
+      "id": "M01-formula-scan",
+      "quality": "scan",
+      "image": "crops/M01-formula-scan.png",
+      "zone": "M01-formula",
+      "page": 1,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        125.226,
+        238.0,
+        197.912,
+        294.0
+      ],
+      "expected": "\\frac{5}{8}+\\frac{7}{12}"
+    },
+    {
+      "id": "M02-text-scan",
+      "quality": "scan",
+      "image": "crops/M02-text-scan.png",
+      "zone": "M02-text",
+      "page": 1,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm."
+    },
+    {
+      "id": "M02-formula-scan",
+      "quality": "scan",
+      "image": "crops/M02-formula-scan.png",
+      "zone": "M02-formula",
+      "page": 1,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        99.514,
+        455.0,
+        223.624,
+        511.0
+      ],
+      "expected": "c=\\sqrt{6^{2}+8^{2}}"
+    },
+    {
+      "id": "M03-text-scan",
+      "quality": "scan",
+      "image": "crops/M03-text-scan.png",
+      "zone": "M03-text",
+      "page": 1,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        635.0
+      ],
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba."
+    },
+    {
+      "id": "M03-formula-scan",
+      "quality": "scan",
+      "image": "crops/M03-formula-scan.png",
+      "zone": "M03-formula",
+      "page": 1,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        101.494,
+        672.0,
+        221.644,
+        728.0
+      ],
+      "expected": "(x-2)^{2}-x^{2}"
+    },
+    {
+      "id": "M04-text-scan",
+      "quality": "scan",
+      "image": "crops/M04-text-scan.png",
+      "zone": "M04-text",
+      "page": 1,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        201.0
+      ],
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử."
+    },
+    {
+      "id": "M04-formula-scan",
+      "quality": "scan",
+      "image": "crops/M04-formula-scan.png",
+      "zone": "M04-formula",
+      "page": 1,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        360.384,
+        238.0,
+        507.03,
+        294.0
+      ],
+      "expected": "x^{2}-5x+6=0"
+    },
+    {
+      "id": "M05-text-scan",
+      "quality": "scan",
+      "image": "crops/M05-text-scan.png",
+      "zone": "M05-text",
+      "page": 1,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        418.0
+      ],
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau."
+    },
+    {
+      "id": "M05-formula-scan",
+      "quality": "scan",
+      "image": "crops/M05-formula-scan.png",
+      "zone": "M05-formula",
+      "page": 1,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        379.687,
+        455.0,
+        487.727,
+        511.0
+      ],
+      "expected": "-2\\leq x<3"
+    },
+    {
+      "id": "M06-text-scan",
+      "quality": "scan",
+      "image": "crops/M06-text-scan.png",
+      "zone": "M06-text",
+      "page": 1,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả."
+    },
+    {
+      "id": "M06-formula-scan",
+      "quality": "scan",
+      "image": "crops/M06-formula-scan.png",
+      "zone": "M06-formula",
+      "page": 1,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        397.712,
+        672.0,
+        469.701,
+        728.0
+      ],
+      "expected": "S=\\pi r^{2}"
+    },
+    {
+      "id": "P01-text-clear",
+      "quality": "clear",
+      "image": "crops/P01-text-clear.png",
+      "zone": "P01-text",
+      "page": 2,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        217.0
+      ],
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây."
+    },
+    {
+      "id": "P01-formula-clear",
+      "quality": "clear",
+      "image": "crops/P01-formula-clear.png",
+      "zone": "P01-formula",
+      "page": 2,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        44.659,
+        238.0,
+        278.479,
+        294.0
+      ],
+      "expected": "v=v_{0}+at,\\quad a=1{,}5\\,\\mathrm{m/s^{2}}"
+    },
+    {
+      "id": "P02-text-clear",
+      "quality": "clear",
+      "image": "crops/P02-text-clear.png",
+      "zone": "P02-text",
+      "page": 2,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng."
+    },
+    {
+      "id": "P02-formula-clear",
+      "quality": "clear",
+      "image": "crops/P02-formula-clear.png",
+      "zone": "P02-formula",
+      "page": 2,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        118.773,
+        455.0,
+        204.365,
+        511.0
+      ],
+      "expected": "E_{k}=\\frac{mv^{2}}{2}"
+    },
+    {
+      "id": "P03-text-clear",
+      "quality": "clear",
+      "image": "crops/P03-text-clear.png",
+      "zone": "P03-text",
+      "page": 2,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        651.0
+      ],
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa."
+    },
+    {
+      "id": "P03-formula-clear",
+      "quality": "clear",
+      "image": "crops/P03-formula-clear.png",
+      "zone": "P03-formula",
+      "page": 2,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        108.981,
+        672.0,
+        214.157,
+        728.0
+      ],
+      "expected": "T=2\\pi\\sqrt{\\frac{m}{k}}"
+    },
+    {
+      "id": "P04-text-clear",
+      "quality": "clear",
+      "image": "crops/P04-text-clear.png",
+      "zone": "P04-text",
+      "page": 2,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        217.0
+      ],
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở."
+    },
+    {
+      "id": "P04-formula-clear",
+      "quality": "clear",
+      "image": "crops/P04-formula-clear.png",
+      "zone": "P04-formula",
+      "page": 2,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        356.006,
+        238.0,
+        511.407,
+        294.0
+      ],
+      "expected": "I=\\frac{U}{R},\\quad R=30\\,\\Omega"
+    },
+    {
+      "id": "P05-text-clear",
+      "quality": "clear",
+      "image": "crops/P05-text-clear.png",
+      "zone": "P05-text",
+      "page": 2,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        434.0
+      ],
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?"
+    },
+    {
+      "id": "P05-formula-clear",
+      "quality": "clear",
+      "image": "crops/P05-formula-clear.png",
+      "zone": "P05-formula",
+      "page": 2,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        403.677,
+        455.0,
+        463.737,
+        511.0
+      ],
+      "expected": "\\lambda=\\frac{v}{f}"
+    },
+    {
+      "id": "P06-text-clear",
+      "quality": "clear",
+      "image": "crops/P06-text-clear.png",
+      "zone": "P06-text",
+      "page": 2,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI."
+    },
+    {
+      "id": "P06-formula-clear",
+      "quality": "clear",
+      "image": "crops/P06-formula-clear.png",
+      "zone": "P06-formula",
+      "page": 2,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        306.623,
+        672.0,
+        560.791,
+        728.0
+      ],
+      "expected": "E=hf,\\quad h\\approx6{,}63\\times10^{-34}\\,\\mathrm{J\\,s}"
+    },
+    {
+      "id": "P01-text-scan",
+      "quality": "scan",
+      "image": "crops/P01-text-scan.png",
+      "zone": "P01-text",
+      "page": 2,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        217.0
+      ],
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây."
+    },
+    {
+      "id": "P01-formula-scan",
+      "quality": "scan",
+      "image": "crops/P01-formula-scan.png",
+      "zone": "P01-formula",
+      "page": 2,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        44.659,
+        238.0,
+        278.479,
+        294.0
+      ],
+      "expected": "v=v_{0}+at,\\quad a=1{,}5\\,\\mathrm{m/s^{2}}"
+    },
+    {
+      "id": "P02-text-scan",
+      "quality": "scan",
+      "image": "crops/P02-text-scan.png",
+      "zone": "P02-text",
+      "page": 2,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng."
+    },
+    {
+      "id": "P02-formula-scan",
+      "quality": "scan",
+      "image": "crops/P02-formula-scan.png",
+      "zone": "P02-formula",
+      "page": 2,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        118.773,
+        455.0,
+        204.365,
+        511.0
+      ],
+      "expected": "E_{k}=\\frac{mv^{2}}{2}"
+    },
+    {
+      "id": "P03-text-scan",
+      "quality": "scan",
+      "image": "crops/P03-text-scan.png",
+      "zone": "P03-text",
+      "page": 2,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        651.0
+      ],
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa."
+    },
+    {
+      "id": "P03-formula-scan",
+      "quality": "scan",
+      "image": "crops/P03-formula-scan.png",
+      "zone": "P03-formula",
+      "page": 2,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        108.981,
+        672.0,
+        214.157,
+        728.0
+      ],
+      "expected": "T=2\\pi\\sqrt{\\frac{m}{k}}"
+    },
+    {
+      "id": "P04-text-scan",
+      "quality": "scan",
+      "image": "crops/P04-text-scan.png",
+      "zone": "P04-text",
+      "page": 2,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        217.0
+      ],
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở."
+    },
+    {
+      "id": "P04-formula-scan",
+      "quality": "scan",
+      "image": "crops/P04-formula-scan.png",
+      "zone": "P04-formula",
+      "page": 2,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        356.006,
+        238.0,
+        511.407,
+        294.0
+      ],
+      "expected": "I=\\frac{U}{R},\\quad R=30\\,\\Omega"
+    },
+    {
+      "id": "P05-text-scan",
+      "quality": "scan",
+      "image": "crops/P05-text-scan.png",
+      "zone": "P05-text",
+      "page": 2,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        434.0
+      ],
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?"
+    },
+    {
+      "id": "P05-formula-scan",
+      "quality": "scan",
+      "image": "crops/P05-formula-scan.png",
+      "zone": "P05-formula",
+      "page": 2,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        403.677,
+        455.0,
+        463.737,
+        511.0
+      ],
+      "expected": "\\lambda=\\frac{v}{f}"
+    },
+    {
+      "id": "P06-text-scan",
+      "quality": "scan",
+      "image": "crops/P06-text-scan.png",
+      "zone": "P06-text",
+      "page": 2,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI."
+    },
+    {
+      "id": "P06-formula-scan",
+      "quality": "scan",
+      "image": "crops/P06-formula-scan.png",
+      "zone": "P06-formula",
+      "page": 2,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        306.623,
+        672.0,
+        560.791,
+        728.0
+      ],
+      "expected": "E=hf,\\quad h\\approx6{,}63\\times10^{-34}\\,\\mathrm{J\\,s}"
+    },
+    {
+      "id": "A01-text-clear",
+      "quality": "clear",
+      "image": "crops/A01-text-clear.png",
+      "zone": "A01-text",
+      "page": 3,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        201.0
+      ],
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số."
+    },
+    {
+      "id": "A01-formula-clear",
+      "quality": "clear",
+      "image": "crops/A01-formula-clear.png",
+      "zone": "A01-formula",
+      "page": 3,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        113.47,
+        238.0,
+        209.668,
+        294.0
+      ],
+      "expected": "\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}"
+    },
+    {
+      "id": "A02-text-clear",
+      "quality": "clear",
+      "image": "crops/A02-text-clear.png",
+      "zone": "A02-text",
+      "page": 3,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho."
+    },
+    {
+      "id": "A02-formula-clear",
+      "quality": "clear",
+      "image": "crops/A02-formula-clear.png",
+      "zone": "A02-formula",
+      "page": 3,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        95.887,
+        455.0,
+        227.251,
+        511.0
+      ],
+      "expected": "\\int_{0}^{2}(x^{2}+1)\\,dx"
+    },
+    {
+      "id": "A03-text-clear",
+      "quality": "clear",
+      "image": "crops/A03-text-clear.png",
+      "zone": "A03-text",
+      "page": 3,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        635.0
+      ],
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit."
+    },
+    {
+      "id": "A03-formula-clear",
+      "quality": "clear",
+      "image": "crops/A03-formula-clear.png",
+      "zone": "A03-formula",
+      "page": 3,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        91.62,
+        672.0,
+        231.518,
+        728.0
+      ],
+      "expected": "\\log_{2}(x-1)=3"
+    },
+    {
+      "id": "A04-text-clear",
+      "quality": "clear",
+      "image": "crops/A04-text-clear.png",
+      "zone": "A04-text",
+      "page": 3,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        201.0
+      ],
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ."
+    },
+    {
+      "id": "A04-formula-clear",
+      "quality": "clear",
+      "image": "crops/A04-formula-clear.png",
+      "zone": "A04-formula",
+      "page": 3,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        365.169,
+        238.0,
+        502.244,
+        294.0
+      ],
+      "expected": "\\sin^{2}\\alpha+\\cos^{2}\\alpha"
+    },
+    {
+      "id": "A05-text-clear",
+      "quality": "clear",
+      "image": "crops/A05-text-clear.png",
+      "zone": "A05-text",
+      "page": 3,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        418.0
+      ],
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực."
+    },
+    {
+      "id": "A05-formula-clear",
+      "quality": "clear",
+      "image": "crops/A05-formula-clear.png",
+      "zone": "A05-formula",
+      "page": 3,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        375.673,
+        455.0,
+        491.74,
+        511.0
+      ],
+      "expected": "|2x-1|\\leq5"
+    },
+    {
+      "id": "A06-text-clear",
+      "quality": "clear",
+      "image": "crops/A06-text-clear.png",
+      "zone": "A06-text",
+      "page": 3,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát."
+    },
+    {
+      "id": "A06-formula-clear",
+      "quality": "clear",
+      "image": "crops/A06-formula-clear.png",
+      "zone": "A06-formula",
+      "page": 3,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        381.15,
+        672.0,
+        486.264,
+        728.0
+      ],
+      "expected": "u_{n}=\\frac{2n+1}{n^{2}+1}"
+    },
+    {
+      "id": "A01-text-scan",
+      "quality": "scan",
+      "image": "crops/A01-text-scan.png",
+      "zone": "A01-text",
+      "page": 3,
+      "column": 1,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        161.0,
+        289.138,
+        201.0
+      ],
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số."
+    },
+    {
+      "id": "A01-formula-scan",
+      "quality": "scan",
+      "image": "crops/A01-formula-scan.png",
+      "zone": "A01-formula",
+      "page": 3,
+      "column": 1,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        113.47,
+        238.0,
+        209.668,
+        294.0
+      ],
+      "expected": "\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}"
+    },
+    {
+      "id": "A02-text-scan",
+      "quality": "scan",
+      "image": "crops/A02-text-scan.png",
+      "zone": "A02-text",
+      "page": 3,
+      "column": 1,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        378.0,
+        289.138,
+        434.0
+      ],
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho."
+    },
+    {
+      "id": "A02-formula-scan",
+      "quality": "scan",
+      "image": "crops/A02-formula-scan.png",
+      "zone": "A02-formula",
+      "page": 3,
+      "column": 1,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        95.887,
+        455.0,
+        227.251,
+        511.0
+      ],
+      "expected": "\\int_{0}^{2}(x^{2}+1)\\,dx"
+    },
+    {
+      "id": "A03-text-scan",
+      "quality": "scan",
+      "image": "crops/A03-text-scan.png",
+      "zone": "A03-text",
+      "page": 3,
+      "column": 1,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        34.0,
+        595.0,
+        289.138,
+        635.0
+      ],
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit."
+    },
+    {
+      "id": "A03-formula-scan",
+      "quality": "scan",
+      "image": "crops/A03-formula-scan.png",
+      "zone": "A03-formula",
+      "page": 3,
+      "column": 1,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        91.62,
+        672.0,
+        231.518,
+        728.0
+      ],
+      "expected": "\\log_{2}(x-1)=3"
+    },
+    {
+      "id": "A04-text-scan",
+      "quality": "scan",
+      "image": "crops/A04-text-scan.png",
+      "zone": "A04-text",
+      "page": 3,
+      "column": 2,
+      "row": 1,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        161.0,
+        561.276,
+        201.0
+      ],
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ."
+    },
+    {
+      "id": "A04-formula-scan",
+      "quality": "scan",
+      "image": "crops/A04-formula-scan.png",
+      "zone": "A04-formula",
+      "page": 3,
+      "column": 2,
+      "row": 1,
+      "type": "formula",
+      "bbox_pt": [
+        365.169,
+        238.0,
+        502.244,
+        294.0
+      ],
+      "expected": "\\sin^{2}\\alpha+\\cos^{2}\\alpha"
+    },
+    {
+      "id": "A05-text-scan",
+      "quality": "scan",
+      "image": "crops/A05-text-scan.png",
+      "zone": "A05-text",
+      "page": 3,
+      "column": 2,
+      "row": 2,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        378.0,
+        561.276,
+        418.0
+      ],
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực."
+    },
+    {
+      "id": "A05-formula-scan",
+      "quality": "scan",
+      "image": "crops/A05-formula-scan.png",
+      "zone": "A05-formula",
+      "page": 3,
+      "column": 2,
+      "row": 2,
+      "type": "formula",
+      "bbox_pt": [
+        375.673,
+        455.0,
+        491.74,
+        511.0
+      ],
+      "expected": "|2x-1|\\leq5"
+    },
+    {
+      "id": "A06-text-scan",
+      "quality": "scan",
+      "image": "crops/A06-text-scan.png",
+      "zone": "A06-text",
+      "page": 3,
+      "column": 2,
+      "row": 3,
+      "type": "text",
+      "bbox_pt": [
+        306.138,
+        595.0,
+        561.276,
+        635.0
+      ],
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát."
+    },
+    {
+      "id": "A06-formula-scan",
+      "quality": "scan",
+      "image": "crops/A06-formula-scan.png",
+      "zone": "A06-formula",
+      "page": 3,
+      "column": 2,
+      "row": 3,
+      "type": "formula",
+      "bbox_pt": [
+        381.15,
+        672.0,
+        486.264,
+        728.0
+      ],
+      "expected": "u_{n}=\\frac{2n+1}{n^{2}+1}"
+    }
+  ]
+}

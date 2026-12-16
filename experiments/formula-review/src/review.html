@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Soát công thức · Gọn PDF</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b3544;background:#f1f5f6;font:16px/1.55 'Segoe UI',sans-serif}main{max-width:990px;margin:36px auto;padding:0 20px}
+h1{font-size:clamp(24px,4vw,32px);margin:0 0 8px;line-height:1.25}h2,label{font-size:15px;font-weight:650;display:block;margin:0 0 8px}
+p,small{margin:0;color:#49616c;font-size:14px}strong{font-size:14px;color:#166457;display:block}
+section{margin:20px 0;background:white;border:1px solid #d4dfe3;border-radius:17px;padding:clamp(16px,3vw,28px)}
+.flex{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.split{justify-content:space-between}
+button,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #abbfc6;border-radius:9px;padding:9px 15px;max-width:100%}
+button,select{cursor:pointer;font-weight:600;font-size:15px;min-height:44px}
+button:hover:not(:disabled){background:#edf5f5;border-color:#1a7267}
+button:disabled{opacity:.52;cursor:default}.primary,.primary:hover:not(:disabled){background:#136459;color:white;border-color:#136459}.primary:hover:not(:disabled){background:#104d45}
+:focus-visible{outline:3px solid #1b7bdb;outline-offset:3px}progress{width:100%;height:10px;accent-color:#167666}
+#demo,#warning{color:#88360c;background:#fff1d5;border-radius:8px;padding:8px 12px;margin-bottom:12px}
+.source{margin:18px 0;padding:18px 10px;border:1px solid #d4dfe3;border-radius:9px;min-height:120px;display:grid;place-items:center;overflow:auto}
+img{max-width:100%;cursor:zoom-in}img.zoom{max-width:none;width:155%;cursor:zoom-out}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px}.grid>div{min-width:0}
+textarea,pre{margin:0;font:17px/1.6 Consolas,monospace;padding:13px;min-height:115px;width:100%;overflow-wrap:anywhere;white-space:pre-wrap;display:block}
+pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:vertical}
+#state{font-weight:600;color:#166457}#note{margin:10px 0;min-height:1.5em;color:#774611}#progress{font-size:16px}
+@media(max-width:660px){main{margin:20px auto;padding:0 12px}.grid{grid-template-columns:1fr;gap:12px}button,select{padding:8px 11px}textarea,pre{min-height:75px}#choice{width:100%}#accept{width:100%}}
+</style>
+<main>
+<div hidden id="demo">Dữ liệu giả lập để thử giao diện, không phải kết quả nhận dạng.</div>
+<strong>GỌN PDF &nbsp; / &nbsp; BẢN THỬ NGOẠI TUYẾN</strong>
+<div class="flex split"><h1>Soát công thức</h1><strong id="progress"></strong></div>
+<progress id="meter" aria-label="Số công thức đã duyệt"></progress>
+<section>
+<div class="flex split">
+<select id="choice" aria-label="Chọn công thức"></select>
+<div class="flex"><button id="prev">← Trước</button><button id="next">Sau →</button><button id="pending">Tìm ô chưa duyệt</button></div>
+</div>
+<div class="source"><img id="crop" alt="Ảnh công thức gốc" tabindex="0" role="button" aria-label="Phóng to hoặc thu nhỏ ảnh công thức" aria-pressed="false"></div>
+<div hidden id="warning">Không đọc được ảnh gốc. Không thể xác nhận công thức này.</div>
+<div class="grid">
+<div><h2>Máy đọc được</h2><pre id="raw"></pre></div>
+<div><label for="edited">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
+</div>
+<div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
+<button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
+</section>
+<div class="flex"><button id="save">Lưu bản nháp</button><button id="open">Mở bản nháp</button><input id="file" type="file" accept=".json" hidden><button id="export" disabled>Xuất bản đã duyệt</button></div>
+<p id="note" role="status"></p>
+<p>Chạm ảnh để phóng to. Lưu nháp trước khi đóng, rồi mở lại tệp JSON để tiếp tục. Chỉ xuất khi đã duyệt hết. Không ghi đè kết quả gốc.</p>
+</main>
+<script id="source" type="application/json"><!--DATA--></script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {demo,rows}=JSON.parse(el('source').textContent);
+el('demo').hidden=!demo;
+let index=0, dirty=false, imageReady=false;
+const draft=()=>rows.map(({id,hash,raw})=>({id,hash,raw,edited:raw??'',checked:false}));
+let records=draft();
+const row=()=>records[index];
+const say=message=>el('note').textContent=message;
+const pending=()=>records.findIndex((_,offset)=>!records[(index+1+offset)%records.length].checked);
+const jump=()=>{const offset=pending();if(offset>=0)show((index+1+offset)%records.length)};
+const refresh=()=>{
+  const done=records.filter(x=>x.checked).length;
+  el('meter').max=records.length;el('meter').value=done;
+  el('progress').textContent='Đã duyệt '+done+' / '+records.length;
+  el('state').textContent=row().checked?'Đã duyệt':(row().edited!==(row().raw??'')?'Đã sửa · Chưa duyệt':'Chưa duyệt');
+  el('accept').disabled=!imageReady||!row().edited.trim()||row().checked;
+  el('pending').disabled=done===records.length;
+  el('export').disabled=done!==records.length||!imageReady;
+  el('reset').disabled=!row().checked&&row().edited===(row().raw??'');
+  el('prev').disabled=index===0;el('next').disabled=index===records.length-1;
+  records.forEach((x,i)=>el('choice').options[i].textContent=(x.checked?'✓ ':'')+x.id);
+  el('choice').selectedIndex=index;
+};
+records.forEach(()=>el('choice').add(new Option()));
+function show(i){
+  index=i;
+  imageReady=false;
+  const crop=el('crop');
+  crop.classList.remove('zoom');crop.setAttribute('aria-pressed','false');
+  el('warning').hidden=true;
+  crop.onload=()=>{imageReady=true;refresh()};
+  crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=false;refresh()};
+  crop.src='data:image/png;base64,'+rows[i].png;
+  el('raw').textContent=row().raw?.trim()?row().raw:'Chưa có kết quả';
+  el('edited').value=row().edited;
+  refresh();
+}
+el('crop').onclick=()=>el('crop').setAttribute('aria-pressed',String(el('crop').classList.toggle('zoom')));
+el('crop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el('crop').click()}};
+el('choice').onchange=e=>show(e.target.selectedIndex);
+el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('pending').onclick=jump;
+function change(edited){row().edited=edited;row().checked=false;dirty=true;say('Có thay đổi chưa lưu.');refresh()}
+el('edited').oninput=e=>change(e.target.value);
+el('reset').onclick=()=>{change(row().raw??'');el('edited').value=row().edited};
+el('accept').onclick=()=>{row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
+function download(name,payload){
+  const link=document.createElement('a');
+  const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
+  link.href=url;link.download=(demo?'demo-':'')+name;link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+  say('Đã yêu cầu tải tệp. Hãy kiểm tra thư mục tải xuống trước khi đóng.');
+}
+el('save').onclick=()=>{download('formula-draft.json',{version:1,demo,records});dirty=false};
+el('export').onclick=()=>download('formula-reviewed.json',Object.fromEntries(records.map(x=>[x.id,x.edited])));
+el('open').onclick=()=>el('file').click();
+el('file').onchange=async e=>{
+  const file=e.target.files[0]; e.target.value='';
+  if(!file)return;
+  try{
+    if(file.size>16*1024*1024)throw Error();
+    const d=JSON.parse(await file.text());
+    if(d.version!==1||d.demo!==demo||!Array.isArray(d.records)||d.records.length!==rows.length)throw Error();
+    const next=draft();
+    next.forEach((x,i)=>{
+      const r=d.records[i];
+      if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||typeof r.checked!=='boolean'||(r.checked&&!r.edited.trim()))throw Error();
+      x.edited=r.edited;x.checked=r.checked;
+    });
+    if(dirty&&!confirm('Mở bản nháp sẽ thay các sửa đổi chưa lưu. Tiếp tục?'))return;
+    records=next;dirty=false;show(Math.max(0,records.findIndex(x=>!x.checked)));say('Đã mở bản nháp.');
+  }catch{say('Bản nháp không hợp lệ hoặc không khớp ảnh và kết quả gốc. Chưa thay dữ liệu.')}
+};
+window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});
+show(0);
+</script>
+</html>

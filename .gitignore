@@ -1,0 +1,24 @@
+/target/
+/.tooling/
+/release/
+/smoke-output/
+
+# Generated builds, local engines and private samples
+target/
+node_modules/
+.venv/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.exe
+*.zip
+*.onnx
+*.pdiparams
+*.traineddata
+*.traineddata.gz
+*.safetensors
+/experiments/formula-review/review.html
+/private-inputs/
+/user-documents/
