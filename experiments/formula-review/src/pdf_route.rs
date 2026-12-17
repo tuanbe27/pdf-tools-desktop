@@ -284,7 +284,10 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let (pages,sha)=pdf_text::read(input)?;
     let extract_ms=ms(start);
     if pages.is_empty(){return Err("PDF không có trang để định tuyến.".into());}
-    let mut planned:Vec<_>=pages.iter().map(plan).collect();
+    let mut page_plan_ms=Vec::new();
+    let mut planned:Vec<_>=pages.iter().map(|p| {
+        let ts=Instant::now();let result=plan(p);page_plan_ms.push(ms(ts));result
+    }).collect();
     let total_jobs=planned.iter().flat_map(|x|&x.2).filter(|x|x.needs_raster()).count();
     if total_jobs>JOB_LIMIT{return Err("Quá nhiều vùng cần raster cùng lúc; hãy chia tài liệu thành tệp nhỏ hơn.".into());}
     fs::create_dir(out).map_err(|_|"Hãy dùng thư mục kết quả mới, chưa tồn tại.")?;
@@ -301,10 +304,24 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let mut formula_count=0;
     let render_start=Instant::now();
     let mut page_raster_ms=Vec::new();
+    let mut job_count=total_jobs;
     for (page,(_,_,regions)) in pages.iter().zip(&mut planned){
         if !regions.iter().any(Region::needs_raster){continue;}
         let ts=Instant::now();
         let image=raster.as_ref().ok_or("Thiếu bộ render.")?.page(page.page,page.width_pt,page.height_pt)?;
+        if page.lines.is_empty() {
+            if let Some(index)=regions.iter().position(|r|r.source=="ocr-text"){
+                if let Some(columns)=pdf_raster::scan_columns(&image,page_bounds(page)){
+                    let extra=columns.len()-1;
+                    if job_count+extra<=JOB_LIMIT {
+                        job_count+=extra;
+                        regions.splice(index..index+1,columns.into_iter().map(|b|Region::new("text","ocr-text",
+                            "Trang scan có khoảng trắng dọc ổn định; OCR từng cột theo thứ tự.",b,None)));
+                        assign_ids(page.page,regions);
+                    }
+                }
+            }
+        }
         for r in regions.iter_mut().filter(|r|r.needs_raster()){
             let full=page_bounds(page);
             // Base-14 math fonts can lack widths; include an 8 pt raster guard without inflating detector IoU.
@@ -342,7 +359,9 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let mut reviews=Vec::new();
     let mut predictions=BTreeMap::new();
     let mut result=Vec::new();
+    let mut page_active_ms=Vec::new();
     for (page,(source,reason,regions)) in pages.iter().zip(planned){
+        let ts=Instant::now();
         let mut finalized=Vec::new();
         for r in regions {
             if r.source!="ocr-text" {
@@ -397,6 +416,12 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         entry["routing_reason"]=json!(reason);
         entry["regions"]=json!(finalized.into_iter().map(|(r,_)|r.json()).collect::<Vec<_>>());
         result.push(entry);
+        let raster=page_raster_ms.iter().find(|v|v["page"].as_u64()==Some(u64::from(page.page)))
+            .and_then(|v|v["raster_and_crop_ms"].as_f64()).unwrap_or(0.);
+        let plan=page_plan_ms[page_active_ms.len()];
+        let assemble=ms(ts);
+        page_active_ms.push(json!({"page":page.page,"extract_ms":page.extract_ms,"plan_ms":plan,
+            "raster_ms":raster,"assemble_ms":assemble,"active_excludes_shared_ocr_ms":page.extract_ms+plan+raster+assemble}));
     }
     if !ocr.is_empty()||!raw.is_empty(){return Err("Kết quả OCR thừa vùng ngoài yêu cầu.".into());}
     let pred=serde_json::to_vec_pretty(&predictions)?;
@@ -411,7 +436,7 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         "extract_ms":extract_ms,"raster_ms":render_ms,"ocr_wall_ms":ocr_wall_ms,
         "elapsed_ms":ms(start),"formula_candidates":formula_count,"ocr_requests":ocr_count,
         "peak_parent_working_set_bytes":own_peak(),"rasterized_bytes":raster_size,
-        "page_raster":page_raster_ms
+        "page_raster":page_raster_ms,"page_active":page_active_ms
     }))?)?;
     println!("Đã định tuyến {} trang: {} yêu cầu OCR chữ, {} ứng viên công thức.",pages.len(),ocr_count,formula_count);
     Ok(())
@@ -437,7 +462,7 @@ mod tests{
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
-        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,horizontal_rules:vec![],route:Suspicious};
+        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,horizontal_rules:vec![],extract_ms:0.,route:Suspicious};
         let (source,reason,regions)=plan(&page);
         assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
         assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);

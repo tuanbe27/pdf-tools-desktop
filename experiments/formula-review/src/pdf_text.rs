@@ -308,7 +308,7 @@ pub(crate) struct Word {
     pub route:TextRoute,
 }
 pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>,pub print_to_pdf:bool,pub horizontal_rules:Vec<Rect>}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>,pub print_to_pdf:bool,pub horizontal_rules:Vec<Rect>,pub extract_ms:f64}
 
 #[derive(Clone)]
 struct State{
@@ -580,13 +580,14 @@ pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
     let mut pages=vec![];
     let mut remaining=GLYPH_LIMIT;
     for (page,id) in doc.get_pages(){
+        let page_start=std::time::Instant::now();
         if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
         let (glyphs,images,cmap_warnings,horizontal_rules)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
         let lines=reading_order(glyphs,page,geom.width)?;
         let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings,print_to_pdf,horizontal_rules});
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings,print_to_pdf,horizontal_rules,extract_ms:page_start.elapsed().as_secs_f64()*1000.});
     }
     Ok((pages,source_sha))
 }
