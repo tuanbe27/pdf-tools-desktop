@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "group": "r4-route-dev",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 2,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 3,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 4,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "Glass bead in a shallow tray",
+      "actual": "Glass bead in a shallow tray",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Turn the tray one notch to the left.",
+      "actual": "Turn the tray one notch to the left.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Count how many beads touch the blue line.",
+      "actual": "Count how many beads touch the blue line.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "Separate the calculation from the instructions.",
+      "actual": "Separate the calculation from the instructions.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:2",
+      "type": "formula",
+      "expected": "I=V/R+2",
+      "actual": null,
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": null,
+      "error_groups": [
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "2:3",
+      "type": "formula",
+      "expected": "\\alpha+\\beta=\\gamma",
+      "actual": null,
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": null,
+      "error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "2:4",
+      "type": "text",
+      "expected": "Write the measured units beside the result.",
+      "actual": "Write the measured units beside the result.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "Đặt túi hạt lên bàn cân",
+      "actual": "Đặt túi hạt lên bàn cân\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Đợi số đo ổn định rồi ghi vào bảng.",
+      "actual": "Đợi số đo ổn định rồi ghi vào bảng.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Gấp giấy làm đôi để đánh dấu vị trí.",
+      "actual": "Gấp giấy làm đôi để đánh dầu vị trí.\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "This native instruction must not be OCRed.",
+      "actual": "This native instruction must not be OCRed.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Chữ mờ được đọc lại trong một vùng nhỏ.",
+      "actual": "Chữ mờ được đọc lại trong một vùng nhỏ.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "This final line still uses its native text layer.",
+      "actual": "This final line still uses its native text layer.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    }
+  ],
+  "page_source": {
+    "correct": 4,
+    "total": 4,
+    "pct": 100.0,
+    "wilson95_pct": [
+      51.0109,
+      100.0
+    ]
+  },
+  "text_exact": {
+    "correct": 10,
+    "total": 11,
+    "pct": 90.9091,
+    "wilson95_pct": [
+      62.2642,
+      98.3768
+    ]
+  },
+  "text_cer": {
+    "edits": 1,
+    "chars": 419,
+    "pct": 0.2387
+  },
+  "unmatched_text_outputs": 0,
+  "text_error_groups": {
+    "vietnamese_diacritics": 1
+  },
+  "reading_order": {
+    "text_positions_correct": 11,
+    "text_positions_total": 11,
+    "all_positions_correct": 13,
+    "all_positions_total": 13,
+    "pairs_correct": 10,
+    "pairs_total": 10
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 2,
+      "total": 2,
+      "pct": 100.0,
+      "wilson95_pct": [
+        34.238,
+        100.0
+      ]
+    },
+    "recall": {
+      "correct": 2,
+      "total": 2,
+      "pct": 100.0,
+      "wilson95_pct": [
+        34.238,
+        100.0
+      ]
+    }
+  },
+  "formula_token_exact": {
+    "correct": 0,
+    "total": 2,
+    "pct": 0.0,
+    "wilson95_pct": [
+      0.0,
+      65.762
+    ]
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 0,
+    "total": 2,
+    "pct": 0.0,
+    "wilson95_pct": [
+      0.0,
+      65.762
+    ]
+  },
+  "formula_raw_outputs": 0,
+  "formula_error_groups": {
+    "other": 2,
+    "unit": 1,
+    "greek": 1
+  },
+  "formula_meaning_review": {
+    "confirmed_changes": 0,
+    "reviewed_nonmatches": 0,
+    "nonmatches_unreviewed": [],
+    "categories": {}
+  }
+}

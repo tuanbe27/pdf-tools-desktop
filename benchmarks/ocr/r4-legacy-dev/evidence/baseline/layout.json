@@ -1,0 +1,2233 @@
+{
+  "pages": [
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            165.0,
+            95.0
+          ],
+          "id": "p0001-text-0001",
+          "text": "‚P SU˚T CæA £ T⁄",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                60.0,
+                95.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "b8",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "‚"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    60.0,
+                    95.0
+                  ],
+                  "code_hex": "50",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "P"
+                }
+              ],
+              "text": "‚P"
+            },
+            {
+              "bbox_pt": [
+                67.5,
+                80.0,
+                97.5,
+                95.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    67.5,
+                    80.0,
+                    75.0,
+                    95.0
+                  ],
+                  "code_hex": "53",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 3,
+                  "text": "S"
+                },
+                {
+                  "bbox_pt": [
+                    75.0,
+                    80.0,
+                    82.5,
+                    95.0
+                  ],
+                  "code_hex": "55",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 4,
+                  "text": "U"
+                },
+                {
+                  "bbox_pt": [
+                    82.5,
+                    80.0,
+                    90.0,
+                    95.0
+                  ],
+                  "code_hex": "ca",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 5,
+                  "text": "˚"
+                },
+                {
+                  "bbox_pt": [
+                    90.0,
+                    80.0,
+                    97.5,
+                    95.0
+                  ],
+                  "code_hex": "54",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 6,
+                  "text": "T"
+                }
+              ],
+              "text": "SU˚T"
+            },
+            {
+              "bbox_pt": [
+                105.0,
+                80.0,
+                127.5,
+                95.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    105.0,
+                    80.0,
+                    112.5,
+                    95.0
+                  ],
+                  "code_hex": "43",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 8,
+                  "text": "C"
+                },
+                {
+                  "bbox_pt": [
+                    112.5,
+                    80.0,
+                    120.0,
+                    95.0
+                  ],
+                  "code_hex": "f1",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 9,
+                  "text": "æ"
+                },
+                {
+                  "bbox_pt": [
+                    120.0,
+                    80.0,
+                    127.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 10,
+                  "text": "A"
+                }
+              ],
+              "text": "CæA"
+            },
+            {
+              "bbox_pt": [
+                135.0,
+                80.0,
+                142.5,
+                95.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    135.0,
+                    80.0,
+                    142.5,
+                    95.0
+                  ],
+                  "code_hex": "a3",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 12,
+                  "text": "£"
+                }
+              ],
+              "text": "£"
+            },
+            {
+              "bbox_pt": [
+                150.0,
+                80.0,
+                165.0,
+                95.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    150.0,
+                    80.0,
+                    157.5,
+                    95.0
+                  ],
+                  "code_hex": "54",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 14,
+                  "text": "T"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    80.0,
+                    165.0,
+                    95.0
+                  ],
+                  "code_hex": "a4",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 15,
+                  "text": "⁄"
+                }
+              ],
+              "text": "T⁄"
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            45.0,
+            111.0,
+            202.5,
+            126.0
+          ],
+          "id": "p0001-text-0002",
+          "text": "Ph�u di�n ﬁ�i ﬁØ dŁc.",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                111.0,
+                75.0,
+                126.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    111.0,
+                    52.5,
+                    126.0
+                  ],
+                  "code_hex": "50",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 16,
+                  "text": "P"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    111.0,
+                    60.0,
+                    126.0
+                  ],
+                  "code_hex": "68",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 17,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    60.0,
+                    111.0,
+                    67.5,
+                    126.0
+                  ],
+                  "code_hex": "c9",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 18,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    67.5,
+                    111.0,
+                    75.0,
+                    126.0
+                  ],
+                  "code_hex": "75",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 19,
+                  "text": "u"
+                }
+              ],
+              "text": "Ph�u"
+            },
+            {
+              "bbox_pt": [
+                82.5,
+                111.0,
+                112.5,
+                126.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    82.5,
+                    111.0,
+                    90.0,
+                    126.0
+                  ],
+                  "code_hex": "64",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 21,
+                  "text": "d"
+                },
+                {
+                  "bbox_pt": [
+                    90.0,
+                    111.0,
+                    97.5,
+                    126.0
+                  ],
+                  "code_hex": "69",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 22,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    97.5,
+                    111.0,
+                    105.0,
+                    126.0
+                  ],
+                  "code_hex": "d6",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 23,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    105.0,
+                    111.0,
+                    112.5,
+                    126.0
+                  ],
+                  "code_hex": "6e",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 24,
+                  "text": "n"
+                }
+              ],
+              "text": "di�n"
+            },
+            {
+              "bbox_pt": [
+                120.0,
+                111.0,
+                142.5,
+                126.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    120.0,
+                    111.0,
+                    127.5,
+                    126.0
+                  ],
+                  "code_hex": "ae",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 26,
+                  "text": "ﬁ"
+                },
+                {
+                  "bbox_pt": [
+                    127.5,
+                    111.0,
+                    135.0,
+                    126.0
+                  ],
+                  "code_hex": "e6",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 27,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    135.0,
+                    111.0,
+                    142.5,
+                    126.0
+                  ],
+                  "code_hex": "69",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 28,
+                  "text": "i"
+                }
+              ],
+              "text": "ﬁ�i"
+            },
+            {
+              "bbox_pt": [
+                150.0,
+                111.0,
+                165.0,
+                126.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    150.0,
+                    111.0,
+                    157.5,
+                    126.0
+                  ],
+                  "code_hex": "ae",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 30,
+                  "text": "ﬁ"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    111.0,
+                    165.0,
+                    126.0
+                  ],
+                  "code_hex": "e9",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 31,
+                  "text": "Ø"
+                }
+              ],
+              "text": "ﬁØ"
+            },
+            {
+              "bbox_pt": [
+                172.5,
+                111.0,
+                202.5,
+                126.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    172.5,
+                    111.0,
+                    180.0,
+                    126.0
+                  ],
+                  "code_hex": "64",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 33,
+                  "text": "d"
+                },
+                {
+                  "bbox_pt": [
+                    180.0,
+                    111.0,
+                    187.5,
+                    126.0
+                  ],
+                  "code_hex": "e8",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 34,
+                  "text": "Ł"
+                },
+                {
+                  "bbox_pt": [
+                    187.5,
+                    111.0,
+                    195.0,
+                    126.0
+                  ],
+                  "code_hex": "63",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 35,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    195.0,
+                    111.0,
+                    202.5,
+                    126.0
+                  ],
+                  "code_hex": "2e",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 36,
+                  "text": "."
+                }
+              ],
+              "text": "dŁc."
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            45.0,
+            142.0,
+            180.0,
+            157.0
+          ],
+          "id": "p0001-text-0003",
+          "text": "łng x� º ﬁi�m giª.",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                142.0,
+                67.5,
+                157.0
+              ],
+              "font": "PREFIX+.VnDevPhi3H",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    142.0,
+                    52.5,
+                    157.0
+                  ],
+                  "code_hex": "f8",
+                  "font": "PREFIX+.VnDevPhi3H",
+                  "has_to_unicode": false,
+                  "stream_index": 37,
+                  "text": "ł"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    142.0,
+                    60.0,
+                    157.0
+                  ],
+                  "code_hex": "6e",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 38,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    60.0,
+                    142.0,
+                    67.5,
+                    157.0
+                  ],
+                  "code_hex": "67",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 39,
+                  "text": "g"
+                }
+              ],
+              "text": "łng"
+            },
+            {
+              "bbox_pt": [
+                75.0,
+                142.0,
+                90.0,
+                157.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    75.0,
+                    142.0,
+                    82.5,
+                    157.0
+                  ],
+                  "code_hex": "78",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 41,
+                  "text": "x"
+                },
+                {
+                  "bbox_pt": [
+                    82.5,
+                    142.0,
+                    90.0,
+                    157.0
+                  ],
+                  "code_hex": "f6",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 42,
+                  "text": "�"
+                }
+              ],
+              "text": "x�"
+            },
+            {
+              "bbox_pt": [
+                97.5,
+                142.0,
+                105.0,
+                157.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    97.5,
+                    142.0,
+                    105.0,
+                    157.0
+                  ],
+                  "code_hex": "eb",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 44,
+                  "text": "º"
+                }
+              ],
+              "text": "º"
+            },
+            {
+              "bbox_pt": [
+                112.5,
+                142.0,
+                142.5,
+                157.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    112.5,
+                    142.0,
+                    120.0,
+                    157.0
+                  ],
+                  "code_hex": "ae",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 46,
+                  "text": "ﬁ"
+                },
+                {
+                  "bbox_pt": [
+                    120.0,
+                    142.0,
+                    127.5,
+                    157.0
+                  ],
+                  "code_hex": "69",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 47,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    127.5,
+                    142.0,
+                    135.0,
+                    157.0
+                  ],
+                  "code_hex": "d3",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 48,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    135.0,
+                    142.0,
+                    142.5,
+                    157.0
+                  ],
+                  "code_hex": "6d",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 49,
+                  "text": "m"
+                }
+              ],
+              "text": "ﬁi�m"
+            },
+            {
+              "bbox_pt": [
+                150.0,
+                142.0,
+                180.0,
+                157.0
+              ],
+              "font": ".VnDevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    150.0,
+                    142.0,
+                    157.5,
+                    157.0
+                  ],
+                  "code_hex": "67",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 51,
+                  "text": "g"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    142.0,
+                    165.0,
+                    157.0
+                  ],
+                  "code_hex": "69",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 52,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    165.0,
+                    142.0,
+                    172.5,
+                    157.0
+                  ],
+                  "code_hex": "e3",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 53,
+                  "text": "ª"
+                },
+                {
+                  "bbox_pt": [
+                    172.5,
+                    142.0,
+                    180.0,
+                    157.0
+                  ],
+                  "code_hex": "2e",
+                  "font": ".VnDevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 54,
+                  "text": "."
+                }
+              ],
+              "text": "giª."
+            }
+          ]
+        }
+      ],
+      "page": 1,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            172.5,
+            95.0
+          ],
+          "id": "p0002-text-0001",
+          "text": "˛ VA� � LA� CH�� HOA",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                52.5,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "ce",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "˛"
+                }
+              ],
+              "text": "˛"
+            },
+            {
+              "bbox_pt": [
+                60.0,
+                80.0,
+                77.7,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    60.0,
+                    80.0,
+                    67.5,
+                    95.0
+                  ],
+                  "code_hex": "56",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 2,
+                  "text": "V"
+                },
+                {
+                  "bbox_pt": [
+                    67.5,
+                    80.0,
+                    75.0,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 3,
+                  "text": "A"
+                },
+                {
+                  "bbox_pt": [
+                    75.0,
+                    80.0,
+                    77.7,
+                    95.0
+                  ],
+                  "code_hex": "d8",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 4,
+                  "text": "�"
+                }
+              ],
+              "text": "VA�"
+            },
+            {
+              "bbox_pt": [
+                82.5,
+                80.0,
+                90.0,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    82.5,
+                    80.0,
+                    90.0,
+                    95.0
+                  ],
+                  "code_hex": "d3",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 6,
+                  "text": "�"
+                }
+              ],
+              "text": "�"
+            },
+            {
+              "bbox_pt": [
+                97.5,
+                80.0,
+                115.2,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    97.5,
+                    80.0,
+                    105.0,
+                    95.0
+                  ],
+                  "code_hex": "4c",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 8,
+                  "text": "L"
+                },
+                {
+                  "bbox_pt": [
+                    105.0,
+                    80.0,
+                    112.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 9,
+                  "text": "A"
+                },
+                {
+                  "bbox_pt": [
+                    112.5,
+                    80.0,
+                    115.2,
+                    95.0
+                  ],
+                  "code_hex": "d8",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 10,
+                  "text": "�"
+                }
+              ],
+              "text": "LA�"
+            },
+            {
+              "bbox_pt": [
+                120.0,
+                80.0,
+                145.2,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    120.0,
+                    80.0,
+                    127.5,
+                    95.0
+                  ],
+                  "code_hex": "43",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 12,
+                  "text": "C"
+                },
+                {
+                  "bbox_pt": [
+                    127.5,
+                    80.0,
+                    135.0,
+                    95.0
+                  ],
+                  "code_hex": "48",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 13,
+                  "text": "H"
+                },
+                {
+                  "bbox_pt": [
+                    135.0,
+                    80.0,
+                    142.5,
+                    95.0
+                  ],
+                  "code_hex": "d6",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 14,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    142.5,
+                    80.0,
+                    145.2,
+                    95.0
+                  ],
+                  "code_hex": "d5",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 15,
+                  "text": "�"
+                }
+              ],
+              "text": "CH��"
+            },
+            {
+              "bbox_pt": [
+                150.0,
+                80.0,
+                172.5,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    150.0,
+                    80.0,
+                    157.5,
+                    95.0
+                  ],
+                  "code_hex": "48",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 17,
+                  "text": "H"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    80.0,
+                    165.0,
+                    95.0
+                  ],
+                  "code_hex": "4f",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 18,
+                  "text": "O"
+                },
+                {
+                  "bbox_pt": [
+                    165.0,
+                    80.0,
+                    172.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 19,
+                  "text": "A"
+                }
+              ],
+              "text": "HOA"
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            45.0,
+            111.0,
+            172.5,
+            126.0
+          ],
+          "id": "p0002-text-0002",
+          "text": "Nh�p goı �ß ba�c goª.",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                111.0,
+                75.0,
+                126.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    111.0,
+                    52.5,
+                    126.0
+                  ],
+                  "code_hex": "4e",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 20,
+                  "text": "N"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    111.0,
+                    60.0,
+                    126.0
+                  ],
+                  "code_hex": "68",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 21,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    60.0,
+                    111.0,
+                    67.5,
+                    126.0
+                  ],
+                  "code_hex": "f2",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 22,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    67.5,
+                    111.0,
+                    75.0,
+                    126.0
+                  ],
+                  "code_hex": "70",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 23,
+                  "text": "p"
+                }
+              ],
+              "text": "Nh�p"
+            },
+            {
+              "bbox_pt": [
+                82.5,
+                111.0,
+                100.2,
+                126.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    82.5,
+                    111.0,
+                    90.0,
+                    126.0
+                  ],
+                  "code_hex": "67",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 25,
+                  "text": "g"
+                },
+                {
+                  "bbox_pt": [
+                    90.0,
+                    111.0,
+                    97.5,
+                    126.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 26,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    97.5,
+                    111.0,
+                    100.2,
+                    126.0
+                  ],
+                  "code_hex": "f5",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 27,
+                  "text": "ı"
+                }
+              ],
+              "text": "goı"
+            },
+            {
+              "bbox_pt": [
+                105.0,
+                111.0,
+                115.2,
+                126.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    105.0,
+                    111.0,
+                    112.5,
+                    126.0
+                  ],
+                  "code_hex": "f4",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 29,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    112.5,
+                    111.0,
+                    115.2,
+                    126.0
+                  ],
+                  "code_hex": "fb",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 30,
+                  "text": "ß"
+                }
+              ],
+              "text": "�ß"
+            },
+            {
+              "bbox_pt": [
+                120.0,
+                111.0,
+                142.5,
+                126.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    120.0,
+                    111.0,
+                    127.5,
+                    126.0
+                  ],
+                  "code_hex": "62",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 32,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    127.5,
+                    111.0,
+                    135.0,
+                    126.0
+                  ],
+                  "code_hex": "61",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 33,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    135.0,
+                    111.0,
+                    137.7,
+                    126.0
+                  ],
+                  "code_hex": "e4",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 34,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    135.0,
+                    111.0,
+                    142.5,
+                    126.0
+                  ],
+                  "code_hex": "63",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 35,
+                  "text": "c"
+                }
+              ],
+              "text": "ba�c"
+            },
+            {
+              "bbox_pt": [
+                150.0,
+                111.0,
+                172.5,
+                126.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    150.0,
+                    111.0,
+                    157.5,
+                    126.0
+                  ],
+                  "code_hex": "67",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 37,
+                  "text": "g"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    111.0,
+                    165.0,
+                    126.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 38,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    165.0,
+                    111.0,
+                    167.7,
+                    126.0
+                  ],
+                  "code_hex": "e3",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 39,
+                  "text": "ª"
+                },
+                {
+                  "bbox_pt": [
+                    165.0,
+                    111.0,
+                    172.5,
+                    126.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 40,
+                  "text": "."
+                }
+              ],
+              "text": "goª."
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            45.0,
+            142.0,
+            157.275,
+            157.0
+          ],
+          "id": "p0002-text-0003",
+          "text": "gaØng gi�ı æe� cuı.",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                142.0,
+                74.775,
+                157.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    142.0,
+                    52.5,
+                    157.0
+                  ],
+                  "code_hex": "67",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 41,
+                  "text": "g"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    142.0,
+                    60.0,
+                    157.0
+                  ],
+                  "code_hex": "61",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 42,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    59.775,
+                    142.0,
+                    62.475,
+                    157.0
+                  ],
+                  "code_hex": "e9",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 43,
+                  "text": "Ø"
+                },
+                {
+                  "bbox_pt": [
+                    59.775,
+                    142.0,
+                    67.275,
+                    157.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 44,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    67.275,
+                    142.0,
+                    74.775,
+                    157.0
+                  ],
+                  "code_hex": "67",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 45,
+                  "text": "g"
+                }
+              ],
+              "text": "gaØng"
+            },
+            {
+              "bbox_pt": [
+                82.275,
+                142.0,
+                107.47500000000001,
+                157.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    82.275,
+                    142.0,
+                    89.775,
+                    157.0
+                  ],
+                  "code_hex": "67",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 47,
+                  "text": "g"
+                },
+                {
+                  "bbox_pt": [
+                    89.775,
+                    142.0,
+                    97.275,
+                    157.0
+                  ],
+                  "code_hex": "69",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 48,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    97.275,
+                    142.0,
+                    104.775,
+                    157.0
+                  ],
+                  "code_hex": "f6",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 49,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    104.775,
+                    142.0,
+                    107.47500000000001,
+                    157.0
+                  ],
+                  "code_hex": "f5",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 50,
+                  "text": "ı"
+                }
+              ],
+              "text": "gi�ı"
+            },
+            {
+              "bbox_pt": [
+                112.275,
+                142.0,
+                129.975,
+                157.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    112.275,
+                    142.0,
+                    119.775,
+                    157.0
+                  ],
+                  "code_hex": "f1",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 52,
+                  "text": "æ"
+                },
+                {
+                  "bbox_pt": [
+                    119.775,
+                    142.0,
+                    127.275,
+                    157.0
+                  ],
+                  "code_hex": "65",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 53,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    127.275,
+                    142.0,
+                    129.975,
+                    157.0
+                  ],
+                  "code_hex": "e0",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 54,
+                  "text": "�"
+                }
+              ],
+              "text": "æe�"
+            },
+            {
+              "bbox_pt": [
+                134.775,
+                142.0,
+                157.275,
+                157.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    134.775,
+                    142.0,
+                    142.275,
+                    157.0
+                  ],
+                  "code_hex": "63",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 56,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    142.275,
+                    142.0,
+                    149.775,
+                    157.0
+                  ],
+                  "code_hex": "75",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 57,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    149.775,
+                    142.0,
+                    152.475,
+                    157.0
+                  ],
+                  "code_hex": "f5",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 58,
+                  "text": "ı"
+                },
+                {
+                  "bbox_pt": [
+                    149.775,
+                    142.0,
+                    157.275,
+                    157.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 59,
+                  "text": "."
+                }
+              ],
+              "text": "cuı."
+            }
+          ]
+        }
+      ],
+      "page": 2,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            67.5,
+            95.0
+          ],
+          "id": "p0003-text-0001",
+          "text": "Ắ Ω",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                52.5,
+                95.0
+              ],
+              "font": ".VnDeclared",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": ".VnDeclared",
+                  "has_to_unicode": true,
+                  "stream_index": 0,
+                  "text": "Ắ"
+                }
+              ],
+              "text": "Ắ"
+            },
+            {
+              "bbox_pt": [
+                60.0,
+                80.0,
+                67.5,
+                95.0
+              ],
+              "font": ".VnDeclared",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    60.0,
+                    80.0,
+                    67.5,
+                    95.0
+                  ],
+                  "code_hex": "42",
+                  "font": ".VnDeclared",
+                  "has_to_unicode": true,
+                  "stream_index": 2,
+                  "text": "Ω"
+                }
+              ],
+              "text": "Ω"
+            }
+          ]
+        }
+      ],
+      "page": 3,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            60.0,
+            95.0
+          ],
+          "id": "p0004-text-0001",
+          "text": "��",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                60.0,
+                95.0
+              ],
+              "font": "VNI-BadMap",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "VNI-BadMap",
+                  "has_to_unicode": true,
+                  "stream_index": 0,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    60.0,
+                    95.0
+                  ],
+                  "code_hex": "d9",
+                  "font": "VNI-BadMap",
+                  "has_to_unicode": true,
+                  "stream_index": 1,
+                  "text": "�"
+                }
+              ],
+              "text": "��"
+            }
+          ]
+        }
+      ],
+      "page": 4,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            60.0,
+            95.0
+          ],
+          "id": "p0005-text-0001",
+          "text": "��",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                60.0,
+                95.0
+              ],
+              "font": "VNI-UnmappedCID",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "0041",
+                  "font": "VNI-UnmappedCID",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "�"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    60.0,
+                    95.0
+                  ],
+                  "code_hex": "00d9",
+                  "font": "VNI-UnmappedCID",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "�"
+                }
+              ],
+              "text": "��"
+            }
+          ]
+        }
+      ],
+      "page": 5,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            90.0,
+            95.0
+          ],
+          "id": "p0006-text-0001",
+          "text": "Giá»›i",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                90.0,
+                95.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "47",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "G"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    60.0,
+                    95.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    60.0,
+                    80.0,
+                    67.5,
+                    95.0
+                  ],
+                  "code_hex": "e1",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 2,
+                  "text": "á"
+                },
+                {
+                  "bbox_pt": [
+                    67.5,
+                    80.0,
+                    75.0,
+                    95.0
+                  ],
+                  "code_hex": "bb",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 3,
+                  "text": "»"
+                },
+                {
+                  "bbox_pt": [
+                    75.0,
+                    80.0,
+                    82.5,
+                    95.0
+                  ],
+                  "code_hex": "9b",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 4,
+                  "text": "›"
+                },
+                {
+                  "bbox_pt": [
+                    82.5,
+                    80.0,
+                    90.0,
+                    95.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 5,
+                  "text": "i"
+                }
+              ],
+              "text": "Giá»›i"
+            }
+          ]
+        }
+      ],
+      "page": 6,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            55.2,
+            95.0
+          ],
+          "id": "p0007-text-0001",
+          "text": "Aø",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                55.2,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "A"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    55.2,
+                    95.0
+                  ],
+                  "code_hex": "f9",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "ø"
+                }
+              ],
+              "text": "Aø"
+            }
+          ]
+        }
+      ],
+      "page": 7,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [],
+      "page": 8,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            58.95,
+            95.0
+          ],
+          "id": "p0009-text-0001",
+          "text": "a ø",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                52.5,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "61",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "a"
+                }
+              ],
+              "text": "a"
+            },
+            {
+              "bbox_pt": [
+                56.25,
+                80.0,
+                58.95,
+                95.0
+              ],
+              "font": "VNI-DevPhi3",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    56.25,
+                    80.0,
+                    58.95,
+                    95.0
+                  ],
+                  "code_hex": "f9",
+                  "font": "VNI-DevPhi3",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "ø"
+                }
+              ],
+              "text": "ø"
+            }
+          ]
+        }
+      ],
+      "page": 9,
+      "width_pt": 612.0
+    },
+    {
+      "height_pt": 792.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            45.0,
+            80.0,
+            127.5,
+            95.0
+          ],
+          "id": "p0010-text-0001",
+          "text": "AC circuit.",
+          "words": [
+            {
+              "bbox_pt": [
+                45.0,
+                80.0,
+                60.0,
+                95.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    45.0,
+                    80.0,
+                    52.5,
+                    95.0
+                  ],
+                  "code_hex": "41",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 0,
+                  "text": "A"
+                },
+                {
+                  "bbox_pt": [
+                    52.5,
+                    80.0,
+                    60.0,
+                    95.0
+                  ],
+                  "code_hex": "43",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 1,
+                  "text": "C"
+                }
+              ],
+              "text": "AC"
+            },
+            {
+              "bbox_pt": [
+                67.5,
+                80.0,
+                127.5,
+                95.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    67.5,
+                    80.0,
+                    75.0,
+                    95.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 3,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    75.0,
+                    80.0,
+                    82.5,
+                    95.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 4,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    82.5,
+                    80.0,
+                    90.0,
+                    95.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 5,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    90.0,
+                    80.0,
+                    97.5,
+                    95.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 6,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    97.5,
+                    80.0,
+                    105.0,
+                    95.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 7,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    105.0,
+                    80.0,
+                    112.5,
+                    95.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 8,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    112.5,
+                    80.0,
+                    120.0,
+                    95.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 9,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    120.0,
+                    80.0,
+                    127.5,
+                    95.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "stream_index": 10,
+                  "text": "."
+                }
+              ],
+              "text": "circuit."
+            }
+          ]
+        }
+      ],
+      "page": 10,
+      "width_pt": 612.0
+    }
+  ],
+  "schema": 1,
+  "source_sha256": "270a469c081b806ec9cacabb6bb5fe66bb60a520a0986a2ca0ff7b336f178ded",
+  "units": "pt-top-left"
+}

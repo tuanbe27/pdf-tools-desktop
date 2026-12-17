@@ -1,0 +1,935 @@
+{
+  "schema": 1,
+  "coordinate_origin": "top-left PDF page",
+  "coordinate_unit": "pt",
+  "documents": [
+    {
+      "file": "legacy/tcvn3.pdf",
+      "group": "tcvn3",
+      "sha256": "474fb1f325b044c6e4c15baae10cc25440f1d1cde9f0514dba3755e10951f4fa",
+      "pages": [
+        {
+          "page": 1,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐỘ LỆCH CỦA THƯỚC\nƯớc lượng độ rộng của vết phấn theo vạch chia.\nĐặt đầu thước ở mép trái rồi đọc đến mép phải.\nThử đo lại khi thước bị nghiêng về phía bảng.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-01-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                235.72,
+                122.6
+              ],
+              "text": "ĐỘ LỆCH CỦA THƯỚC",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-01-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                445.28,
+                172.8
+              ],
+              "text": "Ước lượng độ rộng của vết phấn theo vạch chia.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-01-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                445.28,
+                199.8
+              ],
+              "text": "Đặt đầu thước ở mép trái rồi đọc đến mép phải.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-01-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                436.6,
+                226.8
+              ],
+              "text": "Thử đo lại khi thước bị nghiêng về phía bảng.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "CHÙM SÁNG HẸP\nĐưa tấm bìa có khe nhỏ đến gần ngọn đèn.\nNhận xét bề rộng vệt sáng ở hai đầu hành lang.\nNếu dời màn hứng ra xa thì vệt sáng đổi thế nào?",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-02-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                191.08,
+                122.6
+              ],
+              "text": "CHÙM SÁNG HẸP",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-02-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                393.2,
+                172.8
+              ],
+              "text": "Đưa tấm bìa có khe nhỏ đến gần ngọn đèn.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-02-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                445.28,
+                199.8
+              ],
+              "text": "Nhận xét bề rộng vệt sáng ở hai đầu hành lang.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-02-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                462.64,
+                226.8
+              ],
+              "text": "Nếu dời màn hứng ra xa thì vệt sáng đổi thế nào?",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐƯỜNG ĐI CỦA NƯỚC\nRót nước chậm vào cốc hẹp đặt trên mặt phẳng.\nĐánh dấu mực nước mới sau mỗi lượt rót.\nHãy so độ chênh giữa hai dấu liên tiếp.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-03-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                235.72,
+                122.6
+              ],
+              "text": "ĐƯỜNG ĐI CỦA NƯỚC",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-03-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                436.6,
+                172.8
+              ],
+              "text": "Rót nước chậm vào cốc hẹp đặt trên mặt phẳng.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-03-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                384.52,
+                199.8
+              ],
+              "text": "Đánh dấu mực nước mới sau mỗi lượt rót.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-03-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                384.52,
+                226.8
+              ],
+              "text": "Hãy so độ chênh giữa hai dấu liên tiếp.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "HÌNH VUÔNG LỆCH GÓC\nVẽ hình vuông lên giấy rồi gấp qua hai đỉnh đối diện.\nMở tờ giấy và nhận xét độ dài hai đoạn vừa tạo.\nĐổi vị trí góc gấp nhưng giữ nguyên cạnh.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-04-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                258.04,
+                122.6
+              ],
+              "text": "HÌNH VUÔNG LỆCH GÓC",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-04-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                506.04,
+                172.8
+              ],
+              "text": "Vẽ hình vuông lên giấy rồi gấp qua hai đỉnh đối diện.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-04-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                453.96,
+                199.8
+              ],
+              "text": "Mở tờ giấy và nhận xét độ dài hai đoạn vừa tạo.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-04-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                401.88,
+                226.8
+              ],
+              "text": "Đổi vị trí góc gấp nhưng giữ nguyên cạnh.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "KHE HỞ GIỮA HAI TẤM\nLuồn dải giấy mỏng vào khe giữa hai miếng gỗ.\nThêm từng lớp giấy đến khi dải giấy không lọt.\nGiải thích vì sao không được đẩy quá mạnh.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-05-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                258.04,
+                122.6
+              ],
+              "text": "KHE HỞ GIỮA HAI TẤM",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-05-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                436.6,
+                172.8
+              ],
+              "text": "Luồn dải giấy mỏng vào khe giữa hai miếng gỗ.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-05-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                445.28,
+                199.8
+              ],
+              "text": "Thêm từng lớp giấy đến khi dải giấy không lọt.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-05-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                410.56,
+                226.8
+              ],
+              "text": "Giải thích vì sao không được đẩy quá mạnh.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐIỂM TỰA CỦA THANH\nĐặt vật nhẹ ở một đầu và giữ yên thanh ngang.\nDịch điểm tựa về phía đầu thanh có vật nặng.\nBỏ tay ra rồi nhận xét đầu nào hạ xuống.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-06-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                246.88,
+                122.6
+              ],
+              "text": "ĐIỂM TỰA CỦA THANH",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-06-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                436.6,
+                172.8
+              ],
+              "text": "Đặt vật nhẹ ở một đầu và giữ yên thanh ngang.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-06-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                427.92,
+                199.8
+              ],
+              "text": "Dịch điểm tựa về phía đầu thanh có vật nặng.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-06-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                393.2,
+                226.8
+              ],
+              "text": "Bỏ tay ra rồi nhận xét đầu nào hạ xuống.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "VẠCH MÀU TRÊN ĐĨA\nĐánh dấu một vạch đỏ sát viền của chiếc đĩa.\nQuay đĩa đều và đếm số lần vạch đi ngang mắt.\nĐổi sang đĩa rộng hơn và lặp lại phép thử.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-07-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                235.72,
+                122.6
+              ],
+              "text": "VẠCH MÀU TRÊN ĐĨA",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-07-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                427.92,
+                172.8
+              ],
+              "text": "Đánh dấu một vạch đỏ sát viền của chiếc đĩa.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-07-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                436.6,
+                199.8
+              ],
+              "text": "Quay đĩa đều và đếm số lần vạch đi ngang mắt.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-07-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                410.56,
+                226.8
+              ],
+              "text": "Đổi sang đĩa rộng hơn và lặp lại phép thử.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "MẶT GƯƠNG ĐẶT THẤP\nĐặt gương sát sàn và hướng mặt gương về phía cửa.\nHạ thấp mắt cho đến khi nhìn rõ mép cửa.\nGhi độ cao mắt và khoảng cách đến gương.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "tcvn3-08-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                246.88,
+                122.6
+              ],
+              "text": "MẶT GƯƠNG ĐẶT THẤP",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-08-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                471.32,
+                172.8
+              ],
+              "text": "Đặt gương sát sàn và hướng mặt gương về phía cửa.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-08-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                393.2,
+                199.8
+              ],
+              "text": "Hạ thấp mắt cho đến khi nhìn rõ mép cửa.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "tcvn3-08-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                393.2,
+                226.8
+              ],
+              "text": "Ghi độ cao mắt và khoảng cách đến gương.",
+              "source": "text-layer-converted"
+            }
+          ]
+        }
+      ],
+      "generator": "CPython 3.12.10; own PDF 1.4 writer; PyMuPDF 2.1 for structural/render validation only"
+    },
+    {
+      "file": "legacy/vni.pdf",
+      "group": "vni",
+      "sha256": "fb33c5f15aa3f9683f7023e5821d52a50fb3255db258502067c5bb0313a2ed0f",
+      "pages": [
+        {
+          "page": 1,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐƯỜNG GẤP TRÊN BẢN ĐỒ\nGập góc bản đồ sao cho hai mép dọc trùng nhau.\nMở bản đồ và tìm điểm nằm giữa nếp gấp mới.\nHãy đánh dấu vị trí đó bằng bút chì mềm.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-01-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                280.36,
+                122.6
+              ],
+              "text": "ĐƯỜNG GẤP TRÊN BẢN ĐỒ",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-01-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                445.28,
+                172.8
+              ],
+              "text": "Gập góc bản đồ sao cho hai mép dọc trùng nhau.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-01-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                419.24,
+                199.8
+              ],
+              "text": "Mở bản đồ và tìm điểm nằm giữa nếp gấp mới.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-01-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                393.2,
+                226.8
+              ],
+              "text": "Hãy đánh dấu vị trí đó bằng bút chì mềm.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "BỀ MẶT CỦA VIÊN SỎI\nThả viên sỏi vào bình chia độ có sẵn nước.\nĐọc vạch mới khi mặt nước đã đứng yên.\nLấy sỏi ra và đối chiếu với vạch ban đầu.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-02-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                258.04,
+                122.6
+              ],
+              "text": "BỀ MẶT CỦA VIÊN SỎI",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-02-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                410.56,
+                172.8
+              ],
+              "text": "Thả viên sỏi vào bình chia độ có sẵn nước.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-02-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                375.84,
+                199.8
+              ],
+              "text": "Đọc vạch mới khi mặt nước đã đứng yên.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-02-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                401.88,
+                226.8
+              ],
+              "text": "Lấy sỏi ra và đối chiếu với vạch ban đầu.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "SỢI DÂY DƯỚI ÁNH NẮNG\nCăng một sợi dây giữa hai cọc thấp trên sân.\nĐo bóng của dây trước khi đổi chiều của cọc.\nLặp lại vào buổi chiều và so hai kết quả.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-03-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                280.36,
+                122.6
+              ],
+              "text": "SỢI DÂY DƯỚI ÁNH NẮNG",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-03-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                427.92,
+                172.8
+              ],
+              "text": "Căng một sợi dây giữa hai cọc thấp trên sân.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-03-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                427.92,
+                199.8
+              ],
+              "text": "Đo bóng của dây trước khi đổi chiều của cọc.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-03-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                401.88,
+                226.8
+              ],
+              "text": "Lặp lại vào buổi chiều và so hai kết quả.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐỘ DỐC CỦA MÁNG GỖ\nNâng một đầu máng lên cao hơn đầu còn lại.\nĐặt viên bi sát mép trên rồi buông nhẹ tay.\nGiữ nguyên viên bi khi tăng độ dốc của máng.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-04-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                246.88,
+                122.6
+              ],
+              "text": "ĐỘ DỐC CỦA MÁNG GỖ",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-04-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                410.56,
+                172.8
+              ],
+              "text": "Nâng một đầu máng lên cao hơn đầu còn lại.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-04-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                419.24,
+                199.8
+              ],
+              "text": "Đặt viên bi sát mép trên rồi buông nhẹ tay.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-04-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                427.92,
+                226.8
+              ],
+              "text": "Giữ nguyên viên bi khi tăng độ dốc của máng.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "HỘP GIẤY VÀ QUẢ CẦU\nĐặt quả cầu giấy giữa đáy hộp không có nắp.\nĐẩy hộp về phía trước bằng hai ngón tay.\nNhận xét quả cầu dịch theo hướng nào.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-05-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                258.04,
+                122.6
+              ],
+              "text": "HỘP GIẤY VÀ QUẢ CẦU",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-05-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                419.24,
+                172.8
+              ],
+              "text": "Đặt quả cầu giấy giữa đáy hộp không có nắp.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-05-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                393.2,
+                199.8
+              ],
+              "text": "Đẩy hộp về phía trước bằng hai ngón tay.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-05-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                367.16,
+                226.8
+              ],
+              "text": "Nhận xét quả cầu dịch theo hướng nào.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "KHOẢNG TRỐNG DƯỚI CẦU\nĐo khoảng trống từ mặt nước tới đáy cây cầu.\nĐổi vị trí thước nhưng không chạm mặt nước.\nGiải thích kết quả khi thước không thẳng đứng.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-06-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                280.36,
+                122.6
+              ],
+              "text": "KHOẢNG TRỐNG DƯỚI CẦU",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-06-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                427.92,
+                172.8
+              ],
+              "text": "Đo khoảng trống từ mặt nước tới đáy cây cầu.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-06-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                419.24,
+                199.8
+              ],
+              "text": "Đổi vị trí thước nhưng không chạm mặt nước.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-06-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                445.28,
+                226.8
+              ],
+              "text": "Giải thích kết quả khi thước không thẳng đứng.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "ĐƯỜNG VIỀN CỦA LÁ\nTrải chiếc lá lên giấy ô vuông rồi đồ lại mép.\nĐếm riêng những ô mà viền lá đi qua.\nSo kết quả khi đổi sang tờ giấy ô nhỏ hơn.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-07-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                235.72,
+                122.6
+              ],
+              "text": "ĐƯỜNG VIỀN CỦA LÁ",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-07-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                445.28,
+                172.8
+              ],
+              "text": "Trải chiếc lá lên giấy ô vuông rồi đồ lại mép.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-07-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                358.48,
+                199.8
+              ],
+              "text": "Đếm riêng những ô mà viền lá đi qua.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-07-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                410.56,
+                226.8
+              ],
+              "text": "So kết quả khi đổi sang tờ giấy ô nhỏ hơn.",
+              "source": "text-layer-converted"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "width_pt": 595,
+          "height_pt": 842,
+          "text": "HƠI NƯỚC BÁM TRÊN NẮP\nÚp nắp trong lên miệng bình có nước ấm.\nĐợi một lát rồi quan sát giọt nước xuất hiện.\nDự đoán điều gì xảy ra khi nắp nóng hơn.",
+          "source": "text-layer-converted",
+          "regions": [
+            {
+              "id": "vni-08-1",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                98.84,
+                280.36,
+                122.6
+              ],
+              "text": "HƠI NƯỚC BÁM TRÊN NẮP",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-08-2",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                154.32,
+                384.52,
+                172.8
+              ],
+              "text": "Úp nắp trong lên miệng bình có nước ấm.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-08-3",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                181.32,
+                436.6,
+                199.8
+              ],
+              "text": "Đợi một lát rồi quan sát giọt nước xuất hiện.",
+              "source": "text-layer-converted"
+            },
+            {
+              "id": "vni-08-4",
+              "type": "text",
+              "bbox_pt": [
+                46,
+                208.32,
+                393.2,
+                226.8
+              ],
+              "text": "Dự đoán điều gì xảy ra khi nắp nóng hơn.",
+              "source": "text-layer-converted"
+            }
+          ]
+        }
+      ],
+      "generator": "CPython 3.12.10; own PDF 1.4 writer; PyMuPDF 2.1 for structural/render validation only"
+    }
+  ]
+}

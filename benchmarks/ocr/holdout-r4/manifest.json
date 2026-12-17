@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "inputs": [
+    {
+      "labels": "unicode/expected-unicode.json",
+      "local_pdf": "experiments/formula-review/target/r4-sealed/unicode/word-omml.pdf",
+      "labels_sha256": "cf1dc95212e283a14e77bc9a8e0b70999aef0be13813240f36d538b7c4b89d69"
+    },
+    {
+      "labels": "legacy/expected.json",
+      "labels_sha256": "d6fca8176157f158c08be5495225bbb2fe211655b2c5e86823955a5f0efe19df"
+    },
+    {
+      "labels": "layout-scan/expected.json",
+      "local_pdfs": {
+        "layout": "benchmarks/ocr/holdout-r4/layout-scan/target/sealed/two-columns.pdf"
+      },
+      "labels_sha256": "56849566b1a802b017f37fa67d6704b17c27496442182293654c4d0b9129fea6"
+    }
+  ]
+}

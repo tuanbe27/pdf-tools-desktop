@@ -1,0 +1,20 @@
+{
+  "engine": "Tesseract.js 7.0.0 / Tesseract.js-core 7.0.0 / vie 1.0.0 (4.0.0)",
+  "node": "v24.13.1",
+  "image_scale": 1.5,
+  "worker_count": 1,
+  "rss_sample_ms": 25,
+  "ready_ms": 210.5914,
+  "total_ms": 526.1968,
+  "sampled_node_peak_rss_bytes": 142581760,
+  "timings": [
+    {
+      "id": "p0003-text-0001",
+      "ms": 272.803
+    },
+    {
+      "id": "p0004-text-0002",
+      "ms": 41.211200000000076
+    }
+  ]
+}

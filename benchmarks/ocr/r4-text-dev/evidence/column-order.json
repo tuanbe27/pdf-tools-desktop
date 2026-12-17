@@ -1,0 +1,20 @@
+{
+  "expected": [
+    "Worksheet heading crosses both columns to anchor this page",
+    "Left column, first line.",
+    "Left column, second line.",
+    "Left column, third line.",
+    "Right column, first line.",
+    "Right column, second line.",
+    "Right column, third line."
+  ],
+  "extracted": [
+    "Worksheet heading crosses both columns to anchor this page",
+    "Left column, first line.",
+    "Left column, second line.",
+    "Left column, third line.",
+    "Right column, first line.",
+    "Right column, second line.",
+    "Right column, third line."
+  ]
+}

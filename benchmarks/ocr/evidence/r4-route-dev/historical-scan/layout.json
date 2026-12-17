@@ -1,0 +1,1534 @@
+{
+  "pages": [
+    {
+      "height_pt": 841.8897705078125,
+      "lines": [],
+      "page": 1,
+      "regions": [
+        {
+          "bbox_pt": [
+            33.66340030614633,
+            24.663437457473524,
+            560.9455714380621,
+            37.99502527232408
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0001",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Ø SONPDF / PHIẾU LUYỆN TẬP TOÁN * THCS\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.33009931301617,
+            53.32635125940221,
+            263.97438655908803,
+            79.98952688910332
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0002",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đại số và hình học\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            34.66330328553681,
+            89.98821775024123,
+            283.6391451537676,
+            99.98690861137915
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0003",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phân số, căn thức, số mũ và các dấu so sánh.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            76.6592284199372,
+            139.98167205593083,
+            421.29245531652435,
+            152.64668048003884
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0004",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phân số Phương trình\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            167.97800646711698,
+            542.9473178090334,
+            180.30972519585376
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0005",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Quy đồng mẫu số rồi tính tổng hai phân số Tìm nghiệm của phương trình bằng cách\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            184.30920154030892,
+            491.95226586011864,
+            196.6409202690457
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0006",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "dưới đây. phân tích vế trái thành nhân tử.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            134.32030023145515,
+            251.96700970067548,
+            483.28644003873444,
+            264.96530782015475
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0007",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "5 7 2 -\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            134.32030023145515,
+            257.9662242173582,
+            500.2847906883727,
+            280.2966338072329
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0008",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "nhu) x-5x+6=0\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.99631321683843,
+            315.9586312119581,
+            340.9669159721554,
+            324.624163291611
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0009",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            76.32592742680701,
+            356.9532637426236,
+            444.62352483563564,
+            369.61827216673163
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0010",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Căn bậc hai Bất phương trình\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.66301222370827,
+            385.282887849181,
+            531.2817830494777,
+            397.61460657791775
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0011",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Tính độ dài cạnh huyền của tam giác Liệt kê các số nguyên thỏa mãn cả hai\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            401.28079322700165,
+            389.29555997602887,
+            413.61251195573846
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0012",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "vuông, biết hai cạnh góc vuông dài 6 cm điều kiện sau.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            417.9452779955649,
+            86.32495722071187,
+            427.27738946596025
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0013",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "và 8 cm.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            120.32165851998836,
+            469.938470473482,
+            214.6458395758241,
+            483.27005828833256
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0014",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "=> 2 2\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            105.9897158153914,
+            468.605311691997,
+            480.6200320936931,
+            490.60243158650036
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0015",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "c= / 6+8 -2<x<3\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            532.9302228986509,
+            340.9669159721554,
+            541.5957549783037
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0016",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            75.99262643367686,
+            574.2581451246876,
+            412.29332850201,
+            586.5898638534244
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0017",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đa thức Đường tròn\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.66301222370827,
+            601.5879001451312,
+            535.2813949670397,
+            614.5861982646105
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0018",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Thu gọn biểu thức rồi tính giá trị của nó tại Tính diện tích hình tròn có bán kính 3,5\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            617.9190952183232,
+            515.9499373654903,
+            630.25081394706
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0019",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "x bằng âm ba. cm. Giữ nguyên số pi trong kết quả.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            108.32282276730254,
+            687.9099312462886,
+            462.95507945779457,
+            707.5740232731931
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0020",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "(x—2)°- x? S=mr\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            749.9018145853437,
+            340.9669159721554,
+            758.2340569696253
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0021",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.996701299276495,
+            806.2277731030873,
+            560.6122704449319,
+            817.8929124410815
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-text-0022",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc hết cột trái rồi chuyển sang cột phải. PHIẾU 1/3\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0001-image-0023",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.2755737304688
+    },
+    {
+      "height_pt": 841.8897705078125,
+      "lines": [],
+      "page": 2,
+      "regions": [
+        {
+          "bbox_pt": [
+            33.66340030614633,
+            24.663437457473524,
+            561.2788724311922,
+            37.99502527232408
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0001",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Ø SONPDF / PHIẾU LUYỆN TẬP VẬT LÍ * THPT\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            52.661556914565544,
+            54.326220345516006,
+            58.660974790908455,
+            59.9921451668275
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0002",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "`\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.33009931301617,
+            52.99306156403095,
+            356.29876165614286,
+            80.65610627984584
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0003",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Từ chuyến động đến sóng\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            34.330002292406654,
+            89.65492805486998,
+            356.29876165614286,
+            101.32006739286422
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0004",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Chỉ số dưới, chữ cái Hy Lạp, đơn vị và dấu phấy thập phân.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            75.99262643367686,
+            138.981802969817,
+            423.6255622684355,
+            152.64668048003884
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0005",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Chuyển động Định luật Ôm\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.662915203098756,
+            168.31129616248825,
+            549.2800366785065,
+            180.30972519585376
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0006",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Một xe đạp khởi hành từ trạng thái nghỉ Hiệu điện thế giữa hai đầu điện trở là 6 V.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            183.64262214956636,
+            536.9478999326905,
+            196.6409202690457
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0007",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "với gia tốc không đổi. Tính vận tốc sau 6 Tính cường độ dòng điện chạy qua điện\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            198.97394813664454,
+            328.9680802194696,
+            214.30527412372265
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0008",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "giây. trở.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            50.995051948914735,
+            251.63372000530418,
+            504.6177035990648,
+            272.9642605090651
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0009",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "v=vs+at, a=1,5m/s I=Ÿ, R=300\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            67.32680061229266,
+            266.29846660163986,
+            458.62216654710244,
+            280.2966338072329
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0010",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "— 0 , = , — R , 4\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.99631321683843,
+            315.9586312119581,
+            340.9669159721554,
+            324.624163291611
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0011",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            75.6593254405467,
+            357.2865534379948,
+            428.6250771653879,
+            369.9515618621029
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0012",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Động năng Sóng trên dây\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            385.282887849181,
+            533.6148900013889,
+            397.61460657791775
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0013",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Quả bóng có khối lượng 0,25 kg, bay với Một sóng truyền trên dây với tốc độ 24\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            401.28079322700165,
+            529.9485790769571,
+            413.61251195573846
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0014",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "tốc độ 8 m/s. Tính động năng của quả m/s và tần số 6 Hz. Bước sóng dài bao\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            416.6121192140798,
+            373.9637142920414,
+            430.6102864196729
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0015",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "bóng. nhiêu mét?\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            125.98777540320111,
+            465.6057044336556,
+            457.62226356771197,
+            488.2694037189016
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0016",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "E,= mv A=V\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            135.98680519710598,
+            483.27005828833256,
+            453.95595264328017,
+            497.2682254939257
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0017",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "k 2 f\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            532.9302228986509,
+            340.9669159721554,
+            541.5957549783037
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0018",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            76.32592742680701,
+            573.5915657339451,
+            469.95440031352797,
+            586.5898638534244
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0019",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Con lắc lò xo Năng lượng ánh sáng\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.99631321683843,
+            601.9211898405026,
+            544.2805217815541,
+            614.5861982646105
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0020",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo Biết tần số của ánh sáng, hãy viết đơn vị\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            618.2523849136944,
+            538.6144048983413,
+            630.25081394706
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0021",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "có độ cứng 40 N/m. Tính chu kì dao động của năng lượng một phôtôn trong hệ SI.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            634.5835799868863,
+            90.32456913827382,
+            644.5822708480243
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0022",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "điều hòa.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            114.32224064364546,
+            681.9107167296058,
+            553.9462505823287,
+            714.5731068759897
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0023",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "T=2m/T E=hf, h~6,63x 107”°Js\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            749.9018145853437,
+            340.9669159721554,
+            758.2340569696253
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0024",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.996701299276495,
+            806.5610627984586,
+            560.6122704449319,
+            817.8929124410815
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-text-0025",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc hết cột trái rồi chuyển sang cột phải. PHIẾU 2/3\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0002-image-0026",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.2755737304688
+    },
+    {
+      "height_pt": 841.8897705078125,
+      "lines": [],
+      "page": 3,
+      "regions": [
+        {
+          "bbox_pt": [
+            33.66340030614633,
+            24.663437457473524,
+            561.2788724311922,
+            37.99502527232408
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0001",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Ø) GONPDF / PHIẾU LUYỆN TẬP TOÁN * THPT\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            124.98787242381063,
+            54.99279973625853,
+            227.64457830790042,
+            59.65885547145623
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0002",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "~ .\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.33009931301617,
+            52.65977186865968,
+            377.296724223343,
+            80.65610627984584
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0003",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc những kí hiệu dễ nhầm\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            34.330002292406654,
+            89.98821775024123,
+            332.3010901507712,
+            101.32006739286422
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0004",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Giới hạn, tích phân, trị tuyệt đối và điều kiện xác định,\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            76.32592742680701,
+            140.31496175130206,
+            410.6268235363592,
+            152.9799701754101
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0005",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Giới hạn Lượng giác\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.66301222370827,
+            167.97800646711698,
+            546.9469297265953,
+            180.64301489122502
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0006",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Tính giới hạn sau bằng cách rút gọn phân Tính giá trị của biểu thức sau với mọi góc\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.99631321683843,
+            184.30920154030892,
+            446.95663178754677,
+            196.6409202690457
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0007",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "thức trước khi thay số. thực. Chú ý vị trí số mũ.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            125.65447441007096,
+            248.63411274696284,
+            478.95352712804237,
+            262.96556964792717
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0008",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": " I _. 2\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            120.9882605062487,
+            257.2996448266157,
+            495.61857678455044,
+            271.63110172758
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0009",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "lim H= sin“ œ + cosˆ a\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            119.65505653372804,
+            269.63136355535244,
+            197.3141879330557,
+            282.96295137020303
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0010",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "x<2 X=-2\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.99631321683843,
+            315.9586312119581,
+            340.9669159721554,
+            324.624163291611
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0011",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            75.6593254405467,
+            356.9532637426236,
+            417.2928433989624,
+            369.61827216673163
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0012",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Tích phân Trị tuyệt đối\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            37.66301222370827,
+            384.2830187630672,
+            548.2801336991159,
+            397.61460657791775
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0013",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Tính diện tích hình phẳng giới hạn bởi đồ Viết tập nghiệm dưới dạng một đoạn trên\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            401.28079322700165,
+            381.29633614090494,
+            413.2792222603672
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0014",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "thị hàm số dưới dấu tích phân, trục hoành trục số thực.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            417.6119883001936,
+            141.98622307344888,
+            428.94383794281663
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0015",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "và hai cận đã cho.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            117.32194958181691,
+            464.6058353475418,
+            151.65195187422356,
+            479.6038716392487
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0016",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "—^”\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            103.32330787035012,
+            470.27176016885335,
+            484.2863430181249,
+            499.6012533615245
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0017",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "li. +1)dx |2x— 1|=5\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            533.2635125940221,
+            340.9669159721554,
+            541.5957549783037
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0018",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            76.6592284199372,
+            569.2587996941187,
+            387.2957540172479,
+            590.9226298932508
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0019",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Lôgarit Dãy số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.662915203098756,
+            602.2544795358738,
+            532.2816860288682,
+            614.5861982646105
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0020",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Nêu điều kiện xác định trước khi giải Tính số hạng thứ năm của dãy số được\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            617.585805522952,
+            474.2873132242201,
+            630.25081394706
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0021",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "phương trình lôgarit. cho bởi công thức tổng quát.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            432.95799007608,
+            685.5769033786897,
+            476.62042017613123,
+            696.5754633259414
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0022",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "2n+1\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            98.32379297339769,
+            691.5761178953725,
+            480.286731100563,
+            708.9071820546783
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0023",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "log;(x — 1) =3 uy m th,\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            434.2911940486007,
+            703.5745469287381,
+            474.9539152104804,
+            714.2398171806185
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0024",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "ns+1\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            38.3296142099686,
+            749.9018145853437,
+            340.9669159721554,
+            758.2340569696253
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0025",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đáp số Đáp số\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            33.996701299276495,
+            806.5610627984586,
+            560.6122704449319,
+            817.8929124410815
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-text-0026",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc hết cột trái rồi chuyển sang cột phải. PHIẾU 3/3\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "id": "p0003-image-0027",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.2755737304688
+    }
+  ],
+  "render_dpi": 144,
+  "schema": 2,
+  "source_sha256": "1474b87ce889a0d68ff1fd949cce2eacb6a398f5164ebf60ca4de6ba5351390e",
+  "units": "pt-top-left"
+}

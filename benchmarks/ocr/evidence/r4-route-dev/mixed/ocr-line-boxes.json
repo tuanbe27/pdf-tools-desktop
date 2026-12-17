@@ -1,0 +1,50 @@
+{
+  "p0003-text-0001": {
+    "width_px": 1260,
+    "height_px": 1785,
+    "lines": [
+      {
+        "text": "Đặt túi hạt lên bàn cân\n",
+        "bbox_px": [
+          125,
+          224,
+          662,
+          272
+        ]
+      },
+      {
+        "text": "Đợi số đo ổn định rồi ghi vào bảng.\n",
+        "bbox_px": [
+          125,
+          472,
+          776,
+          519
+        ]
+      },
+      {
+        "text": "Gấp giấy làm đôi để đánh dầu vị trí.\n",
+        "bbox_px": [
+          128,
+          699,
+          785,
+          746
+        ]
+      }
+    ]
+  },
+  "p0004-text-0002": {
+    "width_px": 804,
+    "height_px": 66,
+    "lines": [
+      {
+        "text": "Chữ mờ được đọc lại trong một vùng nhỏ.\n",
+        "bbox_px": [
+          11,
+          15,
+          791,
+          56
+        ]
+      }
+    ]
+  }
+}

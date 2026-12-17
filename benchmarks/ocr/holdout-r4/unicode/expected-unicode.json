@@ -1,0 +1,511 @@
+{
+  "file": "word-omml.pdf",
+  "sha256": "1f3bc32b08fa1e57bf67efad654a8f0b40eba542aac54538df9547d20d49f151",
+  "group": "unicode",
+  "pages": [
+    {
+      "page": 1,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Đốm sáng bên cửa",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            232.205,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            366.4315,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            310.6042,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "\\frac{a}{b}\\leq 3",
+          "bbox_pt": [
+            281.69,
+            161.1641,
+            313.4898,
+            192.7371
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+          "bbox_pt": [
+            56.064,
+            204.908,
+            362.4962,
+            220.0971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Bánh xe của mô hình",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            255.545,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            382.2427,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            346.0468,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "s=2\\pi Rn",
+          "bbox_pt": [
+            270.53,
+            165.3641,
+            324.4098,
+            178.3371
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+          "bbox_pt": [
+            56.064,
+            193.508,
+            382.163,
+            208.6971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Đường chéo trên tấm kính",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            310.607,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            409.5267,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            365.23,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "\\sqrt{p^2+q^2}",
+          "bbox_pt": [
+            271.85,
+            167.609,
+            322.801,
+            181.4571
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+          "bbox_pt": [
+            56.064,
+            197.108,
+            359.0068,
+            212.2971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Độ dốc ở sân trường",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            253.61,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            337.1653,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            338.1501,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "\\frac{-h}{d}=m",
+          "bbox_pt": [
+            274.97,
+            164.0441,
+            319.9305,
+            195.6171
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+          "bbox_pt": [
+            56.064,
+            207.908,
+            338.2467,
+            223.0971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Thẻ số trong chiếc hộp",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            273.227,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            357.2068,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            343.0468,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "n_A-n_B=7",
+          "bbox_pt": [
+            263.93,
+            165.3641,
+            331.2498,
+            180.098
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+          "bbox_pt": [
+            56.064,
+            193.508,
+            330.4137,
+            208.6971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Quãng nghỉ của con lắc",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            275.099,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            326.2467,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            354.5822,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "\\Delta t=t_s-t_{\\text{đ}}",
+          "bbox_pt": [
+            264.41,
+            165.3641,
+            330.265,
+            180.098
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+          "bbox_pt": [
+            56.064,
+            193.508,
+            302.4868,
+            208.6971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Khối gỗ nổi trên nước",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            266.939,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            367.5268,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "So sánh thể tích phần chìm với thể tích toàn khối.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            327.4468,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "\\frac{V_c}{V_k}=0{,}4",
+          "bbox_pt": [
+            274.25,
+            163.6841,
+            320.9298,
+            197.018
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+          "bbox_pt": [
+            56.064,
+            210.068,
+            366.5515,
+            225.2571
+          ],
+          "source": "text-layer"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source": "text-layer",
+      "width_pt": 594.9600219726562,
+      "height_pt": 842.0399780273438,
+      "regions": [
+        {
+          "type": "text",
+          "text": "Đồ thị của đoạn đường",
+          "bbox_pt": [
+            56.064,
+            60.95,
+            275.45,
+            85.562
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+          "bbox_pt": [
+            56.064,
+            102.668,
+            312.9268,
+            117.8571
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "text",
+          "text": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+          "bbox_pt": [
+            56.064,
+            132.908,
+            301.4924,
+            148.0971
+          ],
+          "source": "text-layer"
+        },
+        {
+          "type": "formula",
+          "latex": "x^2-5x+6=u",
+          "bbox_pt": [
+            252.17,
+            163.649,
+            342.669,
+            178.3371
+          ],
+          "source": "formula-candidate"
+        },
+        {
+          "type": "text",
+          "text": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+          "bbox_pt": [
+            56.064,
+            193.508,
+            312.0868,
+            208.6971
+          ],
+          "source": "text-layer"
+        }
+      ]
+    }
+  ]
+}

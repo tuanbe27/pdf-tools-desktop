@@ -1,0 +1,44 @@
+{
+  "elapsed_ms": 8157.0335000000005,
+  "extract_ms": 2.2754,
+  "formula_candidates": 0,
+  "ocr_requests": 8,
+  "ocr_wall_ms": 5741.121,
+  "page_raster": [
+    {
+      "page": 1,
+      "raster_and_crop_ms": 368.47200000000004
+    },
+    {
+      "page": 2,
+      "raster_and_crop_ms": 317.27860000000004
+    },
+    {
+      "page": 3,
+      "raster_and_crop_ms": 257.2963
+    },
+    {
+      "page": 4,
+      "raster_and_crop_ms": 293.0149
+    },
+    {
+      "page": 5,
+      "raster_and_crop_ms": 268.8443
+    },
+    {
+      "page": 6,
+      "raster_and_crop_ms": 305.6314
+    },
+    {
+      "page": 7,
+      "raster_and_crop_ms": 242.2309
+    },
+    {
+      "page": 8,
+      "raster_and_crop_ms": 301.5979
+    }
+  ],
+  "peak_parent_working_set_bytes": 297963520,
+  "raster_ms": 2357.4074,
+  "rasterized_bytes": 3573167
+}

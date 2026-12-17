@@ -37,6 +37,7 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <div class="flex"><button id="prev">← Trước</button><button id="next">Sau →</button><button id="pending">Tìm ô chưa duyệt</button></div>
 </div>
 <div class="source"><img id="crop" alt="Ảnh vùng gốc" tabindex="0" role="button" aria-label="Phóng to hoặc thu nhỏ ảnh" aria-pressed="false"></div>
+<p hidden id="pdf-source"></p>
 <div hidden id="warning">Không đọc được ảnh gốc. Không thể xác nhận vùng này.</div>
 <div class="grid">
 <div><h2>Máy đọc được</h2><pre id="raw"></pre></div>
@@ -55,10 +56,10 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
-const {demo,rows,suggestionReview=false}=JSON.parse(el('source').textContent);
+const {demo,rows,suggestionReview=false,rasterImages={}}=JSON.parse(el('source').textContent);
 el('demo').hidden=!demo;
 let index=0, dirty=false, imageReady=false;
-const draft=()=>rows.map(({id,hash,raw})=>({id,hash,raw,edited:raw??'',checked:false}));
+const draft=()=>rows.map(({id,hash,raw,informational})=>({id,hash,raw,edited:raw??'',checked:!!informational}));
 const hasSpan=(s,n)=>s && Number.isInteger(s.start) && Number.isInteger(s.end) && 0<=s.start && s.start<s.end && s.end<=n;
 const available=rows.map((r)=>{
   const raw=r.raw??'';
@@ -94,8 +95,8 @@ const refresh=()=>{
   el('state').textContent=row().checked?'Đã duyệt':(row().edited!==(row().raw??'')?'Đã sửa · Chưa duyệt':'Chưa duyệt');
   el('accept').disabled=!imageReady||!row().edited.trim()||row().checked;
   el('pending').disabled=done===records.length;
-  el('export').disabled=done!==records.length||!imageReady;
-  el('reset').disabled=!row().checked&&row().edited===(row().raw??'');
+  el('export').disabled=done!==records.length||!imageReady||!rows.some(r=>!r.informational);
+  el('reset').disabled=!!rows[index].informational||(!row().checked&&row().edited===(row().raw??''));
   el('prev').disabled=index===0;el('next').disabled=index===records.length-1;
   records.forEach((x,i)=>el('choice').options[i].textContent=(x.checked?'✓ ':'')+x.id);
   el('choice').selectedIndex=index;
@@ -108,11 +109,18 @@ function show(i){
   crop.classList.remove('zoom');crop.setAttribute('aria-pressed','false');
   el('warning').hidden=true;
   crop.onload=()=>{imageReady=true;refresh()};
-  crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=false;refresh()};
-  crop.src='data:image/png;base64,'+rows[i].png;
+  crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=!!rows[index].informational;refresh()};
+  const image=rows[i].png||(rows[i].imageKey?Object.hasOwn(rasterImages,rows[i].imageKey)&&rasterImages[rows[i].imageKey]:null);
+  const pdfText=!!rows[i].sourceLabel&&!image;
+  el('pdf-source').hidden=!rows[i].sourceLabel;
+  el('pdf-source').textContent=rows[i].sourceLabel??'';
+  crop.parentElement.style.display=pdfText?'none':'';
+  if(pdfText){crop.onload=null;crop.onerror=null;crop.removeAttribute('src');imageReady=true;}
+  else{crop.src='data:image/png;base64,'+image;}
   renderReview();
   el('label').textContent=rows[i].kind==='text'?'Bản của bạn · Tiếng Việt':'Bản của bạn · LaTeX';
   el('edited').value=row().edited;
+  el('edited').disabled=!!rows[i].informational;
   refresh();
 }
 el('crop').onclick=()=>el('crop').setAttribute('aria-pressed',String(el('crop').classList.toggle('zoom')));
@@ -179,8 +187,8 @@ function renderReview(){
   if(suggestionReview) updateAdvice();
 }
 el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);
-el('reset').onclick=()=>{decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
-el('accept').onclick=()=>{row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
+el('reset').onclick=()=>{if(rows[index].informational)return;decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
+el('accept').onclick=()=>{if(rows[index].informational)return;row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
 function download(name,contents,type){
   const link=document.createElement('a');
   const url=URL.createObjectURL(new Blob([contents],{type}));
@@ -193,16 +201,19 @@ el('format').querySelector('[value="tex"]').disabled=!rows.some(x=>x.kind==='for
 const detailed=el('format').querySelector('[value="review-json"]');detailed.hidden=!suggestionReview;detailed.disabled=!suggestionReview;
 el('export').onclick=()=>{
   const format=el('format').value;
+  const output=records.filter((_,i)=>!rows[i].informational);
+  if (!output.length) return;
   const mime=['json','review-json'].includes(format)?'application/json':'text/plain;charset=utf-8';
   let contents;
   if(format==='json'){
-    contents=JSON.stringify(Object.fromEntries(records.map(x=>[x.id,x.edited])),null,2);
+    contents=JSON.stringify(Object.fromEntries(output.map(x=>[x.id,x.edited])),null,2);
   }else if(format==='review-json'&&suggestionReview){
     contents=JSON.stringify({version:2,demo,records:records.map((_,i)=>report(i))},null,2);
   }else if(format==='txt'){
-    contents=records.map(x=>x.id+'\n'+x.edited).join('\n\n');
+    contents=output.map(x=>x.id+'\n'+x.edited).join('\n\n');
   }else if(format==='md'){
-    contents='# Kết quả đã duyệt\n\n'+records.map((x,i)=>{
+    contents='# Kết quả đã duyệt\n\n'+records.flatMap((x,i)=>{
+      if(rows[i].informational)return [];
       const max=Math.max(2,...Array.from(x.edited.matchAll(/[\x60]+/g),m=>m[0].length));
       const fence=String.fromCharCode(96).repeat(max+1);
       return '## '+x.id+'\n\n'+fence+(rows[i].kind==='formula'?'latex':'text')+'\n'+x.edited+'\n'+fence;
@@ -224,7 +235,7 @@ el('file').onchange=async e=>{
     const next=draft(); const nextDecisions=available.map(({choices})=>choices.map(()=>'pending'));
     next.forEach((x,i)=>{
       const r=d.records[i];
-      if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||r.edited.length>16384||typeof r.checked!=='boolean'||(r.checked&&!r.edited.trim()))throw Error();
+      if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||r.edited.length>16384||typeof r.checked!=='boolean'||(rows[i].informational?(!r.checked||r.edited!==""):(r.checked&&!r.edited.trim())))throw Error();
       if(suggestionReview){
         const expected=available[i].choices;
         if(!Array.isArray(r.suggestions)||r.suggestions.length!==expected.length||r.suggested!==project(x.raw??'',expected))throw Error();

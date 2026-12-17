@@ -1,0 +1,15 @@
+{
+  "windows": "Windows-11-10.0.26100-SP0",
+  "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "exe_sha256": "619c31a2152c46b424f96d893822183838c4cb95b50419085a2a1e9139549e9f",
+  "exe_bytes": 3475456,
+  "pdfium_version": "153.0.7999.0",
+  "pdfium_dll_sha256": "79fdc6e63b039e7b9af841e3f83003f07493b10d0965efe91bba8455f70cd9d5",
+  "pdfium_dll_bytes": 7276336,
+  "lopdf": "0.38.0",
+  "pypdfium2": "5.13.0",
+  "repeats": 3,
+  "01-phieu-luyen-tap.pdf": "289fe99853afca522b5098ecf3740400bcda2bc47c6f6cdd0044e326a0d2a1da",
+  "02-phieu-scan.pdf": "1474b87ce889a0d68ff1fd949cce2eacb6a398f5164ebf60ca4de6ba5351390e",
+  "two-columns.pdf": "793911d60ed6188cc2a2fafa941104c331892d6918cf9084dfe3f4a301d5cdfc"
+}

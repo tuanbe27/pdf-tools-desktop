@@ -10,7 +10,32 @@ Nếu ảnh scan có chữ nhỏ, hãy thử chạy lại với thư mục mới
 
 Xuất vùng cần đọc thành PNG; có thể truyền thư mục chứa tệp dạng *-text-*.png thay cho một ảnh. Với PDF trong Gọn PDF 0.1, xuất trang PNG rồi cắt vùng cần đọc. Không tìm bố cục tự động. Đầu ra phải là thư mục mới. Mở lan-1/review.html, so ảnh cạnh chữ OCR, sửa rồi bấm **Duyệt và tiếp tục**. Để làm tiếp lần sau chọn **Lưu bản nháp** rồi **Mở bản nháp**. Xuất JSON, TXT, Markdown sau khi tự duyệt tất cả. Tệp đầu ra và bản nháp chứa dữ liệu thật: đừng chia sẻ nếu có thông tin học sinh.
 
-Công thức: chương trình chỉ nhập LaTeX từ model riêng, không tự OCR công thức. Dự đoán mẫu đã lưu tại benchmarks/ocr/formula/predictions.json trong mã nguồn; chép riêng các ảnh công thức cần soát vào thư mục. Dùng JSON phẳng tên PNG bỏ đuôi → dự đoán gốc. Tên các ảnh có -text- hoặc -formula- để phân biệt hai loại. Có thể xuất đoạn .tex cho công thức đã duyệt (không phải tài liệu TeX hoàn chỉnh). Đừng biên dịch tệp chưa kiểm tra.
+## Thử trích và soát PDF
+
+`extract` là chế độ thử nghiệm riêng của OCR Lab, không bật trong Gọn PDF 0.1 và không thay cách chạy `ocr-vie`. Đầu ra phải là thư mục mới.
+
+```powershell
+.\gon-pdf-ocr.exe extract "D:\TaiLieu\phieu.pdf" ".\nhap-tu-pdf"
+.\gon-pdf-ocr.exe extract "D:\TaiLieu\phieu.pdf" ".\nhap-kem-ocr" --route
+```
+
+Lệnh đầu chỉ đọc lớp chữ và báo vùng chưa đọc được. Lệnh thứ hai giữ chữ Unicode dùng được, đổi TCVN3/VNI đã nhận dạng chắc chắn, chỉ OCR chữ ở trang/vùng thiếu lớp chữ đáng tin cậy, và lưu ảnh các vùng nghi là công thức để soát. Không gửi PDF hoặc ảnh đi đâu; OCR dùng Tesseract.js đi kèm, không dùng luật gợi ý vòng 3 trong luồng này.
+
+Mở `review.html` để xem nguồn và lý do mỗi vùng. `layout.json` giữ vị trí theo điểm PDF, gốc trái trên của trang hiển thị, cùng nhãn nguồn. `predictions.json` là bản nháp phẳng; `route-timing.json` ghi thời gian. Khi có đầu vào OCR, `ocr-raw/` giữ riêng dự đoán thô và hộp dòng. `crops/` giữ ảnh cắt công thức. Vùng công thức là ứng viên, không tự coi là LaTeX đã đọc đúng. Không ghi đè hoặc sửa PDF gốc. Với PDF có chữ dọc, lớp chữ tùy biến hay bảng phức tạp, so với tài liệu gốc trước khi đưa vào đề bài.
+
+## Công thức +M ngoại tuyến (chỉ bản thử nghiệm)
+
+Bản EXE mặc định không đi kèm model hoặc DLL và không tự tải gì. Chỉ với bản build có tính năng `formula-ort`, đặt gói tài nguyên đúng SHA-256 theo [hướng dẫn gói công thức](FORMULA-PACK.md), rồi dùng thư mục ảnh cắt riêng:
+
+```powershell
+.\gon-pdf-ocr.exe formula-plusm fp32 .\nhap-kem-ocr\crops .\cong-thuc-moi.json
+```
+
+Lệnh này yêu cầu ít nhất 2 GiB RAM vật lý trống và chạy trong tiến trình con. JSON chứa dự đoán LaTeX, mã token thô và thời gian; chỉ dùng sau khi so ảnh với từng dấu, số mũ, phân số và hàm. Không dùng kết quả thay thẳng vào đề.
+
+## Soát kết quả OCR và LaTeX từ tệp
+
+Với lệnh `review`, chương trình chỉ nhập LaTeX từ tệp dự đoán, không chạy nhận dạng công thức. Dự đoán mẫu đã lưu tại benchmarks/ocr/formula/predictions.json trong mã nguồn; chép riêng các ảnh công thức cần soát vào thư mục. Dùng JSON phẳng tên PNG bỏ đuôi → dự đoán gốc. Tên các ảnh có -text- hoặc -formula- để phân biệt hai loại. Có thể xuất đoạn .tex cho công thức đã duyệt (không phải tài liệu TeX hoàn chỉnh). Đừng biên dịch tệp chưa kiểm tra.
 
     .\gon-pdf-ocr.exe review ".\predictions.json" ".\crops" ".\soat.html"
 

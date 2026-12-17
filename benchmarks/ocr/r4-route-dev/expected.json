@@ -1,0 +1,169 @@
+{
+  "group": "r4-route-dev",
+  "file": "route-dev.pdf",
+  "sha256": "5d05f62e995942a7b4faf9071eab946e9f27c18b6014dae5b4778150a2e1e0e7",
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 420,
+      "height_pt": 595,
+      "source": "text-layer",
+      "regions": [
+        {
+          "type": "text",
+          "text": "Glass bead in a shallow tray",
+          "bbox_pt": [
+            41,
+            69.25,
+            230.57499903440475,
+            90.1
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Turn the tray one notch to the left.",
+          "bbox_pt": [
+            41,
+            127.25,
+            268.13499826192856,
+            148.1
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Count how many beads touch the blue line.",
+          "bbox_pt": [
+            41,
+            185.25,
+            330.6549980044365,
+            206.1
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "width_pt": 420,
+      "height_pt": 595,
+      "source": "text-layer",
+      "regions": [
+        {
+          "type": "text",
+          "text": "Separate the calculation from the instructions.",
+          "bbox_pt": [
+            41,
+            59.25,
+            347.3049982190132,
+            80.1
+          ]
+        },
+        {
+          "type": "formula",
+          "latex": "I=V/R+2",
+          "bbox_pt": [
+            146,
+            130.95,
+            225.04899936914444,
+            160.14
+          ]
+        },
+        {
+          "type": "formula",
+          "latex": "\\alpha+\\beta=\\gamma",
+          "bbox_pt": [
+            150,
+            212.95,
+            215,
+            242.14
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Write the measured units beside the result.",
+          "bbox_pt": [
+            41,
+            313.25,
+            328.1199984550476,
+            334.1
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "width_pt": 420,
+      "height_pt": 595,
+      "source": "ocr-text",
+      "regions": [
+        {
+          "type": "text",
+          "text": "Đặt túi hạt lên bàn cân",
+          "bbox_pt": [
+            41,
+            69.1,
+            223.123046875,
+            94.12
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đợi số đo ổn định rồi ghi vào bảng.",
+          "bbox_pt": [
+            41,
+            155.3,
+            260.765625,
+            174.76
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gấp giấy làm đôi để đánh dấu vị trí.",
+          "bbox_pt": [
+            41,
+            231.3,
+            264.01953125,
+            250.76
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "width_pt": 420,
+      "height_pt": 595,
+      "source": "text-layer",
+      "regions": [
+        {
+          "type": "text",
+          "text": "This native instruction must not be OCRed.",
+          "bbox_pt": [
+            41,
+            70.25,
+            328.94499856233597,
+            91.1
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chữ mờ được đọc lại trong một vùng nhỏ.",
+          "bbox_pt": [
+            41,
+            182.3,
+            305.0009765625,
+            201.76
+          ]
+        },
+        {
+          "type": "text",
+          "text": "This final line still uses its native text layer.",
+          "bbox_pt": [
+            41,
+            302.25,
+            324.75999879837036,
+            323.1
+          ]
+        }
+      ]
+    }
+  ]
+}

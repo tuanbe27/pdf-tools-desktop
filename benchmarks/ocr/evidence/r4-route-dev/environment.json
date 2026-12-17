@@ -1,0 +1,220 @@
+{
+  "revision": "R4 Step 4, formula crop pad8, classifier measured before holdout",
+  "os": "Windows-11-10.0.26100-SP0",
+  "architecture": "AMD64",
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "ram_bytes": 15927148544,
+  "exe_sha256": "656ec350b6b1a4670ac741767343247b5d9cf615a246f7f1c97c0eb804fbb3ff",
+  "node_sha256": "e3be0545990c90995d7bf3a7af5d64af1f2e0fc1bbd9b79c27f7abc1e9676e50",
+  "worker_script_sha256": "c7bf293f528ff3347ff9313073dc0582376ca187fdad3780a0c738025def4026",
+  "model_gzip_sha256": "a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e",
+  "dpi": 144,
+  "scan_scale": 1.5,
+  "formula_crop_pad_pt": 8,
+  "ocr_crop_pad_pt": 3,
+  "inputs": {
+    "mixed": {
+      "name": "route-dev.pdf",
+      "sha256": "5d05f62e995942a7b4faf9071eab946e9f27c18b6014dae5b4778150a2e1e0e7"
+    },
+    "native-formula-only": {
+      "name": "route-no-ocr.pdf",
+      "sha256": "67bcbc8c8a0547f1950c33b5fedd9e99d1d0b1b3f09e238c3f5c5a8bdf45c1b8"
+    },
+    "rotated-crop": {
+      "name": "rotated-crop.pdf",
+      "sha256": "ce80172cf7b7fd21d001d7c74d8a4e42a6a4bac211b10fb2daefca3c8fb1a158"
+    },
+    "blank": {
+      "name": "blank.pdf",
+      "sha256": "7c6ea06aec8d19dd3fab5d9dc878420a77303a4de750736ef54352a3553298a0"
+    },
+    "historical-text": {
+      "name": "01-phieu-luyen-tap.pdf",
+      "sha256": "289fe99853afca522b5098ecf3740400bcda2bc47c6f6cdd0044e326a0d2a1da"
+    },
+    "historical-scan": {
+      "name": "02-phieu-scan.pdf",
+      "sha256": "1474b87ce889a0d68ff1fd949cce2eacb6a398f5164ebf60ca4de6ba5351390e"
+    }
+  },
+  "cases": {
+    "mixed": {
+      "pages": 4,
+      "page_sources": [
+        "text-layer",
+        "text-layer",
+        "ocr-text",
+        "text-layer"
+      ],
+      "elapsed_ms": 1173.2554,
+      "extract_ms": 4.250699999999999,
+      "formula_candidates": 2,
+      "ocr_requests": 2,
+      "ocr_wall_ms": 699.9541,
+      "page_raster": [
+        {
+          "page": 2,
+          "raster_and_crop_ms": 208.8924
+        },
+        {
+          "page": 3,
+          "raster_and_crop_ms": 120.2632
+        },
+        {
+          "page": 4,
+          "raster_and_crop_ms": 97.0534
+        }
+      ],
+      "peak_parent_working_set_bytes": 153559040,
+      "raster_ms": 426.7957,
+      "rasterized_bytes": 93314,
+      "ocr_worker_ready_ms": 210.5914,
+      "ocr_ms_p50": 157.00710000000004,
+      "ocr_ms_p95_nearest_rank": 272.803,
+      "ocr_node_rss_sampled_bytes": 142581760
+    },
+    "native-formula-only": {
+      "pages": 2,
+      "page_sources": [
+        "text-layer",
+        "text-layer"
+      ],
+      "elapsed_ms": 293.7058,
+      "extract_ms": 0.907,
+      "formula_candidates": 2,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 2,
+          "raster_and_crop_ms": 249.209
+        }
+      ],
+      "peak_parent_working_set_bytes": 127021056,
+      "raster_ms": 249.42039999999997,
+      "rasterized_bytes": 10094
+    },
+    "rotated-crop": {
+      "pages": 1,
+      "page_sources": [
+        "formula-candidate"
+      ],
+      "elapsed_ms": 226.1687,
+      "extract_ms": 0.6912,
+      "formula_candidates": 1,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 186.7937
+        }
+      ],
+      "peak_parent_working_set_bytes": 110292992,
+      "raster_ms": 186.9393,
+      "rasterized_bytes": 4528
+    },
+    "blank": {
+      "pages": 1,
+      "page_sources": [
+        "ocr-text"
+      ],
+      "elapsed_ms": 672.3789,
+      "extract_ms": 1.2156,
+      "formula_candidates": 0,
+      "ocr_requests": 1,
+      "ocr_wall_ms": 460.8906,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 168.57150000000001
+        }
+      ],
+      "peak_parent_working_set_bytes": 114724864,
+      "raster_ms": 168.71030000000002,
+      "rasterized_bytes": 17373,
+      "ocr_worker_ready_ms": 152.97050000000002,
+      "ocr_ms_p50": 146.75580000000002,
+      "ocr_ms_p95_nearest_rank": 146.75580000000002,
+      "ocr_node_rss_sampled_bytes": 128667648
+    },
+    "historical-text": {
+      "pages": 3,
+      "page_sources": [
+        "text-layer",
+        "text-layer",
+        "text-layer"
+      ],
+      "elapsed_ms": 835.5829,
+      "extract_ms": 6.0431,
+      "formula_candidates": 8,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 334.07419999999996
+        },
+        {
+          "page": 2,
+          "raster_and_crop_ms": 225.9335
+        },
+        {
+          "page": 3,
+          "raster_and_crop_ms": 210.15030000000002
+        }
+      ],
+      "peak_parent_working_set_bytes": 212131840,
+      "raster_ms": 771.3316,
+      "rasterized_bytes": 54564
+    },
+    "historical-scan": {
+      "pages": 3,
+      "page_sources": [
+        "ocr-text",
+        "ocr-text",
+        "ocr-text"
+      ],
+      "elapsed_ms": 4933.7723000000005,
+      "extract_ms": 1.7751,
+      "formula_candidates": 0,
+      "ocr_requests": 3,
+      "ocr_wall_ms": 4088.1685,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 332.50629999999995
+        },
+        {
+          "page": 2,
+          "raster_and_crop_ms": 228.55939999999998
+        },
+        {
+          "page": 3,
+          "raster_and_crop_ms": 233.1026
+        }
+      ],
+      "peak_parent_working_set_bytes": 233357312,
+      "raster_ms": 795.3835,
+      "rasterized_bytes": 1891647,
+      "ocr_worker_ready_ms": 173.61460000000002,
+      "ocr_ms_p50": 1121.0255000000002,
+      "ocr_ms_p95_nearest_rank": 1137.0763,
+      "ocr_node_rss_sampled_bytes": 198668288
+    }
+  },
+  "paired_ocr_raw_sha256": "74dea6834e9a84a0c01fa5b221af0842b04769806adfbf3a7c9399453ed7aeaf",
+  "positive_crop_edge_control": {
+    "padding_pt": 8,
+    "panels": 3,
+    "dark_edge_pixels_each": 0,
+    "contrast_rule": "All border pixels have max(R,G,B) >= 200; some interior pixels <100."
+  },
+  "rejected_pad4_control": {
+    "padding_pt": 4,
+    "symb_edge_dark_pixels_ordinary": 15,
+    "symb_edge_dark_pixels_rotated": 15,
+    "note": "Detector bbox stays unchanged; PDF source uses canonical raw Symbol bytes."
+  }
+}

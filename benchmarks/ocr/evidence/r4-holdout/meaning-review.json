@@ -1,0 +1,9 @@
+{
+  "6:4": {
+    "categories": [
+      "subscript_identifier"
+    ],
+    "changes_meaning": true,
+    "reason": "Chỉ số dưới đ trở thành d; đây là nhãn biến khác, không chỉ đổi kiểu chữ của Δ."
+  }
+}

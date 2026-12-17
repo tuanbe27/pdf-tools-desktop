@@ -1,0 +1,223 @@
+{
+  "page_source_tallies": {
+    "text-layer-converted": 2,
+    "text-layer": 2,
+    "ocr-text": 6
+  },
+  "results": [
+    {
+      "page": 1,
+      "group": "tcvn3",
+      "expected": [
+        "ÁP SUẤT CỦA Ê TÔ",
+        "Phẫu diện đổi độ dốc.",
+        "Ứng xử ở điểm gió."
+      ],
+      "predicted": [
+        "ÁP SUẤT CỦA Ê TÔ",
+        "Phẫu diện đổi độ dốc.",
+        "Ứng xử ở điểm gió."
+      ],
+      "source": "text-layer-converted",
+      "routing_reason": "Đổi byte TCVN3 sang tiếng Việt Unicode.",
+      "line_exact": "3/3",
+      "char_errors": 0,
+      "char_total": 55
+    },
+    {
+      "page": 2,
+      "group": "vni",
+      "expected": [
+        "Ỵ VÀ Ĩ LÀ CHỮ HOA",
+        "Nhịp gõ ở bậc gỗ.",
+        "gắng giữ đề cũ."
+      ],
+      "predicted": [
+        "Ỵ VÀ Ĩ LÀ CHỮ HOA",
+        "Nhịp gõ ở bậc gỗ.",
+        "gắng giữ đề cũ."
+      ],
+      "source": "text-layer-converted",
+      "routing_reason": "Đổi byte VNI Windows sang tiếng Việt Unicode.",
+      "line_exact": "3/3",
+      "char_errors": 0,
+      "char_total": 49
+    },
+    {
+      "page": 3,
+      "group": "explicit-unicode",
+      "expected": [
+        "Ắ Ω"
+      ],
+      "predicted": [
+        "Ắ Ω"
+      ],
+      "source": "text-layer",
+      "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+      "line_exact": "1/1",
+      "char_errors": 0,
+      "char_total": 3
+    },
+    {
+      "page": 4,
+      "group": "cmap-damaged",
+      "expected": null,
+      "predicted": [
+        "��"
+      ],
+      "source": "ocr-text",
+      "routing_reason": "ToUnicode hỏng, thiếu ánh xạ hoặc trả về ký tự không dùng được; chờ OCR."
+    },
+    {
+      "page": 5,
+      "group": "cid-unmapped",
+      "expected": null,
+      "predicted": [
+        "��"
+      ],
+      "source": "ocr-text",
+      "routing_reason": "Không có ánh xạ Unicode hoặc bảng mã đáng tin cậy; chờ OCR."
+    },
+    {
+      "page": 6,
+      "group": "mojibake",
+      "expected": null,
+      "predicted": [
+        "Giá»›i"
+      ],
+      "source": "ocr-text",
+      "routing_reason": "Lớp chữ có dấu hiệu sai bảng mã; chờ OCR."
+    },
+    {
+      "page": 7,
+      "group": "vni-stray-tail",
+      "expected": null,
+      "predicted": [
+        "A�"
+      ],
+      "source": "ocr-text",
+      "routing_reason": "Có byte không hợp lệ trong bảng mã chữ của phông; chờ OCR."
+    },
+    {
+      "page": 8,
+      "group": "blank",
+      "expected": null,
+      "predicted": [],
+      "source": "ocr-text",
+      "routing_reason": "Không tìm thấy lớp chữ dùng được; chờ OCR."
+    },
+    {
+      "page": 9,
+      "group": "vni-separated-tail",
+      "expected": null,
+      "predicted": [
+        "a �"
+      ],
+      "source": "ocr-text",
+      "routing_reason": "Có byte không hợp lệ trong bảng mã chữ của phông; chờ OCR."
+    },
+    {
+      "page": 10,
+      "group": "unambiguous-ascii",
+      "expected": [
+        "AC circuit."
+      ],
+      "predicted": [
+        "AC circuit."
+      ],
+      "source": "text-layer",
+      "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+      "line_exact": "1/1",
+      "char_errors": 0,
+      "char_total": 11
+    }
+  ],
+  "review_rows": 14,
+  "informational_rows": 6,
+  "baseline_without_legacy_conversion": [
+    {
+      "page": 1,
+      "group": "tcvn3",
+      "predicted": [
+        "‚P SU˚T CæA £ T⁄",
+        "Ph�u di�n ﬁ�i ﬁØ dŁc.",
+        "łng x� º ﬁi�m giª."
+      ],
+      "line_exact": "0/3",
+      "char_errors": 18,
+      "char_total": 55
+    },
+    {
+      "page": 2,
+      "group": "vni",
+      "predicted": [
+        "˛ VA� � LA� CH�� HOA",
+        "Nh�p goı �ß ba�c goª.",
+        "gaØng gi�ı æe� cuı."
+      ],
+      "line_exact": "0/3",
+      "char_errors": 26,
+      "char_total": 49
+    },
+    {
+      "page": 3,
+      "group": "explicit-unicode",
+      "predicted": [
+        "Ắ Ω"
+      ],
+      "line_exact": "1/1",
+      "char_errors": 0,
+      "char_total": 3
+    },
+    {
+      "page": 4,
+      "group": "cmap-damaged",
+      "predicted": [
+        "��"
+      ]
+    },
+    {
+      "page": 5,
+      "group": "cid-unmapped",
+      "predicted": [
+        "��"
+      ]
+    },
+    {
+      "page": 6,
+      "group": "mojibake",
+      "predicted": [
+        "Giá»›i"
+      ]
+    },
+    {
+      "page": 7,
+      "group": "vni-stray-tail",
+      "predicted": [
+        "Aø"
+      ]
+    },
+    {
+      "page": 8,
+      "group": "blank",
+      "predicted": []
+    },
+    {
+      "page": 9,
+      "group": "vni-separated-tail",
+      "predicted": [
+        "a ø"
+      ]
+    },
+    {
+      "page": 10,
+      "group": "unambiguous-ascii",
+      "predicted": [
+        "AC circuit."
+      ],
+      "line_exact": "1/1",
+      "char_errors": 0,
+      "char_total": 11
+    }
+  ]
+}

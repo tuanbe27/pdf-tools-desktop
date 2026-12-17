@@ -1,0 +1,777 @@
+{
+  "schema": 1,
+  "group": "layout",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 2,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 3,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 4,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 5,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 6,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 7,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 8,
+      "expected_source": "text-layer",
+      "actual_source": "ocr-text"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "Sự thoát hơi quanh lá",
+      "actual": "Sự thoát hơi quanh lá\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Đặt hai cốc nước giống nhau cạnh cửa\nsổ. Cốc thứ nhất có một cành lá; cốc thứ\nhai chỉ có nước.",
+      "actual": "hai chỉ có nước. bay hơi trực tiếp.\n",
+      "exact": false,
+      "edits": 73,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Đánh dấu mực nước trước khi bắt đầu.\nSau mỗi giờ, đọc mực nước ngang với\nmắt để tránh nhìn lệch.",
+      "actual": "mặăắt đề tránh nhìn lệch. „ x\n",
+      "exact": false,
+      "edits": 78,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "1:5",
+      "type": "text",
+      "expected": "Bọc miệng cả hai cốc bằng màng mỏng.\nChừa một lỗ vừa thân cành để giảm nước\nbay hơi trực tiếp.",
+      "actual": "",
+      "exact": false,
+      "edits": 94,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "1:6",
+      "type": "text",
+      "expected": "So sánh lượng nước giảm sau ba giờ.\nNêu một yếu tố môi trường cần giữ giống\nnhau giữa hai cốc.",
+      "actual": "nhau giữa hai côc.\n",
+      "exact": false,
+      "edits": 77,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "1:8",
+      "type": "text",
+      "expected": "Hình 1. Mực nước giảm theo thời gian.",
+      "actual": "Hình 1. Mực nước giảm theo thời gian.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  01",
+      "actual": "Phiếu thực hành - 01\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "Sóng phản xạ ở mép khay",
+      "actual": "Sóng phản xạ ở mép khay\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:2",
+      "type": "text",
+      "expected": "Tạo một gợn ngắn ở mép trái khay nước.\nQuan sát gợn đi tới thanh gỗ đặt gần mép\nđối diện.",
+      "actual": "đối diện. quan sát.\n",
+      "exact": false,
+      "edits": 76,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "2:3",
+      "type": "text",
+      "expected": "Vẽ lại hướng tới và hướng trở về bằng\nhai mũi tên. Đặt chúng chung một điểm\ntrên bề mặt thanh.",
+      "actual": "trên bê mặt thanh. › „ Ñ\n",
+      "exact": false,
+      "edits": 79,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "2:5",
+      "type": "text",
+      "expected": "Hình 2. Hai hướng đo của gợn phản xạ.",
+      "actual": "",
+      "exact": false,
+      "edits": 37,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "2:6",
+      "type": "text",
+      "expected": "Xoay thanh gỗ sang góc khác rồi lặp lại.\nKhông thay đổi mực nước giữa hai lượt\nquan sát.",
+      "actual": "",
+      "exact": false,
+      "edits": 88,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "2:7",
+      "type": "text",
+      "expected": "Đo góc so với đường vuông góc mặt gỗ.\nKiểm tra sự khác biệt có vượt quá độ chia\ncủa thước không.",
+      "actual": "của thước không.\n",
+      "exact": false,
+      "edits": 80,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "2:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  02",
+      "actual": "",
+      "exact": false,
+      "edits": 20,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "Chọn vật liệu giữ nhiệt",
+      "actual": "Chọn vật liệu giữ nhiệt\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Rót nước ấm vào ba bình cùng kích\nthước. Chỉ khác lớp bọc bên ngoài: vải,\ngiấy hoặc để trần.",
+      "actual": "giấy hoặc để trần. phiêu theo dõi.\n",
+      "exact": false,
+      "edits": 77,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Đặt đầu nhiệt kế ở giữa phần nước.\nTránh để đầu đo chạm thành bình, vì số\nđọc sẽ thay đổi.",
+      "actual": "đọc sẽ thay đôi. _~- ˆ\n",
+      "exact": false,
+      "edits": 80,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "3:5",
+      "type": "text",
+      "expected": "Chọn thời điểm đọc chung cho cả ba\nbình. Đợi nhiệt kế ổn định rồi mới viết vào\nphiếu theo dõi.",
+      "actual": "",
+      "exact": false,
+      "edits": 94,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "3:6",
+      "type": "text",
+      "expected": "So sánh mức giảm nhiệt giữa các bình,\nkhông chỉ nhìn nhiệt độ cuối. Nêu vì sao\ncần làm như vậy.",
+      "actual": "cần làm như vậy.\n",
+      "exact": false,
+      "edits": 79,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "3:8",
+      "type": "text",
+      "expected": "Hình 3. So sánh hai đường nguội.",
+      "actual": "Hình 3. So sánh hai đường nguội.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  03",
+      "actual": "Phiếu thực hành - 03\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "Đo chiều cao vật theo bóng",
+      "actual": ".À ˆ z\n\nĐo chiêu cao vật theo bóng\n",
+      "exact": false,
+      "edits": 8,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Cắm một que thẳng đứng trên sân phẳng.\nDùng dây dọi kiểm tra que không nghiêng\nvề phía bóng.",
+      "actual": "về phía bóng. rồi mới đo tiếp.\n",
+      "exact": false,
+      "edits": 77,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "Đo từ chân que tới đầu bóng. Đánh dấu\nđầu bóng trước khi chuyển thước sang\nvật thứ hai.",
+      "actual": "vật thứ hai. đô dốc\n",
+      "exact": false,
+      "edits": 77,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:5",
+      "type": "text",
+      "expected": "Hình 4. Dấu mốc ở các đầu bóng.",
+      "actual": "",
+      "exact": false,
+      "edits": 31,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:6",
+      "type": "text",
+      "expected": "Đo bóng cây ngay sau khi đo bóng que.\nNếu mây che nắng, chờ thấy rõ mép bóng\nrồi mới đo tiếp.",
+      "actual": "",
+      "exact": false,
+      "edits": 93,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:7",
+      "type": "text",
+      "expected": "Giải thích vì sao có thể so sánh hai hình\ntam giác. Ghi riêng sai số nếu mặt sân có\nđộ dốc.",
+      "actual": "",
+      "exact": false,
+      "edits": 91,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "4:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  04",
+      "actual": "",
+      "exact": false,
+      "edits": 20,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:1",
+      "type": "text",
+      "expected": "Mức sáng qua tấm mờ",
+      "actual": "#. z Ẩ `\n\nMức sáng qua tắm mờ\n",
+      "exact": false,
+      "edits": 10,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:2",
+      "type": "text",
+      "expected": "Cố định một đèn và cảm biến trên giá. Đặt\nlần lượt các tấm mờ vào cùng một vị trí\ngiữa hai vật.",
+      "actual": "giữa hai vật. được chọn.\n",
+      "exact": false,
+      "edits": 82,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:3",
+      "type": "text",
+      "expected": "Che ánh sáng từ cửa lớp bằng một tấm\nbìa. Đo một lượt khi tắt đèn để biết mức\nnền của phòng.",
+      "actual": "H H ^. > H M ˆ 4Á\n",
+      "exact": false,
+      "edits": 84,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:5",
+      "type": "text",
+      "expected": "Không đổi hướng của cảm biến trong lúc\nthay tấm. Lấy ba số đọc cho mỗi độ dày\nđược chọn.",
+      "actual": "",
+      "exact": false,
+      "edits": 88,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:6",
+      "type": "text",
+      "expected": "Nêu cách nhận biết một số đọc bất\nthường. Kiểm tra xem mức sáng có giảm\nđều khi thêm từng lớp.",
+      "actual": "",
+      "exact": false,
+      "edits": 94,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "5:8",
+      "type": "text",
+      "expected": "Hình 5. Mức sáng ở hai số lớp.",
+      "actual": "Hình 5. Mức sáng ở hai số lớp.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  05",
+      "actual": "Phiếu thực hành - 05\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "6:1",
+      "type": "text",
+      "expected": "Nước dâng trong ống hẹp",
+      "actual": "4 ^ Á\n\nNước dâng trong ông hẹp\n",
+      "exact": false,
+      "edits": 7,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "6:2",
+      "type": "text",
+      "expected": "Cắm hai ống thủy tinh sạch vào một đĩa\nnước màu. Hai ống có đường kính khác\nnhau và đều thẳng đứng.",
+      "actual": "nhau và đều thẳng đứng. đáy đĩa không đổi.\n",
+      "exact": false,
+      "edits": 73,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "6:3",
+      "type": "text",
+      "expected": "Chờ mặt nước ổn định trong cả hai ống.\nĐọc chiều cao từ mặt nước trong đĩa lên\nphần lõm của mặt cong.",
+      "actual": "",
+      "exact": false,
+      "edits": 101,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "6:5",
+      "type": "text",
+      "expected": "Hình 6. Hai mức nước trong ống.",
+      "actual": "Hình 6. Hai mức nước trong ống.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:6",
+      "type": "text",
+      "expected": "Đo lại khi dùng một đĩa rộng hơn. Giữ\nkhoảng cách từ đầu dưới của ống đến\nđáy đĩa không đổi.",
+      "actual": "",
+      "exact": false,
+      "edits": 92,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "6:7",
+      "type": "text",
+      "expected": "Dựa vào bảng để trả lời ống nào dâng\nnước cao hơn. Nêu một cách giảm sai\nlệch khi đọc thước.",
+      "actual": "",
+      "exact": false,
+      "edits": 92,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "6:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  06",
+      "actual": "Phiếu thực hành - 06\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "7:1",
+      "type": "text",
+      "expected": "Bước lấy mẫu của đồng hồ",
+      "actual": "‹ \"4 ~ 2 ^ ^\n\n\nBước lây mâu của đông hô\n",
+      "exact": false,
+      "edits": 17,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "7:2",
+      "type": "text",
+      "expected": "Quan sát một xe đồ chơi chạy giữa hai\nvạch. Đồng hồ thứ nhất chỉ ghi được đến\nmột phần mười giây.",
+      "actual": "một phần mười giây. vạch cuôi.\n",
+      "exact": false,
+      "edits": 79,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "7:3",
+      "type": "text",
+      "expected": "Cho xe chạy năm lượt từ cùng một vạch.\nGhi số đo gốc, chưa làm tròn lần nữa\ntrong bảng.",
+      "actual": "",
+      "exact": false,
+      "edits": 87,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "7:5",
+      "type": "text",
+      "expected": "Dùng một đồng hồ có độ chia nhỏ hơn để\nđo lại. Hai bạn thống nhất lúc xe đi qua\nvạch cuối.",
+      "actual": "",
+      "exact": false,
+      "edits": 90,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "7:6",
+      "type": "text",
+      "expected": "Thảo luận chênh lệch do người bấm hay\ndo độ chia. Chọn cách viết kết quả không\nvượt khả năng đo.",
+      "actual": "",
+      "exact": false,
+      "edits": 96,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "7:8",
+      "type": "text",
+      "expected": "Hình 7. Các mốc thời gian đã ghi.",
+      "actual": "Hình 7. Các móc thời gian đã ghi.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "7:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  07",
+      "actual": "Phiếu thực hành - 07\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "8:1",
+      "type": "text",
+      "expected": "Lực kéo trên đường dốc",
+      "actual": "4 ^ ` 4\n\nLực kéo trên đường dôc\n",
+      "exact": false,
+      "edits": 9,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "8:2",
+      "type": "text",
+      "expected": "Gắn lực kế vào một xe nhỏ. Kéo chậm\ndọc theo máng và giữ dây gần song song\nvới mặt máng.",
+      "actual": "với mặt máng. cả hai lượt.\n",
+      "exact": false,
+      "edits": 73,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "8:3",
+      "type": "text",
+      "expected": "Đọc vạch lực kế khi xe chuyển động đều.\nGhi riêng giá trị ngay lúc xe bắt đầu\nchuyển động.",
+      "actual": "",
+      "exact": false,
+      "edits": 90,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "8:5",
+      "type": "text",
+      "expected": "Hình 8. Hai mức lực kéo đo được.",
+      "actual": "Hình 8. Hai mức lực kéo đo được.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:6",
+      "type": "text",
+      "expected": "Kê đầu máng cao hơn rồi thử lại. Giữ\nnguyên xe, lực kế và cách nối dây trong\ncả hai lượt.",
+      "actual": "",
+      "exact": false,
+      "edits": 89,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "8:7",
+      "type": "text",
+      "expected": "Mô tả ảnh hưởng của độ cao đầu máng.\nChỉ so sánh số đọc ở các đoạn xe đã\nchuyển động đều.",
+      "actual": "",
+      "exact": false,
+      "edits": 89,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "8:9",
+      "type": "text",
+      "expected": "Phiếu thực hành  ·  08",
+      "actual": "Phiếu thực hành - 08\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    }
+  ],
+  "page_source": {
+    "correct": 0,
+    "total": 8,
+    "pct": 0.0,
+    "wilson95_pct": [
+      0.0,
+      32.4408
+    ]
+  },
+  "text_exact": {
+    "correct": 8,
+    "total": 56,
+    "pct": 14.2857,
+    "wilson95_pct": [
+      7.4208,
+      25.7359
+    ]
+  },
+  "text_cer": {
+    "edits": 5548,
+    "chars": 3562,
+    "pct": 155.7552
+  },
+  "unmatched_text_outputs": 47,
+  "text_error_groups": {
+    "other": 47,
+    "whitespace": 41,
+    "vietnamese_diacritics": 12
+  },
+  "reading_order": {
+    "text_positions_correct": 21,
+    "text_positions_total": 56,
+    "all_positions_correct": 22,
+    "all_positions_total": 72,
+    "pairs_correct": 67,
+    "pairs_total": 168
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    },
+    "recall": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    }
+  },
+  "formula_token_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_raw_outputs": 0,
+  "formula_error_groups": {},
+  "formula_meaning_review": {
+    "confirmed_changes": 0,
+    "reviewed_nonmatches": 0,
+    "nonmatches_unreviewed": [],
+    "categories": {}
+  },
+  "input_sha256": {
+    "expected": "56849566b1a802b017f37fa67d6704b17c27496442182293654c4d0b9129fea6",
+    "actual": "91676e3e265a61a77a18b3bd1dc7a2f04be009d3cd367764f58ff5d2b5ba4d95",
+    "meaning_review": null
+  }
+}

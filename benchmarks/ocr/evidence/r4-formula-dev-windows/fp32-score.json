@@ -1,0 +1,495 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "formula",
+  "groups": {
+    "formula/clear": {
+      "n": 18,
+      "exact": 6,
+      "wrong": 12,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 2,
+        "superscript_subscript": 5,
+        "unit": 0,
+        "decimal": 2,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 11
+      },
+      "normalized_error_groups": {
+        "greek": 3,
+        "superscript_subscript": 5,
+        "unit": 2,
+        "decimal": 2,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 10
+      },
+      "normalized_exact": 8,
+      "exact_pct": 33.3333,
+      "exact_wilson95_pct": [
+        16.2788,
+        56.2505
+      ],
+      "normalized_exact_pct": 44.4444,
+      "normalized_wilson95_pct": [
+        24.5595,
+        66.2836
+      ]
+    },
+    "formula/scan": {
+      "n": 18,
+      "exact": 12,
+      "wrong": 6,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 0,
+        "superscript_subscript": 2,
+        "unit": 0,
+        "decimal": 2,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 5
+      },
+      "normalized_error_groups": {
+        "greek": 0,
+        "superscript_subscript": 0,
+        "unit": 0,
+        "decimal": 2,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 4
+      },
+      "normalized_exact": 14,
+      "exact_pct": 66.6667,
+      "exact_wilson95_pct": [
+        43.7495,
+        83.7212
+      ],
+      "normalized_exact_pct": 77.7778,
+      "normalized_wilson95_pct": [
+        54.7854,
+        90.9991
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "M01-formula-clear",
+      "status": "exact",
+      "expected": "\\frac{5}{8}+\\frac{7}{12}",
+      "actual": "\\frac{5}{8}+\\frac{7}{12}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M02-formula-clear",
+      "status": "wrong",
+      "expected": "c=\\sqrt{6^{2}+8^{2}}",
+      "actual": "\\mathtt{c}=\\sqrt{\\mathtt{6}^{2}+\\mathtt{8}^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "M03-formula-clear",
+      "status": "exact",
+      "expected": "(x-2)^{2}-x^{2}",
+      "actual": "(x-2)^{2}-x^{2}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M04-formula-clear",
+      "status": "exact",
+      "expected": "x^{2}-5x+6=0",
+      "actual": "x^{2}-5x+6=0",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M05-formula-clear",
+      "status": "wrong",
+      "expected": "-2\\leq x<3",
+      "actual": "-2\\leq\\mathsf{x}<3",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "M06-formula-clear",
+      "status": "wrong",
+      "expected": "S=\\pi r^{2}",
+      "actual": "S=\\uppi\\mathsf{r}^{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "M01-formula-scan",
+      "status": "exact",
+      "expected": "\\frac{5}{8}+\\frac{7}{12}",
+      "actual": "\\frac{5}{8}+\\frac{7}{12}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M02-formula-scan",
+      "status": "exact",
+      "expected": "c=\\sqrt{6^{2}+8^{2}}",
+      "actual": "c=\\sqrt{6^{2}+8^{2}}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M03-formula-scan",
+      "status": "exact",
+      "expected": "(x-2)^{2}-x^{2}",
+      "actual": "(x-2)^{2}-x^{2}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M04-formula-scan",
+      "status": "exact",
+      "expected": "x^{2}-5x+6=0",
+      "actual": "x^{2}-5x+6=0",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M05-formula-scan",
+      "status": "exact",
+      "expected": "-2\\leq x<3",
+      "actual": "-2\\leq x<3",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "M06-formula-scan",
+      "status": "exact",
+      "expected": "S=\\pi r^{2}",
+      "actual": "S=\\pi r^{2}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "P01-formula-clear",
+      "status": "wrong",
+      "expected": "v=v_{0}+at,\\quad a=1{,}5\\,\\mathrm{m/s^{2}}",
+      "actual": "\\mathsf{v}=\\mathsf{v}_{0}+\\mathsf{a t},\\mathsf{a}=1.5\\mathsf{m}/\\mathsf{s}^{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "P02-formula-clear",
+      "status": "wrong",
+      "expected": "E_{k}=\\frac{mv^{2}}{2}",
+      "actual": "\\mathsf{E}_{\\mathsf{k}}=\\frac{\\mathsf{m}\\mathsf{v}^{2}}{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "P03-formula-clear",
+      "status": "wrong",
+      "expected": "T=2\\pi\\sqrt{\\frac{m}{k}}",
+      "actual": "\\mathsf{T}=2\\uppi\\sqrt{\\frac{\\mathsf{m}}{\\mathsf{k}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "P04-formula-clear",
+      "status": "wrong",
+      "expected": "I=\\frac{U}{R},\\quad R=30\\,\\Omega",
+      "actual": "1=\\frac{\\sf U}{\\sf R},\\quad{\\sf R}=30\\quad\\Omega",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "P05-formula-clear",
+      "status": "exact",
+      "expected": "\\lambda=\\frac{v}{f}",
+      "actual": "\\lambda=\\frac{v}{f}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "P06-formula-clear",
+      "status": "wrong",
+      "expected": "E=hf,\\quad h\\approx6{,}63\\times10^{-34}\\,\\mathrm{J\\,s}",
+      "actual": "\\mathsf{E}=\\mathsf{h}\\mathsf{f},\\mathsf{h}\\approx6.63\\times10^{-34}\\mathsf{J}\\mathsf{s}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other"
+      ]
+    },
+    {
+      "id": "P01-formula-scan",
+      "status": "wrong",
+      "expected": "v=v_{0}+at,\\quad a=1{,}5\\,\\mathrm{m/s^{2}}",
+      "actual": "v=v_{0}+\\mathrm{at},\\quad a=1.5\\mathrm{m/s^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other"
+      ]
+    },
+    {
+      "id": "P02-formula-scan",
+      "status": "exact",
+      "expected": "E_{k}=\\frac{mv^{2}}{2}",
+      "actual": "E_{k}=\\frac{m v^{2}}{2}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "P03-formula-scan",
+      "status": "wrong",
+      "expected": "T=2\\pi\\sqrt{\\frac{m}{k}}",
+      "actual": "\\mathsf{T}=2\\pi\\sqrt{\\frac{m}{\\mathsf{k}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "P04-formula-scan",
+      "status": "wrong",
+      "expected": "I=\\frac{U}{R},\\quad R=30\\,\\Omega",
+      "actual": "1=\\frac{\\overline{\\mathsf{U}}}{\\mathsf{R}},\\quad\\mathsf{R}=30\\Omega",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "P05-formula-scan",
+      "status": "exact",
+      "expected": "\\lambda=\\frac{v}{f}",
+      "actual": "\\lambda=\\frac{v}{f}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "P06-formula-scan",
+      "status": "wrong",
+      "expected": "E=hf,\\quad h\\approx6{,}63\\times10^{-34}\\,\\mathrm{J\\,s}",
+      "actual": "E=h f,\\quad h\\approx6.63\\times10^{-34}J s",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other"
+      ]
+    },
+    {
+      "id": "A01-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}",
+      "actual": "\\lim_{x\\to2}\\frac{x^2-4}{x-2}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A02-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{0}^{2}(x^{2}+1)\\,dx",
+      "actual": "\\int_{0}^{2}(x^2+1)dx",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A03-formula-clear",
+      "status": "exact",
+      "expected": "\\log_{2}(x-1)=3",
+      "actual": "\\log_{2}(x-1)=3",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A04-formula-clear",
+      "status": "exact",
+      "expected": "\\sin^{2}\\alpha+\\cos^{2}\\alpha",
+      "actual": "\\sin^{2}\\alpha+\\cos^{2}\\alpha",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A05-formula-clear",
+      "status": "wrong",
+      "expected": "|2x-1|\\leq5",
+      "actual": "|2\\mathsf{x}-1|\\leq5",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "A06-formula-clear",
+      "status": "wrong",
+      "expected": "u_{n}=\\frac{2n+1}{n^{2}+1}",
+      "actual": "\\mathsf{u}_{\\mathsf{n}}=\\frac{2\\mathsf{n}+1}{\\mathsf{n}^2+1}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "A01-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}",
+      "actual": "\\lim_{x\\to2}\\frac{x^2-4}{x-2}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A02-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{0}^{2}(x^{2}+1)\\,dx",
+      "actual": "\\int_{0}^{2}(x^2+1)dx",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A03-formula-scan",
+      "status": "exact",
+      "expected": "\\log_{2}(x-1)=3",
+      "actual": "\\log_{2}(x-1)=3",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A04-formula-scan",
+      "status": "exact",
+      "expected": "\\sin^{2}\\alpha+\\cos^{2}\\alpha",
+      "actual": "\\sin^{2}\\alpha+\\cos^{2}\\alpha",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A05-formula-scan",
+      "status": "exact",
+      "expected": "|2x-1|\\leq5",
+      "actual": "|2x-1|\\leq5",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "A06-formula-scan",
+      "status": "exact",
+      "expected": "u_{n}=\\frac{2n+1}{n^{2}+1}",
+      "actual": "u_{n}=\\frac{2n+1}{n^{2}+1}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    }
+  ],
+  "expected_sha256": "d799d8b51aa54edf7827d8bc6c13470374121a850b7ea4af086cfe0f397fcdee",
+  "predictions_sha256": "55aa15c72b6fac4c9afd7cccfb8e23706cc1b39ec21d3e10ca6e1d230529c9f7"
+}

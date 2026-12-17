@@ -1,0 +1,541 @@
+{
+  "schema": 1,
+  "group": "unicode",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 2,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 3,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 4,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 5,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 6,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 7,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    },
+    {
+      "page": 8,
+      "expected_source": "text-layer",
+      "actual_source": "text-layer"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "Đốm sáng bên cửa",
+      "actual": "Đốm sáng bên cửa",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+      "actual": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+      "actual": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:4",
+      "type": "formula",
+      "expected": "\\frac{a}{b}\\leq 3",
+      "actual": null,
+      "detected": false,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": null,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "1:5",
+      "type": "text",
+      "expected": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+      "actual": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "Bánh xe của mô hình",
+      "actual": "Bánh xe của mô hình",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:2",
+      "type": "text",
+      "expected": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+      "actual": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:3",
+      "type": "text",
+      "expected": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+      "actual": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:4",
+      "type": "formula",
+      "expected": "s=2\\pi Rn",
+      "actual": "s=2\\pi R n",
+      "detected": true,
+      "exact": true,
+      "safe_normalized_exact": true,
+      "meaning_review": null,
+      "error_groups": []
+    },
+    {
+      "id": "2:5",
+      "type": "text",
+      "expected": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+      "actual": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "Đường chéo trên tấm kính",
+      "actual": "Đường chéo trên tấm kính",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+      "actual": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+      "actual": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:4",
+      "type": "formula",
+      "expected": "\\sqrt{p^2+q^2}",
+      "actual": "\\sqrt{p^{2}+q^{2}}",
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": true,
+      "meaning_review": null,
+      "error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "3:5",
+      "type": "text",
+      "expected": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+      "actual": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "Độ dốc ở sân trường",
+      "actual": "Độ dốc ở sân trường",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+      "actual": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+      "actual": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:4",
+      "type": "formula",
+      "expected": "\\frac{-h}{d}=m",
+      "actual": null,
+      "detected": false,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": null,
+      "error_groups": [
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "4:5",
+      "type": "text",
+      "expected": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+      "actual": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:1",
+      "type": "text",
+      "expected": "Thẻ số trong chiếc hộp",
+      "actual": "Thẻ số trong chiếc hộp",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:2",
+      "type": "text",
+      "expected": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+      "actual": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:3",
+      "type": "text",
+      "expected": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+      "actual": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:4",
+      "type": "formula",
+      "expected": "n_A-n_B=7",
+      "actual": "n_{A}-n_{B}=7",
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": true,
+      "meaning_review": null,
+      "error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "5:5",
+      "type": "text",
+      "expected": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+      "actual": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:1",
+      "type": "text",
+      "expected": "Quãng nghỉ của con lắc",
+      "actual": "Quãng nghỉ của con lắc",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:2",
+      "type": "text",
+      "expected": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+      "actual": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:3",
+      "type": "text",
+      "expected": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+      "actual": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:4",
+      "type": "formula",
+      "expected": "\\Delta t=t_s-t_{\\text{đ}}",
+      "actual": "\\varDelta t=t_{s}-t_{\\mathrm{d}}",
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": {
+        "categories": [
+          "subscript_identifier"
+        ],
+        "changes_meaning": true,
+        "reason": "Chỉ số dưới đ trở thành d; đây là nhãn biến khác, không chỉ đổi kiểu chữ của Δ."
+      },
+      "error_groups": [
+        "greek",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "6:5",
+      "type": "text",
+      "expected": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+      "actual": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:1",
+      "type": "text",
+      "expected": "Khối gỗ nổi trên nước",
+      "actual": "Khối gỗ nổi trên nước",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:2",
+      "type": "text",
+      "expected": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+      "actual": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:3",
+      "type": "text",
+      "expected": "So sánh thể tích phần chìm với thể tích toàn khối.",
+      "actual": "So sánh thể tích phần chìm với thể tích toàn khối.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:4",
+      "type": "formula",
+      "expected": "\\frac{V_c}{V_k}=0{,}4",
+      "actual": null,
+      "detected": false,
+      "exact": false,
+      "safe_normalized_exact": false,
+      "meaning_review": null,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "7:5",
+      "type": "text",
+      "expected": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+      "actual": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:1",
+      "type": "text",
+      "expected": "Đồ thị của đoạn đường",
+      "actual": "Đồ thị của đoạn đường",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:2",
+      "type": "text",
+      "expected": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+      "actual": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:3",
+      "type": "text",
+      "expected": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+      "actual": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:4",
+      "type": "formula",
+      "expected": "x^2-5x+6=u",
+      "actual": "x^{2}-5x+6=u",
+      "detected": true,
+      "exact": false,
+      "safe_normalized_exact": true,
+      "meaning_review": null,
+      "error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "8:5",
+      "type": "text",
+      "expected": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+      "actual": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    }
+  ],
+  "page_source": {
+    "correct": 8,
+    "total": 8,
+    "pct": 100.0,
+    "wilson95_pct": [
+      67.5592,
+      100.0
+    ]
+  },
+  "text_exact": {
+    "correct": 32,
+    "total": 32,
+    "pct": 100.0,
+    "wilson95_pct": [
+      89.2821,
+      100.0
+    ]
+  },
+  "text_cer": {
+    "edits": 0,
+    "chars": 1415,
+    "pct": 0.0
+  },
+  "unmatched_text_outputs": 0,
+  "text_error_groups": {},
+  "reading_order": {
+    "text_positions_correct": 32,
+    "text_positions_total": 32,
+    "all_positions_correct": 34,
+    "all_positions_total": 40,
+    "pairs_correct": 48,
+    "pairs_total": 48
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 5,
+      "total": 15,
+      "pct": 33.3333,
+      "wilson95_pct": [
+        15.1763,
+        58.2865
+      ]
+    },
+    "recall": {
+      "correct": 5,
+      "total": 8,
+      "pct": 62.5,
+      "wilson95_pct": [
+        30.5742,
+        86.3156
+      ]
+    }
+  },
+  "formula_token_exact": {
+    "correct": 1,
+    "total": 8,
+    "pct": 12.5,
+    "wilson95_pct": [
+      2.2417,
+      47.0888
+    ]
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 4,
+    "total": 8,
+    "pct": 50.0,
+    "wilson95_pct": [
+      21.5216,
+      78.4784
+    ]
+  },
+  "formula_raw_outputs": 5,
+  "formula_error_groups": {
+    "other": 3,
+    "superscript_subscript": 5,
+    "unit": 1,
+    "greek": 1,
+    "decimal": 1
+  },
+  "formula_meaning_review": {
+    "confirmed_changes": 1,
+    "reviewed_nonmatches": 1,
+    "nonmatches_unreviewed": [],
+    "categories": {
+      "subscript_identifier": 1
+    }
+  },
+  "input_sha256": {
+    "expected": "cf1dc95212e283a14e77bc9a8e0b70999aef0be13813240f36d538b7c4b89d69",
+    "actual": "2fc4686e46b52de4811c57818162a4bb130d7bcc1ad2390ef18481babc450571",
+    "meaning_review": "c8ec2e74945ec90f9b1301b89f125fd8ee84070e1940fea5515adb611b7136f1"
+  }
+}

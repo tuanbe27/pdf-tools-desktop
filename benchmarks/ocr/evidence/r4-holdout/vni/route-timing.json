@@ -1,0 +1,11 @@
+{
+  "elapsed_ms": 11.735199999999999,
+  "extract_ms": 2.2401999999999997,
+  "formula_candidates": 0,
+  "ocr_requests": 0,
+  "ocr_wall_ms": 0.0,
+  "page_raster": [],
+  "peak_parent_working_set_bytes": 14401536,
+  "raster_ms": 0.0003,
+  "rasterized_bytes": 0
+}
