@@ -55,3 +55,11 @@ Microsoft Print to PDF trong metadata, màn soát hiện khuyến nghị này;
 không thay đổi nội dung theo tên phần mềm tạo PDF. Chữ có ánh xạ hợp lệ
 vẫn dùng lớp chữ. Ký hiệu chưa rõ được đánh dấu; công thức thiếu ánh xạ
 chỉ đưa ảnh của toàn vùng vào soát hoặc +M tùy chọn, không xuất chữ dở dang.
+
+### So công thức với lớp chữ (tùy chọn vòng 7)
+
+Trong màn soát tạo bằng `formula-check`, chỉ “Đã xác nhận” cho phép duyệt
+trực tiếp khi chưa sửa. Với “Bắt buộc so ảnh” hoặc “Lệch”, nhấn ảnh để
+phóng, so với bản gốc rồi đánh dấu **Đã so với ảnh**. Thay đổi ô chỉnh
+sửa sẽ xóa dấu so và trạng thái duyệt cũ. Không tự thay kết quả +M.
+Bản in PDF thường cần so nhiều hơn; ưu tiên **Lưu dưới dạng PDF**.

@@ -1,0 +1,4736 @@
+{
+  "schema": "gonpdf-r7-frozen-v1",
+  "win_word": "Word 16.0.17932.20670 | Word COM 16.0 build 16.0.17932 | Windows 24H2 26100.10251",
+  "coordinates": "top-left PDF points from author windows and raster only; 144 dpi",
+  "engine_runs": 0,
+  "files": {
+    "truyen-am-export.pdf": {
+      "document": "truyen-am",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-1-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Ống giấy.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                252.0,
+                98.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-0",
+              "kind": "text",
+              "text": "Ống giấy",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                171.5,
+                166.5,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{163}{167}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{163^{3}}{167}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.5,
+                348.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.5,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,167}{173}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-2-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Màng rung.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                278.0,
+                98.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-0",
+              "kind": "text",
+              "text": "Màng rung",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.0,
+                168.5,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "truyen-am-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{179+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "truyen-am-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{179}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.5,
+                263.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.5,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.5,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{191}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                599.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-3-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Tiếng vọng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                87.0,
+                262.5,
+                98.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-0",
+              "kind": "text",
+              "text": "Tiếng vọng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                163.5,
+                168.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{199}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                239.5,
+                182.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{199}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                250.5,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,197",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.5,
+                341.0,
+                333.0,
+                351.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{199}{193+197}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{199}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.5,
+                523.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{193}{197}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-4-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Khoảng nghe.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.0,
+                343.0,
+                98.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-0",
+              "kind": "text",
+              "text": "Khoảng nghe",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                140.5,
+                167.5,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,223",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                304.5,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{211}{227}}{223}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.5,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{211-223}{227}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "a5a16d539972540a2828b695d89967f33b34320fbffa10c04b74d8cdc9fefb78",
+      "bytes": 232662,
+      "source_docx_sha256": "1f0ec86afb555fab961b83a61f46e8f95c862b3d44dcaf4ab0229b89f0c5f42f",
+      "local_only": true
+    },
+    "truyen-am-print.pdf": {
+      "document": "truyen-am",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-1-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Ống giấy.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                252.0,
+                98.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-0",
+              "kind": "text",
+              "text": "Ống giấy",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                171.5,
+                166.5,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{163}{167}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{163^{3}}{167}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.0,
+                348.0
+              ]
+            },
+            {
+              "id": "truyen-am-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.0,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "truyen-am-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,167}{173}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-2-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Màng rung.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                277.5,
+                98.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-0",
+              "kind": "text",
+              "text": "Màng rung",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.0,
+                168.5,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "truyen-am-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{179+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "truyen-am-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{179}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.0,
+                263.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.0,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.0,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{191}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                598.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-3-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Tiếng vọng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                87.0,
+                262.5,
+                98.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-0",
+              "kind": "text",
+              "text": "Tiếng vọng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                163.5,
+                168.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{199}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                239.5,
+                182.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{199}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                250.5,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,197",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.0,
+                340.5,
+                332.5,
+                350.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{199}{193+197}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{199}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.5,
+                523.0
+              ]
+            },
+            {
+              "id": "truyen-am-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{193}{197}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "truyen-am-4-title",
+              "kind": "text",
+              "text": "Đo truyền âm trong phòng: Khoảng nghe.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                342.5,
+                98.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-0",
+              "kind": "text",
+              "text": "Khoảng nghe",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                140.5,
+                167.5,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,223",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                304.5,
+                178.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{211}{227}}{223}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.5,
+                268.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.0
+              ]
+            },
+            {
+              "id": "truyen-am-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{211-223}{227}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "truyen-am-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "341e79ae9580a958a0a362ecb4dc490279f5f9cc0b3f58ec651c4f7a30e6d1ac",
+      "bytes": 617850,
+      "source_docx_sha256": "1f0ec86afb555fab961b83a61f46e8f95c862b3d44dcaf4ab0229b89f0c5f42f",
+      "local_only": true
+    },
+    "vuon-truong-export.pdf": {
+      "document": "vuon-truong",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-1-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Luống cải.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                274.0,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-0",
+              "kind": "text",
+              "text": "Luống cải",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                168.0,
+                166.5,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{229}{233}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{229^{3}}{233}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.5,
+                348.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.5,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,233}{239}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-2-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Bờ đất.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                281.5,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-0",
+              "kind": "text",
+              "text": "Bờ đất",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                180.0,
+                166.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{241+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{241}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.5,
+                263.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.5,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.5,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{257}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                599.0,
+                315.5,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-3-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Mực nước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                88.0,
+                280.0,
+                98.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-0",
+              "kind": "text",
+              "text": "Mực nước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                166.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{271}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                240.0,
+                182.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{271}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                251.0,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,269",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.5,
+                341.0,
+                332.5,
+                351.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{271}{263+269}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.5
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{271}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                237.0,
+                523.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{263}{269}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-4-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Diện tích.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                86.5,
+                343.0,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-0",
+              "kind": "text",
+              "text": "Diện tích",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                153.5,
+                168.0,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,281",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                304.5,
+                178.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{277}{283}}{281}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.5,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{277-281}{283}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "f30e45b85a9b355aa80504645c6349bd07ab1abdd10cb2e5a65778c01954e491",
+      "bytes": 237373,
+      "source_docx_sha256": "58a1da81f32b99943191080726a258e22ae87a5aefcbe897e6920df110a10e19",
+      "local_only": true
+    },
+    "vuon-truong-print.pdf": {
+      "document": "vuon-truong",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-1-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Luống cải.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                273.5,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-0",
+              "kind": "text",
+              "text": "Luống cải",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                168.5,
+                166.5,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{229}{233}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{229^{3}}{233}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.0,
+                348.0
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.0,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "vuon-truong-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,233}{239}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-2-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Bờ đất.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                281.5,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-0",
+              "kind": "text",
+              "text": "Bờ đất",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                180.0,
+                166.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{241+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{241}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.5,
+                263.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.0,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.0,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{257}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                598.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-3-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Mực nước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                88.0,
+                280.0,
+                98.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-0",
+              "kind": "text",
+              "text": "Mực nước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                166.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{271}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                240.0,
+                182.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{271}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                251.0,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,269",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.0,
+                340.5,
+                332.5,
+                350.5
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{271}{263+269}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "vuon-truong-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{271}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                237.0,
+                523.0
+              ]
+            },
+            {
+              "id": "vuon-truong-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{263}{269}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "vuon-truong-4-title",
+              "kind": "text",
+              "text": "Đo đạc vườn trường mùa mưa: Diện tích.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                86.5,
+                342.5,
+                98.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-0",
+              "kind": "text",
+              "text": "Diện tích",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                153.5,
+                168.0,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,281",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                304.5,
+                178.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{277}{283}}{281}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.5,
+                268.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.0
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{277-281}{283}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "vuon-truong-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "9f18658b1cb799ca888c4f2a61a827dea780c5e53b46ebacdf78e2f55e36f317",
+      "bytes": 622280,
+      "source_docx_sha256": "58a1da81f32b99943191080726a258e22ae87a5aefcbe897e6920df110a10e19",
+      "local_only": true
+    },
+    "binh-nhiet-export.pdf": {
+      "document": "binh-nhiet",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-1-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Cốc sứ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                258.5,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-0",
+              "kind": "text",
+              "text": "Cốc sứ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                181.5,
+                166.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{293}{307}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{293^{3}}{307}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.5,
+                348.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.5,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,307}{311}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-2-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Nhiệt độ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                87.0,
+                282.5,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-0",
+              "kind": "text",
+              "text": "Nhiệt độ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                172.0,
+                168.5,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{313+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{313}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.5,
+                263.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.5,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.5,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{331}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                599.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-3-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Giọt nước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                88.0,
+                272.0,
+                98.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-0",
+              "kind": "text",
+              "text": "Giọt nước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                167.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{349}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                239.5,
+                182.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{349}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                250.5,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,347",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.5,
+                341.0,
+                333.0,
+                351.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{349}{337+347}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{349}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                237.0,
+                523.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{337}{347}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-4-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Nắp bình.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                357.5,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-0",
+              "kind": "text",
+              "text": "Nắp bình",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.5,
+                166.5,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,359",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                305.0,
+                178.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{353}{367}}{359}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.0,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{353-359}{367}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                442.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "ef7d69536a333fe3bd812993f5a3f920b89a374d600152b864e319cbd1906c77",
+      "bytes": 236135,
+      "source_docx_sha256": "66a7190944751ba68713cba189d5ee84dc4e8aabb6eba124e297c9d003378a3d",
+      "local_only": true
+    },
+    "binh-nhiet-print.pdf": {
+      "document": "binh-nhiet",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-1-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Cốc sứ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                258.0,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-0",
+              "kind": "text",
+              "text": "Cốc sứ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                181.5,
+                166.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\left(\\frac{293}{307}\\right)^{3}",
+              "control": "mu-phan-so-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                161.5,
+                246.5,
+                182.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                171.5,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{293^{3}}{307}",
+              "control": "mu-phan-so-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                249.0,
+                236.0,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "-R^{3}",
+              "control": "dau-am-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                339.0,
+                315.0,
+                348.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\left(-R\\right)^{3}",
+              "control": "dau-am-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                425.0,
+                320.0,
+                436.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                180.0,
+                513.0,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "R_{3+1}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                513.0,
+                239.5,
+                522.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11,307}{311}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                289.5,
+                590.5,
+                322.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-2-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Nhiệt độ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                87.5,
+                282.0,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-0",
+              "kind": "text",
+              "text": "Nhiệt độ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                172.0,
+                168.5,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{313+s}",
+              "control": "pham-vi-can-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.5,
+                166.5,
+                262.0,
+                177.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                168.0,
+                254.5,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\sqrt{313}+s",
+              "control": "pham-vi-can-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.5,
+                252.5,
+                261.0,
+                263.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4+1}",
+              "control": "pham-vi-chi-so-1",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                343.0,
+                315.0,
+                350.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "s_{4}+1",
+              "control": "pham-vi-chi-so-2",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                292.0,
+                427.0,
+                319.5,
+                436.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                179.0,
+                512.5,
+                212.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{s}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                223.5,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\theta_{331}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                598.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-3-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Giọt nước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                88.0,
+                271.5,
+                98.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-0",
+              "kind": "text",
+              "text": "Giọt nước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                167.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{1}{349}",
+              "control": "hon-so-va-tich-1",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                239.5,
+                182.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                172.5,
+                255.0,
+                211.0,
+                264.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\times \\frac{1}{349}",
+              "control": "hon-so-va-tich-2",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                250.5,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\phi=13,347",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                279.0,
+                340.5,
+                332.5,
+                350.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{349}{337+347}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                182.5,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "q_{349}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                237.0,
+                523.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{337}{347}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "binh-nhiet-4-title",
+              "kind": "text",
+              "text": "Thí nghiệm với bình giữ nhiệt: Nắp bình.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                357.0,
+                98.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-0",
+              "kind": "text",
+              "text": "Nắp bình",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.5,
+                166.5,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\mu=14,359",
+              "control": null,
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                169.0,
+                304.5,
+                178.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-1",
+              "kind": "text",
+              "text": "Ghi nhận",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                160.5,
+                254.0,
+                211.0,
+                265.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{353}{367}}{359}",
+              "control": null,
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                252.0,
+                245.5,
+                268.0,
+                268.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "t^{6}",
+              "control": null,
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                302.0,
+                339.0,
+                310.0,
+                348.0
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{353-359}{367}",
+              "control": null,
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.0,
+                418.5,
+                331.0,
+                441.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-text-4",
+              "kind": "text",
+              "text": "Khi xét",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{t}",
+              "control": null,
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                510.5,
+                257.0,
+                520.5
+              ]
+            },
+            {
+              "id": "binh-nhiet-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{t^{6}}",
+              "control": null,
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                594.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "ff44ccd676dc08771cda73289d3761398f1b03dcbb78ea7da6c0e82349ccce22",
+      "bytes": 621694,
+      "source_docx_sha256": "66a7190944751ba68713cba189d5ee84dc4e8aabb6eba124e297c9d003378a3d",
+      "local_only": true
+    }
+  }
+}

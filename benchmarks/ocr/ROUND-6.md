@@ -1,5 +1,7 @@
 # Gọn PDF · OCR vòng 6
 
+Ca `(59/67)^2` mang trạng thái “tập ký tự khớp” ở vòng 6 và không bị chặn duyệt.
+
 **Chưa đạt, không phát hành chế độ này.** DEV R5 hết lỗi nhiễu mép chữ,
 nhưng holdout cho thấy cả ba bản Lưu PDF có lỗi đổi nghĩa không cảnh
 báo: +M chuyển bình phương của cả phân số sang bình phương tử số.

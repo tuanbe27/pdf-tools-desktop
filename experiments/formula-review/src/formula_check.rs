@@ -86,9 +86,27 @@ pub(crate) fn compare(layer:Option<&str>,pred:Option<&str>)->Value{
 }
 
 fn structure_key(raw:&str)->String{
-    // Deliberately do not discard grouping, ±, comma, or an apparent coefficient.
-    raw.replace("\\dfrac","\\frac").replace("\\tfrac","\\frac")
-        .chars().filter(|c|!c.is_whitespace()&&*c!='~').collect()
+
+    // Only a wrapper around one complete simple fraction at the end of an
+    // expression is redundant here. Never strip a group used as a script,
+    // command argument, scope for a style, or group with a trailing script.
+    let key: String=raw.replace("\\dfrac","\\frac").replace("\\tfrac","\\frac")
+        .chars().filter(|c|!c.is_whitespace()&&*c!='~').collect();
+    fn wrapped_numeric_fraction(s:&str)->Option<&str>{
+        let body=s.strip_prefix('{')?.strip_suffix('}')?;
+        let (numerator,denominator)=body.strip_prefix("\\frac{")?.strip_suffix('}')?.split_once("}{")?;
+        if [numerator,denominator].iter().all(|s|!s.is_empty()&&s.bytes().all(|b|b.is_ascii_digit())){
+            Some(body)
+        }else{None}
+    }
+    if let Some(open)=key.find('{'){
+        let (prefix,rest)=key.split_at(open);
+        let number=prefix.strip_prefix('-').or_else(||prefix.strip_prefix('+')).unwrap_or(prefix);
+        if number.bytes().all(|b|b.is_ascii_digit()){
+            if let Some(body)=wrapped_numeric_fraction(rest){return format!("{prefix}{body}");}
+        }
+    }
+    key
 }
 fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'static str{
     match (rebuilt,raw.filter(|s|!s.trim().is_empty())){
@@ -110,6 +128,14 @@ fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'stat
         }
         (None,Some(_))=>"plusm",
         _=>"none",
+    }
+}
+fn review_state(check:&Value, complete:bool, fragment:bool)->&'static str{
+    if fragment{return "image_required";}
+    match check["status"].as_str(){
+        Some("structures_match") if complete=>"confirmed",
+        Some("mismatch"|"structure_mismatch")=>"different",
+        _=>"image_required",
     }
 }
 fn json_at(p:&Path, cap:u64)->Result<Value>{Ok(serde_json::from_slice(&crate::read_bounded(p,cap)?)?)}
@@ -155,8 +181,20 @@ pub(crate) fn run(input:&Path,pred:&Path,out:&Path)->Result<()>{
             check["reconstructed"]=json!(rebuilt);
             let selected_source=use_structure(&mut check,rebuilt,raw);
             check["result_source"]=json!(selected_source);
+            let advisory=r["formula_geometry_advisory"]==true;
+            let complete=r["missing_glyphs"].as_u64()==Some(0) && layer.is_some() && rebuilt.is_some() && !advisory;
+            if advisory && check["status"]=="structures_match"{
+                check["reason"]=json!("Vị trí mũ gợi ý phạm vi nhưng không đủ xác nhận. Phải so ảnh trước khi duyệt.");
+                check["result_source"]=json!("plusm_advisory_scope");
+            }
+            let fragment=r["formula_fragment"].as_bool().unwrap_or(false);
+            let state=review_state(&check,complete,fragment);
+            check["review_state"]=json!(state);
+            if fragment {
+                check["reason"]=json!("Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.");
+            }
             let row=rows.iter_mut().find(|row|row["id"]==id && row["kind"]=="formula").ok_or("Thiếu hàng công thức cần soát.")?;
-            row["raw"]=json!(raw.filter(|s|!s.trim().is_empty()).or(rebuilt));
+            row["raw"]=json!(raw.filter(|s|!s.trim().is_empty()));
             row["formulaCheck"]=check.clone();
             if checks.insert(id,check).is_some(){return Err("Trùng mã công thức.".into());}
         }
@@ -178,11 +216,51 @@ mod tests{
         assert_eq!(compare(Some("225"),Some(r"2\frac{2}{5}"))["warning"],false);
         assert_eq!(compare(Some("225"),Some(r"\frac{2}{5}"))["missing"],"2");
     }
+
+    #[test]fn terminal_numeric_fraction_wrapper_only(){
+        let rules=[
+            (r"2{\frac{1}{67}}",r"2\frac{1}{67}"),
+            (r"-{\frac{2}{3}}",r"-\frac{2}{3}"),
+            (r"0{\frac{103}{109}}",r"0\frac{103}{109}"),
+        ];
+        for (wrapped,bare) in rules {assert_eq!(structure_key(wrapped),structure_key(bare));}
+        let controls=[
+            (r"(\frac{2}{3})^4",r"\frac{2^4}{3}"),
+            (r"\frac{2^4}{3}",r"\frac{2}{3^4}"),
+            (r"x^{2{\frac{1}{3}}}",r"x^2\frac{1}{3}"),
+            (r"2{\frac{1}{3}}^4",r"(2\frac{1}{3})^4"),
+            (r"-{\frac{2}{3}}",r"+\frac{2}{3}"),
+            (r"\frac{2}{3{\pm}4}",r"\frac{2}{3+4}"),
+            (r"\frac{2,5}{3}",r"\frac{2.5}{3}"),
+            (r"\frac{\mathbf{2}}{3}",r"\frac{2}{3}"),
+            (r"\mathbf{v}",r"v"),
+            (r"2{\frac{1}{3}}",r"\frac{1}{3}"),
+            (r"\frac{1}{3}",r"\frac{3}{1}"),
+            (r"{\mathrm{\frac{2}{3}}}",r"\frac{2}{3}"),
+            (r"-{\frac{2}{3}}",r"\frac{-2}{3}"),
+        ];
+        for (a,b) in controls {assert_ne!(structure_key(a),structure_key(b),"{a} vs {b}");}
+    }
     #[test]fn structural_difference_is_not_repaired(){
         let mut q=compare(Some("12"),Some(r"\frac{2}{1}"));
         assert!(!q["warning"].as_bool().unwrap());
         assert_eq!(use_structure(&mut q,Some(r"\frac{1}{2}"),Some(r"\frac{2}{1}")),"plusm_disagrees");
         assert_eq!(q["warning"],true);
+    }
+    #[test]fn only_complete_structural_agreement_is_confirmed(){
+        assert_eq!(review_state(&json!({"status":"structures_match"}),true,false),"confirmed");
+        for status in ["characters_match","unchecked","reconstructed","plusm","no_prediction","unmatched_fragment"] {
+            assert_eq!(review_state(&json!({"status":status}),true,false),"image_required");
+        }
+        assert_eq!(review_state(&json!({"status":"structures_match"}),false,false),"image_required");
+        assert_eq!(review_state(&json!({"status":"structures_match"}),true,true),"image_required");
+        for status in ["mismatch","structure_mismatch"] {
+            assert_eq!(review_state(&json!({"status":status}),true,false),"different");
+        }
+        let mut q=compare(Some("25967"),Some(r"\frac{59^{2}}{67}"));
+        assert_eq!(review_state(&q,true,false),"image_required");
+        use_structure(&mut q,Some(r"(\frac{59}{67})^{2}"),Some(r"\frac{59^{2}}{67}"));
+        assert_eq!(review_state(&q,true,false),"different");
     }
     #[test]fn unmatched_and_greek(){
         assert_eq!(compare(None,Some("1"))["status"],"unchecked");

@@ -79,7 +79,7 @@ fn density(text:&str)->bool {
 fn valid(route:pdf_text::TextRoute)->bool {
     matches!(route.source(),"text-layer"|"text-layer-converted")
 }
-fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
+fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect],formula_check:bool){
     use pdf_text::TextRoute::*;
     if l.route==Suspicious {
         result.push(Region::new("text","ocr-text",l.route.reason(),l.bbox_pt,None));
@@ -94,7 +94,8 @@ fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
             && l.bbox_pt[1]<=b[3]+16. && l.bbox_pt[3]>=b[1]-16.
     });
     let inline_variable=math_glyphs>0&&math_glyphs<=2&&prose_glyphs>=6&&!near_rule;
-    if inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
+    // Keep the legacy plain route intact. Formula review needs the actual math crop.
+    if !formula_check && inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
         let mut r=Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,Some(l.text.clone()));
         r.good_glyphs=glyphs.count();
         result.push(r);return;
@@ -193,7 +194,7 @@ fn fuse_fraction_bars(regions:&mut Vec<Region>,page:&Page){
 }
 fn plan(page:&Page,formula_check:bool)->(&'static str,&'static str,Vec<Region>){
     let mut regions=Vec::new();
-    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules);}
+    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules,formula_check);}
     // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
     let mut merged:Vec<Region>=Vec::new();
     for r in regions {
@@ -251,7 +252,7 @@ fn merge_script_pairs(page:&Page,items:&mut Vec<Region>){
             let glyphs=region_glyphs(page,bounds);
             let missing=a.missing_glyphs+b.missing_glyphs;
             if glyphs.len()==a.good_glyphs+b.good_glyphs+missing
-                && (if missing==0{crate::formula_geometry::rebuild(&glyphs,&[],bounds).is_some()}
+                && (if missing==0{crate::formula_geometry::rebuild_basic(&glyphs,&[],bounds).is_some()}
                     else{crate::formula_geometry::script_candidate(&glyphs)}){
                 let b=items.remove(i+1);items[i].bbox_pt=bounds;items[i].good_glyphs+=b.good_glyphs;
                 items[i].missing_glyphs=missing;
@@ -262,10 +263,19 @@ fn merge_script_pairs(page:&Page,items:&mut Vec<Region>){
         i+=1;
     }
 }
+// A script split into a neighboring box must also block the larger box.
+fn possible_detached_script(base:Rect,tail:Rect)->bool {
+    let h=base[3]-base[1];
+    let t=tail[3]-tail[1];
+    h>0. && t>0. && t<=h*0.72
+        && tail[0]>=base[2]-t*0.32 && tail[0]<=base[2]+t*0.65
+        && (midpoint_y(tail)-midpoint_y(base)).abs()>=h*0.28
+        && tail[1]<=base[3]+t*0.55 && tail[3]>=base[1]-t*0.55
+}
 fn region_glyphs(p:&Page,b:Rect)->Vec<&pdf_text::Glyph>{
     p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs).filter(|g|{
         let r=g.bbox_pt;let x=(r[0]+r[2])*0.5;let y=midpoint_y(r);
-        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&!g.text.trim().is_empty()
+        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&(!valid(g.route)||!g.text.trim().is_empty())
     }).collect()
 }
 fn assign_ids(page:u32,regions:&mut [Region]){
@@ -452,18 +462,29 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
             }
             if let Some(text)=&r.text{predictions.insert(r.id.clone(),text.clone());}
             let hash=Sha256::digest(format!("{sha}:{}:{:?}:{:?}",r.id,r.bbox_pt,r.image).as_bytes());
-            reviews.push(json!({"id":r.id,"kind":if r.kind=="symbol"{"text"}else{r.kind},"raw":r.text,"hash":format!("{hash:x}"),
+            let mut review_row=json!({"id":r.id,"kind":if r.kind=="symbol"{"text"}else{r.kind},"raw":r.text,"hash":format!("{hash:x}"),
                 "png":null,"imageKey":key,"source":r.source,"routing_reason":r.routing_reason,
                 "informational":(r.kind=="text"&&r.text.is_none())||r.kind=="symbol",
                 "unknownSymbol":r.kind=="symbol",
-                "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)}));
+                "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)});
+            if formula_check && r.kind=="formula" {
+                review_row["formulaCheck"]=json!({"review_state":"image_required", "status":"no_prediction",
+                    "reason":"Chưa có kết quả kiểm chéo; phải so ảnh trước khi duyệt."});
+            }
+            reviews.push(review_row);
         }
         let mut entry=pdf_text::page_structure(page);
         entry["source"]=json!(source);
         entry["routing_reason"]=json!(reason);
-        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|{
+        let fragments:Vec<_>=finalized.iter().enumerate().map(|(i,(r,_))| formula_check && r.kind=="formula" && (
+            (r.missing_glyphs==1 && r.good_glyphs==0) ||
+            finalized.iter().enumerate().any(|(j,(other,_))| i!=j && other.kind=="formula" &&
+                (possible_detached_script(r.bbox_pt,other.bbox_pt)||possible_detached_script(other.bbox_pt,r.bbox_pt)))
+        )).collect();
+        entry["regions"]=json!(finalized.into_iter().zip(fragments).map(|((r,_),fragment)|{
             let mut row=r.json();
             if formula_check && r.kind=="formula"{
+                if fragment {row["formula_fragment"]=json!(true);}
                 if let Some(encoded)=r.image.as_deref().and_then(|s|s.strip_prefix("crops/")).and_then(|s|s.strip_suffix(".png"))
                     .and_then(|key|image_data.get(key)){
                     if let Ok(bytes)=STANDARD.decode(encoded){
@@ -471,11 +492,12 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
                     }
                 }
                 let glyphs=region_glyphs(page,r.bbox_pt);
-                if !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
+                if !fragment && !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
                     && glyphs.iter().all(|g|valid(g.route)){
                     row["formula_layer"]=json!(glyphs.iter().map(|g|g.text.as_str()).collect::<String>());
-                    if let Some(latex)=crate::formula_geometry::rebuild(&glyphs,&page.horizontal_rules,r.bbox_pt){
+                    if let Some((latex,proved))=crate::formula_geometry::rebuild_with_proof(&glyphs,&page.horizontal_rules,r.bbox_pt){
                         row["formula_rebuilt"]=json!(latex);
+                        if !proved {row["formula_geometry_advisory"]=json!(true);}
                     }
                 }
             }
@@ -515,6 +537,22 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
 #[cfg(test)]
 mod tests{
     use super::*;
+
+    #[test]
+    fn real_pdf_routes_inline_math_separately_without_changing_prose_or_default(){
+        let path=Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/r7-inline-notation.pdf");
+        let (pages,_)=pdf_text::read(&path).unwrap();
+        let page=&pages[0];
+        let old=plan(page,false).2;
+        assert!(old.iter().any(|r|r.text.as_deref()==Some("Compare v⃗")));
+        let regions=plan(page,true).2;
+        assert_eq!(regions.iter().filter(|r|r.text.as_deref()==Some("Compare")).count(),2);
+        assert!(regions.iter().any(|r|r.text.as_deref().is_some_and(|t|t.contains("Keep note")&&t.ends_with('1'))));
+        let layers:Vec<String>=regions.iter().filter(|r|r.kind=="formula").map(|r|
+            region_glyphs(page,r.bbox_pt).iter().map(|g|g.text.as_str()).collect()).collect();
+        assert!(layers.iter().any(|s|s=="v⃗"),"{layers:?}");
+        assert!(layers.iter().any(|s|s=="m2"),"{layers:?}");
+    }
     #[test]fn inline_crop_keeps_a_true_coefficient(){
         let bounds=[50.,40.,72.,62.]; // leading digit starts at 50
         let full=[0.,0.,200.,200.];
@@ -538,7 +576,7 @@ mod tests{
         let line=Line{id:"control".into(),bbox_pt:b,text:"Kh«ng râ".into(),
             words:vec![Word{bbox_pt:b,text:"Kh«ng râ".into(),font:"Helvetica".into(),glyphs:vec![],route:Simple}],route:Suspicious};
         let mut desired=Vec::new();
-        append_line(&mut desired,&line,&[]);
+        append_line(&mut desired,&line,&[],false);
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
@@ -556,6 +594,15 @@ mod tests{
         assert!(density("R = U÷I"));
         assert!(!density("A long note that mentions current at 5 m/s²"));
         assert!(!density("Ω"));
+    }
+    #[test]
+    fn print_fraction_cannot_ignore_the_adjacent_unmapped_exponent() {
+        // Relative placement as in DEV Print, independent synthetic shape.
+        let body=[40.,40.,52.,67.];
+        assert!(possible_detached_script(body,[52.,37.,56.6,45.]));
+        assert!(possible_detached_script(body,[52.,64.,56.6,71.]));
+        assert!(!possible_detached_script(body,[52.,49.,56.6,57.]));
+        assert!(!possible_detached_script(body,[68.,37.,72.6,45.]));
     }
     #[test]
     fn preserves_asymmetric_formula_stack_only() {
