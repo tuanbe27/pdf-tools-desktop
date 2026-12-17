@@ -2,6 +2,8 @@
 
 **Chưa đạt 90% trên holdout Toán–Lý**, ở cả chữ và công thức. Không thay model mặc định, không thay Gọn PDF 0.1. Các bước 0 → A → B → C → E → D → F được commit theo thứ tự; D/F chạy vì OCR chữ tự động sau A–C vẫn dưới 90%.
 
+**Cách đọc số liệu:** 30/32 trên dev là kết quả giả định áp dụng mọi gợi ý từ luật viết theo bộ dev; trên holdout, mỗi nhóm rõ/scan chỉ tăng 1/64 so với OCR thô. Điểm công thức holdout vòng 3 là của PP-FormulaNet S, không so trực tiếp với +M vòng 2.
+
 ## Giao thức đã khóa trước khi đo
 
 - Freeze tại `bfa5f74`: [256 PNG](holdout-r3/README.md) gồm 64 dòng chữ và 64 biểu thức mới, mỗi mẫu có hai chất lượng. Đã kiểm SHA-256 từng ảnh và độc lập với các bộ dev; scan **mô phỏng**, không phải đề thật.
