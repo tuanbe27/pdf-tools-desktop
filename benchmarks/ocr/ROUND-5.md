@@ -2,6 +2,10 @@
 
 ## Kết luận
 
+Bốn dòng kết quả là **một nội dung × hai nhóm font × hai cách xuất**,
+không phải bốn phép đo độc lập. Cỡ mẫu nội dung tổng hợp: **53 dòng chữ,
+8 công thức**; bốn phân số trong dòng bị sai ở cả bốn bản.
+
 - **Đạt mục tiêu nguồn và dòng theo từng nhóm xuất:** 52/53 (98,1132%)
   dòng chữ và 8/8 trang dùng lớp chữ trong *mỗi* tệp. Không gộp bộ.
   Riêng phân nhóm Times New Roman đạt 16/17 (94,1176%); một dấu gọi
@@ -115,3 +119,6 @@ văn xuôi bằng mép glyph/crop, không cắt tử–mẫu; đo đổi nghĩa 
 lệ công thức cần soát. Tách chỉ số chú thích và kiểm thứ tự bảng.
 Khóa một holdout độc lập mới trước tinh chỉnh; không dùng R5 làm
 holdout lần nữa.
+
+Chấm lại bằng bộ chấm vòng 6 sẽ ghép rà nghĩa theo đúng ca và LaTeX thô.
+Không đổi score.json đã lưu. SHA kết quả mới: 316efad20ee595f22a33ca84c2f79cc788d52742dc0a75633ccfb3302e551a89.
