@@ -65,3 +65,25 @@ vùng, Wilson theo trạng thái, các ca không ghép và báo nhầm.
 Mốc tiếp theo, nếu được duyệt: làm bước 6 với kiểm đối chứng cú pháp
 không chứa giả định chữ đậm; bước 7 tách vectơ/chỉ số khỏi văn xuôi;
 đo lại DEV trước khi chạy lượt holdout duy nhất.
+
+## Mốc trước bước 6: phân rã gánh nặng DEV
+
+Mỗi hàng có 24 công thức theo nhãn. Không gộp Lưu PDF với Print.
+“Chưa ghép” không có trạng thái UI nhưng tính vào gánh nặng. Nguyên nhân trong
+mỗi ô loại trừ nhau; thiếu ánh xạ bao gồm không xác định đủ glyph. “Bộ dựng
+bỏ qua” gồm ký tự khớp nhưng chưa đủ cấu trúc hoặc lệnh chưa hỗ trợ; ghi riêng
+vùng tách. “Lệch trình bày” nghĩa là R6 rà đúng nghĩa nhưng kiểm cấu trúc
+khác, không mặc định là có thể bỏ qua (kể cả chữ đậm). “Lệch lớp chữ” là
+đầu ra R6 được rà đúng nhưng đối chiếu glyph khác; không xếp vào trình bày.
+
+| DEV | Đã xác nhận | Bắt buộc so ảnh (bỏ qua / thiếu ánh xạ / vùng tách) | Lệch (trình bày / thật / lớp chữ) | Chưa ghép | Cần soát |
+|---|---:|---:|---:|---:|---:|
+| Quang học · Lưu | 8 | 5 (5/0/0) | 8 (5/2/1) | 3 | 16/24 |
+| Quang học · Print | 1 | 19 (4/14/1) | 2 (1/1/0) | 2 | 23/24 |
+| Chuyển động · Lưu | 9 | 6 (6/0/0) | 7 (4/2/1) | 2 | 15/24 |
+| Chuyển động · Print | 1 | 19 (4/14/1) | 2 (1/1/0) | 2 | 23/24 |
+| Hình học · Lưu | 10 | 5 (5/0/0) | 6 (2/3/1) | 3 | 14/24 |
+| Hình học · Print | 0 | 19 (4/14/1) | 3 (2/1/0) | 2 | 24/24 |
+
+Mỗi bản Print còn có một lỗi sai nghĩa trong nhóm vùng tách, không nằm trong
+cột Lệch. Nguồn: `checks-qualified.json` và `score-qualified.json`.
