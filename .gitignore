@@ -22,3 +22,7 @@ __pycache__/
 /experiments/formula-review/review.html
 /private-inputs/
 /user-documents/
+
+# Personal agent settings (shared skills/agents in .claude/ are committed)
+.claude/settings.local.json
+CLAUDE.local.md

@@ -1,5 +1,9 @@
 # Gọn PDF — Windows desktop 0.1
 
+> Offline PDF page tools and an experimental Vietnamese math/physics OCR lab for Windows x64, written in Rust. Documentation is in Vietnamese.
+
+**Trạng thái:** bản thử nội bộ, chưa ký số. OCR Toán–Lý chưa đạt mục tiêu 90% (xem [benchmark](benchmarks/ocr/formula/ROUND-2.md)). Tải bản chạy ở mục Releases của repo; không có EXE/ZIP trong mã nguồn.
+
 Công cụ gọn cho Windows x64: xem tài liệu, đổi PDF/ảnh và chỉnh **trang**, không phải trình chỉnh chữ như Adobe Acrobat. Giao diện tiếng Việt, nguyên bản. Không đăng nhập, không có máy chủ và không tải tệp lên mạng. Dùng Rust/egui cho cửa sổ và Windows.Data.Pdf có sẵn trong Windows để vẽ trang.
 
 ## Bắt đầu
@@ -32,6 +36,21 @@ Windows x64; cargo build --release --locked. Máy phải có bộ linker của R
 ## Phạm vi phân phối
 
 Đây là bản chạy thử nội bộ. Không cam kết tương thích với mọi trình điều khiển GPU, PDF cũ/có lỗi hoặc phiên bản Windows. Chỉ đọc và xử lý tệp mình sở hữu hoặc có quyền sử dụng; giấy phép phần mềm không thay thế quyền đối với tài liệu.
+
+## Bản quyền
+
+© 2026 tuanbe27. Mọi quyền được bảo lưu. Repo chưa có giấy phép mã nguồn mở; không sao chép, phân phối hay dùng lại mã khi chưa được đồng ý. Phần mềm bên thứ ba đi kèm giữ giấy phép riêng (xem `THIRD-PARTY.txt` trong gói).
+
+## Cấu trúc và đóng góp
+
+| Thư mục | Nội dung |
+|---|---|
+| `src/` | Gọn PDF 0.1: cửa sổ, thư viện, CLI |
+| `experiments/formula-review/` | Gọn PDF OCR Lab (crate riêng) |
+| `benchmarks/ocr/` | Bộ ảnh tự soạn, đáp án, script chấm |
+| `docs/` | Tài liệu tiếng Việt |
+
+Chi tiết: [docs/08-cau-truc-repo.md](docs/08-cau-truc-repo.md). Quy tắc cho người và agent: [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CONTRIBUTING.md). Báo lỗi bảo mật: [SECURITY.md](SECURITY.md). Lịch sử: [CHANGELOG.md](CHANGELOG.md).
 
 ## Tài liệu dự án
 
