@@ -1,0 +1,142 @@
+{
+  "free-export.pdf": {
+    "compared_outputs": 8,
+    "unchanged_value": 4,
+    "confirmed_meaning_changes": 4,
+    "reviewed": [
+      {
+        "id": "2:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{8}{21}~}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "4:7",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "6:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\frac{12}{31}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "8:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}",
+        "reason": "Chèn số 1 trước phân số."
+      }
+    ]
+  },
+  "free-print.pdf": {
+    "compared_outputs": 8,
+    "unchanged_value": 4,
+    "confirmed_meaning_changes": 4,
+    "reviewed": [
+      {
+        "id": "2:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{~8~}{~21~}~}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "4:7",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "6:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\quad{\\frac{12}{31}}",
+        "reason": "Chèn số 1 trước phân số."
+      },
+      {
+        "id": "8:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}",
+        "reason": "Chèn số 1 trước phân số."
+      }
+    ]
+  },
+  "windows-export.pdf": {
+    "compared_outputs": 8,
+    "unchanged_value": 4,
+    "confirmed_meaning_changes": 4,
+    "reviewed": [
+      {
+        "id": "2:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "4:7",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "6:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "8:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}",
+        "reason": "Chèn biến g trước phân số."
+      }
+    ]
+  },
+  "windows-print.pdf": {
+    "compared_outputs": 8,
+    "unchanged_value": 4,
+    "confirmed_meaning_changes": 4,
+    "reviewed": [
+      {
+        "id": "2:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "4:7",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "6:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}",
+        "reason": "Chèn biến g trước phân số."
+      },
+      {
+        "id": "8:6",
+        "verdict": "confirmed_meaning_change",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}",
+        "reason": "Chèn biến g trước phân số."
+      }
+    ]
+  }
+}

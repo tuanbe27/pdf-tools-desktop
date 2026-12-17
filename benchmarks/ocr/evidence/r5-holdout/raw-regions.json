@@ -1,0 +1,4614 @@
+{
+  "free-export.pdf": {
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              256.8739999771118,
+              86.4919926643372
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "01. Phòng thí nghiệm của lớp",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              263.4739938274026,
+              111.21202440261845
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổ 18,4 mL dung dịch vào ống.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              210.644007139653,
+              135.93199510574345
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Nhiệt kế chỉ 23,7 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              146.55920736312862,
+              91.84799900054932,
+              161.1320073127747
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              161.55920736312862,
+              91.84800050333143,
+              176.1320073127747
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "ống",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              176.55920736312862,
+              262.9661660823822,
+              191.1320073127747
+            ],
+            "good_glyphs": 24,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Điều kiện: nhiệt độ ổn định.1",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              695.3280019283295,
+              233.91321265504507,
+              708.2668818836212
+            ],
+            "good_glyphs": 29,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Chú thích: không dùng số liệu thật.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              146.55920736312862,
+              339.09399507120247,
+              161.1320073127747
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Số đo",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              161.55920736312862,
+              352.2739876314996,
+              176.1320073127747
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "18,4 mL",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              201.77984491252903,
+              312.1699924468994,
+              228.67085069465634
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              193.5,
+              320.5,
+              237.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-formula-0012",
+            "image": "crops/p0001-formula-0012.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              217.2739938735962,
+              86.4919926643372
+            ],
+            "good_glyphs": 17,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "02. Dọc bờ hồ buổi sớm",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              243.6440010130406,
+              111.21202440261845
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Lá bèo dịch sang mép trái.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              94.71918050765987,
+              508.9240121610462,
+              109.29198045730595
+            ],
+            "good_glyphs": 23,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mặt nước phản chiếu ánh bạc.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              409.8699951171875,
+              119.87685467815402,
+              419.20511507372555,
+              139.9248946399689
+            ],
+            "crop_bbox_pt": [
+              401.5,
+              111.5,
+              427.5,
+              148.0
+            ],
+            "good_glyphs": 3,
+            "id": "p0002-formula-0006",
+            "image": "crops/p0002-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              121.35919515609737,
+              403.2940072782337,
+              135.93199510574345
+            ],
+            "good_glyphs": 10,
+            "id": "p0002-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 3,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0003-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              217.2739938735962,
+              86.4919926643372
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "03. Những phép thử nhỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              217.24399486333138,
+              111.21202440261845
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Giữ cốc thẳng khi rót.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              210.64400401860482,
+              135.93199510574345
+            ],
+            "good_glyphs": 17,
+            "id": "p0003-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt mẫu cạnh đèn bàn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              145.95917074203487,
+              182.68399441465738,
+              160.53197069168095
+            ],
+            "good_glyphs": 13,
+            "id": "p0003-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• Mẫu đánh dấu 4.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              172.0150424757004,
+              81.86064204120636,
+              184.1480024337768
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              169.0,
+              85.0,
+              187.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0006",
+            "image": "crops/p0003-symbol-0006.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              88.46399688720703,
+              170.67920248031612,
+              187.4839974664152,
+              185.2520024299622
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 5.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              85.2239990234375,
+              195.39917318344112,
+              184.2440072320402,
+              209.9719731330872
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 6.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              195.38001918792725,
+              85.22400188446045,
+              210.02001953125
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-image-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+            "source": "image",
+            "type": "image"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              220.11920492172237,
+              243.64399488642817,
+              234.69200487136845
+            ],
+            "good_glyphs": 21,
+            "id": "p0003-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "1. Quan sát trước khi ghi.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              245.36981073284153,
+              312.1699924468994,
+              272.2608775501251
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              237.0,
+              320.5,
+              280.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0003-formula-0011",
+            "image": "crops/p0003-formula-0011.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0003-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 4,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0004-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              243.64800147488728,
+              86.4919926643372
+            ],
+            "good_glyphs": 21,
+            "id": "p0004-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "04. Góc quan sát thiên văn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              256.8740028671921,
+              111.21202440261845
+            ],
+            "good_glyphs": 23,
+            "id": "p0004-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đĩa giấy xoay qua vạch xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              263.4739937119186,
+              135.93199510574345
+            ],
+            "good_glyphs": 24,
+            "id": "p0004-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Chấm sáng nằm sát đường tròn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              79.58399963378906,
+              150.03918783187862,
+              310.63400338515623,
+              164.6119877815247
+            ],
+            "good_glyphs": 28,
+            "id": "p0004-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              157.82000732421875,
+              182.15682293987277,
+              167.15512728075686,
+              202.20486290168765
+            ],
+            "crop_bbox_pt": [
+              149.5,
+              174.0,
+              175.5,
+              210.5
+            ],
+            "good_glyphs": 3,
+            "id": "p0004-formula-0006",
+            "image": "crops/p0004-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              183.63922445297237,
+              151.24400422647597,
+              198.21202440261845
+            ],
+            "good_glyphs": 10,
+            "id": "p0004-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0004-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 5,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              204.073996925354,
+              86.4919926643372
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "05. Một vòng dây dẫn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              283.2739877469837,
+              111.21202440261845
+            ],
+            "good_glyphs": 26,
+            "id": "p0005-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổi chiều dòng điện sau ba lượt.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              197.44400105923418,
+              135.93199510574345
+            ],
+            "good_glyphs": 15,
+            "id": "p0005-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đồng hồ chỉ 0,35 A.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              145.95917074203487,
+              283.24399914070966,
+              160.53197069168095
+            ],
+            "good_glyphs": 28,
+            "id": "p0005-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghép chữ: filter, affiche, flux.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              171.17986932659153,
+              312.1699924468994,
+              198.07087510871884
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              163.0,
+              320.5,
+              206.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0005-formula-0006",
+            "image": "crops/p0005-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0005-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 6,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              204.04399803057316,
+              86.4919926643372
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "06. Mô hình cửa sông",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              283.27399976924056,
+              111.21202440261845
+            ],
+            "good_glyphs": 26,
+            "id": "p0006-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Dòng nước đục tiến về phía đông.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0006-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              94.71918050765987,
+              528.723999954015,
+              109.29198045730595
+            ],
+            "good_glyphs": 25,
+            "id": "p0006-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tháng chín có hai ngày gió lớn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              409.8699951171875,
+              119.87685467815402,
+              419.20511507372555,
+              139.9248946399689
+            ],
+            "crop_bbox_pt": [
+              401.5,
+              111.5,
+              427.5,
+              148.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0006-formula-0006",
+            "image": "crops/p0006-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              121.35919515609737,
+              403.2940072782337,
+              135.93199510574345
+            ],
+            "good_glyphs": 10,
+            "id": "p0006-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 7,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0007-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              204.04400092065342,
+              86.4919926643372
+            ],
+            "good_glyphs": 15,
+            "id": "p0007-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "07. Sổ tay đo ma sát",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              243.67400603443386,
+              111.21202440261845
+            ],
+            "good_glyphs": 21,
+            "id": "p0007-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Vật trượt qua dải nỉ mỏng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              223.84800316244375,
+              135.93199510574345
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Giữ nguyên góc nghiêng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              146.45983758831028,
+              312.1699924468994,
+              173.35090440559384
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              138.0,
+              320.5,
+              181.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0007-formula-0005",
+            "image": "crops/p0007-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 8,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              35.89917318344112,
+              204.073996925354,
+              50.471973133087204
+            ],
+            "good_glyphs": 16,
+            "id": "p0008-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.91919271469112,
+              243.64399488642817,
+              86.4919926643372
+            ],
+            "good_glyphs": 21,
+            "id": "p0008-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "08. Vệt sáng dưới mái hiên",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              96.63922445297237,
+              243.67400302886963,
+              111.21202440261845
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ô kính phủ một lớp bụi mờ.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.35919515609737,
+              237.07400605753065,
+              135.93199510574345
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đốm sáng dịch về góc cửa.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              157.82000732421875,
+              146.39681317424777,
+              167.15512728075686,
+              166.44485313606265
+            ],
+            "crop_bbox_pt": [
+              149.5,
+              138.0,
+              175.5,
+              174.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0008-formula-0005",
+            "image": "crops/p0008-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              147.87921468734737,
+              151.24400422647597,
+              162.45201463699345
+            ],
+            "good_glyphs": 10,
+            "id": "p0008-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              741.4991983604431,
+              243.67399378120902,
+              756.0719983100892
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "render_dpi": 144,
+    "schema": 2,
+    "source_sha256": "d509ed62408d98cded7505506c0744f4b4e42c3f3046c486af1a2813c20f4c9e",
+    "units": "pt-top-left"
+  },
+  "free-print.pdf": {
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              256.5695008635523,
+              86.46572034358974
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "01. Phòng thí nghiệm của lớp",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              263.18094567060496,
+              111.18571965694423
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổ 18,4 mL dung dịch vào ống.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              210.39957796096814,
+              135.90572469234462
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Nhiệt kế chỉ 23,7 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              146.56053925037384,
+              91.81144366264343,
+              161.10571782588954
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              161.56053925037384,
+              91.82289190292357,
+              176.10571782588954
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "ống",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              176.56053925037384,
+              262.8935437195301,
+              191.10571782588954
+            ],
+            "good_glyphs": 24,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Điều kiện: nhiệt độ ổn định.1",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              695.2518955349922,
+              233.74839460480672,
+              708.1662510581017
+            ],
+            "good_glyphs": 29,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Chú thích: không dùng số liệu thật.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              146.56053925037384,
+              339.02288503646855,
+              161.10571782588954
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Số đo",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              161.56053925037384,
+              352.1699229025842,
+              176.10571782588954
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "18,4 mL",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              201.798187214613,
+              312.1442273705006,
+              228.64623915624622
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              193.5,
+              320.5,
+              237.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-formula-0012",
+            "image": "crops/p0001-formula-0012.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              217.01102276802075,
+              86.46572034358974
+            ],
+            "good_glyphs": 17,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "02. Dọc bờ hồ buổi sớm",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              243.34661124944705,
+              111.18571965694423
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Lá bèo dịch sang mép trái.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              94.72054291248321,
+              508.5695008635515,
+              109.26572148799892
+            ],
+            "good_glyphs": 23,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mặt nước phản chiếu ánh bạc.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              409.8000183105469,
+              119.88475236439706,
+              419.08157996108446,
+              139.90150285577772
+            ],
+            "crop_bbox_pt": [
+              401.5,
+              111.5,
+              427.5,
+              148.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0002-formula-0006",
+            "image": "crops/p0002-formula-0006.png",
+            "missing_glyphs": 3,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              121.36054611682891,
+              403.116956191063,
+              135.90572469234462
+            ],
+            "good_glyphs": 10,
+            "id": "p0002-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 3,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0003-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              217.01102276802075,
+              86.46572034358974
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "03. Những phép thử nhỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              217.01102276802075,
+              111.18571965694423
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Giữ cốc thẳng khi rót.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              210.39957796096814,
+              135.90572469234462
+            ],
+            "good_glyphs": 17,
+            "id": "p0003-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt mẫu cạnh đèn bàn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              146.12583452582362,
+              77.05775527739524,
+              159.61318193221098
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              143.0,
+              80.5,
+              163.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0005",
+            "image": "crops/p0003-symbol-0005.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              83.65144572257995,
+              145.96054840564727,
+              182.49254558801658,
+              160.50572698116298
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 4.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              172.02486910772325,
+              81.81799553847313,
+              184.23400385141372
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              169.0,
+              85.0,
+              187.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0007",
+            "image": "crops/p0003-symbol-0007.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              88.45144686698913,
+              170.68054199695587,
+              187.29254673242576,
+              185.22572057247157
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 5.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              195.40053558826446,
+              78.6114448070526,
+              209.94571416378017
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              192.0,
+              82.0,
+              213.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0009",
+            "image": "crops/p0003-symbol-0009.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              85.21144709587097,
+              195.40053558826446,
+              184.0525469613076,
+              209.94571416378017
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 6.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              220.12055206775665,
+              243.34661124944705,
+              234.66573064327235
+            ],
+            "good_glyphs": 21,
+            "id": "p0003-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "1. Quan sát trước khi ghi.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              245.3581771438122,
+              312.1442273705006,
+              272.20622908544544
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              237.0,
+              320.5,
+              280.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0003-formula-0012",
+            "image": "crops/p0003-formula-0012.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0003-text-0013",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 4,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0004-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              243.34661124944705,
+              86.46572034358974
+            ],
+            "good_glyphs": 21,
+            "id": "p0004-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "04. Góc quan sát thiên văn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              256.5695008635523,
+              111.18571965694423
+            ],
+            "good_glyphs": 23,
+            "id": "p0004-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đĩa giấy xoay qua vạch xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              263.18094567060496,
+              135.90572469234462
+            ],
+            "good_glyphs": 24,
+            "id": "p0004-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Chấm sáng nằm sát đường tròn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              79.56000137329102,
+              150.04053879261016,
+              310.4769644308092,
+              164.58571736812587
+            ],
+            "good_glyphs": 28,
+            "id": "p0004-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              157.79999542236328,
+              182.16474732899667,
+              167.08155707290086,
+              202.18150926446913
+            ],
+            "crop_bbox_pt": [
+              149.5,
+              174.0,
+              175.5,
+              210.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0004-formula-0006",
+            "image": "crops/p0004-formula-0006.png",
+            "missing_glyphs": 3,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              183.64054108142852,
+              151.11695619106297,
+              198.18571965694423
+            ],
+            "good_glyphs": 10,
+            "id": "p0004-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0004-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 5,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              203.78813315391554,
+              86.46572034358974
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "05. Một vòng dây dẫn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              282.9050893449786,
+              111.18571965694423
+            ],
+            "good_glyphs": 26,
+            "id": "p0005-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổi chiều dòng điện sau ba lượt.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              197.28687909364712,
+              135.90572469234462
+            ],
+            "good_glyphs": 15,
+            "id": "p0005-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đồng hồ chỉ 0,35 A.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              145.96054840564727,
+              282.9050893449786,
+              160.50572698116298
+            ],
+            "good_glyphs": 28,
+            "id": "p0005-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ghép chữ: filter, affiche, flux.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              171.19817348170284,
+              312.1442273705006,
+              198.04622542333607
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              163.0,
+              320.5,
+              206.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0005-formula-0006",
+            "image": "crops/p0005-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0005-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 6,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              203.78813315391554,
+              86.46572034358974
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "06. Mô hình cửa sông",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              282.9050893449786,
+              111.18571965694423
+            ],
+            "good_glyphs": 26,
+            "id": "p0006-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Dòng nước đục tiến về phía đông.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0006-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              94.72054291248321,
+              528.293644537925,
+              109.26572148799892
+            ],
+            "good_glyphs": 25,
+            "id": "p0006-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tháng chín có hai ngày gió lớn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              409.8000183105469,
+              119.88475236439706,
+              419.08157996108446,
+              139.90150285577772
+            ],
+            "crop_bbox_pt": [
+              401.5,
+              111.5,
+              427.5,
+              148.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0006-formula-0006",
+            "image": "crops/p0006-formula-0006.png",
+            "missing_glyphs": 4,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              121.36054611682891,
+              403.116956191063,
+              135.90572469234462
+            ],
+            "good_glyphs": 10,
+            "id": "p0006-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 7,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0007-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              203.78813315391554,
+              86.46572034358974
+            ],
+            "good_glyphs": 15,
+            "id": "p0007-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "07. Sổ tay đo ma sát",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              243.34661124944705,
+              111.18571965694423
+            ],
+            "good_glyphs": 21,
+            "id": "p0007-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Vật trượt qua dải nỉ mỏng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              223.6224675750734,
+              135.90572469234462
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Giữ nguyên góc nghiêng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              146.47817989039424,
+              312.1442273705006,
+              173.32623183202747
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              138.0,
+              320.5,
+              181.5
+            ],
+            "good_glyphs": 4,
+            "id": "p0007-formula-0005",
+            "image": "crops/p0007-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 8,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              35.92054462909698,
+              203.78813315391554,
+              50.46572320461269
+            ],
+            "good_glyphs": 16,
+            "id": "p0008-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.92054176807403,
+              243.34661124944705,
+              86.46572034358974
+            ],
+            "good_glyphs": 21,
+            "id": "p0008-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "08. Vệt sáng dưới mái hiên",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              96.64054108142852,
+              243.34661124944705,
+              111.18571965694423
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ô kính phủ một lớp bụi mờ.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              121.36054611682891,
+              236.73516644239444,
+              135.90572469234462
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đốm sáng dịch về góc cửa.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              157.79999542236328,
+              146.40475282216073,
+              167.08155707290086,
+              166.4215033135414
+            ],
+            "crop_bbox_pt": [
+              149.5,
+              138.0,
+              175.5,
+              174.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0008-formula-0005",
+            "image": "crops/p0008-formula-0005.png",
+            "missing_glyphs": 4,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              147.88054657459259,
+              151.11695619106297,
+              162.4257251501083
+            ],
+            "good_glyphs": 10,
+            "id": "p0008-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              741.400558476448,
+              243.34661124944705,
+              755.9457370519638
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "render_dpi": 144,
+    "schema": 2,
+    "source_sha256": "56259b81c0f54f3c0d76b3f2eef2b60c5afe49379d50a623dc4e9039b73430f4",
+    "units": "pt-top-left"
+  },
+  "windows-export.pdf": {
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              72.50338688945772,
+              202.01000547409058,
+              84.72466684722906
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "01. Phòng thí nghiệm của lớp",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              95.06338444805147,
+              212.68999934196472,
+              107.28466440582281
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổ 18,4 mL dung dịch vào ống.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              117.62338200664522,
+              165.01472353649137,
+              129.84466196441656
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Nhiệt kế chỉ 23,7 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              140.54336491680147,
+              92.30399656295776,
+              152.7646448745728
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              153.62338200664522,
+              88.58399868011475,
+              165.84466196441656
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "ống",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              166.53201956748967,
+              201.64615875816344,
+              179.47089952278134
+            ],
+            "good_glyphs": 24,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Điều kiện: nhiệt độ ổn định.1",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              140.54336491680147,
+              331.51000118255615,
+              152.7646448745728
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Số đo",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              153.62338200664522,
+              343.50870766353603,
+              165.84466196441656
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "18,4 mL",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              189.65984979534153,
+              312.1699924468994,
+              216.55085557746884
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              181.5,
+              320.5,
+              225.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-formula-0010",
+            "image": "crops/p0001-formula-0010.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              695.3280019283295,
+              233.91321265504507,
+              708.2668818836212
+            ],
+            "good_glyphs": 29,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Chú thích: không dùng số liệu thật.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              72.46882200717926,
+              190.5363163061142,
+              84.77842196464542
+            ],
+            "good_glyphs": 17,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "02. Dọc bờ hồ buổi sớm",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              95.028819565773,
+              201.6799937486649,
+              107.33841952323917
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Lá bèo dịch sang mép trái.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              95.268809800148,
+              473.92911630821226,
+              107.57840975761417
+            ],
+            "good_glyphs": 23,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mặt nước phản chiếu ánh bạc.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              394.3900146484375,
+              117.71682049846652,
+              403.72513460497555,
+              137.7648604602814
+            ],
+            "crop_bbox_pt": [
+              386.0,
+              109.5,
+              412.0,
+              146.0
+            ],
+            "good_glyphs": 3,
+            "id": "p0002-formula-0005",
+            "image": "crops/p0002-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              120.46882200717926,
+              391.54646897125247,
+              132.77842196464542
+            ],
+            "good_glyphs": 10,
+            "id": "p0002-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 3,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0003-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              74.18002200126648,
+              182.7180738763809,
+              85.2200219631195
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "03. Những phép thử nhỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              97.57998538017273,
+              168.36127648639675,
+              108.61998534202576
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Giữ cốc thẳng khi rót.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.10000491142273,
+              176.0825634775161,
+              132.14000487327576
+            ],
+            "good_glyphs": 17,
+            "id": "p0003-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt mẫu cạnh đèn bàn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              142.28480492115023,
+              155.671046046257,
+              156.14000487327576
+            ],
+            "good_glyphs": 13,
+            "id": "p0003-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• Mẫu đánh dấu 4.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              166.85506933116915,
+              81.86064204120636,
+              178.98802928924556
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              163.5,
+              85.0,
+              182.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0006",
+            "image": "crops/p0003-symbol-0006.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              84.38400268554688,
+              168.50002932548523,
+              160.47247872161864,
+              179.54002928733826
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 5.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              80.18399810791016,
+              192.01998782157898,
+              156.15104177379607,
+              203.059987783432
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 6.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              189.73999309539795,
+              83.3040018081665,
+              203.17999267578125
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-image-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+            "source": "image",
+            "type": "image"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              215.42001223564148,
+              185.09888230609886,
+              226.4600121974945
+            ],
+            "good_glyphs": 21,
+            "id": "p0003-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "1. Quan sát trước khi ghi.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              237.05981317424778,
+              312.1699924468994,
+              263.98090928840634
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              229.0,
+              320.5,
+              272.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0003-formula-0011",
+            "image": "crops/p0003-formula-0011.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0003-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 4,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0004-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.97202200889592,
+              194.89920165061946,
+              84.91090196418759
+            ],
+            "good_glyphs": 21,
+            "id": "p0004-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "04. Góc quan sát thiên văn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              94.77200980186467,
+              205.76336291885374,
+              107.71088975715634
+            ],
+            "good_glyphs": 23,
+            "id": "p0004-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đĩa giấy xoay qua vạch xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              117.69199271202092,
+              220.78303621196747,
+              130.6308726673126
+            ],
+            "good_glyphs": 24,
+            "id": "p0004-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Chấm sáng nằm sát đường tròn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              79.58399963378906,
+              144.57199759483342,
+              244.2108724718094,
+              157.5108775501251
+            ],
+            "good_glyphs": 28,
+            "id": "p0004-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              138.02000427246094,
+              176.51686932659152,
+              147.35512422899905,
+              196.5649092884064
+            ],
+            "crop_bbox_pt": [
+              130.0,
+              168.5,
+              155.5,
+              205.0
+            ],
+            "good_glyphs": 3,
+            "id": "p0004-formula-0006",
+            "image": "crops/p0004-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              178.77200980186467,
+              135.66991843414309,
+              191.71088975715634
+            ],
+            "good_glyphs": 10,
+            "id": "p0004-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0004-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 5,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              72.50338688945772,
+              168.9800066947937,
+              84.72466684722906
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "05. Một vòng dây dẫn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              95.06338444805147,
+              215.5700224223435,
+              107.28466440582281
+            ],
+            "good_glyphs": 26,
+            "id": "p0005-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổi chiều dòng điện sau ba lượt.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              117.62338200664522,
+              161.89423439407346,
+              129.84466196441656
+            ],
+            "good_glyphs": 15,
+            "id": "p0005-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đồng hồ chỉ 0,35 A.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              140.18337956523897,
+              204.09488304901123,
+              152.4046595230103
+            ],
+            "good_glyphs": 28,
+            "id": "p0005-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghép chữ: filter, affiche, flux.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              162.65984979534153,
+              312.1699924468994,
+              189.55085557746884
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              154.5,
+              320.5,
+              198.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0005-formula-0006",
+            "image": "crops/p0005-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0005-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 6,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              72.46882200717926,
+              179.18959256172184,
+              84.77842196464542
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "06. Mô hình cửa sông",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              95.028819565773,
+              238.87903554821025,
+              107.33841952323917
+            ],
+            "good_glyphs": 26,
+            "id": "p0006-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Dòng nước đục tiến về phía đông.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              95.268809800148,
+              478.1291624088436,
+              107.57840975761417
+            ],
+            "good_glyphs": 25,
+            "id": "p0006-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tháng chín có hai ngày gió lớn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              394.3900146484375,
+              117.71682049846652,
+              403.72513460497555,
+              137.7648604602814
+            ],
+            "crop_bbox_pt": [
+              386.0,
+              109.5,
+              412.0,
+              146.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0006-formula-0005",
+            "image": "crops/p0006-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              120.46882200717926,
+              391.54646897125247,
+              132.77842196464542
+            ],
+            "good_glyphs": 10,
+            "id": "p0006-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0006-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 7,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0007-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              74.18002200126648,
+              162.43232131671903,
+              85.2200219631195
+            ],
+            "good_glyphs": 15,
+            "id": "p0007-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "07. Sổ tay đo ma sát",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              97.57998538017273,
+              190.96591446232796,
+              108.61998534202576
+            ],
+            "good_glyphs": 21,
+            "id": "p0007-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Vật trượt qua dải nỉ mỏng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              121.10000491142273,
+              182.664480231285,
+              132.14000487327576
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Giữ nguyên góc nghiêng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.92999267578125,
+              142.73986688518528,
+              312.1699924468994,
+              169.6308726673126
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              134.5,
+              320.5,
+              178.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0007-formula-0005",
+            "image": "crops/p0007-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 8,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              36.363372241020215,
+              162.9800066947937,
+              48.58465219879156
+            ],
+            "good_glyphs": 16,
+            "id": "p0008-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              71.97202200889592,
+              196.83200533390047,
+              84.91090196418759
+            ],
+            "good_glyphs": 21,
+            "id": "p0008-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "08. Vệt sáng dưới mái hiên",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              94.77200980186467,
+              200.67320365428924,
+              107.71088975715634
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ô kính phủ một lớp bụi mờ.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              117.69199271202092,
+              194.64321570128948,
+              130.6308726673126
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đốm sáng dịch về góc cửa.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              138.02000427246094,
+              140.87685467815402,
+              147.35512422899905,
+              160.9248946399689
+            ],
+            "crop_bbox_pt": [
+              130.0,
+              132.5,
+              155.5,
+              169.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0008-formula-0005",
+            "image": "crops/p0008-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              143.13199515342717,
+              135.66991843414309,
+              156.07087510871884
+            ],
+            "good_glyphs": 10,
+            "id": "p0008-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.02400207519531,
+              743.8833612546921,
+              208.93807807731628,
+              756.1046412124633
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "render_dpi": 144,
+    "schema": 2,
+    "source_sha256": "a34889b60fbb7c45e7fe2a52a2e5f16148929387e5822aea4ea242017e05cf9c",
+    "units": "pt-top-left"
+  },
+  "windows-print.pdf": {
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              72.5020060636997,
+              201.73841308034287,
+              84.70012173271175
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "01. Phòng thí nghiệm của lớp",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.06200171494481,
+              212.41077430361923,
+              107.26011738395687
+            ],
+            "good_glyphs": 23,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổ 18,4 mL dung dịch vào ống.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              117.62200308823583,
+              164.88434304492966,
+              129.82011875724788
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Nhiệt kế chỉ 23,7 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              140.54200125718114,
+              92.26953756809235,
+              152.7401169261932
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              153.62200308823583,
+              88.53907513618469,
+              165.82011875724788
+            ],
+            "good_glyphs": 3,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "ống",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              166.53187905549999,
+              201.57355928349494,
+              179.4462345786095
+            ],
+            "good_glyphs": 24,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Điều kiện: nhiệt độ ổn định.1",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              140.54200125718114,
+              331.41908383369446,
+              152.7401169261932
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Số đo",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              153.62200308823583,
+              343.33077414766336,
+              165.82011875724788
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "18,4 mL",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              189.67818446803096,
+              312.1442273705006,
+              216.5262364096642
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              181.5,
+              320.5,
+              225.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-formula-0010",
+            "image": "crops/p0001-formula-0010.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              695.2518955349922,
+              233.74839460480672,
+              708.1662510581017
+            ],
+            "good_glyphs": 29,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Chú thích: không dùng số liệu thật.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              72.46773604273801,
+              190.40051699072228,
+              84.7650233838558
+            ],
+            "good_glyphs": 17,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "02. Dọc bờ hồ buổi sớm",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.02773741602903,
+              201.5850499735268,
+              107.32502475714682
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Lá bèo dịch sang mép trái.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              95.26774290919309,
+              473.6782895983221,
+              107.56503025031088
+            ],
+            "good_glyphs": 23,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mặt nước phản chiếu ánh bạc.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              394.32000732421875,
+              117.72474870228768,
+              403.60156897475633,
+              137.74149919366835
+            ],
+            "crop_bbox_pt": [
+              386.0,
+              109.5,
+              412.0,
+              146.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0002-formula-0005",
+            "image": "crops/p0002-formula-0005.png",
+            "missing_glyphs": 3,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              120.46773604273801,
+              391.3186263363926,
+              132.7650233838558
+            ],
+            "good_glyphs": 10,
+            "id": "p0002-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 3,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0003-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.94983953285214,
+              182.5618657815012,
+              85.39311064052583
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "03. Những phép thử nhỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.34983724403378,
+              168.1862776632452,
+              108.79310835170747
+            ],
+            "good_glyphs": 18,
+            "id": "p0003-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Giữ cốc thẳng khi rót.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              118.86983770179745,
+              175.93621669289274,
+              132.31310880947115
+            ],
+            "good_glyphs": 17,
+            "id": "p0003-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt mẫu cạnh đèn bàn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              142.2858267438412,
+              77.05775527739524,
+              155.77317415022856
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              139.0,
+              80.5,
+              159.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0005",
+            "image": "crops/p0003-symbol-0005.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              79.53112961759064,
+              142.86983770179745,
+              155.5159138420211,
+              156.31310880947115
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 4.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              166.86486544561387,
+              81.81799553847313,
+              179.07400018930434
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              163.5,
+              85.0,
+              182.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0007",
+            "image": "crops/p0003-symbol-0007.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              84.33113076199982,
+              166.2698354129791,
+              160.40996449727697,
+              179.7131065206528
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 5.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              189.78984731483456,
+              77.57565178728103,
+              203.23311842250826
+            ],
+            "crop_bbox_pt": [
+              69.0,
+              186.5,
+              81.0,
+              206.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0003-symbol-0009",
+            "image": "crops/p0003-symbol-0009.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              80.1311261843631,
+              189.78984731483456,
+              156.03907818072983,
+              203.23311842250826
+            ],
+            "good_glyphs": 12,
+            "id": "p0003-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Mẫu đánh dấu 6.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              213.1898335819244,
+              184.9367776915169,
+              226.6331046895981
+            ],
+            "good_glyphs": 21,
+            "id": "p0003-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "1. Quan sát trước khi ghi.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              237.0781707351208,
+              312.1442273705006,
+              263.92624556493763
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              229.0,
+              320.5,
+              272.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0003-formula-0012",
+            "image": "crops/p0003-formula-0012.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0003-text-0013",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 4,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0004-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.97187768220897,
+              194.72098427311818,
+              84.88623320531849
+            ],
+            "good_glyphs": 21,
+            "id": "p0004-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "04. Góc quan sát thiên văn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              94.77188454866405,
+              205.6706301643674,
+              107.68624007177357
+            ],
+            "good_glyphs": 23,
+            "id": "p0004-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đĩa giấy xoay qua vạch xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              117.69188271760936,
+              220.6090089161631,
+              130.60623824071888
+            ],
+            "good_glyphs": 24,
+            "id": "p0004-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Chấm sáng nằm sát đường tròn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              79.56000137329102,
+              144.57187997102733,
+              244.0440103997527,
+              157.48623549413685
+            ],
+            "good_glyphs": 28,
+            "id": "p0004-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              138.0,
+              176.52474412465097,
+              147.28156165053758,
+              196.54149461603163
+            ],
+            "crop_bbox_pt": [
+              130.0,
+              168.5,
+              155.5,
+              205.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0004-formula-0006",
+            "image": "crops/p0004-formula-0006.png",
+            "missing_glyphs": 3,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              178.77188454866405,
+              135.56839617927798,
+              191.68624007177357
+            ],
+            "good_glyphs": 10,
+            "id": "p0004-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0004-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 5,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              72.5020060636997,
+              168.8230165906027,
+              84.70012173271175
+            ],
+            "good_glyphs": 16,
+            "id": "p0005-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "05. Một vòng dây dẫn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.06200171494481,
+              215.30844659796026,
+              107.26011738395687
+            ],
+            "good_glyphs": 26,
+            "id": "p0005-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đổi chiều dòng điện sau ba lượt.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              117.62200308823583,
+              161.76155450378786,
+              129.82011875724788
+            ],
+            "good_glyphs": 15,
+            "id": "p0005-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đồng hồ chỉ 0,35 A.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              140.18200446152684,
+              203.96547135488987,
+              152.3801201305389
+            ],
+            "good_glyphs": 28,
+            "id": "p0005-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ghép chữ: filter, affiche, flux.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              162.67818446803096,
+              312.1442273705006,
+              189.5262364096642
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              154.5,
+              320.5,
+              198.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0005-formula-0006",
+            "image": "crops/p0005-formula-0006.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0005-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 6,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              72.46773604273801,
+              179.08823162186596,
+              84.7650233838558
+            ],
+            "good_glyphs": 16,
+            "id": "p0006-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "06. Mô hình cửa sông",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.02773741602903,
+              238.7378402363859,
+              107.32502475714682
+            ],
+            "good_glyphs": 26,
+            "id": "p0006-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Dòng nước đục tiến về phía đông.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              95.26774290919309,
+              477.82959686200985,
+              107.56503025031088
+            ],
+            "good_glyphs": 25,
+            "id": "p0006-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tháng chín có hai ngày gió lớn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              394.32000732421875,
+              117.72474870228768,
+              403.60156897475633,
+              137.74149919366835
+            ],
+            "crop_bbox_pt": [
+              386.0,
+              109.5,
+              412.0,
+              146.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0006-formula-0005",
+            "image": "crops/p0006-formula-0005.png",
+            "missing_glyphs": 4,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              120.46773604273801,
+              391.3186263363926,
+              132.7650233838558
+            ],
+            "good_glyphs": 10,
+            "id": "p0006-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0006-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 7,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0007-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.94983953285214,
+              162.32688469170114,
+              85.39311064052583
+            ],
+            "good_glyphs": 15,
+            "id": "p0007-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "07. Sổ tay đo ma sát",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              95.34983724403378,
+              190.80508059805243,
+              108.79310835170747
+            ],
+            "good_glyphs": 21,
+            "id": "p0007-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Vật trượt qua dải nỉ mỏng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              118.86983770179745,
+              182.51430298180983,
+              132.31310880947115
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Giữ nguyên góc nghiêng.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              299.87999725341797,
+              142.75817485499385,
+              312.1442273705006,
+              169.60623824071888
+            ],
+            "crop_bbox_pt": [
+              291.5,
+              134.5,
+              320.5,
+              178.0
+            ],
+            "good_glyphs": 4,
+            "id": "p0007-formula-0005",
+            "image": "crops/p0007-formula-0005.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0007-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 8,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              72.0,
+              36.382003317117665,
+              162.89466833218137,
+              48.58011898612972
+            ],
+            "good_glyphs": 16,
+            "id": "p0008-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tập quan sát tự soạn",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              71.97187768220897,
+              196.63468761161053,
+              84.88623320531849
+            ],
+            "good_glyphs": 21,
+            "id": "p0008-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "08. Vệt sáng dưới mái hiên",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              94.77188454866405,
+              200.4217197702133,
+              107.68624007177357
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Ô kính phủ một lớp bụi mờ.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              117.69188271760936,
+              194.55599944739103,
+              130.60623824071888
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đốm sáng dịch về góc cửa.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              138.0,
+              140.88475236439706,
+              147.28156165053758,
+              160.90150285577772
+            ],
+            "crop_bbox_pt": [
+              130.0,
+              132.5,
+              155.5,
+              169.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0008-formula-0005",
+            "image": "crops/p0008-formula-0005.png",
+            "missing_glyphs": 4,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              143.13188134431834,
+              135.56839617927798,
+              156.04623686742787
+            ],
+            "good_glyphs": 10,
+            "id": "p0008-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Tỷ phần bằng",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              72.0,
+              743.7819953062534,
+              208.73208205097598,
+              755.9801109752655
+            ],
+            "good_glyphs": 20,
+            "id": "p0008-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Gọn PDF — bản kiểm định R5",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "render_dpi": 144,
+    "schema": 2,
+    "source_sha256": "474752ad1cdcf5cb0c38bdc56605e0c6f9190db1f3deb73fdead8b11e17b7202",
+    "units": "pt-top-left"
+  }
+}

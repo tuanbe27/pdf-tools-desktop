@@ -1,0 +1,3908 @@
+{
+  "free-export.pdf": {
+    "schema": 1,
+    "group": "free-export.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 2,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 3,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 4,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 5,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 6,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 7,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 8,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      }
+    ],
+    "cases": [
+      {
+        "id": "1:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:2",
+        "type": "text",
+        "expected": "01. Phòng thí nghiệm của lớp",
+        "actual": "01. Phòng thí nghiệm của lớp",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:3",
+        "type": "text",
+        "expected": "Đổ 18,4 mL dung dịch vào ống.",
+        "actual": "Đổ 18,4 mL dung dịch vào ống.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:4",
+        "type": "text",
+        "expected": "Nhiệt kế chỉ 23,7 °C.",
+        "actual": "Nhiệt kế chỉ 23,7 °C.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:5",
+        "type": "text",
+        "expected": "Mẫu",
+        "actual": "Mẫu",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:6",
+        "type": "text",
+        "expected": "Số đo",
+        "actual": "Số đo",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:7",
+        "type": "text",
+        "expected": "ống",
+        "actual": "ống",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:8",
+        "type": "text",
+        "expected": "18,4 mL",
+        "actual": "18,4 mL",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:9",
+        "type": "text",
+        "expected": "Điều kiện: nhiệt độ ổn định.",
+        "actual": "Điều kiện: nhiệt độ ổn định.1",
+        "exact": false,
+        "edits": 1,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "1:10",
+        "type": "text",
+        "expected": "Chú thích: không dùng số liệu thật.",
+        "actual": "Chú thích: không dùng số liệu thật.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:11",
+        "type": "formula",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "1:12",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:2",
+        "type": "text",
+        "expected": "02. Dọc bờ hồ buổi sớm",
+        "actual": "02. Dọc bờ hồ buổi sớm",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:3",
+        "type": "text",
+        "expected": "Lá bèo dịch sang mép trái.",
+        "actual": "Lá bèo dịch sang mép trái.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:4",
+        "type": "text",
+        "expected": "Mặt nước phản chiếu ánh bạc.",
+        "actual": "Mặt nước phản chiếu ánh bạc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:6",
+        "type": "formula",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{8}{21}~}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "2:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:2",
+        "type": "text",
+        "expected": "03. Những phép thử nhỏ",
+        "actual": "03. Những phép thử nhỏ",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:3",
+        "type": "text",
+        "expected": "Giữ cốc thẳng khi rót.",
+        "actual": "Giữ cốc thẳng khi rót.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:4",
+        "type": "text",
+        "expected": "Đặt mẫu cạnh đèn bàn.",
+        "actual": "Đặt mẫu cạnh đèn bàn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:5",
+        "type": "text",
+        "expected": "1. Quan sát trước khi ghi.",
+        "actual": "1. Quan sát trước khi ghi.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:6",
+        "type": "formula",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "3:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:2",
+        "type": "text",
+        "expected": "04. Góc quan sát thiên văn",
+        "actual": "04. Góc quan sát thiên văn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:3",
+        "type": "text",
+        "expected": "Đĩa giấy xoay qua vạch xanh.",
+        "actual": "Đĩa giấy xoay qua vạch xanh.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:4",
+        "type": "text",
+        "expected": "Chấm sáng nằm sát đường tròn.",
+        "actual": "Chấm sáng nằm sát đường tròn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:5",
+        "type": "text",
+        "expected": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "actual": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:6",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:7",
+        "type": "formula",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "4:8",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:2",
+        "type": "text",
+        "expected": "05. Một vòng dây dẫn",
+        "actual": "05. Một vòng dây dẫn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:3",
+        "type": "text",
+        "expected": "Đổi chiều dòng điện sau ba lượt.",
+        "actual": "Đổi chiều dòng điện sau ba lượt.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:4",
+        "type": "text",
+        "expected": "Đồng hồ chỉ 0,35 A.",
+        "actual": "Đồng hồ chỉ 0,35 A.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:5",
+        "type": "text",
+        "expected": "Ghép chữ: filter, affiche, flux.",
+        "actual": "Ghép chữ: filter, affiche, flux.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:6",
+        "type": "formula",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "5:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:2",
+        "type": "text",
+        "expected": "06. Mô hình cửa sông",
+        "actual": "06. Mô hình cửa sông",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:3",
+        "type": "text",
+        "expected": "Dòng nước đục tiến về phía đông.",
+        "actual": "Dòng nước đục tiến về phía đông.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:4",
+        "type": "text",
+        "expected": "Tháng chín có hai ngày gió lớn.",
+        "actual": "Tháng chín có hai ngày gió lớn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:6",
+        "type": "formula",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\frac{12}{31}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "6:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:2",
+        "type": "text",
+        "expected": "07. Sổ tay đo ma sát",
+        "actual": "07. Sổ tay đo ma sát",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:3",
+        "type": "text",
+        "expected": "Vật trượt qua dải nỉ mỏng.",
+        "actual": "Vật trượt qua dải nỉ mỏng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:4",
+        "type": "text",
+        "expected": "Giữ nguyên góc nghiêng.",
+        "actual": "Giữ nguyên góc nghiêng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:5",
+        "type": "formula",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "7:6",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:2",
+        "type": "text",
+        "expected": "08. Vệt sáng dưới mái hiên",
+        "actual": "08. Vệt sáng dưới mái hiên",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:3",
+        "type": "text",
+        "expected": "Ô kính phủ một lớp bụi mờ.",
+        "actual": "Ô kính phủ một lớp bụi mờ.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:4",
+        "type": "text",
+        "expected": "Đốm sáng dịch về góc cửa.",
+        "actual": "Đốm sáng dịch về góc cửa.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:6",
+        "type": "formula",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "8:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      }
+    ],
+    "page_source": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100.0,
+      "wilson95_pct": [
+        67.5592,
+        100.0
+      ]
+    },
+    "text_exact": {
+      "correct": 52,
+      "total": 53,
+      "pct": 98.1132,
+      "wilson95_pct": [
+        90.0571,
+        99.6662
+      ]
+    },
+    "text_cer": {
+      "edits": 48,
+      "chars": 1192,
+      "pct": 4.0268
+    },
+    "unmatched_text_outputs": 3,
+    "text_error_groups": {
+      "other": 1
+    },
+    "reading_order": {
+      "text_positions_correct": 41,
+      "text_positions_total": 53,
+      "all_positions_correct": 44,
+      "all_positions_total": 61,
+      "pairs_correct": 150,
+      "pairs_total": 161
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      },
+      "recall": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      }
+    },
+    "formula_token_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_safe_normalized_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_raw_outputs": 8,
+    "formula_error_groups": {
+      "other": 4
+    },
+    "formula_meaning_review": {
+      "confirmed_changes": 0,
+      "reviewed_nonmatches": 0,
+      "nonmatches_unreviewed": [
+        "2:6",
+        "4:7",
+        "6:6",
+        "8:6"
+      ],
+      "categories": {}
+    },
+    "by_body_font": {
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 52,
+          "total": 53,
+          "pct": 98.1132,
+          "wilson95_pct": [
+            90.0571,
+            99.6662
+          ]
+        },
+        "text_cer": {
+          "edits": 48,
+          "chars": 1192,
+          "pct": 4.0268
+        },
+        "page_source": {
+          "correct": 8,
+          "total": 8,
+          "pct": 100.0,
+          "wilson95_pct": [
+            67.5592,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 8,
+            "total": 8,
+            "pct": 100.0,
+            "wilson95_pct": [
+              67.5592,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 8,
+            "total": 8,
+            "pct": 100.0,
+            "wilson95_pct": [
+              67.5592,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 4,
+          "total": 8,
+          "pct": 50.0,
+          "wilson95_pct": [
+            21.5216,
+            78.4784
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 4,
+          "total": 8,
+          "pct": 50.0,
+          "wilson95_pct": [
+            21.5216,
+            78.4784
+          ]
+        }
+      }
+    },
+    "by_formula_placement": {
+      "inline": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      },
+      "display": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      }
+    },
+    "symbol_expected": 3,
+    "symbol_review_region_count": 1,
+    "fraction_meaning": [
+      {
+        "id": "1:11",
+        "verdict": "unchanged",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}"
+      },
+      {
+        "id": "2:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{8}{21}~}"
+      },
+      {
+        "id": "3:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}"
+      },
+      {
+        "id": "4:7",
+        "verdict": "undetermined",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}"
+      },
+      {
+        "id": "5:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}"
+      },
+      {
+        "id": "6:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\frac{12}{31}"
+      },
+      {
+        "id": "7:5",
+        "verdict": "unchanged",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}"
+      },
+      {
+        "id": "8:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}"
+      }
+    ],
+    "fraction_meaning_counts": {
+      "unchanged": 4,
+      "undetermined": 4
+    }
+  },
+  "free-print.pdf": {
+    "schema": 1,
+    "group": "free-print.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 2,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 3,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 4,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 5,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 6,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 7,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 8,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      }
+    ],
+    "cases": [
+      {
+        "id": "1:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:2",
+        "type": "text",
+        "expected": "01. Phòng thí nghiệm của lớp",
+        "actual": "01. Phòng thí nghiệm của lớp",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:3",
+        "type": "text",
+        "expected": "Đổ 18,4 mL dung dịch vào ống.",
+        "actual": "Đổ 18,4 mL dung dịch vào ống.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:4",
+        "type": "text",
+        "expected": "Nhiệt kế chỉ 23,7 °C.",
+        "actual": "Nhiệt kế chỉ 23,7 °C.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:5",
+        "type": "text",
+        "expected": "Mẫu",
+        "actual": "Mẫu",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:6",
+        "type": "text",
+        "expected": "Số đo",
+        "actual": "Số đo",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:7",
+        "type": "text",
+        "expected": "ống",
+        "actual": "ống",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:8",
+        "type": "text",
+        "expected": "18,4 mL",
+        "actual": "18,4 mL",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:9",
+        "type": "text",
+        "expected": "Điều kiện: nhiệt độ ổn định.",
+        "actual": "Điều kiện: nhiệt độ ổn định.1",
+        "exact": false,
+        "edits": 1,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "1:10",
+        "type": "text",
+        "expected": "Chú thích: không dùng số liệu thật.",
+        "actual": "Chú thích: không dùng số liệu thật.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:11",
+        "type": "formula",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "1:12",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:2",
+        "type": "text",
+        "expected": "02. Dọc bờ hồ buổi sớm",
+        "actual": "02. Dọc bờ hồ buổi sớm",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:3",
+        "type": "text",
+        "expected": "Lá bèo dịch sang mép trái.",
+        "actual": "Lá bèo dịch sang mép trái.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:4",
+        "type": "text",
+        "expected": "Mặt nước phản chiếu ánh bạc.",
+        "actual": "Mặt nước phản chiếu ánh bạc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:6",
+        "type": "formula",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{~8~}{~21~}~}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "2:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:2",
+        "type": "text",
+        "expected": "03. Những phép thử nhỏ",
+        "actual": "03. Những phép thử nhỏ",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:3",
+        "type": "text",
+        "expected": "Giữ cốc thẳng khi rót.",
+        "actual": "Giữ cốc thẳng khi rót.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:4",
+        "type": "text",
+        "expected": "Đặt mẫu cạnh đèn bàn.",
+        "actual": "Đặt mẫu cạnh đèn bàn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:5",
+        "type": "text",
+        "expected": "1. Quan sát trước khi ghi.",
+        "actual": "1. Quan sát trước khi ghi.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:6",
+        "type": "formula",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "3:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:2",
+        "type": "text",
+        "expected": "04. Góc quan sát thiên văn",
+        "actual": "04. Góc quan sát thiên văn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:3",
+        "type": "text",
+        "expected": "Đĩa giấy xoay qua vạch xanh.",
+        "actual": "Đĩa giấy xoay qua vạch xanh.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:4",
+        "type": "text",
+        "expected": "Chấm sáng nằm sát đường tròn.",
+        "actual": "Chấm sáng nằm sát đường tròn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:5",
+        "type": "text",
+        "expected": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "actual": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:6",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:7",
+        "type": "formula",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "4:8",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:2",
+        "type": "text",
+        "expected": "05. Một vòng dây dẫn",
+        "actual": "05. Một vòng dây dẫn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:3",
+        "type": "text",
+        "expected": "Đổi chiều dòng điện sau ba lượt.",
+        "actual": "Đổi chiều dòng điện sau ba lượt.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:4",
+        "type": "text",
+        "expected": "Đồng hồ chỉ 0,35 A.",
+        "actual": "Đồng hồ chỉ 0,35 A.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:5",
+        "type": "text",
+        "expected": "Ghép chữ: filter, affiche, flux.",
+        "actual": "Ghép chữ: filter, affiche, flux.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:6",
+        "type": "formula",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "5:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:2",
+        "type": "text",
+        "expected": "06. Mô hình cửa sông",
+        "actual": "06. Mô hình cửa sông",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:3",
+        "type": "text",
+        "expected": "Dòng nước đục tiến về phía đông.",
+        "actual": "Dòng nước đục tiến về phía đông.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:4",
+        "type": "text",
+        "expected": "Tháng chín có hai ngày gió lớn.",
+        "actual": "Tháng chín có hai ngày gió lớn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:6",
+        "type": "formula",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\quad{\\frac{12}{31}}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "6:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:2",
+        "type": "text",
+        "expected": "07. Sổ tay đo ma sát",
+        "actual": "07. Sổ tay đo ma sát",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:3",
+        "type": "text",
+        "expected": "Vật trượt qua dải nỉ mỏng.",
+        "actual": "Vật trượt qua dải nỉ mỏng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:4",
+        "type": "text",
+        "expected": "Giữ nguyên góc nghiêng.",
+        "actual": "Giữ nguyên góc nghiêng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:5",
+        "type": "formula",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "7:6",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:2",
+        "type": "text",
+        "expected": "08. Vệt sáng dưới mái hiên",
+        "actual": "08. Vệt sáng dưới mái hiên",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:3",
+        "type": "text",
+        "expected": "Ô kính phủ một lớp bụi mờ.",
+        "actual": "Ô kính phủ một lớp bụi mờ.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:4",
+        "type": "text",
+        "expected": "Đốm sáng dịch về góc cửa.",
+        "actual": "Đốm sáng dịch về góc cửa.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:6",
+        "type": "formula",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "8:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      }
+    ],
+    "page_source": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100.0,
+      "wilson95_pct": [
+        67.5592,
+        100.0
+      ]
+    },
+    "text_exact": {
+      "correct": 52,
+      "total": 53,
+      "pct": 98.1132,
+      "wilson95_pct": [
+        90.0571,
+        99.6662
+      ]
+    },
+    "text_cer": {
+      "edits": 46,
+      "chars": 1192,
+      "pct": 3.8591
+    },
+    "unmatched_text_outputs": 3,
+    "text_error_groups": {
+      "other": 1
+    },
+    "reading_order": {
+      "text_positions_correct": 41,
+      "text_positions_total": 53,
+      "all_positions_correct": 44,
+      "all_positions_total": 61,
+      "pairs_correct": 150,
+      "pairs_total": 161
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      },
+      "recall": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      }
+    },
+    "formula_token_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_safe_normalized_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_raw_outputs": 8,
+    "formula_error_groups": {
+      "other": 4
+    },
+    "formula_meaning_review": {
+      "confirmed_changes": 0,
+      "reviewed_nonmatches": 0,
+      "nonmatches_unreviewed": [
+        "2:6",
+        "4:7",
+        "6:6",
+        "8:6"
+      ],
+      "categories": {}
+    },
+    "by_body_font": {
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 52,
+          "total": 53,
+          "pct": 98.1132,
+          "wilson95_pct": [
+            90.0571,
+            99.6662
+          ]
+        },
+        "text_cer": {
+          "edits": 46,
+          "chars": 1192,
+          "pct": 3.8591
+        },
+        "page_source": {
+          "correct": 8,
+          "total": 8,
+          "pct": 100.0,
+          "wilson95_pct": [
+            67.5592,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 8,
+            "total": 8,
+            "pct": 100.0,
+            "wilson95_pct": [
+              67.5592,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 8,
+            "total": 8,
+            "pct": 100.0,
+            "wilson95_pct": [
+              67.5592,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 4,
+          "total": 8,
+          "pct": 50.0,
+          "wilson95_pct": [
+            21.5216,
+            78.4784
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 4,
+          "total": 8,
+          "pct": 50.0,
+          "wilson95_pct": [
+            21.5216,
+            78.4784
+          ]
+        }
+      }
+    },
+    "by_formula_placement": {
+      "inline": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      },
+      "display": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      }
+    },
+    "symbol_expected": 3,
+    "symbol_review_region_count": 3,
+    "fraction_meaning": [
+      {
+        "id": "1:11",
+        "verdict": "unchanged",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}"
+      },
+      {
+        "id": "2:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{8}{21}",
+        "actual": "1\\mathrm{~\\frac{~8~}{~21~}~}"
+      },
+      {
+        "id": "3:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}"
+      },
+      {
+        "id": "4:7",
+        "verdict": "undetermined",
+        "expected": "\\frac{5}{18}",
+        "actual": "1\\frac{5}{18}"
+      },
+      {
+        "id": "5:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}"
+      },
+      {
+        "id": "6:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{12}{31}",
+        "actual": "1\\quad{\\frac{12}{31}}"
+      },
+      {
+        "id": "7:5",
+        "verdict": "unchanged",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}"
+      },
+      {
+        "id": "8:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{23}{37}",
+        "actual": "1\\frac{23}{37}"
+      }
+    ],
+    "fraction_meaning_counts": {
+      "unchanged": 4,
+      "undetermined": 4
+    }
+  },
+  "windows-export.pdf": {
+    "schema": 1,
+    "group": "windows-export.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 2,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 3,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 4,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 5,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 6,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 7,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 8,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      }
+    ],
+    "cases": [
+      {
+        "id": "1:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:2",
+        "type": "text",
+        "expected": "01. Phòng thí nghiệm của lớp",
+        "actual": "01. Phòng thí nghiệm của lớp",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:3",
+        "type": "text",
+        "expected": "Đổ 18,4 mL dung dịch vào ống.",
+        "actual": "Đổ 18,4 mL dung dịch vào ống.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:4",
+        "type": "text",
+        "expected": "Nhiệt kế chỉ 23,7 °C.",
+        "actual": "Nhiệt kế chỉ 23,7 °C.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:5",
+        "type": "text",
+        "expected": "Mẫu",
+        "actual": "Mẫu",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:6",
+        "type": "text",
+        "expected": "Số đo",
+        "actual": "Số đo",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:7",
+        "type": "text",
+        "expected": "ống",
+        "actual": "ống",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:8",
+        "type": "text",
+        "expected": "18,4 mL",
+        "actual": "18,4 mL",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:9",
+        "type": "text",
+        "expected": "Điều kiện: nhiệt độ ổn định.",
+        "actual": "Điều kiện: nhiệt độ ổn định.1",
+        "exact": false,
+        "edits": 1,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "1:10",
+        "type": "text",
+        "expected": "Chú thích: không dùng số liệu thật.",
+        "actual": "Chú thích: không dùng số liệu thật.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:11",
+        "type": "formula",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "1:12",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:2",
+        "type": "text",
+        "expected": "02. Dọc bờ hồ buổi sớm",
+        "actual": "02. Dọc bờ hồ buổi sớm",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:3",
+        "type": "text",
+        "expected": "Lá bèo dịch sang mép trái.",
+        "actual": "Lá bèo dịch sang mép trái.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:4",
+        "type": "text",
+        "expected": "Mặt nước phản chiếu ánh bạc.",
+        "actual": "Mặt nước phản chiếu ánh bạc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:6",
+        "type": "formula",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "2:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:2",
+        "type": "text",
+        "expected": "03. Những phép thử nhỏ",
+        "actual": "03. Những phép thử nhỏ",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:3",
+        "type": "text",
+        "expected": "Giữ cốc thẳng khi rót.",
+        "actual": "Giữ cốc thẳng khi rót.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:4",
+        "type": "text",
+        "expected": "Đặt mẫu cạnh đèn bàn.",
+        "actual": "Đặt mẫu cạnh đèn bàn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:5",
+        "type": "text",
+        "expected": "1. Quan sát trước khi ghi.",
+        "actual": "1. Quan sát trước khi ghi.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:6",
+        "type": "formula",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "3:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:2",
+        "type": "text",
+        "expected": "04. Góc quan sát thiên văn",
+        "actual": "04. Góc quan sát thiên văn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:3",
+        "type": "text",
+        "expected": "Đĩa giấy xoay qua vạch xanh.",
+        "actual": "Đĩa giấy xoay qua vạch xanh.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:4",
+        "type": "text",
+        "expected": "Chấm sáng nằm sát đường tròn.",
+        "actual": "Chấm sáng nằm sát đường tròn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:5",
+        "type": "text",
+        "expected": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "actual": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:6",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:7",
+        "type": "formula",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "4:8",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:2",
+        "type": "text",
+        "expected": "05. Một vòng dây dẫn",
+        "actual": "05. Một vòng dây dẫn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:3",
+        "type": "text",
+        "expected": "Đổi chiều dòng điện sau ba lượt.",
+        "actual": "Đổi chiều dòng điện sau ba lượt.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:4",
+        "type": "text",
+        "expected": "Đồng hồ chỉ 0,35 A.",
+        "actual": "Đồng hồ chỉ 0,35 A.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:5",
+        "type": "text",
+        "expected": "Ghép chữ: filter, affiche, flux.",
+        "actual": "Ghép chữ: filter, affiche, flux.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:6",
+        "type": "formula",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "5:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:2",
+        "type": "text",
+        "expected": "06. Mô hình cửa sông",
+        "actual": "06. Mô hình cửa sông",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:3",
+        "type": "text",
+        "expected": "Dòng nước đục tiến về phía đông.",
+        "actual": "Dòng nước đục tiến về phía đông.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:4",
+        "type": "text",
+        "expected": "Tháng chín có hai ngày gió lớn.",
+        "actual": "Tháng chín có hai ngày gió lớn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:6",
+        "type": "formula",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "6:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:2",
+        "type": "text",
+        "expected": "07. Sổ tay đo ma sát",
+        "actual": "07. Sổ tay đo ma sát",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:3",
+        "type": "text",
+        "expected": "Vật trượt qua dải nỉ mỏng.",
+        "actual": "Vật trượt qua dải nỉ mỏng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:4",
+        "type": "text",
+        "expected": "Giữ nguyên góc nghiêng.",
+        "actual": "Giữ nguyên góc nghiêng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:5",
+        "type": "formula",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "7:6",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:2",
+        "type": "text",
+        "expected": "08. Vệt sáng dưới mái hiên",
+        "actual": "08. Vệt sáng dưới mái hiên",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:3",
+        "type": "text",
+        "expected": "Ô kính phủ một lớp bụi mờ.",
+        "actual": "Ô kính phủ một lớp bụi mờ.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:4",
+        "type": "text",
+        "expected": "Đốm sáng dịch về góc cửa.",
+        "actual": "Đốm sáng dịch về góc cửa.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:6",
+        "type": "formula",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "8:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      }
+    ],
+    "page_source": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100.0,
+      "wilson95_pct": [
+        67.5592,
+        100.0
+      ]
+    },
+    "text_exact": {
+      "correct": 52,
+      "total": 53,
+      "pct": 98.1132,
+      "wilson95_pct": [
+        90.0571,
+        99.6662
+      ]
+    },
+    "text_cer": {
+      "edits": 48,
+      "chars": 1192,
+      "pct": 4.0268
+    },
+    "unmatched_text_outputs": 3,
+    "text_error_groups": {
+      "other": 1
+    },
+    "reading_order": {
+      "text_positions_correct": 49,
+      "text_positions_total": 53,
+      "all_positions_correct": 47,
+      "all_positions_total": 61,
+      "pairs_correct": 158,
+      "pairs_total": 161
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      },
+      "recall": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      }
+    },
+    "formula_token_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_safe_normalized_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_raw_outputs": 8,
+    "formula_error_groups": {
+      "other": 4,
+      "unit": 4
+    },
+    "formula_meaning_review": {
+      "confirmed_changes": 0,
+      "reviewed_nonmatches": 0,
+      "nonmatches_unreviewed": [
+        "2:6",
+        "4:7",
+        "6:6",
+        "8:6"
+      ],
+      "categories": {}
+    },
+    "by_body_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 12,
+          "total": 12,
+          "pct": 100.0,
+          "wilson95_pct": [
+            75.7506,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 275,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 11,
+          "total": 11,
+          "pct": 100.0,
+          "wilson95_pct": [
+            74.1167,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 47,
+          "chars": 252,
+          "pct": 18.6508
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        }
+      },
+      "Cambria": {
+        "text_exact": {
+          "correct": 13,
+          "total": 13,
+          "pct": 100.0,
+          "wilson95_pct": [
+            77.1905,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 311,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 16,
+          "total": 17,
+          "pct": 94.1176,
+          "wilson95_pct": [
+            73.018,
+            98.954
+          ]
+        },
+        "text_cer": {
+          "edits": 1,
+          "chars": 354,
+          "pct": 0.2825
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        }
+      }
+    },
+    "by_formula_placement": {
+      "inline": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      },
+      "display": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      }
+    },
+    "symbol_expected": 3,
+    "symbol_review_region_count": 1,
+    "fraction_meaning": [
+      {
+        "id": "1:11",
+        "verdict": "unchanged",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}"
+      },
+      {
+        "id": "2:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}"
+      },
+      {
+        "id": "3:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}"
+      },
+      {
+        "id": "4:7",
+        "verdict": "undetermined",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}"
+      },
+      {
+        "id": "5:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}"
+      },
+      {
+        "id": "6:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}"
+      },
+      {
+        "id": "7:5",
+        "verdict": "unchanged",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}"
+      },
+      {
+        "id": "8:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}"
+      }
+    ],
+    "fraction_meaning_counts": {
+      "unchanged": 4,
+      "undetermined": 4
+    }
+  },
+  "windows-print.pdf": {
+    "schema": 1,
+    "group": "windows-print.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 2,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 3,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 4,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 5,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 6,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 7,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 8,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      }
+    ],
+    "cases": [
+      {
+        "id": "1:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:2",
+        "type": "text",
+        "expected": "01. Phòng thí nghiệm của lớp",
+        "actual": "01. Phòng thí nghiệm của lớp",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:3",
+        "type": "text",
+        "expected": "Đổ 18,4 mL dung dịch vào ống.",
+        "actual": "Đổ 18,4 mL dung dịch vào ống.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:4",
+        "type": "text",
+        "expected": "Nhiệt kế chỉ 23,7 °C.",
+        "actual": "Nhiệt kế chỉ 23,7 °C.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:5",
+        "type": "text",
+        "expected": "Mẫu",
+        "actual": "Mẫu",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:6",
+        "type": "text",
+        "expected": "Số đo",
+        "actual": "Số đo",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:7",
+        "type": "text",
+        "expected": "ống",
+        "actual": "ống",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:8",
+        "type": "text",
+        "expected": "18,4 mL",
+        "actual": "18,4 mL",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:9",
+        "type": "text",
+        "expected": "Điều kiện: nhiệt độ ổn định.",
+        "actual": "Điều kiện: nhiệt độ ổn định.1",
+        "exact": false,
+        "edits": 1,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "1:10",
+        "type": "text",
+        "expected": "Chú thích: không dùng số liệu thật.",
+        "actual": "Chú thích: không dùng số liệu thật.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:11",
+        "type": "formula",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "1:12",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:2",
+        "type": "text",
+        "expected": "02. Dọc bờ hồ buổi sớm",
+        "actual": "02. Dọc bờ hồ buổi sớm",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:3",
+        "type": "text",
+        "expected": "Lá bèo dịch sang mép trái.",
+        "actual": "Lá bèo dịch sang mép trái.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:4",
+        "type": "text",
+        "expected": "Mặt nước phản chiếu ánh bạc.",
+        "actual": "Mặt nước phản chiếu ánh bạc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:6",
+        "type": "formula",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "2:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:2",
+        "type": "text",
+        "expected": "03. Những phép thử nhỏ",
+        "actual": "03. Những phép thử nhỏ",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:3",
+        "type": "text",
+        "expected": "Giữ cốc thẳng khi rót.",
+        "actual": "Giữ cốc thẳng khi rót.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:4",
+        "type": "text",
+        "expected": "Đặt mẫu cạnh đèn bàn.",
+        "actual": "Đặt mẫu cạnh đèn bàn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:5",
+        "type": "text",
+        "expected": "1. Quan sát trước khi ghi.",
+        "actual": "1. Quan sát trước khi ghi.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:6",
+        "type": "formula",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "3:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:2",
+        "type": "text",
+        "expected": "04. Góc quan sát thiên văn",
+        "actual": "04. Góc quan sát thiên văn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:3",
+        "type": "text",
+        "expected": "Đĩa giấy xoay qua vạch xanh.",
+        "actual": "Đĩa giấy xoay qua vạch xanh.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:4",
+        "type": "text",
+        "expected": "Chấm sáng nằm sát đường tròn.",
+        "actual": "Chấm sáng nằm sát đường tròn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:5",
+        "type": "text",
+        "expected": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "actual": "Ghi chú trong hộp: chỉ đo ban ngày.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:6",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:7",
+        "type": "formula",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "4:8",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:2",
+        "type": "text",
+        "expected": "05. Một vòng dây dẫn",
+        "actual": "05. Một vòng dây dẫn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:3",
+        "type": "text",
+        "expected": "Đổi chiều dòng điện sau ba lượt.",
+        "actual": "Đổi chiều dòng điện sau ba lượt.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:4",
+        "type": "text",
+        "expected": "Đồng hồ chỉ 0,35 A.",
+        "actual": "Đồng hồ chỉ 0,35 A.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:5",
+        "type": "text",
+        "expected": "Ghép chữ: filter, affiche, flux.",
+        "actual": "Ghép chữ: filter, affiche, flux.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:6",
+        "type": "formula",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "5:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:2",
+        "type": "text",
+        "expected": "06. Mô hình cửa sông",
+        "actual": "06. Mô hình cửa sông",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:3",
+        "type": "text",
+        "expected": "Dòng nước đục tiến về phía đông.",
+        "actual": "Dòng nước đục tiến về phía đông.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:4",
+        "type": "text",
+        "expected": "Tháng chín có hai ngày gió lớn.",
+        "actual": "Tháng chín có hai ngày gió lớn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:6",
+        "type": "formula",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "6:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:2",
+        "type": "text",
+        "expected": "07. Sổ tay đo ma sát",
+        "actual": "07. Sổ tay đo ma sát",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:3",
+        "type": "text",
+        "expected": "Vật trượt qua dải nỉ mỏng.",
+        "actual": "Vật trượt qua dải nỉ mỏng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:4",
+        "type": "text",
+        "expected": "Giữ nguyên góc nghiêng.",
+        "actual": "Giữ nguyên góc nghiêng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:5",
+        "type": "formula",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "7:6",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:1",
+        "type": "text",
+        "expected": "Tập quan sát tự soạn",
+        "actual": "Tập quan sát tự soạn",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:2",
+        "type": "text",
+        "expected": "08. Vệt sáng dưới mái hiên",
+        "actual": "08. Vệt sáng dưới mái hiên",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:3",
+        "type": "text",
+        "expected": "Ô kính phủ một lớp bụi mờ.",
+        "actual": "Ô kính phủ một lớp bụi mờ.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:4",
+        "type": "text",
+        "expected": "Đốm sáng dịch về góc cửa.",
+        "actual": "Đốm sáng dịch về góc cửa.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:5",
+        "type": "text",
+        "expected": "Tỷ phần bằng",
+        "actual": "Tỷ phần bằng",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:6",
+        "type": "formula",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other",
+          "unit"
+        ]
+      },
+      {
+        "id": "8:7",
+        "type": "text",
+        "expected": "Gọn PDF — bản kiểm định R5",
+        "actual": "Gọn PDF — bản kiểm định R5",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      }
+    ],
+    "page_source": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100.0,
+      "wilson95_pct": [
+        67.5592,
+        100.0
+      ]
+    },
+    "text_exact": {
+      "correct": 52,
+      "total": 53,
+      "pct": 98.1132,
+      "wilson95_pct": [
+        90.0571,
+        99.6662
+      ]
+    },
+    "text_cer": {
+      "edits": 46,
+      "chars": 1192,
+      "pct": 3.8591
+    },
+    "unmatched_text_outputs": 3,
+    "text_error_groups": {
+      "other": 1
+    },
+    "reading_order": {
+      "text_positions_correct": 49,
+      "text_positions_total": 53,
+      "all_positions_correct": 47,
+      "all_positions_total": 61,
+      "pairs_correct": 158,
+      "pairs_total": 161
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      },
+      "recall": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      }
+    },
+    "formula_token_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_safe_normalized_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_raw_outputs": 8,
+    "formula_error_groups": {
+      "other": 4,
+      "unit": 4
+    },
+    "formula_meaning_review": {
+      "confirmed_changes": 0,
+      "reviewed_nonmatches": 0,
+      "nonmatches_unreviewed": [
+        "2:6",
+        "4:7",
+        "6:6",
+        "8:6"
+      ],
+      "categories": {}
+    },
+    "by_body_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 12,
+          "total": 12,
+          "pct": 100.0,
+          "wilson95_pct": [
+            75.7506,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 275,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 11,
+          "total": 11,
+          "pct": 100.0,
+          "wilson95_pct": [
+            74.1167,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 45,
+          "chars": 252,
+          "pct": 17.8571
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        }
+      },
+      "Cambria": {
+        "text_exact": {
+          "correct": 13,
+          "total": 13,
+          "pct": 100.0,
+          "wilson95_pct": [
+            77.1905,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 311,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 0,
+          "total": 2,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            65.762
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 16,
+          "total": 17,
+          "pct": 94.1176,
+          "wilson95_pct": [
+            73.018,
+            98.954
+          ]
+        },
+        "text_cer": {
+          "edits": 1,
+          "chars": 354,
+          "pct": 0.2825
+        },
+        "page_source": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_detection": {
+          "min_iou": 0.5,
+          "precision": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "total": 2,
+            "pct": 100.0,
+            "wilson95_pct": [
+              34.238,
+              100.0
+            ]
+          }
+        },
+        "formula_token_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "formula_safe_normalized_exact": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        }
+      }
+    },
+    "by_formula_placement": {
+      "inline": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      },
+      "display": {
+        "min_iou": 0.5,
+        "precision": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "recall": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        }
+      }
+    },
+    "symbol_expected": 3,
+    "symbol_review_region_count": 3,
+    "fraction_meaning": [
+      {
+        "id": "1:11",
+        "verdict": "unchanged",
+        "expected": "\\frac{13}{16}",
+        "actual": "\\frac{13}{16}"
+      },
+      {
+        "id": "2:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{8}{21}",
+        "actual": "\\mathbf{g}\\frac{8}{21}"
+      },
+      {
+        "id": "3:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{11}{24}",
+        "actual": "\\frac{11}{24}"
+      },
+      {
+        "id": "4:7",
+        "verdict": "undetermined",
+        "expected": "\\frac{5}{18}",
+        "actual": "\\mathbf{g}\\frac{5}{18}"
+      },
+      {
+        "id": "5:6",
+        "verdict": "unchanged",
+        "expected": "\\frac{17}{29}",
+        "actual": "\\frac{17}{29}"
+      },
+      {
+        "id": "6:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{12}{31}",
+        "actual": "\\mathbf{g}\\frac{12}{31}"
+      },
+      {
+        "id": "7:5",
+        "verdict": "unchanged",
+        "expected": "\\frac{19}{34}",
+        "actual": "\\frac{19}{34}"
+      },
+      {
+        "id": "8:6",
+        "verdict": "undetermined",
+        "expected": "\\frac{23}{37}",
+        "actual": "\\mathtt{g}\\frac{23}{37}"
+      }
+    ],
+    "fraction_meaning_counts": {
+      "unchanged": 4,
+      "undetermined": 4
+    }
+  }
+}
