@@ -1,0 +1,260 @@
+{
+  "truyen-am-export.pdf": {
+    "truyen-am-1-m0": {
+      "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+      "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "truyen-am-1-m5": {
+      "expected": "\\frac{11,167}{173}",
+      "actual": "\\frac{11{,}167}{173}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    },
+    "truyen-am-2-m1": {
+      "expected": "\\sqrt{179}+s",
+      "actual": "{\\sqrt{179}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "truyen-am-3-m0": {
+      "expected": "5\\frac{1}{199}",
+      "actual": "5{\\frac{1}{199}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "truyen-am-3-m1": {
+      "expected": "5\\times \\frac{1}{199}",
+      "actual": "5\\times{\\frac{1}{199}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; dấu nhân hiện rõ và vẫn đứng ngoài phân số."
+    },
+    "truyen-am-3-m2": {
+      "expected": "\\phi=13,197",
+      "actual": "\\varphi=13{,}197",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "truyen-am-3-m5": {
+      "expected": "0\\frac{193}{197}",
+      "actual": "0{\\frac{193}{197}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "truyen-am-4-m0": {
+      "expected": "\\mu=14,223",
+      "actual": "\\mu=14{,}223",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  },
+  "truyen-am-print.pdf": {
+    "truyen-am-1-m0": {
+      "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+      "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "truyen-am-1-m5": {
+      "expected": "\\frac{11,167}{173}",
+      "actual": "\\frac{11{,}167}{173}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    },
+    "truyen-am-2-m1": {
+      "expected": "\\sqrt{179}+s",
+      "actual": "{\\sqrt{179}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "truyen-am-3-m0": {
+      "expected": "5\\frac{1}{199}",
+      "actual": "5{\\frac{1}{199}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "truyen-am-3-m2": {
+      "expected": "\\phi=13,197",
+      "actual": "\\varphi=13{,}197",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "truyen-am-3-m5": {
+      "expected": "0\\frac{193}{197}",
+      "actual": "0{\\frac{193}{197}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "truyen-am-4-m0": {
+      "expected": "\\mu=14,223",
+      "actual": "\\mu=14{,}223",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  },
+  "vuon-truong-export.pdf": {
+    "vuon-truong-1-m0": {
+      "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+      "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "vuon-truong-2-m1": {
+      "expected": "\\sqrt{241}+s",
+      "actual": "{\\sqrt{241}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "vuon-truong-3-m0": {
+      "expected": "5\\frac{1}{271}",
+      "actual": "5{\\frac{1}{271}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "vuon-truong-3-m2": {
+      "expected": "\\phi=13,269",
+      "actual": "\\varphi=13{,}269",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "vuon-truong-3-m5": {
+      "expected": "0\\frac{263}{269}",
+      "actual": "0{\\frac{263}{269}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "vuon-truong-4-m0": {
+      "expected": "\\mu=14,281",
+      "actual": "\\mu=14{,}281",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  },
+  "vuon-truong-print.pdf": {
+    "vuon-truong-1-m0": {
+      "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+      "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "vuon-truong-1-m5": {
+      "expected": "\\frac{11,233}{239}",
+      "actual": "\\frac{11{,}233}{239}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    },
+    "vuon-truong-2-m1": {
+      "expected": "\\sqrt{241}+s",
+      "actual": "{\\sqrt{241}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "vuon-truong-3-m0": {
+      "expected": "5\\frac{1}{271}",
+      "actual": "5{\\frac{1}{271}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "vuon-truong-3-m2": {
+      "expected": "\\phi=13,269",
+      "actual": "\\varphi=13{,}269",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "vuon-truong-3-m5": {
+      "expected": "0\\frac{263}{269}",
+      "actual": "0{\\frac{263}{269}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "vuon-truong-4-m0": {
+      "expected": "\\mu=14,281",
+      "actual": "\\mu=14{,}281",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  },
+  "binh-nhiet-export.pdf": {
+    "binh-nhiet-1-m0": {
+      "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+      "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "binh-nhiet-2-m1": {
+      "expected": "\\sqrt{313}+s",
+      "actual": "{\\sqrt{313}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "binh-nhiet-3-m0": {
+      "expected": "5\\frac{1}{349}",
+      "actual": "5{\\frac{1}{349}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "binh-nhiet-3-m2": {
+      "expected": "\\phi=13,347",
+      "actual": "\\varphi=13{,}347",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "binh-nhiet-3-m5": {
+      "expected": "0\\frac{337}{347}",
+      "actual": "0{\\frac{337}{347}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "binh-nhiet-4-m0": {
+      "expected": "\\mu=14,359",
+      "actual": "\\mu=14{,}359",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  },
+  "binh-nhiet-print.pdf": {
+    "binh-nhiet-1-m0": {
+      "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+      "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+      "verdict": "equivalent",
+      "reason": "Cặp ngoặc nhọn bên trong cặp ngoặc tròn chỉ bọc nguyên phân số; mũ vẫn áp dụng toàn bộ phân số."
+    },
+    "binh-nhiet-1-m5": {
+      "expected": "\\frac{11,307}{311}",
+      "actual": "\\frac{11{,}307}{311}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    },
+    "binh-nhiet-2-m1": {
+      "expected": "\\sqrt{313}+s",
+      "actual": "{\\sqrt{313}}+s",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bao trọn căn; hạng cộng vẫn nằm ngoài căn."
+    },
+    "binh-nhiet-3-m0": {
+      "expected": "5\\frac{1}{349}",
+      "actual": "5{\\frac{1}{349}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "binh-nhiet-3-m2": {
+      "expected": "\\phi=13,347",
+      "actual": "\\varphi=13{,}347",
+      "verdict": "changed",
+      "reason": "Ký hiệu gốc phi và ký hiệu nhận dạng varphi khác nhau; chấm bảo thủ là đổi ký hiệu biến, không tự coi là cùng biến."
+    },
+    "binh-nhiet-3-m5": {
+      "expected": "0\\frac{337}{347}",
+      "actual": "0{\\frac{337}{347}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ bọc phân số; hệ số/hỗn số phía trước và tử/mẫu không đổi."
+    },
+    "binh-nhiet-4-m0": {
+      "expected": "\\mu=14,359",
+      "actual": "\\mu=14{,}359",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhọn chỉ ép dấu phẩy thập phân liền số; giá trị vẫn dùng đúng dấu phẩy."
+    }
+  }
+}

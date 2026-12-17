@@ -1,0 +1,6650 @@
+{
+  "truyen-am-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 244,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 23,
+        "total": 26,
+        "pct": 88.4615,
+        "wilson95_pct": [
+          71.0241,
+          95.9968
+        ]
+      },
+      "recall": {
+        "correct": 23,
+        "total": 24,
+        "pct": 95.8333,
+        "wilson95_pct": [
+          79.7582,
+          99.2607
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "plusm_token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 22,
+        "pct": 4.5455,
+        "wilson95_pct": [
+          0.8069,
+          21.798
+        ]
+      },
+      "missing_or_not_run": 1,
+      "unreviewed": 0,
+      "unchecked": 3,
+      "sources": {
+        "plusm": 12,
+        "both_agree": 10,
+        "plusm_disagrees": 1,
+        "none": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "plusm": 8,
+          "both_agree": 4
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 10,
+          "pct": 10.0,
+          "wilson95_pct": [
+            1.7876,
+            40.415
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 1,
+        "sources": {
+          "plusm": 4,
+          "both_agree": 6,
+          "plusm_disagrees": 1,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 64,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "truyen-am-1-m0",
+        "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+        "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{163}{167}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "truyen-am-1-m1",
+        "expected": "\\frac{163^{3}}{167}",
+        "actual": "\\frac{163^{3}}{167}",
+        "raw_plusm": "\\frac{163^{3}}{167}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": "(-R)^{3}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": "R_{3+1}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-1-m5",
+        "expected": "\\frac{11,167}{173}",
+        "actual": "\\frac{11{,}167}{173}",
+        "raw_plusm": "\\frac{11{,}167}{173}",
+        "rebuilt": "\\frac{11,167}{173}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "truyen-am-2-m0",
+        "expected": "\\sqrt{179+s}",
+        "actual": "\\sqrt{179+s}",
+        "raw_plusm": "\\sqrt{179+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m1",
+        "expected": "\\sqrt{179}+s",
+        "actual": "{\\sqrt{179}}+s",
+        "raw_plusm": "{\\sqrt{179}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": "s_{4+1}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m5",
+        "expected": "\\theta_{191}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none",
+        "review_state": "missing_region",
+        "review_reason": null
+      },
+      {
+        "id": "truyen-am-3-m0",
+        "expected": "5\\frac{1}{199}",
+        "actual": "5{\\frac{1}{199}}",
+        "raw_plusm": "5{\\frac{1}{199}}",
+        "rebuilt": "5\\frac{1}{199}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-3-m1",
+        "expected": "5\\times \\frac{1}{199}",
+        "actual": "5\\times{\\frac{1}{199}}",
+        "raw_plusm": "5\\times{\\frac{1}{199}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-3-m2",
+        "expected": "\\phi=13,197",
+        "actual": "\\varphi=13{,}197",
+        "raw_plusm": "\\varphi=13{,}197",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "truyen-am-3-m3",
+        "expected": "\\frac{199}{193+197}",
+        "actual": "\\frac{199}{193+197}",
+        "raw_plusm": "\\frac{199}{193+197}",
+        "rebuilt": "\\frac{199}{193+197}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-3-m4",
+        "expected": "q_{199}",
+        "actual": "q_{199}",
+        "raw_plusm": "q_{199}",
+        "rebuilt": "q_{199}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-3-m5",
+        "expected": "0\\frac{193}{197}",
+        "actual": "0{\\frac{193}{197}}",
+        "raw_plusm": "0{\\frac{193}{197}}",
+        "rebuilt": "0\\frac{193}{197}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m0",
+        "expected": "\\mu=14,223",
+        "actual": "\\mu=14{,}223",
+        "raw_plusm": "\\mu=14{,}223",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "truyen-am-4-m1",
+        "expected": "\\frac{\\frac{211}{227}}{223}",
+        "actual": "\\frac{\\frac{211}{227}}{223}",
+        "raw_plusm": "\\frac{\\frac{211}{227}}{223}",
+        "rebuilt": "\\frac{\\frac{211}{227}}{223}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": "t^{6}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m3",
+        "expected": "\\frac{211-223}{227}",
+        "actual": "\\frac{211-223}{227}",
+        "raw_plusm": "\\frac{211-223}{227}",
+        "rebuilt": "\\frac{211-223}{227}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.80999755859375,
+          160.31685711956027,
+          247.46515753650667,
+          168.36489708137515
+        ],
+        "nearest_formula_iou": 0.04398717834691971,
+        "nearest_formula_id": "truyen-am-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{\\frac{3}{-1}}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0010",
+        "page": 2,
+        "bbox_pt": [
+          296.2099914550781,
+          597.7398363676072,
+          302.4255114336014,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2739493154897813,
+        "nearest_formula_id": "truyen-am-2-m5",
+        "prediction": {
+          "pdf_characters": "𝜃",
+          "raw_plusm": "\\theta_{19}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0011",
+        "page": 2,
+        "bbox_pt": [
+          301.8500061035156,
+          602.356835146904,
+          315.60644603824613,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.4020438039848069,
+        "nearest_formula_id": "truyen-am-2-m5",
+        "prediction": {
+          "extra": [
+            {
+              "char": "θ",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "191",
+          "raw_plusm": "\\theta_{191}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "different",
+          "spans": [
+            {
+              "char": "θ",
+              "end": 6,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        },
+        "review_state": "different"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 941.8360000126995,
+        "elapsed_ms": 901.9200000000001,
+        "extract_ms": 7.8216,
+        "formula_candidates": 26,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 302.68780000000004,
+            "assemble_ms": 0.6172000000000001,
+            "extract_ms": 1.2872999999999999,
+            "page": 1,
+            "plan_ms": 0.0387,
+            "raster_ms": 300.7446
+          },
+          {
+            "active_excludes_shared_ocr_ms": 184.5601,
+            "assemble_ms": 0.4168,
+            "extract_ms": 1.0203,
+            "page": 2,
+            "plan_ms": 0.015099999999999999,
+            "raster_ms": 183.1079
+          },
+          {
+            "active_excludes_shared_ocr_ms": 182.3908,
+            "assemble_ms": 0.5435,
+            "extract_ms": 1.9959,
+            "page": 3,
+            "plan_ms": 0.012,
+            "raster_ms": 179.8394
+          },
+          {
+            "active_excludes_shared_ocr_ms": 178.198,
+            "assemble_ms": 0.4936,
+            "extract_ms": 1.0774000000000001,
+            "page": 4,
+            "plan_ms": 0.0086,
+            "raster_ms": 176.6184
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 300.7446
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 183.1079
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 179.8394
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 176.6184
+          }
+        ],
+        "peak_parent_working_set_bytes": 221573120,
+        "raster_ms": 841.0382,
+        "rasterized_bytes": 60067
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 13469.327499973588
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 31.786900013685226
+      },
+      "model_verify_ms": 300.60369999999995,
+      "model_init_ms": 1375.0538999999999,
+      "max_child_ws_bytes": 1035182080,
+      "warm_n": 26,
+      "warm_median_ms": 439.6306,
+      "warm_p95_ms": 524.886,
+      "warm_max_ms": 555.6413
+    },
+    "states": {
+      "image_required": 12,
+      "confirmed": 10,
+      "different": 1,
+      "missing_region": 1
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 14,
+      "total": 24,
+      "pct": 58.3333,
+      "wilson95_pct": [
+        38.8347,
+        75.5324
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 10,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        27.7533
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 22,
+      "pct": 4.5455,
+      "wilson95_pct": [
+        0.8069,
+        21.798
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "truyen-am-1-m0",
+          "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+          "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-1-m1",
+          "expected": "\\frac{163^{3}}{167}",
+          "actual": "\\frac{163^{3}}{167}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "truyen-am-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "truyen-am-2-m0",
+          "expected": "\\sqrt{179+s}",
+          "actual": "\\sqrt{179+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-2-m1",
+          "expected": "\\sqrt{179}+s",
+          "actual": "{\\sqrt{179}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "truyen-am-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "truyen-am-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "truyen-am-3-m0",
+          "expected": "5\\frac{1}{199}",
+          "actual": "5{\\frac{1}{199}}",
+          "judgement": "equivalent",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "truyen-am-3-m1",
+          "expected": "5\\times \\frac{1}{199}",
+          "actual": "5\\times{\\frac{1}{199}}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  },
+  "truyen-am-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 244,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 4,
+        "total": 24,
+        "pct": 16.6667,
+        "wilson95_pct": [
+          6.6787,
+          35.8531
+        ]
+      },
+      "plusm_token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 23,
+        "pct": 4.3478,
+        "wilson95_pct": [
+          0.7717,
+          20.9912
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 20,
+        "plusm_disagrees": 1,
+        "both_agree": 3
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 8,
+          "plusm_disagrees": 1,
+          "both_agree": 3
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 64,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "truyen-am-1-m0",
+        "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+        "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{163}{167}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "truyen-am-1-m1",
+        "expected": "\\frac{163^{3}}{167}",
+        "actual": "\\frac{163^{3}}{167}",
+        "raw_plusm": "\\frac{163^{3}}{167}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-1-m5",
+        "expected": "\\frac{11,167}{173}",
+        "actual": "\\frac{11{,}167}{173}",
+        "raw_plusm": "\\frac{11{,}167}{173}",
+        "rebuilt": "\\frac{11,167}{173}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "truyen-am-2-m0",
+        "expected": "\\sqrt{179+s}",
+        "actual": "\\sqrt{179+s}",
+        "raw_plusm": "\\sqrt{179+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m1",
+        "expected": "\\sqrt{179}+s",
+        "actual": "{\\sqrt{179}}+s",
+        "raw_plusm": "{\\sqrt{179}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-2-m5",
+        "expected": "\\theta_{191}",
+        "actual": "\\theta_{191}",
+        "raw_plusm": "\\theta_{191}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-3-m0",
+        "expected": "5\\frac{1}{199}",
+        "actual": "5{\\frac{1}{199}}",
+        "raw_plusm": "5{\\frac{1}{199}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-3-m1",
+        "expected": "5\\times \\frac{1}{199}",
+        "actual": "5\\times\\frac{1}{199}",
+        "raw_plusm": "5\\times\\frac{1}{199}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-3-m2",
+        "expected": "\\phi=13,197",
+        "actual": "\\varphi=13{,}197",
+        "raw_plusm": "\\varphi=13{,}197",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "truyen-am-3-m3",
+        "expected": "\\frac{199}{193+197}",
+        "actual": "\\frac{199}{193+197}",
+        "raw_plusm": "\\frac{199}{193+197}",
+        "rebuilt": "\\frac{199}{193+197}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-3-m4",
+        "expected": "q_{199}",
+        "actual": "q_{199}",
+        "raw_plusm": "q_{199}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-3-m5",
+        "expected": "0\\frac{193}{197}",
+        "actual": "0{\\frac{193}{197}}",
+        "raw_plusm": "0{\\frac{193}{197}}",
+        "rebuilt": "0\\frac{193}{197}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m0",
+        "expected": "\\mu=14,223",
+        "actual": "\\mu=14{,}223",
+        "raw_plusm": "\\mu=14{,}223",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "truyen-am-4-m1",
+        "expected": "\\frac{\\frac{211}{227}}{223}",
+        "actual": "\\frac{\\frac{211}{227}}{223}",
+        "raw_plusm": "\\frac{\\frac{211}{227}}{223}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "truyen-am-4-m3",
+        "expected": "\\frac{211-223}{227}",
+        "actual": "\\frac{211-223}{227}",
+        "raw_plusm": "\\frac{211-223}{227}",
+        "rebuilt": "\\frac{211-223}{227}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "truyen-am-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "truyen-am-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.75999450683594,
+          160.32475099110604,
+          247.3983146109581,
+          168.3415014824867
+        ],
+        "nearest_formula_iou": 0.043434702681777126,
+        "nearest_formula_id": "truyen-am-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{3\\choose-1}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 1012.718899990432,
+        "elapsed_ms": 967.7637,
+        "extract_ms": 13.09,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 313.2163,
+            "assemble_ms": 0.6635,
+            "extract_ms": 2.7199,
+            "page": 1,
+            "plan_ms": 0.04,
+            "raster_ms": 309.7929
+          },
+          {
+            "active_excludes_shared_ocr_ms": 198.25,
+            "assemble_ms": 0.4684,
+            "extract_ms": 2.5161,
+            "page": 2,
+            "plan_ms": 0.0144,
+            "raster_ms": 195.2511
+          },
+          {
+            "active_excludes_shared_ocr_ms": 197.2056,
+            "assemble_ms": 0.5448000000000001,
+            "extract_ms": 2.937,
+            "page": 3,
+            "plan_ms": 0.0165,
+            "raster_ms": 193.7073
+          },
+          {
+            "active_excludes_shared_ocr_ms": 188.2719,
+            "assemble_ms": 0.8746999999999999,
+            "extract_ms": 2.3925,
+            "page": 4,
+            "plan_ms": 0.0099,
+            "raster_ms": 184.9948
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 309.7929
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 195.2511
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 193.7073
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 184.9948
+          }
+        ],
+        "peak_parent_working_set_bytes": 205185024,
+        "raster_ms": 884.5516,
+        "rasterized_bytes": 58526
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 13290.943500003777
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 28.668000013567507
+      },
+      "model_verify_ms": 328.6024,
+      "model_init_ms": 1338.7785999999999,
+      "max_child_ws_bytes": 1034854400,
+      "warm_n": 25,
+      "warm_median_ms": 453.2939,
+      "warm_p95_ms": 535.4416,
+      "warm_max_ms": 545.0121
+    },
+    "states": {
+      "image_required": 20,
+      "different": 1,
+      "confirmed": 3
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 21,
+      "total": 24,
+      "pct": 87.5,
+      "wilson95_pct": [
+        68.9961,
+        95.6557
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 3,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        56.1497
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 23,
+      "pct": 4.3478,
+      "wilson95_pct": [
+        0.7717,
+        20.9912
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "truyen-am-1-m0",
+          "expected": "\\left(\\frac{163}{167}\\right)^{3}",
+          "actual": "\\left({\\frac{163}{167}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-1-m1",
+          "expected": "\\frac{163^{3}}{167}",
+          "actual": "\\frac{163^{3}}{167}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "truyen-am-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "truyen-am-2-m0",
+          "expected": "\\sqrt{179+s}",
+          "actual": "\\sqrt{179+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-2-m1",
+          "expected": "\\sqrt{179}+s",
+          "actual": "{\\sqrt{179}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "truyen-am-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "truyen-am-3-m0",
+          "expected": "5\\frac{1}{199}",
+          "actual": "5{\\frac{1}{199}}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "truyen-am-3-m1",
+          "expected": "5\\times \\frac{1}{199}",
+          "actual": "5\\times\\frac{1}{199}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  },
+  "vuon-truong-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 240,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 23,
+        "total": 26,
+        "pct": 88.4615,
+        "wilson95_pct": [
+          71.0241,
+          95.9968
+        ]
+      },
+      "recall": {
+        "correct": 23,
+        "total": 24,
+        "pct": 95.8333,
+        "wilson95_pct": [
+          79.7582,
+          99.2607
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "plusm_token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 0,
+        "total": 22,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          14.8655
+        ]
+      },
+      "missing_or_not_run": 1,
+      "unreviewed": 0,
+      "unchecked": 3,
+      "sources": {
+        "plusm": 12,
+        "both_agree": 11,
+        "none": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "plusm": 8,
+          "both_agree": 4
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 1,
+        "sources": {
+          "plusm": 4,
+          "both_agree": 7,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 56,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "vuon-truong-1-m0",
+        "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+        "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{229}{233}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "vuon-truong-1-m1",
+        "expected": "\\frac{229^{3}}{233}",
+        "actual": "\\frac{229^{3}}{233}",
+        "raw_plusm": "\\frac{229^{3}}{233}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": "(-R)^{3}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": "R_{3+1}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-1-m5",
+        "expected": "\\frac{11,233}{239}",
+        "actual": "\\frac{11,233}{239}",
+        "raw_plusm": "\\frac{11,233}{239}",
+        "rebuilt": "\\frac{11,233}{239}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-2-m0",
+        "expected": "\\sqrt{241+s}",
+        "actual": "\\sqrt{241+s}",
+        "raw_plusm": "\\sqrt{241+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m1",
+        "expected": "\\sqrt{241}+s",
+        "actual": "{\\sqrt{241}}+s",
+        "raw_plusm": "{\\sqrt{241}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": "s_{4+1}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m5",
+        "expected": "\\theta_{257}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none",
+        "review_state": "missing_region",
+        "review_reason": null
+      },
+      {
+        "id": "vuon-truong-3-m0",
+        "expected": "5\\frac{1}{271}",
+        "actual": "5{\\frac{1}{271}}",
+        "raw_plusm": "5{\\frac{1}{271}}",
+        "rebuilt": "5\\frac{1}{271}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-3-m1",
+        "expected": "5\\times \\frac{1}{271}",
+        "actual": "5\\times\\frac{1}{271}",
+        "raw_plusm": "5\\times\\frac{1}{271}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-3-m2",
+        "expected": "\\phi=13,269",
+        "actual": "\\varphi=13{,}269",
+        "raw_plusm": "\\varphi=13{,}269",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "vuon-truong-3-m3",
+        "expected": "\\frac{271}{263+269}",
+        "actual": "\\frac{271}{263+269}",
+        "raw_plusm": "\\frac{271}{263+269}",
+        "rebuilt": "\\frac{271}{263+269}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-3-m4",
+        "expected": "q_{271}",
+        "actual": "q_{271}",
+        "raw_plusm": "q_{271}",
+        "rebuilt": "q_{271}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-3-m5",
+        "expected": "0\\frac{263}{269}",
+        "actual": "0{\\frac{263}{269}}",
+        "raw_plusm": "0{\\frac{263}{269}}",
+        "rebuilt": "0\\frac{263}{269}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m0",
+        "expected": "\\mu=14,281",
+        "actual": "\\mu=14{,}281",
+        "raw_plusm": "\\mu=14{,}281",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "vuon-truong-4-m1",
+        "expected": "\\frac{\\frac{277}{283}}{281}",
+        "actual": "\\frac{\\frac{277}{283}}{281}",
+        "raw_plusm": "\\frac{\\frac{277}{283}}{281}",
+        "rebuilt": "\\frac{\\frac{277}{283}}{281}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": "t^{6}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m3",
+        "expected": "\\frac{277-281}{283}",
+        "actual": "\\frac{277-281}{283}",
+        "raw_plusm": "\\frac{277-281}{283}",
+        "rebuilt": "\\frac{277-281}{283}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.80999755859375,
+          160.31685711956027,
+          247.46515753650667,
+          168.36489708137515
+        ],
+        "nearest_formula_iou": 0.04398717834691971,
+        "nearest_formula_id": "vuon-truong-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{\\boldsymbol{\\upbeta}\\choose-}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0010",
+        "page": 2,
+        "bbox_pt": [
+          295.9700012207031,
+          597.7398363676072,
+          302.1855211992264,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2767378544083092,
+        "nearest_formula_id": "vuon-truong-2-m5",
+        "prediction": {
+          "pdf_characters": "𝜃",
+          "raw_plusm": "\\theta_{25}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0011",
+        "page": 2,
+        "bbox_pt": [
+          301.8500061035156,
+          602.356835146904,
+          315.86508603867884,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.40037365634430305,
+        "nearest_formula_id": "vuon-truong-2-m5",
+        "prediction": {
+          "extra": [
+            {
+              "char": "θ",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "257",
+          "raw_plusm": "\\theta_{257}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "different",
+          "spans": [
+            {
+              "char": "θ",
+              "end": 6,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        },
+        "review_state": "different"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 915.9182000439614,
+        "elapsed_ms": 874.7724000000001,
+        "extract_ms": 8.1829,
+        "formula_candidates": 26,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 288.8689,
+            "assemble_ms": 0.8302999999999999,
+            "extract_ms": 1.3435000000000001,
+            "page": 1,
+            "plan_ms": 0.0405,
+            "raster_ms": 286.65459999999996
+          },
+          {
+            "active_excludes_shared_ocr_ms": 177.1948,
+            "assemble_ms": 0.4191,
+            "extract_ms": 1.1538,
+            "page": 2,
+            "plan_ms": 0.0132,
+            "raster_ms": 175.6087
+          },
+          {
+            "active_excludes_shared_ocr_ms": 176.5502,
+            "assemble_ms": 0.5366000000000001,
+            "extract_ms": 1.9987,
+            "page": 3,
+            "plan_ms": 0.0125,
+            "raster_ms": 174.0024
+          },
+          {
+            "active_excludes_shared_ocr_ms": 181.96550000000002,
+            "assemble_ms": 0.4719,
+            "extract_ms": 1.1152,
+            "page": 4,
+            "plan_ms": 0.009300000000000001,
+            "raster_ms": 180.3691
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 286.65459999999996
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 175.6087
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 174.0024
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 180.3691
+          }
+        ],
+        "peak_parent_working_set_bytes": 206745600,
+        "raster_ms": 817.2967,
+        "rasterized_bytes": 63734
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 13519.440600008238
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 25.528700032737106
+      },
+      "model_verify_ms": 346.2354,
+      "model_init_ms": 1227.2339,
+      "max_child_ws_bytes": 1034924032,
+      "warm_n": 26,
+      "warm_median_ms": 439.3141,
+      "warm_p95_ms": 534.4088,
+      "warm_max_ms": 572.7092
+    },
+    "states": {
+      "image_required": 12,
+      "confirmed": 11,
+      "missing_region": 1
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 13,
+      "total": 24,
+      "pct": 54.1667,
+      "wilson95_pct": [
+        35.0749,
+        72.1087
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 11,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        25.8833
+      ]
+    },
+    "false_different": {
+      "correct": 0,
+      "total": 22,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        14.8655
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "vuon-truong-1-m0",
+          "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+          "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-1-m1",
+          "expected": "\\frac{229^{3}}{233}",
+          "actual": "\\frac{229^{3}}{233}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "vuon-truong-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "vuon-truong-2-m0",
+          "expected": "\\sqrt{241+s}",
+          "actual": "\\sqrt{241+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-2-m1",
+          "expected": "\\sqrt{241}+s",
+          "actual": "{\\sqrt{241}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "vuon-truong-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "vuon-truong-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "vuon-truong-3-m0",
+          "expected": "5\\frac{1}{271}",
+          "actual": "5{\\frac{1}{271}}",
+          "judgement": "equivalent",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "vuon-truong-3-m1",
+          "expected": "5\\times \\frac{1}{271}",
+          "actual": "5\\times\\frac{1}{271}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  },
+  "vuon-truong-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 240,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 4,
+        "total": 24,
+        "pct": 16.6667,
+        "wilson95_pct": [
+          6.6787,
+          35.8531
+        ]
+      },
+      "plusm_token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 23,
+        "pct": 4.3478,
+        "wilson95_pct": [
+          0.7717,
+          20.9912
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 20,
+        "plusm_disagrees": 1,
+        "both_agree": 3
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 8,
+          "plusm_disagrees": 1,
+          "both_agree": 3
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 56,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "vuon-truong-1-m0",
+        "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+        "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{229}{233}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "vuon-truong-1-m1",
+        "expected": "\\frac{229^{3}}{233}",
+        "actual": "\\frac{229^{3}}{233}",
+        "raw_plusm": "\\frac{229^{3}}{233}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-1-m5",
+        "expected": "\\frac{11,233}{239}",
+        "actual": "\\frac{11{,}233}{239}",
+        "raw_plusm": "\\frac{11{,}233}{239}",
+        "rebuilt": "\\frac{11,233}{239}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "vuon-truong-2-m0",
+        "expected": "\\sqrt{241+s}",
+        "actual": "\\sqrt{241+s}",
+        "raw_plusm": "\\sqrt{241+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m1",
+        "expected": "\\sqrt{241}+s",
+        "actual": "{\\sqrt{241}}+s",
+        "raw_plusm": "{\\sqrt{241}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-2-m5",
+        "expected": "\\theta_{257}",
+        "actual": "\\theta_{257}",
+        "raw_plusm": "\\theta_{257}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-3-m0",
+        "expected": "5\\frac{1}{271}",
+        "actual": "5{\\frac{1}{271}}",
+        "raw_plusm": "5{\\frac{1}{271}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-3-m1",
+        "expected": "5\\times \\frac{1}{271}",
+        "actual": "5\\times\\frac{1}{271}",
+        "raw_plusm": "5\\times\\frac{1}{271}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-3-m2",
+        "expected": "\\phi=13,269",
+        "actual": "\\varphi=13{,}269",
+        "raw_plusm": "\\varphi=13{,}269",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "vuon-truong-3-m3",
+        "expected": "\\frac{271}{263+269}",
+        "actual": "\\frac{271}{263+269}",
+        "raw_plusm": "\\frac{271}{263+269}",
+        "rebuilt": "\\frac{271}{263+269}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-3-m4",
+        "expected": "q_{271}",
+        "actual": "q_{271}",
+        "raw_plusm": "q_{271}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-3-m5",
+        "expected": "0\\frac{263}{269}",
+        "actual": "0{\\frac{263}{269}}",
+        "raw_plusm": "0{\\frac{263}{269}}",
+        "rebuilt": "0\\frac{263}{269}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m0",
+        "expected": "\\mu=14,281",
+        "actual": "\\mu=14{,}281",
+        "raw_plusm": "\\mu=14{,}281",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "vuon-truong-4-m1",
+        "expected": "\\frac{\\frac{277}{283}}{281}",
+        "actual": "\\frac{\\frac{277}{283}}{281}",
+        "raw_plusm": "\\frac{\\frac{277}{283}}{281}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "vuon-truong-4-m3",
+        "expected": "\\frac{277-281}{283}",
+        "actual": "\\frac{277-281}{283}",
+        "raw_plusm": "\\frac{277-281}{283}",
+        "rebuilt": "\\frac{277-281}{283}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "vuon-truong-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "vuon-truong-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.75999450683594,
+          160.32475099110604,
+          247.3983146109581,
+          168.3415014824867
+        ],
+        "nearest_formula_iou": 0.043434702681777126,
+        "nearest_formula_id": "vuon-truong-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{\\boldsymbol{\\upbeta}\\choose-}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 937.2007000492886,
+        "elapsed_ms": 895.1691000000001,
+        "extract_ms": 12.6411,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 296.4834,
+            "assemble_ms": 0.9967999999999999,
+            "extract_ms": 2.5869,
+            "page": 1,
+            "plan_ms": 0.0314,
+            "raster_ms": 292.86830000000003
+          },
+          {
+            "active_excludes_shared_ocr_ms": 187.81869999999998,
+            "assemble_ms": 0.4033,
+            "extract_ms": 2.3785,
+            "page": 2,
+            "plan_ms": 0.0149,
+            "raster_ms": 185.022
+          },
+          {
+            "active_excludes_shared_ocr_ms": 184.75029999999998,
+            "assemble_ms": 0.7578,
+            "extract_ms": 2.7823,
+            "page": 3,
+            "plan_ms": 0.0153,
+            "raster_ms": 181.1949
+          },
+          {
+            "active_excludes_shared_ocr_ms": 182.20610000000002,
+            "assemble_ms": 0.8428,
+            "extract_ms": 1.9781999999999997,
+            "page": 4,
+            "plan_ms": 0.0099,
+            "raster_ms": 179.3752
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 292.86830000000003
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 185.022
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 181.1949
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 179.3752
+          }
+        ],
+        "peak_parent_working_set_bytes": 204935168,
+        "raster_ms": 839.1682999999999,
+        "rasterized_bytes": 61970
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 15238.028699997813
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 24.792099953629076
+      },
+      "model_verify_ms": 315.50050000000005,
+      "model_init_ms": 1171.6586,
+      "max_child_ws_bytes": 1034465280,
+      "warm_n": 25,
+      "warm_median_ms": 504.6617,
+      "warm_p95_ms": 731.7595,
+      "warm_max_ms": 773.1395
+    },
+    "states": {
+      "image_required": 20,
+      "different": 1,
+      "confirmed": 3
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 21,
+      "total": 24,
+      "pct": 87.5,
+      "wilson95_pct": [
+        68.9961,
+        95.6557
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 3,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        56.1497
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 23,
+      "pct": 4.3478,
+      "wilson95_pct": [
+        0.7717,
+        20.9912
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "vuon-truong-1-m0",
+          "expected": "\\left(\\frac{229}{233}\\right)^{3}",
+          "actual": "\\left({\\frac{229}{233}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-1-m1",
+          "expected": "\\frac{229^{3}}{233}",
+          "actual": "\\frac{229^{3}}{233}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "vuon-truong-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "vuon-truong-2-m0",
+          "expected": "\\sqrt{241+s}",
+          "actual": "\\sqrt{241+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-2-m1",
+          "expected": "\\sqrt{241}+s",
+          "actual": "{\\sqrt{241}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "vuon-truong-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "vuon-truong-3-m0",
+          "expected": "5\\frac{1}{271}",
+          "actual": "5{\\frac{1}{271}}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "vuon-truong-3-m1",
+          "expected": "5\\times \\frac{1}{271}",
+          "actual": "5\\times\\frac{1}{271}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  },
+  "binh-nhiet-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 250,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 23,
+        "total": 26,
+        "pct": 88.4615,
+        "wilson95_pct": [
+          71.0241,
+          95.9968
+        ]
+      },
+      "recall": {
+        "correct": 23,
+        "total": 24,
+        "pct": 95.8333,
+        "wilson95_pct": [
+          79.7582,
+          99.2607
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "plusm_token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 0,
+        "total": 22,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          14.8655
+        ]
+      },
+      "missing_or_not_run": 1,
+      "unreviewed": 0,
+      "unchecked": 3,
+      "sources": {
+        "plusm": 12,
+        "both_agree": 11,
+        "none": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "plusm": 8,
+          "both_agree": 4
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 1,
+        "sources": {
+          "plusm": 4,
+          "both_agree": 7,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 63,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 63,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 59,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "binh-nhiet-1-m0",
+        "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+        "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{293}{307}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "binh-nhiet-1-m1",
+        "expected": "\\frac{293^{3}}{307}",
+        "actual": "\\frac{293^{3}}{307}",
+        "raw_plusm": "\\frac{293^{3}}{307}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": "(-R)^{3}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": "R_{3+1}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-1-m5",
+        "expected": "\\frac{11,307}{311}",
+        "actual": "\\frac{11,307}{311}",
+        "raw_plusm": "\\frac{11,307}{311}",
+        "rebuilt": "\\frac{11,307}{311}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-2-m0",
+        "expected": "\\sqrt{313+s}",
+        "actual": "\\sqrt{313+s}",
+        "raw_plusm": "\\sqrt{313+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m1",
+        "expected": "\\sqrt{313}+s",
+        "actual": "{\\sqrt{313}}+s",
+        "raw_plusm": "{\\sqrt{313}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": "s_{4+1}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m5",
+        "expected": "\\theta_{331}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none",
+        "review_state": "missing_region",
+        "review_reason": null
+      },
+      {
+        "id": "binh-nhiet-3-m0",
+        "expected": "5\\frac{1}{349}",
+        "actual": "5{\\frac{1}{349}}",
+        "raw_plusm": "5{\\frac{1}{349}}",
+        "rebuilt": "5\\frac{1}{349}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-3-m1",
+        "expected": "5\\times \\frac{1}{349}",
+        "actual": "5\\times\\frac{1}{349}",
+        "raw_plusm": "5\\times\\frac{1}{349}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-3-m2",
+        "expected": "\\phi=13,347",
+        "actual": "\\varphi=13{,}347",
+        "raw_plusm": "\\varphi=13{,}347",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "binh-nhiet-3-m3",
+        "expected": "\\frac{349}{337+347}",
+        "actual": "\\frac{349}{337+347}",
+        "raw_plusm": "\\frac{349}{337+347}",
+        "rebuilt": "\\frac{349}{337+347}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-3-m4",
+        "expected": "q_{349}",
+        "actual": "q_{349}",
+        "raw_plusm": "q_{349}",
+        "rebuilt": "q_{349}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-3-m5",
+        "expected": "0\\frac{337}{347}",
+        "actual": "0{\\frac{337}{347}}",
+        "raw_plusm": "0{\\frac{337}{347}}",
+        "rebuilt": "0\\frac{337}{347}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m0",
+        "expected": "\\mu=14,359",
+        "actual": "\\mu=14{,}359",
+        "raw_plusm": "\\mu=14{,}359",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "binh-nhiet-4-m1",
+        "expected": "\\frac{\\frac{353}{367}}{359}",
+        "actual": "\\frac{\\frac{353}{367}}{359}",
+        "raw_plusm": "\\frac{\\frac{353}{367}}{359}",
+        "rebuilt": "\\frac{\\frac{353}{367}}{359}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": "t^{6}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m3",
+        "expected": "\\frac{353-359}{367}",
+        "actual": "\\frac{353-359}{367}",
+        "raw_plusm": "\\frac{353-359}{367}",
+        "rebuilt": "\\frac{353-359}{367}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.80999755859375,
+          160.31685711956027,
+          247.46515753650667,
+          168.36489708137515
+        ],
+        "nearest_formula_iou": 0.04398717834691971,
+        "nearest_formula_id": "binh-nhiet-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{3\\choose-1}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0010",
+        "page": 2,
+        "bbox_pt": [
+          295.9700012207031,
+          597.7398363676072,
+          302.1855211992264,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2836408414101962,
+        "nearest_formula_id": "binh-nhiet-2-m5",
+        "prediction": {
+          "pdf_characters": "𝜃",
+          "raw_plusm": "\\theta_{33}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      },
+      {
+        "id": "p0002-formula-0011",
+        "page": 2,
+        "bbox_pt": [
+          301.8500061035156,
+          602.356835146904,
+          315.86508603867884,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.3888239223542516,
+        "nearest_formula_id": "binh-nhiet-2-m5",
+        "prediction": {
+          "extra": [
+            {
+              "char": "θ",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "331",
+          "raw_plusm": "\\theta_{331}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "different",
+          "spans": [
+            {
+              "char": "θ",
+              "end": 6,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        },
+        "review_state": "different"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 960.6822999776341,
+        "elapsed_ms": 920.91,
+        "extract_ms": 8.1361,
+        "formula_candidates": 26,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 331.4532,
+            "assemble_ms": 0.6278,
+            "extract_ms": 1.3783,
+            "page": 1,
+            "plan_ms": 0.0404,
+            "raster_ms": 329.4067
+          },
+          {
+            "active_excludes_shared_ocr_ms": 178.1222,
+            "assemble_ms": 0.48109999999999997,
+            "extract_ms": 1.1004999999999998,
+            "page": 2,
+            "plan_ms": 0.0148,
+            "raster_ms": 176.5258
+          },
+          {
+            "active_excludes_shared_ocr_ms": 180.23540000000003,
+            "assemble_ms": 0.5405,
+            "extract_ms": 2.0062,
+            "page": 3,
+            "plan_ms": 0.0138,
+            "raster_ms": 177.6749
+          },
+          {
+            "active_excludes_shared_ocr_ms": 179.3475,
+            "assemble_ms": 0.4863,
+            "extract_ms": 1.1461,
+            "page": 4,
+            "plan_ms": 0.0089,
+            "raster_ms": 177.7062
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 329.4067
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 176.5258
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 177.6749
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 177.7062
+          }
+        ],
+        "peak_parent_working_set_bytes": 213454848,
+        "raster_ms": 862.0392,
+        "rasterized_bytes": 63776
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 16395.735300029628
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 39.42339995410293
+      },
+      "model_verify_ms": 302.0316,
+      "model_init_ms": 1049.2547000000002,
+      "max_child_ws_bytes": 1035169792,
+      "warm_n": 26,
+      "warm_median_ms": 553.0947,
+      "warm_p95_ms": 761.4838000000001,
+      "warm_max_ms": 813.7631
+    },
+    "states": {
+      "image_required": 12,
+      "confirmed": 11,
+      "missing_region": 1
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 13,
+      "total": 24,
+      "pct": 54.1667,
+      "wilson95_pct": [
+        35.0749,
+        72.1087
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 11,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        25.8833
+      ]
+    },
+    "false_different": {
+      "correct": 0,
+      "total": 22,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        14.8655
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "binh-nhiet-1-m0",
+          "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+          "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-1-m1",
+          "expected": "\\frac{293^{3}}{307}",
+          "actual": "\\frac{293^{3}}{307}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "binh-nhiet-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "binh-nhiet-2-m0",
+          "expected": "\\sqrt{313+s}",
+          "actual": "\\sqrt{313+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-2-m1",
+          "expected": "\\sqrt{313}+s",
+          "actual": "{\\sqrt{313}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "binh-nhiet-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "binh-nhiet-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "binh-nhiet-3-m0",
+          "expected": "5\\frac{1}{349}",
+          "actual": "5{\\frac{1}{349}}",
+          "judgement": "equivalent",
+          "review_state": "confirmed"
+        },
+        {
+          "id": "binh-nhiet-3-m1",
+          "expected": "5\\times \\frac{1}{349}",
+          "actual": "5\\times\\frac{1}{349}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  },
+  "binh-nhiet-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 250,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 4,
+        "total": 24,
+        "pct": 16.6667,
+        "wilson95_pct": [
+          6.6787,
+          35.8531
+        ]
+      },
+      "plusm_token": {
+        "correct": 16,
+        "total": 24,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          46.7063,
+          82.0278
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 0,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 0,
+        "total": 1,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          79.3451
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 23,
+        "pct": 4.3478,
+        "wilson95_pct": [
+          0.7717,
+          20.9912
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 20,
+        "plusm_disagrees": 1,
+        "both_agree": 3
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 8,
+          "plusm_disagrees": 1,
+          "both_agree": 3
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 63,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 63,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 59,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "binh-nhiet-1-m0",
+        "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+        "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+        "raw_plusm": "\\left({\\frac{293}{307}}\\right)^{3}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "binh-nhiet-1-m1",
+        "expected": "\\frac{293^{3}}{307}",
+        "actual": "\\frac{293^{3}}{307}",
+        "raw_plusm": "\\frac{293^{3}}{307}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0005",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-1-m2",
+        "expected": "-R^{3}",
+        "actual": "-R^{3}",
+        "raw_plusm": "-R^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-1-m3",
+        "expected": "\\left(-R\\right)^{3}",
+        "actual": "(-R)^{3}",
+        "raw_plusm": "(-R)^{3}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0008",
+        "token": false,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-1-m4",
+        "expected": "R_{3+1}",
+        "actual": "R_{3+1}",
+        "raw_plusm": "R_{3+1}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-1-m5",
+        "expected": "\\frac{11,307}{311}",
+        "actual": "\\frac{11{,}307}{311}",
+        "raw_plusm": "\\frac{11{,}307}{311}",
+        "rebuilt": "\\frac{11,307}{311}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "binh-nhiet-2-m0",
+        "expected": "\\sqrt{313+s}",
+        "actual": "\\sqrt{313+s}",
+        "raw_plusm": "\\sqrt{313+s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m1",
+        "expected": "\\sqrt{313}+s",
+        "actual": "{\\sqrt{313}}+s",
+        "raw_plusm": "{\\sqrt{313}}+s",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0005",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m2",
+        "expected": "s_{4+1}",
+        "actual": "s_{4+1}",
+        "raw_plusm": "s_{4+1}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-2-m3",
+        "expected": "s_{4}+1",
+        "actual": "s_{4}+1",
+        "raw_plusm": "s_{4}+1",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-2-m4",
+        "expected": "\\vec{s}",
+        "actual": "\\vec{s}",
+        "raw_plusm": "\\vec{s}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-2-m5",
+        "expected": "\\theta_{331}",
+        "actual": "\\theta_{331}",
+        "raw_plusm": "\\theta_{331}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-3-m0",
+        "expected": "5\\frac{1}{349}",
+        "actual": "5{\\frac{1}{349}}",
+        "raw_plusm": "5{\\frac{1}{349}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-3-m1",
+        "expected": "5\\times \\frac{1}{349}",
+        "actual": "5\\times\\frac{1}{349}",
+        "raw_plusm": "5\\times\\frac{1}{349}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-3-m2",
+        "expected": "\\phi=13,347",
+        "actual": "\\varphi=13{,}347",
+        "raw_plusm": "\\varphi=13{,}347",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "binh-nhiet-3-m3",
+        "expected": "\\frac{349}{337+347}",
+        "actual": "\\frac{349}{337+347}",
+        "raw_plusm": "\\frac{349}{337+347}",
+        "rebuilt": "\\frac{349}{337+347}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-3-m4",
+        "expected": "q_{349}",
+        "actual": "q_{349}",
+        "raw_plusm": "q_{349}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-3-m5",
+        "expected": "0\\frac{337}{347}",
+        "actual": "0{\\frac{337}{347}}",
+        "raw_plusm": "0{\\frac{337}{347}}",
+        "rebuilt": "0\\frac{337}{347}",
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m0",
+        "expected": "\\mu=14,359",
+        "actual": "\\mu=14{,}359",
+        "raw_plusm": "\\mu=14{,}359",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "binh-nhiet-4-m1",
+        "expected": "\\frac{\\frac{353}{367}}{359}",
+        "actual": "\\frac{\\frac{353}{367}}{359}",
+        "raw_plusm": "\\frac{\\frac{353}{367}}{359}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-4-m2",
+        "expected": "t^{6}",
+        "actual": "t^{6}",
+        "raw_plusm": "t^{6}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "binh-nhiet-4-m3",
+        "expected": "\\frac{353-359}{367}",
+        "actual": "\\frac{353-359}{367}",
+        "raw_plusm": "\\frac{353-359}{367}",
+        "rebuilt": "\\frac{353-359}{367}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "binh-nhiet-4-m4",
+        "expected": "\\vec{t}",
+        "actual": "\\vec{t}",
+        "raw_plusm": "\\vec{t}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "binh-nhiet-4-m5",
+        "expected": "\\sqrt{t^{6}}",
+        "actual": "\\sqrt{t^{6}}",
+        "raw_plusm": "\\sqrt{t^{6}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0002",
+        "page": 1,
+        "bbox_pt": [
+          242.75999450683594,
+          160.32475099110604,
+          247.3983146109581,
+          168.3415014824867
+        ],
+        "nearest_formula_iou": 0.043434702681777126,
+        "nearest_formula_id": "binh-nhiet-1-m0",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "{3\\choose-1}^{3}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 1270.6783000030555,
+        "elapsed_ms": 1223.9006,
+        "extract_ms": 18.6199,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 395.37239999999997,
+            "assemble_ms": 0.6835,
+            "extract_ms": 3.0576000000000003,
+            "page": 1,
+            "plan_ms": 0.0492,
+            "raster_ms": 391.58209999999997
+          },
+          {
+            "active_excludes_shared_ocr_ms": 270.4802,
+            "assemble_ms": 0.4861,
+            "extract_ms": 4.4658,
+            "page": 2,
+            "plan_ms": 0.0191,
+            "raster_ms": 265.5092
+          },
+          {
+            "active_excludes_shared_ocr_ms": 219.61709999999997,
+            "assemble_ms": 0.5957,
+            "extract_ms": 3.3287999999999998,
+            "page": 3,
+            "plan_ms": 0.022699999999999998,
+            "raster_ms": 215.66989999999998
+          },
+          {
+            "active_excludes_shared_ocr_ms": 192.2558,
+            "assemble_ms": 0.5284000000000001,
+            "extract_ms": 4.4095,
+            "page": 4,
+            "plan_ms": 0.0177,
+            "raster_ms": 187.3002
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 391.58209999999997
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 265.5092
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 215.66989999999998
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 187.3002
+          }
+        ],
+        "peak_parent_working_set_bytes": 205336576,
+        "raster_ms": 1061.0134,
+        "rasterized_bytes": 62012
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 18346.176199964248
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 28.717599983792752
+      },
+      "model_verify_ms": 369.4559,
+      "model_init_ms": 1543.9515,
+      "max_child_ws_bytes": 1034698752,
+      "warm_n": 25,
+      "warm_median_ms": 687.3006,
+      "warm_p95_ms": 810.3268,
+      "warm_max_ms": 832.2153
+    },
+    "states": {
+      "image_required": 20,
+      "different": 1,
+      "confirmed": 3
+    },
+    "wrong_by_state": {
+      "image_required": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 21,
+      "total": 24,
+      "pct": 87.5,
+      "wilson95_pct": [
+        68.9961,
+        95.6557
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 3,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        56.1497
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 23,
+      "pct": 4.3478,
+      "wilson95_pct": [
+        0.7717,
+        20.9912
+      ]
+    },
+    "control_pairs": {
+      "mu-phan-so": [
+        {
+          "id": "binh-nhiet-1-m0",
+          "expected": "\\left(\\frac{293}{307}\\right)^{3}",
+          "actual": "\\left({\\frac{293}{307}}\\right)^{3}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-1-m1",
+          "expected": "\\frac{293^{3}}{307}",
+          "actual": "\\frac{293^{3}}{307}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "dau-am": [
+        {
+          "id": "binh-nhiet-1-m2",
+          "expected": "-R^{3}",
+          "actual": "-R^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-1-m3",
+          "expected": "\\left(-R\\right)^{3}",
+          "actual": "(-R)^{3}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-can": [
+        {
+          "id": "binh-nhiet-2-m0",
+          "expected": "\\sqrt{313+s}",
+          "actual": "\\sqrt{313+s}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-2-m1",
+          "expected": "\\sqrt{313}+s",
+          "actual": "{\\sqrt{313}}+s",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        }
+      ],
+      "pham-vi-chi-so": [
+        {
+          "id": "binh-nhiet-2-m2",
+          "expected": "s_{4+1}",
+          "actual": "s_{4+1}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-2-m3",
+          "expected": "s_{4}+1",
+          "actual": "s_{4}+1",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ],
+      "hon-so-va-tich": [
+        {
+          "id": "binh-nhiet-3-m0",
+          "expected": "5\\frac{1}{349}",
+          "actual": "5{\\frac{1}{349}}",
+          "judgement": "equivalent",
+          "review_state": "image_required"
+        },
+        {
+          "id": "binh-nhiet-3-m1",
+          "expected": "5\\times \\frac{1}{349}",
+          "actual": "5\\times\\frac{1}{349}",
+          "judgement": "exact",
+          "review_state": "image_required"
+        }
+      ]
+    }
+  }
+}

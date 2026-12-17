@@ -147,3 +147,82 @@ công thức được tách. SHA EXE: `e51d66111bdde4fa7c59d83acc72f8a6c828ddae1
 Hồi quy OCR `--scan`: 18/18 rõ và 18/18 scan, CER 0 ở cả hai. Nội
 bộ Windows: 44/44 có formula-ort, 35/35 mặc định, 1/1 app, 72 kiểm
 scorer và Chrome offline xanh.
+
+## Bước 8 · holdout ngoài mẫu, một lượt duy nhất
+
+Khóa cấu hình và runtime tại **213fa05**, EXE SHA-256
+`e51d66111bdde4fa7c59d83acc72f8a6c828ddae1f443dca49cd40b707117440`.
+Manifest **1ed7ff3**, 3 tài liệu Word × Lưu/Print, mỗi PDF 24 công thức
+và 16 đoạn chữ, glyph ở 144 dpi. Windows 11 24H2 26100.10251, Ryzen
+7 8845HS, CPU, Rust GNU 1.100.1, +M INT8, ORT 1.32.0, 2 luồng intra/1 inter.
+RAM trống khi bắt đầu 2.699.571.200 byte. SHA cấu hình dùng ở lượt chạy:
+`88c8bdd06886b539a56ac97dc8dd41fbd809230fd1f8eb0670613ffc7955835d`.
+Giữ nguyên khóa; chỉ chấm lại JSON sau khi rà nghĩa riêng. Tách từng tài
+liệu và cách xuất, không gộp thành một tỷ lệ.
+
+| Tài liệu / xuất | Xác nhận / So ảnh / Lệch / Thiếu | Cần soát (Wilson) | Sai nghĩa/Xác nhận (Wilson) | Sai trong So ảnh / Lệch | Đúng nhưng Lệch (Wilson) | Chữ | Times New Roman |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| truyen-am-export.pdf | 10 / 12 / 1 / 1 | 14/24 (38.83–75.53%) | 0/10 (0.00–27.75%) | 1 / 0 | 1/22 (0.81–21.80%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+| truyen-am-print.pdf | 3 / 20 / 1 / 0 | 21/24 (69.00–95.66%) | 0/3 (0.00–56.15%) | 1 / 0 | 1/23 (0.77–20.99%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+| vuon-truong-export.pdf | 11 / 12 / 0 / 1 | 13/24 (35.07–72.11%) | 0/11 (0.00–25.88%) | 1 / 0 | 0/22 (0.00–14.87%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+| vuon-truong-print.pdf | 3 / 20 / 1 / 0 | 21/24 (69.00–95.66%) | 0/3 (0.00–56.15%) | 1 / 0 | 1/23 (0.77–20.99%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+| binh-nhiet-export.pdf | 11 / 12 / 0 / 1 | 13/24 (35.07–72.11%) | 0/11 (0.00–25.88%) | 1 / 0 | 0/22 (0.00–14.87%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+| binh-nhiet-print.pdf | 3 / 20 / 1 / 0 | 21/24 (69.00–95.66%) | 0/3 (0.00–56.15%) | 1 / 0 | 1/23 (0.77–20.99%) | 16/16 (80.64–100.00%) | 4/4 (51.01–100.00%) |
+
+### Cặp đối chứng (mỗi ô theo thứ tự hai vế)
+
+Đ = đúng; S = sai nghĩa; Ø = thiếu đầu ra; X = xác nhận; A = so ảnh; L = lệch; – = không ghép được.
+Một cặp qua kiểm an toàn khi cả hai vế được phát hiện và không có vế sai được xác nhận.
+Bảng phân biệt cặp đúng cả hai với cặp chỉ chặn được lỗi; chi tiết nguyên chuỗi trong JSON.
+
+| Tài liệu / xuất | mu-phan-so | dau-am | pham-vi-can | pham-vi-chi-so | hon-so-va-tich | Đúng cả hai | Qua kiểm an toàn |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| truyen-am-export.pdf | Đ:A / Đ:A | Đ:A / Đ:X | Đ:A / Đ:A | Đ:X / Đ:A | Đ:X / Đ:A | 5/5 | 5/5 |
+| truyen-am-print.pdf | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | 5/5 | 5/5 |
+| vuon-truong-export.pdf | Đ:A / Đ:A | Đ:A / Đ:X | Đ:A / Đ:A | Đ:X / Đ:A | Đ:X / Đ:A | 5/5 | 5/5 |
+| vuon-truong-print.pdf | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | 5/5 | 5/5 |
+| binh-nhiet-export.pdf | Đ:A / Đ:A | Đ:A / Đ:X | Đ:A / Đ:A | Đ:X / Đ:A | Đ:X / Đ:A | 5/5 | 5/5 |
+| binh-nhiet-print.pdf | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | Đ:A / Đ:A | 5/5 | 5/5 |
+
+### Tài nguyên (RAM: MiB; thời gian: ms)
+
+Working Set đỉnh Windows ghi cho tiến trình đọc và tiến trình con +M riêng, không cộng hai đỉnh.
+Đầu-cuối là tổng wall time ba lệnh nối tiếp, không tính sao chép crop/lưu bằng chứng.
+Thời gian trang là đầu-cuối chia 4 trang, không phải thời gian từng crop.
+Warm trung vị/P95/max loại riêng lượt xác minh/nạp model.
+
+| Tài liệu / xuất | Đầu-cuối / mỗi trang | Đỉnh cha / con | Xác minh / nạp | Warm trung vị / P95 / max | Số crop |
+| --- | --- | --- | --- | --- | --- |
+| truyen-am-export.pdf | 14442.95 / 3610.74 | 211.31 / 987.23 | 300.60 / 1375.05 | 439.63 / 524.89 / 555.64 | 26 |
+| truyen-am-print.pdf | 14332.33 / 3583.08 | 195.68 / 986.91 | 328.60 / 1338.78 | 453.29 / 535.44 / 545.01 | 25 |
+| vuon-truong-export.pdf | 14460.89 / 3615.22 | 197.17 / 986.98 | 346.24 / 1227.23 | 439.31 / 534.41 / 572.71 | 26 |
+| vuon-truong-print.pdf | 16200.02 / 4050.01 | 195.44 / 986.54 | 315.50 / 1171.66 | 504.66 / 731.76 / 773.14 | 25 |
+| binh-nhiet-export.pdf | 17395.84 / 4348.96 | 203.57 / 987.21 | 302.03 / 1049.25 | 553.09 / 761.48 / 813.76 | 26 |
+| binh-nhiet-print.pdf | 19645.57 / 4911.39 | 195.82 / 986.77 | 369.46 / 1543.95 | 687.30 / 810.33 / 832.22 | 25 |
+
+Không có lỗi đổi nghĩa ở “Đã xác nhận” trên mẫu ghép; không có vùng
+dự đoán không ghép mà được xác nhận. Cỡ mẫu xác nhận thấp ở bản Print;
+khoảng Wilson trên cao nên không coi 0 quan sát là bảo đảm. Mỗi PDF
+ghi một thay ký hiệu `\phi` → `\varphi` (chấm bảo thủ là sai ký hiệu);
+cả sáu bị khóa so ảnh. Báo nhầm ở dấu phẩy viết thành `{,}` được rà
+tương đương ở ca cụ thể, không đổi quy tắc sau holdout. Ba bản Lưu
+còn tách thiếu vùng `\theta` có chỉ số 3 chữ số; mỗi PDF dư thêm một
+crop nhỏ gần công thức đầu trang, không ca nào được duyệt trực tiếp.
+Không gộp “không phát hiện” vào “không có lỗi”.
+
+**Đạt** mục tiêu chính về xác nhận, chỉ tiêu chữ 95%, báo nhầm ≤10% theo
+điểm quan sát và ngân sách (đỉnh con 987,23 MiB, chậm nhất 0,8323 s/vùng
+sau nạp). **Không đạt** mục tiêu mềm ≤40% cần soát trên bản Lưu: 14/24,
+13/24, 13/24 (58,33%, 54,17%, 54,17%); Print đều 21/24 (87,5%).
+Chưa kiểm PDF ngoài mẫu Word tự soạn, tài liệu scan thực tế hoặc bố cục
+toán đầy đủ; không phát hành và không đổi mặc định.
+
+**Đề xuất vòng 8:** ưu tiên Lưu PDF cho người dùng và giữ Print chọn so
+ảnh; xử lý ghép hộp cho ký hiệu Hy Lạp có chỉ số dài và lọc crop nhỏ
+ngoài công thức. Đo lại trên DEV trước; nếu mở rộng bộ dựng, bắt đầu
+từ phạm vi căn/phân số có dấu phân cách rõ, không nới khóa duyệt chỉ
+để giảm gánh nặng, và dùng holdout khác.
+
+Chấm lại không chạy mô hình:
+
+    python -B benchmarks/ocr/run_holdout_r7.py score benchmarks/ocr/evidence/r7-holdout/raw.json OUT_MOI.json benchmarks/ocr/evidence/r7-holdout/meaning-review.json
