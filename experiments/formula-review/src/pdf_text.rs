@@ -751,6 +751,17 @@ mod tests {
         assert_eq!(actual[0].id,"p0008-text-0001");
     }
     #[test]
+    fn same_baseline_number_in_a_second_font_is_not_silently_removed() {
+        // R5 Word prints the note reference on the same baseline and at
+        // the same nominal size as prose. The visible glyph remains data.
+        let mut marker=item("1",110.,40.);
+        marker.font="SeparateFont".into();
+        let lines=reading_order(vec![item("Condition.",60.,40.),marker],1,612.).unwrap();
+        assert_eq!(lines.len(),1);
+        assert_eq!(lines[0].text,"Condition.1");
+        assert_eq!(lines[0].words.iter().flat_map(|w|&w.glyphs).last().unwrap().font,"SeparateFont");
+    }
+    #[test]
     fn one_column_stays_top_to_bottom() {
         let items=vec![item("Last line",55.,100.),item("First line",70.,20.)];
         let lines=reading_order(items,1,600.).unwrap();
