@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$Root)
+param([Parameter(Mandatory=$true)][string]$Root,[int]$ExpectedEquationCount=1)
 $ErrorActionPreference='Stop'
 if (Get-Process WINWORD -ErrorAction SilentlyContinue) { throw 'Word already open; leaving user documents alone.' }
 $Root=(Resolve-Path -LiteralPath $Root).Path
@@ -15,7 +15,7 @@ try {
   $print=Join-Path $Root "$group-print.pdf"
   if ((Test-Path -LiteralPath $native) -or (Test-Path -LiteralPath $print)) { throw 'Outputs already exist.' }
   $doc=$app.Documents.Open($src,$false,$true,$false)
-  if ($doc.OMaths.Count -ne 1) { throw "Unexpected OMath count: $($doc.OMaths.Count)" }
+  if ($doc.OMaths.Count -ne $ExpectedEquationCount) { throw "Unexpected OMath count: $($doc.OMaths.Count)" }
   $doc.ExportAsFixedFormat($native,17)
   $app.ActivePrinter='Microsoft Print to PDF'
   $missing=[Type]::Missing

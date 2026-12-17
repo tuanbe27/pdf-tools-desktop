@@ -1,0 +1,3395 @@
+{
+  "schema": "gonpdf-r5-frozen-v1",
+  "coordinates": "top-left PDF points; ink bounding box",
+  "windows": "Windows 11 24H2 26100.10251",
+  "word": "16.0.17932.20670",
+  "engine_runs": 0,
+  "files": {
+    "free-export.pdf": {
+      "sha256": "d509ed62408d98cded7505506c0744f4b4e42c3f3046c486af1a2813c20f4c9e",
+      "bytes": 132688,
+      "producer": "Microsoft® Word 2024",
+      "body_font_group": "free",
+      "export_mode": "export",
+      "local_only": true,
+      "actual_font_resources": [
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath",
+          "BCDIEE+Cambria"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath",
+          "BCDJEE+Wingdings-Regular",
+          "SymbolMT"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ],
+        [
+          "BCDEEE+JetBrainsMono-Regular",
+          "BCDFEE+JetBrainsMono-Regular",
+          "BCDGEE+Cambria",
+          "BCDHEE+CambriaMath"
+        ]
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p01-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p01-01",
+              "kind": "text",
+              "text": "01. Phòng thí nghiệm của lớp",
+              "bbox_pt": [
+                74.0,
+                74.0,
+                256.0,
+                85.5
+              ]
+            },
+            {
+              "id": "p01-02",
+              "kind": "text",
+              "text": "Đổ 18,4 mL dung dịch vào ống.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                261.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p01-03",
+              "kind": "text",
+              "text": "Nhiệt kế chỉ 23,7 °C.",
+              "bbox_pt": [
+                74.0,
+                122.5,
+                208.0,
+                135.0
+              ]
+            },
+            {
+              "id": "p01-04",
+              "kind": "text",
+              "text": "Mẫu",
+              "bbox_pt": [
+                74.0,
+                148.0,
+                91.0,
+                158.0
+              ]
+            },
+            {
+              "id": "p01-05",
+              "kind": "text",
+              "text": "Số đo",
+              "bbox_pt": [
+                310.0,
+                146.5,
+                535.0,
+                161.0
+              ]
+            },
+            {
+              "id": "p01-06",
+              "kind": "text",
+              "text": "ống",
+              "bbox_pt": [
+                74.0,
+                163.0,
+                91.0,
+                175.0
+              ]
+            },
+            {
+              "id": "p01-07",
+              "kind": "text",
+              "text": "18,4 mL",
+              "bbox_pt": [
+                310.0,
+                162.0,
+                535.0,
+                176.0
+              ]
+            },
+            {
+              "id": "p01-08",
+              "kind": "text",
+              "text": "Điều kiện: nhiệt độ ổn định.",
+              "bbox_pt": [
+                72.0,
+                178.0,
+                262.0,
+                190.5
+              ]
+            },
+            {
+              "id": "p01-note",
+              "kind": "text",
+              "text": "Chú thích: không dùng số liệu thật.",
+              "bbox_pt": [
+                72.0,
+                690.0,
+                233.5,
+                708.5
+              ]
+            },
+            {
+              "id": "p01-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{13}{16}",
+              "bbox_pt": [
+                300.0,
+                203.0,
+                312.0,
+                226.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p01-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                74.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "JetBrains Mono",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p02-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p02-01",
+              "kind": "text",
+              "text": "02. Dọc bờ hồ buổi sớm",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                216.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p02-02",
+              "kind": "text",
+              "text": "Lá bèo dịch sang mép trái.",
+              "bbox_pt": [
+                73.5,
+                99.5,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p02-03",
+              "kind": "text",
+              "text": "Mặt nước phản chiếu ánh bạc.",
+              "bbox_pt": [
+                325.0,
+                96.0,
+                506.5,
+                108.5
+              ]
+            },
+            {
+              "id": "p02-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                325.0,
+                122.5,
+                402.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p02-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{8}{21}",
+              "bbox_pt": [
+                410.0,
+                121.0,
+                419.0,
+                138.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p02-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p03-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p03-01",
+              "kind": "text",
+              "text": "03. Những phép thử nhỏ",
+              "bbox_pt": [
+                74.0,
+                74.0,
+                216.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p03-02",
+              "kind": "text",
+              "text": "Giữ cốc thẳng khi rót.",
+              "bbox_pt": [
+                74.0,
+                98.0,
+                215.0,
+                110.0
+              ]
+            },
+            {
+              "id": "p03-03",
+              "kind": "text",
+              "text": "Đặt mẫu cạnh đèn bàn.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                208.0,
+                135.0
+              ]
+            },
+            {
+              "id": "p03-04",
+              "kind": "symbol",
+              "symbol": "Adobe Symbol bullet",
+              "text": "Mẫu đánh dấu 4.",
+              "bbox_pt": [
+                72.5,
+                147.0,
+                180.0,
+                157.0
+              ]
+            },
+            {
+              "id": "p03-05",
+              "kind": "symbol",
+              "symbol": "Wingdings",
+              "text": "Mẫu đánh dấu 5.",
+              "bbox_pt": [
+                74.0,
+                172.0,
+                185.0,
+                182.0
+              ]
+            },
+            {
+              "id": "p03-06",
+              "kind": "symbol",
+              "symbol": "PUA U+E011",
+              "text": "Mẫu đánh dấu 6.",
+              "bbox_pt": [
+                74.0,
+                196.5,
+                182.0,
+                207.0
+              ]
+            },
+            {
+              "id": "p03-07",
+              "kind": "text",
+              "text": "1. Quan sát trước khi ghi.",
+              "bbox_pt": [
+                74.0,
+                223.0,
+                241.0,
+                233.5
+              ]
+            },
+            {
+              "id": "p03-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11}{24}",
+              "bbox_pt": [
+                300.0,
+                246.5,
+                312.0,
+                270.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p03-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                74.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p04-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p04-01",
+              "kind": "text",
+              "text": "04. Góc quan sát thiên văn",
+              "bbox_pt": [
+                73.0,
+                74.5,
+                242.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p04-02",
+              "kind": "text",
+              "text": "Đĩa giấy xoay qua vạch xanh.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                254.5,
+                110.5
+              ]
+            },
+            {
+              "id": "p04-03",
+              "kind": "text",
+              "text": "Chấm sáng nằm sát đường tròn.",
+              "bbox_pt": [
+                73.0,
+                122.5,
+                261.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p04-box",
+              "kind": "text",
+              "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+              "bbox_pt": [
+                80.5,
+                152.5,
+                308.0,
+                164.0
+              ]
+            },
+            {
+              "id": "p04-05",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                185.0,
+                150.0,
+                197.0
+              ]
+            },
+            {
+              "id": "p04-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{5}{18}",
+              "bbox_pt": [
+                158.0,
+                183.5,
+                167.0,
+                200.5
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p04-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p05-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p05-01",
+              "kind": "text",
+              "text": "05. Một vòng dây dẫn",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                203.0,
+                85.5
+              ]
+            },
+            {
+              "id": "p05-02",
+              "kind": "text",
+              "text": "Đổi chiều dòng điện sau ba lượt.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                281.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p05-03",
+              "kind": "text",
+              "text": "Đồng hồ chỉ 0,35 A.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                195.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p05-04",
+              "kind": "text",
+              "text": "Ghép chữ: filter, affiche, flux.",
+              "bbox_pt": [
+                73.0,
+                148.5,
+                281.0,
+                159.0
+              ]
+            },
+            {
+              "id": "p05-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{17}{29}",
+              "bbox_pt": [
+                300.0,
+                172.5,
+                312.0,
+                195.5
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p05-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "body_font": "JetBrains Mono",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p06-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p06-01",
+              "kind": "text",
+              "text": "06. Mô hình cửa sông",
+              "bbox_pt": [
+                73.0,
+                74.0,
+                203.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p06-02",
+              "kind": "text",
+              "text": "Dòng nước đục tiến về phía đông.",
+              "bbox_pt": [
+                73.0,
+                98.0,
+                281.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p06-03",
+              "kind": "text",
+              "text": "Tháng chín có hai ngày gió lớn.",
+              "bbox_pt": [
+                325.0,
+                97.5,
+                526.5,
+                108.0
+              ]
+            },
+            {
+              "id": "p06-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                325.0,
+                122.5,
+                402.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p06-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{12}{31}",
+              "bbox_pt": [
+                410.0,
+                121.0,
+                419.0,
+                138.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p06-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p07-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p07-01",
+              "kind": "text",
+              "text": "07. Sổ tay đo ma sát",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                203.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p07-02",
+              "kind": "text",
+              "text": "Vật trượt qua dải nỉ mỏng.",
+              "bbox_pt": [
+                72.5,
+                99.0,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p07-03",
+              "kind": "text",
+              "text": "Giữ nguyên góc nghiêng.",
+              "bbox_pt": [
+                73.0,
+                124.0,
+                221.5,
+                134.5
+              ]
+            },
+            {
+              "id": "p07-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{19}{34}",
+              "bbox_pt": [
+                300.0,
+                147.5,
+                312.0,
+                171.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p07-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p08-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                203.0,
+                49.5
+              ]
+            },
+            {
+              "id": "p08-01",
+              "kind": "text",
+              "text": "08. Vệt sáng dưới mái hiên",
+              "bbox_pt": [
+                73.0,
+                74.5,
+                242.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p08-02",
+              "kind": "text",
+              "text": "Ô kính phủ một lớp bụi mờ.",
+              "bbox_pt": [
+                73.0,
+                97.5,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p08-03",
+              "kind": "text",
+              "text": "Đốm sáng dịch về góc cửa.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                234.5,
+                135.0
+              ]
+            },
+            {
+              "id": "p08-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                149.0,
+                150.0,
+                161.0
+              ]
+            },
+            {
+              "id": "p08-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{23}{37}",
+              "bbox_pt": [
+                158.0,
+                147.5,
+                167.0,
+                164.5
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p08-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                743.0,
+                242.5,
+                755.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "free-print.pdf": {
+      "sha256": "56259b81c0f54f3c0d76b3f2eef2b60c5afe49379d50a623dc4e9039b73430f4",
+      "bytes": 307154,
+      "producer": "Microsoft: Print To PDF",
+      "body_font_group": "free",
+      "export_mode": "print",
+      "local_only": true,
+      "actual_font_resources": [
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3",
+          "CIDFont+F4",
+          "CIDFont+F5"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ]
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p01-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p01-01",
+              "kind": "text",
+              "text": "01. Phòng thí nghiệm của lớp",
+              "bbox_pt": [
+                74.0,
+                74.0,
+                255.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p01-02",
+              "kind": "text",
+              "text": "Đổ 18,4 mL dung dịch vào ống.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                261.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p01-03",
+              "kind": "text",
+              "text": "Nhiệt kế chỉ 23,7 °C.",
+              "bbox_pt": [
+                74.0,
+                122.5,
+                208.0,
+                135.0
+              ]
+            },
+            {
+              "id": "p01-04",
+              "kind": "text",
+              "text": "Mẫu",
+              "bbox_pt": [
+                74.0,
+                148.0,
+                91.0,
+                158.0
+              ]
+            },
+            {
+              "id": "p01-05",
+              "kind": "text",
+              "text": "Số đo",
+              "bbox_pt": [
+                310.0,
+                146.5,
+                535.0,
+                161.0
+              ]
+            },
+            {
+              "id": "p01-06",
+              "kind": "text",
+              "text": "ống",
+              "bbox_pt": [
+                74.0,
+                163.0,
+                91.0,
+                175.0
+              ]
+            },
+            {
+              "id": "p01-07",
+              "kind": "text",
+              "text": "18,4 mL",
+              "bbox_pt": [
+                310.0,
+                162.0,
+                535.0,
+                176.0
+              ]
+            },
+            {
+              "id": "p01-08",
+              "kind": "text",
+              "text": "Điều kiện: nhiệt độ ổn định.",
+              "bbox_pt": [
+                72.0,
+                178.0,
+                262.0,
+                190.5
+              ]
+            },
+            {
+              "id": "p01-note",
+              "kind": "text",
+              "text": "Chú thích: không dùng số liệu thật.",
+              "bbox_pt": [
+                72.0,
+                690.0,
+                233.0,
+                708.0
+              ]
+            },
+            {
+              "id": "p01-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{13}{16}",
+              "bbox_pt": [
+                300.0,
+                203.0,
+                312.0,
+                226.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p01-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                74.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "JetBrains Mono",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p02-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p02-01",
+              "kind": "text",
+              "text": "02. Dọc bờ hồ buổi sớm",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                216.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p02-02",
+              "kind": "text",
+              "text": "Lá bèo dịch sang mép trái.",
+              "bbox_pt": [
+                73.5,
+                99.5,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p02-03",
+              "kind": "text",
+              "text": "Mặt nước phản chiếu ánh bạc.",
+              "bbox_pt": [
+                325.0,
+                96.0,
+                506.0,
+                108.5
+              ]
+            },
+            {
+              "id": "p02-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                122.5,
+                402.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p02-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{8}{21}",
+              "bbox_pt": [
+                410.0,
+                121.0,
+                419.0,
+                138.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p02-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p03-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p03-01",
+              "kind": "text",
+              "text": "03. Những phép thử nhỏ",
+              "bbox_pt": [
+                74.0,
+                74.0,
+                216.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p03-02",
+              "kind": "text",
+              "text": "Giữ cốc thẳng khi rót.",
+              "bbox_pt": [
+                74.0,
+                98.0,
+                214.5,
+                110.0
+              ]
+            },
+            {
+              "id": "p03-03",
+              "kind": "text",
+              "text": "Đặt mẫu cạnh đèn bàn.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                208.0,
+                135.0
+              ]
+            },
+            {
+              "id": "p03-04",
+              "kind": "symbol",
+              "symbol": "Adobe Symbol bullet",
+              "text": "Mẫu đánh dấu 4.",
+              "bbox_pt": [
+                72.5,
+                147.0,
+                180.0,
+                157.0
+              ]
+            },
+            {
+              "id": "p03-05",
+              "kind": "symbol",
+              "symbol": "Wingdings",
+              "text": "Mẫu đánh dấu 5.",
+              "bbox_pt": [
+                74.0,
+                172.0,
+                185.0,
+                182.0
+              ]
+            },
+            {
+              "id": "p03-06",
+              "kind": "symbol",
+              "symbol": "PUA U+E011",
+              "text": "Mẫu đánh dấu 6.",
+              "bbox_pt": [
+                74.0,
+                196.5,
+                181.5,
+                206.5
+              ]
+            },
+            {
+              "id": "p03-07",
+              "kind": "text",
+              "text": "1. Quan sát trước khi ghi.",
+              "bbox_pt": [
+                74.0,
+                223.0,
+                241.0,
+                233.5
+              ]
+            },
+            {
+              "id": "p03-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11}{24}",
+              "bbox_pt": [
+                300.0,
+                246.5,
+                312.0,
+                270.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p03-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                74.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p04-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p04-01",
+              "kind": "text",
+              "text": "04. Góc quan sát thiên văn",
+              "bbox_pt": [
+                73.0,
+                74.5,
+                242.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p04-02",
+              "kind": "text",
+              "text": "Đĩa giấy xoay qua vạch xanh.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                254.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p04-03",
+              "kind": "text",
+              "text": "Chấm sáng nằm sát đường tròn.",
+              "bbox_pt": [
+                73.0,
+                122.5,
+                261.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p04-box",
+              "kind": "text",
+              "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+              "bbox_pt": [
+                80.5,
+                152.5,
+                308.0,
+                164.0
+              ]
+            },
+            {
+              "id": "p04-05",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                185.0,
+                150.0,
+                197.0
+              ]
+            },
+            {
+              "id": "p04-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{5}{18}",
+              "bbox_pt": [
+                158.0,
+                183.5,
+                167.0,
+                200.5
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p04-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p05-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p05-01",
+              "kind": "text",
+              "text": "05. Một vòng dây dẫn",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                202.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p05-02",
+              "kind": "text",
+              "text": "Đổi chiều dòng điện sau ba lượt.",
+              "bbox_pt": [
+                72.0,
+                98.0,
+                280.5,
+                110.5
+              ]
+            },
+            {
+              "id": "p05-03",
+              "kind": "text",
+              "text": "Đồng hồ chỉ 0,35 A.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                195.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p05-04",
+              "kind": "text",
+              "text": "Ghép chữ: filter, affiche, flux.",
+              "bbox_pt": [
+                73.0,
+                148.5,
+                280.5,
+                159.0
+              ]
+            },
+            {
+              "id": "p05-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{17}{29}",
+              "bbox_pt": [
+                300.0,
+                172.5,
+                312.0,
+                195.5
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p05-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "body_font": "JetBrains Mono",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p06-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p06-01",
+              "kind": "text",
+              "text": "06. Mô hình cửa sông",
+              "bbox_pt": [
+                73.0,
+                74.0,
+                202.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p06-02",
+              "kind": "text",
+              "text": "Dòng nước đục tiến về phía đông.",
+              "bbox_pt": [
+                73.0,
+                98.0,
+                280.5,
+                110.5
+              ]
+            },
+            {
+              "id": "p06-03",
+              "kind": "text",
+              "text": "Tháng chín có hai ngày gió lớn.",
+              "bbox_pt": [
+                324.5,
+                97.5,
+                526.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p06-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                122.5,
+                402.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p06-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{12}{31}",
+              "bbox_pt": [
+                410.0,
+                121.0,
+                419.0,
+                138.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p06-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p07-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p07-01",
+              "kind": "text",
+              "text": "07. Sổ tay đo ma sát",
+              "bbox_pt": [
+                73.0,
+                73.0,
+                203.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p07-02",
+              "kind": "text",
+              "text": "Vật trượt qua dải nỉ mỏng.",
+              "bbox_pt": [
+                72.5,
+                99.0,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p07-03",
+              "kind": "text",
+              "text": "Giữ nguyên góc nghiêng.",
+              "bbox_pt": [
+                73.0,
+                124.0,
+                221.0,
+                134.5
+              ]
+            },
+            {
+              "id": "p07-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{19}{34}",
+              "bbox_pt": [
+                300.0,
+                147.5,
+                312.0,
+                171.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p07-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "body_font": "JetBrains Mono",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p08-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                202.5,
+                49.5
+              ]
+            },
+            {
+              "id": "p08-01",
+              "kind": "text",
+              "text": "08. Vệt sáng dưới mái hiên",
+              "bbox_pt": [
+                73.0,
+                74.5,
+                242.5,
+                85.5
+              ]
+            },
+            {
+              "id": "p08-02",
+              "kind": "text",
+              "text": "Ô kính phủ một lớp bụi mờ.",
+              "bbox_pt": [
+                73.0,
+                97.5,
+                241.0,
+                110.5
+              ]
+            },
+            {
+              "id": "p08-03",
+              "kind": "text",
+              "text": "Đốm sáng dịch về góc cửa.",
+              "bbox_pt": [
+                72.0,
+                122.5,
+                234.5,
+                135.0
+              ]
+            },
+            {
+              "id": "p08-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                149.0,
+                150.0,
+                161.0
+              ]
+            },
+            {
+              "id": "p08-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{23}{37}",
+              "bbox_pt": [
+                158.0,
+                147.5,
+                167.0,
+                164.5
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p08-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                73.0,
+                742.5,
+                242.5,
+                755.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "windows-export.pdf": {
+      "sha256": "a34889b60fbb7c45e7fe2a52a2e5f16148929387e5822aea4ea242017e05cf9c",
+      "bytes": 305629,
+      "producer": "Microsoft® Word 2024",
+      "body_font_group": "windows",
+      "export_mode": "export",
+      "local_only": true,
+      "actual_font_resources": [
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "BCDGEE+Cambria",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "ArialMT",
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "BCDHEE+Calibri",
+          "BCDIEE+Calibri",
+          "BCDJEE+Wingdings-Regular",
+          "SymbolMT",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "BCDGEE+Cambria",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "ArialMT",
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "BCDHEE+Calibri",
+          "BCDIEE+Calibri",
+          "TimesNewRomanPSMT"
+        ],
+        [
+          "BCDEEE+Cambria",
+          "BCDFEE+CambriaMath",
+          "BCDGEE+Cambria",
+          "TimesNewRomanPSMT"
+        ]
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p01-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p01-01",
+              "kind": "text",
+              "text": "01. Phòng thí nghiệm của lớp",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                201.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p01-02",
+              "kind": "text",
+              "text": "Đổ 18,4 mL dung dịch vào ống.",
+              "bbox_pt": [
+                72.5,
+                95.0,
+                211.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p01-03",
+              "kind": "text",
+              "text": "Nhiệt kế chỉ 23,7 °C.",
+              "bbox_pt": [
+                72.5,
+                117.5,
+                164.0,
+                129.5
+              ]
+            },
+            {
+              "id": "p01-04",
+              "kind": "text",
+              "text": "Mẫu",
+              "bbox_pt": [
+                72.5,
+                141.0,
+                91.5,
+                150.5
+              ]
+            },
+            {
+              "id": "p01-05",
+              "kind": "text",
+              "text": "Số đo",
+              "bbox_pt": [
+                310.0,
+                140.0,
+                535.0,
+                153.0
+              ]
+            },
+            {
+              "id": "p01-06",
+              "kind": "text",
+              "text": "ống",
+              "bbox_pt": [
+                72.5,
+                154.0,
+                88.0,
+                166.0
+              ]
+            },
+            {
+              "id": "p01-07",
+              "kind": "text",
+              "text": "18,4 mL",
+              "bbox_pt": [
+                312.5,
+                154.0,
+                535.0,
+                166.0
+              ]
+            },
+            {
+              "id": "p01-08",
+              "kind": "text",
+              "text": "Điều kiện: nhiệt độ ổn định.",
+              "bbox_pt": [
+                72.5,
+                167.0,
+                200.5,
+                179.0
+              ]
+            },
+            {
+              "id": "p01-note",
+              "kind": "text",
+              "text": "Chú thích: không dùng số liệu thật.",
+              "bbox_pt": [
+                72.0,
+                690.0,
+                233.5,
+                708.5
+              ]
+            },
+            {
+              "id": "p01-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{13}{16}",
+              "bbox_pt": [
+                300.0,
+                191.0,
+                312.0,
+                214.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p01-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p02-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p02-01",
+              "kind": "text",
+              "text": "02. Dọc bờ hồ buổi sớm",
+              "bbox_pt": [
+                72.5,
+                72.5,
+                190.0,
+                84.0
+              ]
+            },
+            {
+              "id": "p02-02",
+              "kind": "text",
+              "text": "Lá bèo dịch sang mép trái.",
+              "bbox_pt": [
+                73.0,
+                97.0,
+                200.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p02-03",
+              "kind": "text",
+              "text": "Mặt nước phản chiếu ánh bạc.",
+              "bbox_pt": [
+                325.0,
+                95.5,
+                473.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p02-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                120.5,
+                390.5,
+                133.0
+              ]
+            },
+            {
+              "id": "p02-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{8}{21}",
+              "bbox_pt": [
+                394.5,
+                119.0,
+                403.5,
+                136.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p02-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p03-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p03-01",
+              "kind": "text",
+              "text": "03. Những phép thử nhỏ",
+              "bbox_pt": [
+                72.5,
+                74.5,
+                182.0,
+                84.5
+              ]
+            },
+            {
+              "id": "p03-02",
+              "kind": "text",
+              "text": "Giữ cốc thẳng khi rót.",
+              "bbox_pt": [
+                72.5,
+                97.0,
+                167.5,
+                108.0
+              ]
+            },
+            {
+              "id": "p03-03",
+              "kind": "text",
+              "text": "Đặt mẫu cạnh đèn bàn.",
+              "bbox_pt": [
+                72.0,
+                120.5,
+                175.0,
+                131.0
+              ]
+            },
+            {
+              "id": "p03-04",
+              "kind": "symbol",
+              "symbol": "Adobe Symbol bullet",
+              "text": "Mẫu đánh dấu 4.",
+              "bbox_pt": [
+                72.5,
+                144.5,
+                155.0,
+                153.5
+              ]
+            },
+            {
+              "id": "p03-05",
+              "kind": "symbol",
+              "symbol": "Wingdings",
+              "text": "Mẫu đánh dấu 5.",
+              "bbox_pt": [
+                73.0,
+                168.0,
+                159.5,
+                177.0
+              ]
+            },
+            {
+              "id": "p03-06",
+              "kind": "symbol",
+              "symbol": "PUA U+E011",
+              "text": "Mẫu đánh dấu 6.",
+              "bbox_pt": [
+                72.0,
+                191.5,
+                155.5,
+                200.5
+              ]
+            },
+            {
+              "id": "p03-07",
+              "kind": "text",
+              "text": "1. Quan sát trước khi ghi.",
+              "bbox_pt": [
+                73.0,
+                216.0,
+                184.5,
+                225.5
+              ]
+            },
+            {
+              "id": "p03-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11}{24}",
+              "bbox_pt": [
+                300.0,
+                238.5,
+                312.0,
+                261.5
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p03-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "Cambria",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p04-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p04-01",
+              "kind": "text",
+              "text": "04. Góc quan sát thiên văn",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                194.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p04-02",
+              "kind": "text",
+              "text": "Đĩa giấy xoay qua vạch xanh.",
+              "bbox_pt": [
+                72.5,
+                97.0,
+                205.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p04-03",
+              "kind": "text",
+              "text": "Chấm sáng nằm sát đường tròn.",
+              "bbox_pt": [
+                72.5,
+                119.0,
+                220.0,
+                130.5
+              ]
+            },
+            {
+              "id": "p04-box",
+              "kind": "text",
+              "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+              "bbox_pt": [
+                80.5,
+                147.0,
+                243.5,
+                157.5
+              ]
+            },
+            {
+              "id": "p04-05",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                180.5,
+                135.5,
+                192.0
+              ]
+            },
+            {
+              "id": "p04-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{5}{18}",
+              "bbox_pt": [
+                138.0,
+                178.0,
+                147.0,
+                195.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p04-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "body_font": "Times New Roman",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p05-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p05-01",
+              "kind": "text",
+              "text": "05. Một vòng dây dẫn",
+              "bbox_pt": [
+                72.5,
+                73.0,
+                168.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p05-02",
+              "kind": "text",
+              "text": "Đổi chiều dòng điện sau ba lượt.",
+              "bbox_pt": [
+                72.5,
+                95.0,
+                214.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p05-03",
+              "kind": "text",
+              "text": "Đồng hồ chỉ 0,35 A.",
+              "bbox_pt": [
+                72.5,
+                117.5,
+                161.0,
+                130.0
+              ]
+            },
+            {
+              "id": "p05-04",
+              "kind": "text",
+              "text": "Ghép chữ: filter, affiche, flux.",
+              "bbox_pt": [
+                72.5,
+                142.5,
+                203.0,
+                152.5
+              ]
+            },
+            {
+              "id": "p05-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{17}{29}",
+              "bbox_pt": [
+                300.0,
+                164.0,
+                312.0,
+                187.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p05-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "body_font": "Arial",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p06-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p06-01",
+              "kind": "text",
+              "text": "06. Mô hình cửa sông",
+              "bbox_pt": [
+                72.5,
+                74.0,
+                178.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p06-02",
+              "kind": "text",
+              "text": "Dòng nước đục tiến về phía đông.",
+              "bbox_pt": [
+                73.0,
+                95.0,
+                238.0,
+                107.5
+              ]
+            },
+            {
+              "id": "p06-03",
+              "kind": "text",
+              "text": "Tháng chín có hai ngày gió lớn.",
+              "bbox_pt": [
+                324.5,
+                97.5,
+                477.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p06-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                120.5,
+                390.5,
+                133.0
+              ]
+            },
+            {
+              "id": "p06-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{12}{31}",
+              "bbox_pt": [
+                394.5,
+                119.0,
+                403.5,
+                136.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p06-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "body_font": "Calibri",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p07-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p07-01",
+              "kind": "text",
+              "text": "07. Sổ tay đo ma sát",
+              "bbox_pt": [
+                72.5,
+                74.0,
+                162.0,
+                84.5
+              ]
+            },
+            {
+              "id": "p07-02",
+              "kind": "text",
+              "text": "Vật trượt qua dải nỉ mỏng.",
+              "bbox_pt": [
+                72.5,
+                98.0,
+                190.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p07-03",
+              "kind": "text",
+              "text": "Giữ nguyên góc nghiêng.",
+              "bbox_pt": [
+                72.5,
+                122.0,
+                182.0,
+                131.5
+              ]
+            },
+            {
+              "id": "p07-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{19}{34}",
+              "bbox_pt": [
+                300.0,
+                144.0,
+                312.0,
+                167.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p07-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "body_font": "Cambria",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p08-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.0,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p08-01",
+              "kind": "text",
+              "text": "08. Vệt sáng dưới mái hiên",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                196.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p08-02",
+              "kind": "text",
+              "text": "Ô kính phủ một lớp bụi mờ.",
+              "bbox_pt": [
+                72.5,
+                96.0,
+                200.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p08-03",
+              "kind": "text",
+              "text": "Đốm sáng dịch về góc cửa.",
+              "bbox_pt": [
+                72.5,
+                119.5,
+                194.0,
+                130.5
+              ]
+            },
+            {
+              "id": "p08-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                144.5,
+                135.5,
+                156.0
+              ]
+            },
+            {
+              "id": "p08-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{23}{37}",
+              "bbox_pt": [
+                138.0,
+                142.0,
+                147.0,
+                159.0
+              ],
+              "expected_source": "formula-region"
+            },
+            {
+              "id": "p08-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.5,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "windows-print.pdf": {
+      "sha256": "474752ad1cdcf5cb0c38bdc56605e0c6f9190db1f3deb73fdead8b11e17b7202",
+      "bytes": 689922,
+      "producer": "Microsoft: Print To PDF",
+      "body_font_group": "windows",
+      "export_mode": "print",
+      "local_only": true,
+      "actual_font_resources": [
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3",
+          "CIDFont+F4"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3",
+          "CIDFont+F5",
+          "CIDFont+F6",
+          "CIDFont+F7"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3",
+          "CIDFont+F4"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3",
+          "CIDFont+F5"
+        ],
+        [
+          "CIDFont+F1",
+          "CIDFont+F2",
+          "CIDFont+F3"
+        ]
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p01-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p01-01",
+              "kind": "text",
+              "text": "01. Phòng thí nghiệm của lớp",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                201.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p01-02",
+              "kind": "text",
+              "text": "Đổ 18,4 mL dung dịch vào ống.",
+              "bbox_pt": [
+                72.5,
+                95.0,
+                211.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p01-03",
+              "kind": "text",
+              "text": "Nhiệt kế chỉ 23,7 °C.",
+              "bbox_pt": [
+                72.5,
+                117.5,
+                164.0,
+                129.0
+              ]
+            },
+            {
+              "id": "p01-04",
+              "kind": "text",
+              "text": "Mẫu",
+              "bbox_pt": [
+                73.0,
+                141.0,
+                91.5,
+                150.5
+              ]
+            },
+            {
+              "id": "p01-05",
+              "kind": "text",
+              "text": "Số đo",
+              "bbox_pt": [
+                310.0,
+                140.5,
+                535.0,
+                152.5
+              ]
+            },
+            {
+              "id": "p01-06",
+              "kind": "text",
+              "text": "ống",
+              "bbox_pt": [
+                72.5,
+                154.0,
+                88.0,
+                166.0
+              ]
+            },
+            {
+              "id": "p01-07",
+              "kind": "text",
+              "text": "18,4 mL",
+              "bbox_pt": [
+                312.0,
+                154.0,
+                535.0,
+                166.0
+              ]
+            },
+            {
+              "id": "p01-08",
+              "kind": "text",
+              "text": "Điều kiện: nhiệt độ ổn định.",
+              "bbox_pt": [
+                72.5,
+                167.0,
+                200.5,
+                179.0
+              ]
+            },
+            {
+              "id": "p01-note",
+              "kind": "text",
+              "text": "Chú thích: không dùng số liệu thật.",
+              "bbox_pt": [
+                72.0,
+                690.0,
+                233.0,
+                708.0
+              ]
+            },
+            {
+              "id": "p01-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{13}{16}",
+              "bbox_pt": [
+                300.0,
+                191.0,
+                312.0,
+                214.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p01-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p02-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p02-01",
+              "kind": "text",
+              "text": "02. Dọc bờ hồ buổi sớm",
+              "bbox_pt": [
+                72.5,
+                72.5,
+                189.5,
+                84.0
+              ]
+            },
+            {
+              "id": "p02-02",
+              "kind": "text",
+              "text": "Lá bèo dịch sang mép trái.",
+              "bbox_pt": [
+                73.0,
+                97.0,
+                200.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p02-03",
+              "kind": "text",
+              "text": "Mặt nước phản chiếu ánh bạc.",
+              "bbox_pt": [
+                325.0,
+                95.0,
+                472.5,
+                107.0
+              ]
+            },
+            {
+              "id": "p02-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                120.5,
+                390.5,
+                133.0
+              ]
+            },
+            {
+              "id": "p02-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{8}{21}",
+              "bbox_pt": [
+                394.5,
+                119.0,
+                403.5,
+                136.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p02-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p03-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p03-01",
+              "kind": "text",
+              "text": "03. Những phép thử nhỏ",
+              "bbox_pt": [
+                72.5,
+                74.5,
+                182.0,
+                84.5
+              ]
+            },
+            {
+              "id": "p03-02",
+              "kind": "text",
+              "text": "Giữ cốc thẳng khi rót.",
+              "bbox_pt": [
+                72.5,
+                97.0,
+                167.5,
+                108.0
+              ]
+            },
+            {
+              "id": "p03-03",
+              "kind": "text",
+              "text": "Đặt mẫu cạnh đèn bàn.",
+              "bbox_pt": [
+                72.0,
+                120.5,
+                175.0,
+                131.0
+              ]
+            },
+            {
+              "id": "p03-04",
+              "kind": "symbol",
+              "symbol": "Adobe Symbol bullet",
+              "text": "Mẫu đánh dấu 4.",
+              "bbox_pt": [
+                72.5,
+                144.5,
+                154.5,
+                153.5
+              ]
+            },
+            {
+              "id": "p03-05",
+              "kind": "symbol",
+              "symbol": "Wingdings",
+              "text": "Mẫu đánh dấu 5.",
+              "bbox_pt": [
+                73.0,
+                168.0,
+                159.5,
+                177.0
+              ]
+            },
+            {
+              "id": "p03-06",
+              "kind": "symbol",
+              "symbol": "PUA U+E011",
+              "text": "Mẫu đánh dấu 6.",
+              "bbox_pt": [
+                72.5,
+                191.5,
+                155.0,
+                200.5
+              ]
+            },
+            {
+              "id": "p03-07",
+              "kind": "text",
+              "text": "1. Quan sát trước khi ghi.",
+              "bbox_pt": [
+                73.0,
+                216.0,
+                184.0,
+                225.5
+              ]
+            },
+            {
+              "id": "p03-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{11}{24}",
+              "bbox_pt": [
+                300.0,
+                238.5,
+                312.0,
+                261.5
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p03-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "Cambria",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p04-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p04-01",
+              "kind": "text",
+              "text": "04. Góc quan sát thiên văn",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                194.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p04-02",
+              "kind": "text",
+              "text": "Đĩa giấy xoay qua vạch xanh.",
+              "bbox_pt": [
+                72.5,
+                96.5,
+                205.0,
+                107.5
+              ]
+            },
+            {
+              "id": "p04-03",
+              "kind": "text",
+              "text": "Chấm sáng nằm sát đường tròn.",
+              "bbox_pt": [
+                72.5,
+                119.0,
+                220.0,
+                130.5
+              ]
+            },
+            {
+              "id": "p04-box",
+              "kind": "text",
+              "text": "Ghi chú trong hộp: chỉ đo ban ngày.",
+              "bbox_pt": [
+                80.0,
+                147.0,
+                243.5,
+                157.5
+              ]
+            },
+            {
+              "id": "p04-05",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                180.0,
+                135.5,
+                191.5
+              ]
+            },
+            {
+              "id": "p04-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{5}{18}",
+              "bbox_pt": [
+                138.0,
+                178.0,
+                147.0,
+                195.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p04-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "body_font": "Times New Roman",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p05-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p05-01",
+              "kind": "text",
+              "text": "05. Một vòng dây dẫn",
+              "bbox_pt": [
+                72.5,
+                73.0,
+                168.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p05-02",
+              "kind": "text",
+              "text": "Đổi chiều dòng điện sau ba lượt.",
+              "bbox_pt": [
+                72.5,
+                95.0,
+                214.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p05-03",
+              "kind": "text",
+              "text": "Đồng hồ chỉ 0,35 A.",
+              "bbox_pt": [
+                72.5,
+                117.5,
+                161.0,
+                130.0
+              ]
+            },
+            {
+              "id": "p05-04",
+              "kind": "text",
+              "text": "Ghép chữ: filter, affiche, flux.",
+              "bbox_pt": [
+                72.5,
+                142.5,
+                203.0,
+                152.5
+              ]
+            },
+            {
+              "id": "p05-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{17}{29}",
+              "bbox_pt": [
+                300.0,
+                164.0,
+                312.0,
+                187.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p05-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "body_font": "Arial",
+          "columns": 2,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p06-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p06-01",
+              "kind": "text",
+              "text": "06. Mô hình cửa sông",
+              "bbox_pt": [
+                72.5,
+                74.0,
+                178.5,
+                85.0
+              ]
+            },
+            {
+              "id": "p06-02",
+              "kind": "text",
+              "text": "Dòng nước đục tiến về phía đông.",
+              "bbox_pt": [
+                73.0,
+                95.0,
+                237.5,
+                107.5
+              ]
+            },
+            {
+              "id": "p06-03",
+              "kind": "text",
+              "text": "Tháng chín có hai ngày gió lớn.",
+              "bbox_pt": [
+                324.5,
+                97.0,
+                477.0,
+                107.5
+              ]
+            },
+            {
+              "id": "p06-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                324.5,
+                120.5,
+                390.5,
+                133.0
+              ]
+            },
+            {
+              "id": "p06-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{12}{31}",
+              "bbox_pt": [
+                394.5,
+                119.0,
+                403.5,
+                136.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p06-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "body_font": "Calibri",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p07-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p07-01",
+              "kind": "text",
+              "text": "07. Sổ tay đo ma sát",
+              "bbox_pt": [
+                72.5,
+                74.0,
+                162.0,
+                84.5
+              ]
+            },
+            {
+              "id": "p07-02",
+              "kind": "text",
+              "text": "Vật trượt qua dải nỉ mỏng.",
+              "bbox_pt": [
+                72.5,
+                98.0,
+                190.0,
+                108.0
+              ]
+            },
+            {
+              "id": "p07-03",
+              "kind": "text",
+              "text": "Giữ nguyên góc nghiêng.",
+              "bbox_pt": [
+                72.5,
+                122.0,
+                181.5,
+                131.5
+              ]
+            },
+            {
+              "id": "p07-formula",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{19}{34}",
+              "bbox_pt": [
+                300.0,
+                144.0,
+                312.0,
+                167.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p07-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "body_font": "Cambria",
+          "columns": 1,
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "p08-head",
+              "kind": "text",
+              "text": "Tập quan sát tự soạn",
+              "bbox_pt": [
+                72.5,
+                38.5,
+                162.5,
+                48.5
+              ]
+            },
+            {
+              "id": "p08-01",
+              "kind": "text",
+              "text": "08. Vệt sáng dưới mái hiên",
+              "bbox_pt": [
+                72.5,
+                75.0,
+                196.0,
+                85.0
+              ]
+            },
+            {
+              "id": "p08-02",
+              "kind": "text",
+              "text": "Ô kính phủ một lớp bụi mờ.",
+              "bbox_pt": [
+                72.5,
+                95.5,
+                200.0,
+                107.5
+              ]
+            },
+            {
+              "id": "p08-03",
+              "kind": "text",
+              "text": "Đốm sáng dịch về góc cửa.",
+              "bbox_pt": [
+                72.5,
+                119.5,
+                194.0,
+                130.5
+              ]
+            },
+            {
+              "id": "p08-04",
+              "kind": "text",
+              "text": "Tỷ phần bằng ",
+              "bbox_pt": [
+                72.5,
+                144.5,
+                135.5,
+                156.0
+              ]
+            },
+            {
+              "id": "p08-formula",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{23}{37}",
+              "bbox_pt": [
+                138.0,
+                142.0,
+                147.0,
+                159.0
+              ],
+              "expected_source": "formula-review"
+            },
+            {
+              "id": "p08-foot",
+              "kind": "text",
+              "text": "Gọn PDF — bản kiểm định R5",
+              "bbox_pt": [
+                72.5,
+                744.0,
+                208.0,
+                755.5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
