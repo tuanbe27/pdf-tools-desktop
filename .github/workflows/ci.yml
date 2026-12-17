@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust version
+        run: rustc -vV
+      - name: Test Gọn PDF
+        run: cargo test --locked
+      - name: Test OCR Lab
+        working-directory: experiments/formula-review
+        run: cargo test --locked
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Benchmark scorer self-test
+        run: python benchmarks/ocr/score.py --self-test

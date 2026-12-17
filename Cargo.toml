@@ -2,6 +2,8 @@
 name = "pdf-tools-desktop"
 version = "0.1.0"
 edition = "2021"
+description = "Gọn PDF: offline Windows PDF page tools"
+repository = "https://github.com/tuanbe27/pdf-tools-desktop"
 publish = false
 
 [dependencies]
