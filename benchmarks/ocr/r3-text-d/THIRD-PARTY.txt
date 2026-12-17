@@ -1,0 +1,14 @@
+Third-party components for a development-only diagnostic. No third-party code or model binaries are shipped or stored here.
+
+PaddlePaddle latin_PP-OCRv5_mobile_rec_onnx: Apache-2.0, publisher model card at
+https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx/tree/89d3a50e2c27e2e7cceeab0e944c25c807d5db4f
+Revision 89d3a50e2c27e2e7cceeab0e944c25c807d5db4f:
+- inference.onnx: 8042023 bytes, SHA-256 7888113072263cb471b93f66dd5e2ad70548dc526fa1ace760d0d973dd121498
+- inference.yml: 6817 bytes, SHA-256 0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84
+
+Diagnostic runtime packages (not dependencies of the products):
+- ONNX Runtime 1.32.0: MIT, https://github.com/microsoft/onnxruntime/blob/main/LICENSE
+- NumPy 2.5.4: BSD-3-Clause plus bundled components (0BSD, MIT, Zlib, CC0-1.0), https://numpy.org/doc/stable/license.html
+- Pillow 12.1.1: MIT-CMU, https://github.com/python-pillow/Pillow/blob/12.1.1/LICENSE
+- PyYAML 6.0.3: MIT, https://github.com/yaml/pyyaml/blob/6.0.3/LICENSE
+- psutil 7.2.2: BSD-3-Clause, https://github.com/giampaolo/psutil/blob/release-7.2.2/LICENSE

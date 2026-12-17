@@ -1,0 +1,246 @@
+{
+  "model_sha256": {
+    "inference.onnx": "7888113072263cb471b93f66dd5e2ad70548dc526fa1ace760d0d973dd121498",
+    "inference.yml": "0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84"
+  },
+  "manifest_sha256": "d799d8b51aa54edf7827d8bc6c13470374121a850b7ea4af086cfe0f397fcdee",
+  "suite": "regression36",
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "os": "Windows-11-10.0.26100-SP0",
+  "versions": {
+    "python": "3.12.10",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.4",
+    "pillow": "12.1.1",
+    "pyyaml": "6.0.3",
+    "psutil": "7.2.2"
+  },
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "model_load_ms": 58.79709997680038,
+  "first_region_ms": 58.92290000338107,
+  "warm_median_ms": 25.59760003350675,
+  "warm_p95_ms_nearest_rank": 28.689500002656132,
+  "process_rss_sample_interval_ms": 10,
+  "process_rss_peak_sampled_bytes": 92282880,
+  "process_rss_samples": 64,
+  "cases": [
+    {
+      "id": "M01-text-clear",
+      "width": 320,
+      "prepare_ms": 40.103200008161366,
+      "total_ms": 58.92290000338107
+    },
+    {
+      "id": "M02-text-clear",
+      "width": 320,
+      "prepare_ms": 9.206500020809472,
+      "total_ms": 26.30009996937588
+    },
+    {
+      "id": "M03-text-clear",
+      "width": 320,
+      "prepare_ms": 10.430100024677813,
+      "total_ms": 28.689500002656132
+    },
+    {
+      "id": "M04-text-clear",
+      "width": 320,
+      "prepare_ms": 8.915600017644465,
+      "total_ms": 26.69389999937266
+    },
+    {
+      "id": "M05-text-clear",
+      "width": 320,
+      "prepare_ms": 8.43019998865202,
+      "total_ms": 24.426299962215126
+    },
+    {
+      "id": "M06-text-clear",
+      "width": 320,
+      "prepare_ms": 7.236699981149286,
+      "total_ms": 23.62880000146106
+    },
+    {
+      "id": "M01-text-scan",
+      "width": 320,
+      "prepare_ms": 2.0241999882273376,
+      "total_ms": 18.26969999819994
+    },
+    {
+      "id": "M02-text-scan",
+      "width": 320,
+      "prepare_ms": 8.40079999761656,
+      "total_ms": 25.638799997977912
+    },
+    {
+      "id": "M03-text-scan",
+      "width": 320,
+      "prepare_ms": 1.8964000046253204,
+      "total_ms": 18.96590000251308
+    },
+    {
+      "id": "M04-text-scan",
+      "width": 320,
+      "prepare_ms": 7.379000016953796,
+      "total_ms": 24.16500000981614
+    },
+    {
+      "id": "M05-text-scan",
+      "width": 320,
+      "prepare_ms": 6.987800006754696,
+      "total_ms": 23.35909998510033
+    },
+    {
+      "id": "M06-text-scan",
+      "width": 320,
+      "prepare_ms": 6.973199953790754,
+      "total_ms": 24.20769998570904
+    },
+    {
+      "id": "P01-text-clear",
+      "width": 320,
+      "prepare_ms": 8.983900013845414,
+      "total_ms": 25.59930004645139
+    },
+    {
+      "id": "P02-text-clear",
+      "width": 320,
+      "prepare_ms": 9.233000047970563,
+      "total_ms": 27.404499996919185
+    },
+    {
+      "id": "P03-text-clear",
+      "width": 320,
+      "prepare_ms": 13.29289999557659,
+      "total_ms": 29.802899982314557
+    },
+    {
+      "id": "P04-text-clear",
+      "width": 320,
+      "prepare_ms": 7.0377999800257385,
+      "total_ms": 24.190600030124187
+    },
+    {
+      "id": "P05-text-clear",
+      "width": 320,
+      "prepare_ms": 9.631699998863041,
+      "total_ms": 27.9061000328511
+    },
+    {
+      "id": "P06-text-clear",
+      "width": 320,
+      "prepare_ms": 8.86890001129359,
+      "total_ms": 25.59760003350675
+    },
+    {
+      "id": "P01-text-scan",
+      "width": 320,
+      "prepare_ms": 7.634999987203628,
+      "total_ms": 25.092699972447008
+    },
+    {
+      "id": "P02-text-scan",
+      "width": 320,
+      "prepare_ms": 10.669399984180927,
+      "total_ms": 28.035999974235892
+    },
+    {
+      "id": "P03-text-scan",
+      "width": 320,
+      "prepare_ms": 10.571799997705966,
+      "total_ms": 26.94030001293868
+    },
+    {
+      "id": "P04-text-scan",
+      "width": 320,
+      "prepare_ms": 7.8093999763950706,
+      "total_ms": 24.825299973599613
+    },
+    {
+      "id": "P05-text-scan",
+      "width": 320,
+      "prepare_ms": 6.706400017719716,
+      "total_ms": 22.66690001124516
+    },
+    {
+      "id": "P06-text-scan",
+      "width": 320,
+      "prepare_ms": 7.095300010405481,
+      "total_ms": 24.45670001907274
+    },
+    {
+      "id": "A01-text-clear",
+      "width": 320,
+      "prepare_ms": 10.381900006905198,
+      "total_ms": 27.51350001199171
+    },
+    {
+      "id": "A02-text-clear",
+      "width": 320,
+      "prepare_ms": 9.474000020418316,
+      "total_ms": 26.687600009609014
+    },
+    {
+      "id": "A03-text-clear",
+      "width": 320,
+      "prepare_ms": 7.514199998695403,
+      "total_ms": 24.334099958650768
+    },
+    {
+      "id": "A04-text-clear",
+      "width": 320,
+      "prepare_ms": 8.899100008420646,
+      "total_ms": 25.442600017413497
+    },
+    {
+      "id": "A05-text-clear",
+      "width": 320,
+      "prepare_ms": 6.715699972119182,
+      "total_ms": 22.866599960252643
+    },
+    {
+      "id": "A06-text-clear",
+      "width": 320,
+      "prepare_ms": 8.001299982424825,
+      "total_ms": 24.647400015965104
+    },
+    {
+      "id": "A01-text-scan",
+      "width": 320,
+      "prepare_ms": 11.907399981282651,
+      "total_ms": 28.661199961788952
+    },
+    {
+      "id": "A02-text-scan",
+      "width": 320,
+      "prepare_ms": 9.697399975266308,
+      "total_ms": 27.20979996956885
+    },
+    {
+      "id": "A03-text-scan",
+      "width": 320,
+      "prepare_ms": 2.6965999859385192,
+      "total_ms": 20.060400012880564
+    },
+    {
+      "id": "A04-text-scan",
+      "width": 320,
+      "prepare_ms": 9.4393000472337,
+      "total_ms": 26.07340004760772
+    },
+    {
+      "id": "A05-text-scan",
+      "width": 320,
+      "prepare_ms": 7.640300027560443,
+      "total_ms": 26.14020003238693
+    },
+    {
+      "id": "A06-text-scan",
+      "width": 320,
+      "prepare_ms": 8.81550001213327,
+      "total_ms": 25.967699999455363
+    }
+  ]
+}
