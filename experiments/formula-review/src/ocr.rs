@@ -6,6 +6,13 @@ use std::{
 };
 
 pub fn text(input: &Path, output: &Path, scan: bool, suggestions: bool) -> Result<()> {
+    text_job(input,output,scan,suggestions,false)
+}
+#[cfg(windows)]
+pub(crate) fn text_with_layout(input:&Path,output:&Path)->Result<()>{
+    text_job(input,output,true,false,true)
+}
+fn text_job(input:&Path,output:&Path,scan:bool,suggestions:bool,layout:bool)->Result<()>{
     // Deliberately use only a trusted co-installed executable and script. No PATH or shell.
     let engine = env::current_exe()?.parent().ok_or("No executable directory")?.join("ocr");
     let node = engine.join("node.exe");
@@ -85,9 +92,9 @@ pub fn text(input: &Path, output: &Path, scan: bool, suggestions: bool) -> Resul
     let start = Instant::now();
     let mut cmd = Command::new(node);
     cmd.arg(runner).arg(&manifest).arg(&predictions)
-        .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::inherit())
+        .stdin(Stdio::null()).stdout(Stdio::null()).stderr(if layout { Stdio::null() } else { Stdio::inherit() })
         .env_remove("NODE_OPTIONS").env_remove("NODE_PATH").env("GON_PDF_SCALE", if scan {"1.5"} else {"1"});
-    if suggestions { cmd.arg("--suggestions"); }
+    if suggestions { cmd.arg("--suggestions"); } else if layout { cmd.arg("--layout-boxes"); }
     let mut child = cmd.spawn()?;
     let status = loop {
         if let Some(status) = child.try_wait()? { break status; }
@@ -106,6 +113,7 @@ pub fn text(input: &Path, output: &Path, scan: bool, suggestions: bool) -> Resul
     }
     if !status.success() { return Err(format!("OCR failed ({status})").into()); }
     println!("OCR subprocess elapsed: {:.3} s", start.elapsed().as_secs_f64());
+    if layout {return Ok(());}
     let page = output.join("review.html");
     let review_meta = output.join("review-meta.json");
     generate_review(&predictions,&crops,&page,false,true,suggestions.then_some(review_meta.as_path()))?;

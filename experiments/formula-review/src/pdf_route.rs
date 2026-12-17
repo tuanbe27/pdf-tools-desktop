@@ -1,0 +1,385 @@
+//! Stage 4 route selection. Inference is only text OCR, and only for missing/bad text.
+use crate::{pdf_raster::{self, Renderer}, pdf_text::{self, Line, Page, Word}, Result};
+use base64::{engine::general_purpose::STANDARD, Engine};
+use serde_json::json;
+use sha2::{Digest, Sha256};
+use std::{collections::BTreeMap, fs, io::Write, path::Path, time::Instant};
+pub type Rect=[f64;4];
+const FORMULA_FONT:&str="Vùng có font ký hiệu toán; cần so ảnh công thức.";
+const FORMULA_SYMBOL:&str="Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.";
+const IMAGE:&str="Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.";
+const FROM_SCAN:&str="Không có lớp chữ dùng được; OCR toàn trang offline.";
+const JOB_LIMIT:usize=120;
+const RASTER_LIMIT:usize=32<<20;
+#[derive(Clone,Debug)]
+struct Region {
+    id:String,
+    kind:&'static str,
+    source:&'static str,
+    routing_reason:&'static str,
+    bbox_pt:Rect,
+    text:Option<String>,
+    image:Option<String>,
+    crop_bbox_pt:Option<Rect>,
+}
+impl Region {
+    fn new(kind:&'static str,source:&'static str,reason:&'static str,bbox_pt:Rect,text:Option<String>)->Self{
+        Self{id:String::new(),kind,source,routing_reason:reason,bbox_pt,text,image:None,crop_bbox_pt:None}
+    }
+    fn json(&self)->serde_json::Value{
+        let mut row=json!({"id":self.id,"type":self.kind,"source":self.source,
+            "routing_reason":self.routing_reason,"bbox_pt":self.bbox_pt});
+        if let Some(text)=&self.text{row["text"]=json!(text);}
+        if let Some(image)=&self.image{row["image"]=json!(image);}
+        if let Some(b)=self.crop_bbox_pt{row["crop_bbox_pt"]=json!(b);}
+        row
+    }
+    fn needs_raster(&self)->bool {self.source=="ocr-text"||self.source=="formula-candidate"}
+}
+fn union(a:Rect,b:Rect)->Rect{[a[0].min(b[0]),a[1].min(b[1]),a[2].max(b[2]),a[3].max(b[3])]}
+fn page_bounds(p:&Page)->Rect{[0.,0.,p.width_pt,p.height_pt]}
+fn expanded(r:Rect,p:Rect,pad:f64)->Rect{
+    [(r[0]-pad).max(0.),(r[1]-pad).max(0.),(r[2]+pad).min(p[2]),(r[3]+pad).min(p[3])]
+}
+fn math_font(name:&str)->bool {
+    let base=name.split_once('+').map_or(name,|(_,rest)|rest);
+    let s:String=base.chars().filter(|c|c.is_ascii_alphanumeric()).flat_map(char::to_lowercase).collect();
+    s=="symbol"||s=="mtextra"||s.starts_with("cambriamath")||s.starts_with("stixtwomath")||
+        s.starts_with("cmsy")||s.starts_with("cmex")||s.starts_with("latinmodernmath")
+}
+fn density(text:&str)->bool {
+    let mut ops=0usize;
+    let mut strong=false;
+    let mut n=0usize;
+    for c in text.chars().filter(|c|!c.is_whitespace()) {
+        n+=1;
+        let hard="=√∫∑∏±×÷≤≥≠≈∂∇∞".contains(c);
+        strong|=hard;
+        if hard||"+−*/^_²³⁴".contains(c) {ops+=1;}
+    }
+    strong&&ops>=2&&ops*5>=n
+}
+fn math_word(w:&Word)->bool{w.glyphs.iter().any(|g|math_font(&g.font))}
+fn text_prefix(w:&Word)->Option<&'static str>{match w.route.source(){
+    "text-layer"|"text-layer-converted"=>None,
+    _=>Some(w.route.reason()),
+}}
+fn from_word_run(words:&[Word], fallback:&Line, is_math:bool)->Region {
+    let rect=words.iter().map(|w|w.bbox_pt).reduce(union).unwrap_or(fallback.bbox_pt);
+    if is_math {return Region::new("formula","formula-candidate",FORMULA_FONT,rect,None);}
+    if let Some(reason)=words.iter().find_map(text_prefix){
+        return Region::new("text","ocr-text",reason,rect,None);
+    }
+    let route=words.iter().find(|w|w.route.source()=="text-layer-converted").map_or(fallback.route,|w|w.route);
+    let source=if route.source()=="ocr-text" {"text-layer"}else{route.source()};
+    Region::new("text",source,
+        if route.source()=="ocr-text" {"Đọc phần dùng được trong lớp chữ; vùng liền kề cần so riêng."}else{route.reason()},
+        rect,Some(words.iter().map(|w|w.text.as_str()).collect::<Vec<_>>().join(" ")))
+}
+fn append_line(result:&mut Vec<Region>,l:&Line){
+    // The line-level legacy audit sees patterns that no individual word can certify.
+    if matches!(l.route,pdf_text::TextRoute::Suspicious){
+        result.push(Region::new("text","ocr-text",l.route.reason(),l.bbox_pt,None));
+        return;
+    }
+    let math=l.words.iter().any(math_word);
+    if density(&l.text) {
+        result.push(Region::new("formula","formula-candidate",if math{FORMULA_FONT}else{FORMULA_SYMBOL},l.bbox_pt,None));
+        return;
+    }
+    if !math&&l.words.iter().all(|w|w.route.source()==l.route.source()){
+        result.push(Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,
+            (l.route.source()!="ocr-text").then(||l.text.clone())));
+        return;
+    }
+    // Keep adjacent reliable words; raster only the exact run selected by fonts or a bad mapping.
+    let mut start=0;
+    while start<l.words.len(){
+        let m=math_word(&l.words[start]);
+        let bad=text_prefix(&l.words[start]).is_some();
+        let mut end=start+1;
+        while end<l.words.len() && math_word(&l.words[end])==m
+            && (m||text_prefix(&l.words[end]).is_some()==bad) {end+=1;}
+        result.push(from_word_run(&l.words[start..end],l,m));
+        start=end;
+    }
+}
+fn formula_col(a:Rect,b:Rect)->bool{
+    let overlap=a[2].min(b[2])-a[0].max(b[0]);
+    let gap=(a[1]-b[3]).max(b[1]-a[3]);
+    overlap>0.5*(a[2]-a[0]).min(b[2]-b[0]) && gap<=0.55*(a[3]-a[1]).max(b[3]-b[1])
+}
+fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
+    let mut regions=Vec::new();
+    for line in &page.lines {append_line(&mut regions,line);}
+    // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
+    let mut merged:Vec<Region>=Vec::new();
+    for r in regions {
+        if r.kind=="formula"{
+            if let Some(last)=merged.last_mut(){
+                if last.kind=="formula"&&formula_col(last.bbox_pt,r.bbox_pt){
+                    last.bbox_pt=union(last.bbox_pt,r.bbox_pt);
+                    continue;
+                }
+            }
+        }
+        merged.push(r);
+    }
+    let has_good=merged.iter().any(|r|matches!(r.source,"text-layer"|"text-layer-converted"));
+    let has_math=merged.iter().any(|r|r.kind=="formula");
+    let (source,reason)=if !has_good&&!has_math{
+        let reason=if matches!(page.route,pdf_text::TextRoute::MissingLayer){FROM_SCAN}else{page.route.reason()};
+        merged=vec![Region::new("text","ocr-text",reason,page_bounds(page),None)];
+        ("ocr-text",reason)
+    }else if has_good{
+        let converted=merged.iter().any(|r|r.source=="text-layer-converted");
+        (if converted{"text-layer-converted"}else{"text-layer"},
+         if converted{"Ưu tiên lớp chữ PDF, gồm vùng đã đổi mã tiếng Việt."}
+         else{"Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát."})
+    }else if merged.iter().any(|r|r.source=="ocr-text"){
+        ("ocr-text","Trang có công thức và vùng chữ không dùng được; chỉ OCR vùng chữ lỗi.")
+    }else{("formula-candidate",FORMULA_FONT)};
+    for b in &page.images {
+        // A scanned page already owns the full-image raster; keep the image region
+        // for its source provenance, without a second crop or review row.
+        let r=Region::new("image","image",IMAGE,*b,None);
+        let where_to=merged.iter().position(|x|{
+            x.bbox_pt[1]>=b[3]&&((x.bbox_pt[0]+x.bbox_pt[2]-b[0]-b[2]).abs()<page.width_pt*0.55)
+        }).unwrap_or(merged.len());
+        merged.insert(where_to,r);
+    }
+    assign_ids(page.page,&mut merged);
+    (source,reason,merged)
+}
+fn assign_ids(page:u32,regions:&mut [Region]){
+    for (i,r) in regions.iter_mut().enumerate(){r.id=format!("p{page:04}-{}-{:04}",r.kind,i+1);}
+}
+struct OcrBox {text:String,bbox_px:[u32;4]}
+struct OcrLines {width_px:u32,height_px:u32,lines:Vec<OcrBox>}
+fn parse_ocr(bytes:&[u8])->Result<BTreeMap<String,OcrLines>>{
+    let root:serde_json::Value=serde_json::from_slice(bytes)?;
+    let root=root.as_object().ok_or("Dữ liệu dòng OCR không phải bảng.")?;
+    if root.len()>JOB_LIMIT{return Err("Quá nhiều vùng OCR trong kết quả.".into());}
+    root.iter().map(|(id,entry)|{
+        let n=|key:&str|entry[key].as_u64().and_then(|x|u32::try_from(x).ok()).ok_or("Kích thước raster OCR không hợp lệ.");
+        let lines=entry["lines"].as_array().ok_or("Thiếu danh sách dòng OCR.")?;
+        if lines.len()>crate::MAX_ROWS{return Err("Quá nhiều dòng OCR trong vùng.".into());}
+        let lines=lines.iter().map(|l|{
+            let bounds=l["bbox_px"].as_array().ok_or("Thiếu khung dòng OCR.")?;
+            if bounds.len()!=4{return Err("Khung OCR cần bốn tọa độ.".into());}
+            let mut bbox_px=[0;4];
+            for (p,c) in bbox_px.iter_mut().zip(bounds) {
+                *p=c.as_u64().and_then(|x|u32::try_from(x).ok()).ok_or("Tọa độ OCR phải là số nguyên không âm.")?;
+            }
+            let text=l["text"].as_str().ok_or("Thiếu chữ dòng OCR.")?;
+            if text.len()>16384||text.trim().is_empty(){return Err("Dòng OCR rỗng hoặc quá dài.".into());}
+            Ok(OcrBox{text:text.to_owned(),bbox_px})
+        }).collect::<Result<Vec<_>>>()?;
+        Ok((id.clone(),OcrLines{width_px:n("width_px")?,height_px:n("height_px")?,lines}))
+    }).collect()
+}
+fn points(crop:Rect,w:u32,h:u32,b:[u32;4])->Result<Rect>{
+    if b[0]>=b[2]||b[1]>=b[3]||b[2]>w||b[3]>h||w.saturating_mul(h)>8_000_000 {
+        return Err("Khung dòng OCR không hợp lệ.".into());
+    }
+    if !crop.iter().all(|x|x.is_finite())||crop[0]>=crop[2]||crop[1]>=crop[3]{
+        return Err("Khung ảnh đầu vào không hợp lệ.".into());
+    }
+    let x=|i:u32|crop[0]+f64::from(i)/f64::from(w)*(crop[2]-crop[0]);
+    let y=|i:u32|crop[1]+f64::from(i)/f64::from(h)*(crop[3]-crop[1]);
+    Ok([x(b[0]),y(b[1]),x(b[2]),y(b[3])])
+}
+fn put(path:&Path,bytes:&[u8])->Result<()> {
+    fs::OpenOptions::new().write(true).create_new(true).open(path)?.write_all(bytes)?;
+    Ok(())
+}
+fn ms(start:Instant)->f64 {start.elapsed().as_secs_f64()*1000.}
+fn own_peak()->Option<usize>{
+    use windows::Win32::System::{
+        ProcessStatus::{GetProcessMemoryInfo,PROCESS_MEMORY_COUNTERS},Threading::GetCurrentProcess,
+    };
+    let n=std::mem::size_of::<PROCESS_MEMORY_COUNTERS>() as u32;
+    let mut data=PROCESS_MEMORY_COUNTERS{cb:n,..Default::default()};
+    unsafe {GetProcessMemoryInfo(GetCurrentProcess(),&mut data,n).ok().map(|_|data.PeakWorkingSetSize)}
+}
+pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
+    use std::os::windows::fs::OpenOptionsExt;
+    let start=Instant::now();
+    // Permit additional readers (including WinRT), not writers or replacement while the review is built.
+    let _immutable=fs::OpenOptions::new().read(true).share_mode(1).open(input)
+        .map_err(|_|"Không mở được PDF ở chế độ khóa chỉ đọc.")?;
+    let (pages,sha)=pdf_text::read(input)?;
+    let extract_ms=ms(start);
+    if pages.is_empty(){return Err("PDF không có trang để định tuyến.".into());}
+    let mut planned:Vec<_>=pages.iter().map(plan).collect();
+    let total_jobs=planned.iter().flat_map(|x|&x.2).filter(|x|x.needs_raster()).count();
+    if total_jobs>JOB_LIMIT{return Err("Quá nhiều vùng cần raster cùng lúc; hãy chia tài liệu thành tệp nhỏ hơn.".into());}
+    fs::create_dir(out).map_err(|_|"Hãy dùng thư mục kết quả mới, chưa tồn tại.")?;
+    let crops=out.join("crops");
+    let ocr_inputs=out.join("ocr-inputs");
+    let ocr_out=out.join("ocr-raw");
+    let mut raster=if total_jobs==0{None}else{
+        fs::create_dir(&crops)?;
+        Some(Renderer::open(input)?)
+    };
+    let mut image_data=BTreeMap::new();
+    let mut raster_size=0;
+    let mut ocr_count=0;
+    let mut formula_count=0;
+    let render_start=Instant::now();
+    let mut page_raster_ms=Vec::new();
+    for (page,(_,_,regions)) in pages.iter().zip(&mut planned){
+        if !regions.iter().any(Region::needs_raster){continue;}
+        let ts=Instant::now();
+        let image=raster.as_ref().ok_or("Thiếu bộ render.")?.page(page.page,page.width_pt,page.height_pt)?;
+        for r in regions.iter_mut().filter(|r|r.needs_raster()){
+            let full=page_bounds(page);
+            // Base-14 math fonts can lack widths; include an 8 pt raster guard without inflating detector IoU.
+            let padding=if r.kind=="formula"{8.}else{3.};
+            let (bytes,bounds)=pdf_raster::crop(&image,full,expanded(r.bbox_pt,full,padding))?;
+            raster_size+=bytes.len();
+            if raster_size>RASTER_LIMIT{return Err("Tổng ảnh soát vượt 32 MiB; hãy chia tài liệu.".into());}
+            let file=format!("{}.png",r.id);
+            if r.source=="ocr-text"{
+                if ocr_count==0 {fs::create_dir(&ocr_inputs)?;}
+                put(&ocr_inputs.join(&file),&bytes)?;
+                ocr_count+=1;
+                r.image=Some(format!("ocr-inputs/{file}"));
+            }else{
+                put(&crops.join(&file),&bytes)?;
+                formula_count+=1;
+                r.image=Some(format!("crops/{file}"));
+            }
+            r.crop_bbox_pt=Some(bounds);
+            image_data.insert(r.id.clone(),STANDARD.encode(&bytes));
+        }
+        page_raster_ms.push(json!({"page":page.page,"raster_and_crop_ms":ms(ts)}));
+    }
+    let render_ms=ms(render_start);
+    drop(raster.take());
+    let ocr_start=Instant::now();
+    let (mut ocr,mut raw)=if ocr_count>0{
+        crate::ocr::text_with_layout(&ocr_inputs,&ocr_out)?;
+        let ocr=parse_ocr(&crate::read_bounded(&ocr_out.join("line-boxes.json"),8<<20)?)?;
+        let raw=crate::parse(&crate::read_bounded(&ocr_out.join("predictions.json"),crate::MAX_JSON)?)?;
+        if ocr.len()!=ocr_count||raw.len()!=ocr_count{return Err("Số vùng kết quả OCR không khớp.".into());}
+        (ocr,raw)
+    }else{(BTreeMap::new(),BTreeMap::new())};
+    let ocr_wall_ms=if ocr_count>0{ms(ocr_start)}else{0.};
+    let mut reviews=Vec::new();
+    let mut predictions=BTreeMap::new();
+    let mut result=Vec::new();
+    for (page,(source,reason,regions)) in pages.iter().zip(planned){
+        let mut finalized=Vec::new();
+        for r in regions {
+            if r.source!="ocr-text" {
+                finalized.push((r,None));
+                continue;
+            }
+            let data=ocr.remove(&r.id).ok_or("Thiếu tọa độ OCR của vùng.")?;
+            let full_text=raw.remove(&r.id).ok_or("Thiếu chữ thô OCR của vùng.")?;
+            let exact_crop=r.crop_bbox_pt.ok_or("Thiếu tọa độ ảnh đầu vào.")?;
+            if data.width_px==0||data.height_px==0||data.lines.len()>crate::MAX_ROWS||
+                data.width_px.saturating_mul(data.height_px)>8_000_000{
+                return Err("Bảng dòng OCR vượt giới hạn hoặc không hợp lệ.".into());
+            }
+            if data.lines.is_empty(){
+                // Keep full output in ocr-raw. Don't invent a line position from it.
+                let mut missing=r;
+                if full_text.trim().is_empty(){missing.routing_reason="OCR không tìm thấy dòng chữ nào; so ảnh gốc.";}
+                else{missing.routing_reason="OCR trả chữ nhưng không có khung dòng xác minh; xem ảnh và dữ liệu thô.";}
+                let key=missing.id.clone();
+                finalized.push((missing,Some(key)));
+            }else {
+                for line in data.lines{
+                    if line.text.len()>16384||line.text.trim().is_empty(){return Err("Dòng OCR rỗng hoặc quá dài.".into());}
+                    let b=points(exact_crop,data.width_px,data.height_px,line.bbox_px)?;
+                    let mut next=Region::new("text","ocr-text",r.routing_reason,b,Some(line.text));
+                    next.image=r.image.clone();
+                    next.crop_bbox_pt=Some(exact_crop);
+                    finalized.push((next,Some(r.id.clone())));
+                }
+            }
+        }
+        for (i,(r,image_key)) in finalized.iter_mut().enumerate(){
+            let key=image_key.clone().or_else(||r.image.is_some().then(||r.id.clone()));
+            // The persisted original crop filename is independent of line/reading-order IDs.
+            r.id=format!("p{:04}-{}-{:04}",page.page,r.kind,i+1);
+            if r.kind=="image"{continue;}
+            if r.text.as_ref().is_some_and(|s|s.len()>16384)||reviews.len()>=crate::MAX_ROWS{
+                return Err("Dòng/vùng vượt giới hạn của màn soát.".into());
+            }
+            if let Some(text)=&r.text{predictions.insert(r.id.clone(),text.clone());}
+            let hash=Sha256::digest(format!("{sha}:{}:{:?}:{:?}",r.id,r.bbox_pt,r.image).as_bytes());
+            reviews.push(json!({"id":r.id,"kind":r.kind,"raw":r.text,"hash":format!("{hash:x}"),
+                "png":null,"imageKey":key,"source":r.source,"routing_reason":r.routing_reason,
+                "informational":r.kind=="text"&&r.text.is_none(),
+                "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)}));
+        }
+        let mut entry=pdf_text::page_structure(page);
+        entry["source"]=json!(source);
+        entry["routing_reason"]=json!(reason);
+        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|r.json()).collect::<Vec<_>>());
+        result.push(entry);
+    }
+    if !ocr.is_empty()||!raw.is_empty(){return Err("Kết quả OCR thừa vùng ngoài yêu cầu.".into());}
+    let pred=serde_json::to_vec_pretty(&predictions)?;
+    if reviews.is_empty()||pred.len()>crate::MAX_JSON as usize{return Err("Không có vùng soát hoặc bản nháp quá lớn.".into());}
+    put(&out.join("predictions.json"),&pred)?;
+    put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({
+        "schema":2,"units":"pt-top-left","source_sha256":sha,"render_dpi":pdf_raster::DPI,"pages":result
+    }))?)?;
+    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":reviews,
+        "pdfTextReview":true,"rasterImages":image_data}))?;
+    put(&out.join("route-timing.json"),&serde_json::to_vec_pretty(&json!({
+        "extract_ms":extract_ms,"raster_ms":render_ms,"ocr_wall_ms":ocr_wall_ms,
+        "elapsed_ms":ms(start),"formula_candidates":formula_count,"ocr_requests":ocr_count,
+        "peak_parent_working_set_bytes":own_peak(),"rasterized_bytes":raster_size,
+        "page_raster":page_raster_ms
+    }))?)?;
+    println!("Đã định tuyến {} trang: {} yêu cầu OCR chữ, {} ứng viên công thức.",pages.len(),ocr_count,formula_count);
+    Ok(())
+}
+#[cfg(test)]
+mod tests{
+    use super::*;
+    #[test]
+    fn measured_pixels_project_with_odd_dimensions_and_offsets() {
+        let r=points([15.5,24.,55.5,54.],121,91,[0,13,121,91]).unwrap();
+        assert_eq!(r,[15.5,24.+13.*30./91.,55.5,54.]);
+        assert!(points([0.,0.,40.,30.],121,91,[0,0,122,91]).is_err());
+        assert!(points([0.,0.,40.,30.],121,91,[0,0,0,91]).is_err());
+    }
+    #[test]
+    fn preserves_documented_broken_layer_reasons() {
+        use pdf_text::TextRoute::*;
+        let b=[30.,40.,150.,56.];
+        let line=Line{id:"control".into(),bbox_pt:b,text:"Kh«ng râ".into(),
+            words:vec![Word{bbox_pt:b,text:"Kh«ng râ".into(),font:"Helvetica".into(),glyphs:vec![],route:Simple}],route:Suspicious};
+        let mut desired=Vec::new();
+        append_line(&mut desired,&line);
+        assert_eq!(desired.len(),1);
+        assert_eq!(desired[0].source,"ocr-text");
+        assert_eq!(desired[0].routing_reason,Suspicious.reason());
+        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],route:Suspicious};
+        let (source,reason,regions)=plan(&page);
+        assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
+        assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);
+    }
+    #[test]
+    fn conservative_font_and_density() {
+        assert!(math_font("AEFBGB+CambriaMath"));
+        assert!(math_font("MT Extra"));
+        assert!(!math_font("Arial"));
+        assert!(!math_font("NonsymbolFace"));
+        assert!(density("R = U÷I"));
+        assert!(!density("A long note that mentions current at 5 m/s²"));
+        assert!(!density("Ω"));
+    }
+    #[test]
+    fn preserves_asymmetric_formula_stack_only() {
+        assert!(formula_col([20.,20.,36.,32.],[22.,35.,41.,46.]));
+        assert!(!formula_col([20.,20.,36.,32.],[40.,35.,61.,46.]));
+        assert!(!formula_col([20.,20.,36.,32.],[22.,55.,41.,66.]));
+    }
+}

@@ -5,6 +5,7 @@
 ## [Chưa phát hành]
 
 ### Thêm
+- OCR Lab: lệnh thử nghiệm `extract` ưu tiên lớp chữ PDF, hỗ trợ TCVN3/VNI và định tuyến có giải thích. Cờ `--route` dùng WinRT để cắt vùng và chỉ OCR chữ khi lớp chữ không dùng được. Mặc định không đổi.
 - OCR Lab: khi bật `--suggestions`, nhắc soát vùng trộn ký hiệu hoặc nhiều ký tự chưa chắc; không tự đổi engine, cắt ảnh hay sửa chữ.
 - OCR Lab: thử `--suggestions` để tô confidence thấp và soát gợi ý theo ngữ cảnh. Xuất JSON chi tiết, giữ nguyên OCR thô và mặc định.
 - `AGENTS.md`, `CLAUDE.md`, skill và subagent dự án trong `.claude/`.

@@ -1,0 +1,3411 @@
+{
+  "pages": [
+    {
+      "height_pt": 595.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            42.0,
+            73.0,
+            252.0,
+            88.0
+          ],
+          "id": "p0001-text-0001",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "Glass bead in a shallow tray",
+          "words": [
+            {
+              "bbox_pt": [
+                42.0,
+                73.0,
+                79.5,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    42.0,
+                    73.0,
+                    49.5,
+                    88.0
+                  ],
+                  "code_hex": "47",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 0,
+                  "text": "G"
+                },
+                {
+                  "bbox_pt": [
+                    49.5,
+                    73.0,
+                    57.0,
+                    88.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 1,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    57.0,
+                    73.0,
+                    64.5,
+                    88.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 2,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    64.5,
+                    73.0,
+                    72.0,
+                    88.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 3,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    72.0,
+                    73.0,
+                    79.5,
+                    88.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 4,
+                  "text": "s"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "Glass"
+            },
+            {
+              "bbox_pt": [
+                87.0,
+                73.0,
+                117.0,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    87.0,
+                    73.0,
+                    94.5,
+                    88.0
+                  ],
+                  "code_hex": "62",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 6,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    94.5,
+                    73.0,
+                    102.0,
+                    88.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 7,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    102.0,
+                    73.0,
+                    109.5,
+                    88.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 8,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    109.5,
+                    73.0,
+                    117.0,
+                    88.0
+                  ],
+                  "code_hex": "64",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 9,
+                  "text": "d"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "bead"
+            },
+            {
+              "bbox_pt": [
+                124.5,
+                73.0,
+                139.5,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    124.5,
+                    73.0,
+                    132.0,
+                    88.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 11,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    132.0,
+                    73.0,
+                    139.5,
+                    88.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 12,
+                  "text": "n"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "in"
+            },
+            {
+              "bbox_pt": [
+                147.0,
+                73.0,
+                154.5,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    147.0,
+                    73.0,
+                    154.5,
+                    88.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 14,
+                  "text": "a"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "a"
+            },
+            {
+              "bbox_pt": [
+                162.0,
+                73.0,
+                214.5,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    162.0,
+                    73.0,
+                    169.5,
+                    88.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 16,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    169.5,
+                    73.0,
+                    177.0,
+                    88.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 17,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    177.0,
+                    73.0,
+                    184.5,
+                    88.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 18,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    184.5,
+                    73.0,
+                    192.0,
+                    88.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 19,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    192.0,
+                    73.0,
+                    199.5,
+                    88.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 20,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    199.5,
+                    73.0,
+                    207.0,
+                    88.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 21,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    207.0,
+                    73.0,
+                    214.5,
+                    88.0
+                  ],
+                  "code_hex": "77",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 22,
+                  "text": "w"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "shallow"
+            },
+            {
+              "bbox_pt": [
+                222.0,
+                73.0,
+                252.0,
+                88.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    222.0,
+                    73.0,
+                    229.5,
+                    88.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 24,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    229.5,
+                    73.0,
+                    237.0,
+                    88.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 25,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    237.0,
+                    73.0,
+                    244.5,
+                    88.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 26,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    244.5,
+                    73.0,
+                    252.0,
+                    88.0
+                  ],
+                  "code_hex": "79",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 27,
+                  "text": "y"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "tray"
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            131.0,
+            312.0,
+            146.0
+          ],
+          "id": "p0001-text-0002",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "Turn the tray one notch to the left.",
+          "words": [
+            {
+              "bbox_pt": [
+                42.0,
+                131.0,
+                72.0,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    42.0,
+                    131.0,
+                    49.5,
+                    146.0
+                  ],
+                  "code_hex": "54",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 28,
+                  "text": "T"
+                },
+                {
+                  "bbox_pt": [
+                    49.5,
+                    131.0,
+                    57.0,
+                    146.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 29,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    57.0,
+                    131.0,
+                    64.5,
+                    146.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 30,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    64.5,
+                    131.0,
+                    72.0,
+                    146.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 31,
+                  "text": "n"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "Turn"
+            },
+            {
+              "bbox_pt": [
+                79.5,
+                131.0,
+                102.0,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    79.5,
+                    131.0,
+                    87.0,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 33,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    87.0,
+                    131.0,
+                    94.5,
+                    146.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 34,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    94.5,
+                    131.0,
+                    102.0,
+                    146.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 35,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                109.5,
+                131.0,
+                139.5,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    109.5,
+                    131.0,
+                    117.0,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 37,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    117.0,
+                    131.0,
+                    124.5,
+                    146.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 38,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    124.5,
+                    131.0,
+                    132.0,
+                    146.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 39,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    132.0,
+                    131.0,
+                    139.5,
+                    146.0
+                  ],
+                  "code_hex": "79",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 40,
+                  "text": "y"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "tray"
+            },
+            {
+              "bbox_pt": [
+                147.0,
+                131.0,
+                169.5,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    147.0,
+                    131.0,
+                    154.5,
+                    146.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 42,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    154.5,
+                    131.0,
+                    162.0,
+                    146.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 43,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    162.0,
+                    131.0,
+                    169.5,
+                    146.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 44,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "one"
+            },
+            {
+              "bbox_pt": [
+                177.0,
+                131.0,
+                214.5,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    177.0,
+                    131.0,
+                    184.5,
+                    146.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 46,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    184.5,
+                    131.0,
+                    192.0,
+                    146.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 47,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    192.0,
+                    131.0,
+                    199.5,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 48,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    199.5,
+                    131.0,
+                    207.0,
+                    146.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 49,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    207.0,
+                    131.0,
+                    214.5,
+                    146.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 50,
+                  "text": "h"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "notch"
+            },
+            {
+              "bbox_pt": [
+                222.0,
+                131.0,
+                237.0,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    222.0,
+                    131.0,
+                    229.5,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 52,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    229.5,
+                    131.0,
+                    237.0,
+                    146.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 53,
+                  "text": "o"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "to"
+            },
+            {
+              "bbox_pt": [
+                244.5,
+                131.0,
+                267.0,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    244.5,
+                    131.0,
+                    252.0,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 55,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    252.0,
+                    131.0,
+                    259.5,
+                    146.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 56,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    259.5,
+                    131.0,
+                    267.0,
+                    146.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 57,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                274.5,
+                131.0,
+                312.0,
+                146.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    274.5,
+                    131.0,
+                    282.0,
+                    146.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 59,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    282.0,
+                    131.0,
+                    289.5,
+                    146.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 60,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    289.5,
+                    131.0,
+                    297.0,
+                    146.0
+                  ],
+                  "code_hex": "66",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 61,
+                  "text": "f"
+                },
+                {
+                  "bbox_pt": [
+                    297.0,
+                    131.0,
+                    304.5,
+                    146.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 62,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    304.5,
+                    131.0,
+                    312.0,
+                    146.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 63,
+                  "text": "."
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "left."
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            189.0,
+            349.5,
+            204.0
+          ],
+          "id": "p0001-text-0003",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "Count how many beads touch the blue line.",
+          "words": [
+            {
+              "bbox_pt": [
+                42.0,
+                189.0,
+                79.5,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    42.0,
+                    189.0,
+                    49.5,
+                    204.0
+                  ],
+                  "code_hex": "43",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 64,
+                  "text": "C"
+                },
+                {
+                  "bbox_pt": [
+                    49.5,
+                    189.0,
+                    57.0,
+                    204.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 65,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    57.0,
+                    189.0,
+                    64.5,
+                    204.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 66,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    64.5,
+                    189.0,
+                    72.0,
+                    204.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 67,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    72.0,
+                    189.0,
+                    79.5,
+                    204.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 68,
+                  "text": "t"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "Count"
+            },
+            {
+              "bbox_pt": [
+                87.0,
+                189.0,
+                109.5,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    87.0,
+                    189.0,
+                    94.5,
+                    204.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 70,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    94.5,
+                    189.0,
+                    102.0,
+                    204.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 71,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    102.0,
+                    189.0,
+                    109.5,
+                    204.0
+                  ],
+                  "code_hex": "77",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 72,
+                  "text": "w"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "how"
+            },
+            {
+              "bbox_pt": [
+                117.0,
+                189.0,
+                147.0,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    117.0,
+                    189.0,
+                    124.5,
+                    204.0
+                  ],
+                  "code_hex": "6d",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 74,
+                  "text": "m"
+                },
+                {
+                  "bbox_pt": [
+                    124.5,
+                    189.0,
+                    132.0,
+                    204.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 75,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    132.0,
+                    189.0,
+                    139.5,
+                    204.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 76,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    139.5,
+                    189.0,
+                    147.0,
+                    204.0
+                  ],
+                  "code_hex": "79",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 77,
+                  "text": "y"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "many"
+            },
+            {
+              "bbox_pt": [
+                154.5,
+                189.0,
+                192.0,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    154.5,
+                    189.0,
+                    162.0,
+                    204.0
+                  ],
+                  "code_hex": "62",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 79,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    162.0,
+                    189.0,
+                    169.5,
+                    204.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 80,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    169.5,
+                    189.0,
+                    177.0,
+                    204.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 81,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    177.0,
+                    189.0,
+                    184.5,
+                    204.0
+                  ],
+                  "code_hex": "64",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 82,
+                  "text": "d"
+                },
+                {
+                  "bbox_pt": [
+                    184.5,
+                    189.0,
+                    192.0,
+                    204.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 83,
+                  "text": "s"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "beads"
+            },
+            {
+              "bbox_pt": [
+                199.5,
+                189.0,
+                237.0,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    199.5,
+                    189.0,
+                    207.0,
+                    204.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 85,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    207.0,
+                    189.0,
+                    214.5,
+                    204.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 86,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    214.5,
+                    189.0,
+                    222.0,
+                    204.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 87,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    222.0,
+                    189.0,
+                    229.5,
+                    204.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 88,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    229.5,
+                    189.0,
+                    237.0,
+                    204.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 89,
+                  "text": "h"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "touch"
+            },
+            {
+              "bbox_pt": [
+                244.5,
+                189.0,
+                267.0,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    244.5,
+                    189.0,
+                    252.0,
+                    204.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 91,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    252.0,
+                    189.0,
+                    259.5,
+                    204.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 92,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    259.5,
+                    189.0,
+                    267.0,
+                    204.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 93,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                274.5,
+                189.0,
+                304.5,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    274.5,
+                    189.0,
+                    282.0,
+                    204.0
+                  ],
+                  "code_hex": "62",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 95,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    282.0,
+                    189.0,
+                    289.5,
+                    204.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 96,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    289.5,
+                    189.0,
+                    297.0,
+                    204.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 97,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    297.0,
+                    189.0,
+                    304.5,
+                    204.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 98,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "blue"
+            },
+            {
+              "bbox_pt": [
+                312.0,
+                189.0,
+                349.5,
+                204.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    312.0,
+                    189.0,
+                    319.5,
+                    204.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 100,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    319.5,
+                    189.0,
+                    327.0,
+                    204.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 101,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    327.0,
+                    189.0,
+                    334.5,
+                    204.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 102,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    334.5,
+                    189.0,
+                    342.0,
+                    204.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 103,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    342.0,
+                    189.0,
+                    349.5,
+                    204.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 104,
+                  "text": "."
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "line."
+            }
+          ]
+        }
+      ],
+      "page": 1,
+      "regions": [
+        {
+          "bbox_pt": [
+            42.0,
+            73.0,
+            252.0,
+            88.0
+          ],
+          "id": "p0001-text-0001",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "text": "Glass bead in a shallow tray",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            131.0,
+            312.0,
+            146.0
+          ],
+          "id": "p0001-text-0002",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "text": "Turn the tray one notch to the left.",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            189.0,
+            349.5,
+            204.0
+          ],
+          "id": "p0001-text-0003",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "text": "Count how many beads touch the blue line.",
+          "type": "text"
+        }
+      ],
+      "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+      "source": "text-layer",
+      "width_pt": 420.0
+    },
+    {
+      "height_pt": 595.0,
+      "lines": [
+        {
+          "bbox_pt": [
+            42.0,
+            63.0,
+            394.5,
+            78.0
+          ],
+          "id": "p0002-text-0001",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "Separate the calculation from the instructions.",
+          "words": [
+            {
+              "bbox_pt": [
+                42.0,
+                63.0,
+                102.0,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    42.0,
+                    63.0,
+                    49.5,
+                    78.0
+                  ],
+                  "code_hex": "53",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 0,
+                  "text": "S"
+                },
+                {
+                  "bbox_pt": [
+                    49.5,
+                    63.0,
+                    57.0,
+                    78.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 1,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    57.0,
+                    63.0,
+                    64.5,
+                    78.0
+                  ],
+                  "code_hex": "70",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 2,
+                  "text": "p"
+                },
+                {
+                  "bbox_pt": [
+                    64.5,
+                    63.0,
+                    72.0,
+                    78.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 3,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    72.0,
+                    63.0,
+                    79.5,
+                    78.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 4,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    79.5,
+                    63.0,
+                    87.0,
+                    78.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 5,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    87.0,
+                    63.0,
+                    94.5,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 6,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    94.5,
+                    63.0,
+                    102.0,
+                    78.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 7,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "Separate"
+            },
+            {
+              "bbox_pt": [
+                109.5,
+                63.0,
+                132.0,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    109.5,
+                    63.0,
+                    117.0,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 9,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    117.0,
+                    63.0,
+                    124.5,
+                    78.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 10,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    124.5,
+                    63.0,
+                    132.0,
+                    78.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 11,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                139.5,
+                63.0,
+                222.0,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    139.5,
+                    63.0,
+                    147.0,
+                    78.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 13,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    147.0,
+                    63.0,
+                    154.5,
+                    78.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 14,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    154.5,
+                    63.0,
+                    162.0,
+                    78.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 15,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    162.0,
+                    63.0,
+                    169.5,
+                    78.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 16,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    169.5,
+                    63.0,
+                    177.0,
+                    78.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 17,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    177.0,
+                    63.0,
+                    184.5,
+                    78.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 18,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    184.5,
+                    63.0,
+                    192.0,
+                    78.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 19,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    192.0,
+                    63.0,
+                    199.5,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 20,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    199.5,
+                    63.0,
+                    207.0,
+                    78.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 21,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    207.0,
+                    63.0,
+                    214.5,
+                    78.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 22,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    214.5,
+                    63.0,
+                    222.0,
+                    78.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 23,
+                  "text": "n"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "calculation"
+            },
+            {
+              "bbox_pt": [
+                229.5,
+                63.0,
+                259.5,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    229.5,
+                    63.0,
+                    237.0,
+                    78.0
+                  ],
+                  "code_hex": "66",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 25,
+                  "text": "f"
+                },
+                {
+                  "bbox_pt": [
+                    237.0,
+                    63.0,
+                    244.5,
+                    78.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 26,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    244.5,
+                    63.0,
+                    252.0,
+                    78.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 27,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    252.0,
+                    63.0,
+                    259.5,
+                    78.0
+                  ],
+                  "code_hex": "6d",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 28,
+                  "text": "m"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "from"
+            },
+            {
+              "bbox_pt": [
+                267.0,
+                63.0,
+                289.5,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    267.0,
+                    63.0,
+                    274.5,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 30,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    274.5,
+                    63.0,
+                    282.0,
+                    78.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 31,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    282.0,
+                    63.0,
+                    289.5,
+                    78.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 32,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                297.0,
+                63.0,
+                394.5,
+                78.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    297.0,
+                    63.0,
+                    304.5,
+                    78.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 34,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    304.5,
+                    63.0,
+                    312.0,
+                    78.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 35,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    312.0,
+                    63.0,
+                    319.5,
+                    78.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 36,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    319.5,
+                    63.0,
+                    327.0,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 37,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    327.0,
+                    63.0,
+                    334.5,
+                    78.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 38,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    334.5,
+                    63.0,
+                    342.0,
+                    78.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 39,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    342.0,
+                    63.0,
+                    349.5,
+                    78.0
+                  ],
+                  "code_hex": "63",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 40,
+                  "text": "c"
+                },
+                {
+                  "bbox_pt": [
+                    349.5,
+                    63.0,
+                    357.0,
+                    78.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 41,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    357.0,
+                    63.0,
+                    364.5,
+                    78.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 42,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    364.5,
+                    63.0,
+                    372.0,
+                    78.0
+                  ],
+                  "code_hex": "6f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 43,
+                  "text": "o"
+                },
+                {
+                  "bbox_pt": [
+                    372.0,
+                    63.0,
+                    379.5,
+                    78.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 44,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    379.5,
+                    63.0,
+                    387.0,
+                    78.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 45,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    387.0,
+                    63.0,
+                    394.5,
+                    78.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 46,
+                  "text": "."
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "instructions."
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            147.0,
+            136.2,
+            220.5,
+            157.2
+          ],
+          "id": "p0002-text-0002",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "I=V/R+2",
+          "words": [
+            {
+              "bbox_pt": [
+                147.0,
+                136.2,
+                220.5,
+                157.2
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    147.0,
+                    136.2,
+                    157.5,
+                    157.2
+                  ],
+                  "code_hex": "49",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 47,
+                  "text": "I"
+                },
+                {
+                  "bbox_pt": [
+                    157.5,
+                    136.2,
+                    168.0,
+                    157.2
+                  ],
+                  "code_hex": "3d",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 48,
+                  "text": "="
+                },
+                {
+                  "bbox_pt": [
+                    168.0,
+                    136.2,
+                    178.5,
+                    157.2
+                  ],
+                  "code_hex": "56",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 49,
+                  "text": "V"
+                },
+                {
+                  "bbox_pt": [
+                    178.5,
+                    136.2,
+                    189.0,
+                    157.2
+                  ],
+                  "code_hex": "2f",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 50,
+                  "text": "/"
+                },
+                {
+                  "bbox_pt": [
+                    189.0,
+                    136.2,
+                    199.5,
+                    157.2
+                  ],
+                  "code_hex": "52",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 51,
+                  "text": "R"
+                },
+                {
+                  "bbox_pt": [
+                    199.5,
+                    136.2,
+                    210.0,
+                    157.2
+                  ],
+                  "code_hex": "2b",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 52,
+                  "text": "+"
+                },
+                {
+                  "bbox_pt": [
+                    210.0,
+                    136.2,
+                    220.5,
+                    157.2
+                  ],
+                  "code_hex": "32",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 53,
+                  "text": "2"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "I=V/R+2"
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            151.0,
+            218.2,
+            203.5,
+            239.2
+          ],
+          "id": "p0002-text-0003",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "a+b=g",
+          "words": [
+            {
+              "bbox_pt": [
+                151.0,
+                218.2,
+                203.5,
+                239.2
+              ],
+              "font": "Symbol",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    151.0,
+                    218.2,
+                    161.5,
+                    239.2
+                  ],
+                  "code_hex": "61",
+                  "font": "Symbol",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 54,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    161.5,
+                    218.2,
+                    172.0,
+                    239.2
+                  ],
+                  "code_hex": "2b",
+                  "font": "Symbol",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 55,
+                  "text": "+"
+                },
+                {
+                  "bbox_pt": [
+                    172.0,
+                    218.2,
+                    182.5,
+                    239.2
+                  ],
+                  "code_hex": "62",
+                  "font": "Symbol",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 56,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    182.5,
+                    218.2,
+                    193.0,
+                    239.2
+                  ],
+                  "code_hex": "3d",
+                  "font": "Symbol",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 57,
+                  "text": "="
+                },
+                {
+                  "bbox_pt": [
+                    193.0,
+                    218.2,
+                    203.5,
+                    239.2
+                  ],
+                  "code_hex": "67",
+                  "font": "Symbol",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 58,
+                  "text": "g"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "a+b=g"
+            }
+          ]
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            317.0,
+            364.5,
+            332.0
+          ],
+          "id": "p0002-text-0004",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "status": "ready-text",
+          "text": "Write the measured units beside the result.",
+          "words": [
+            {
+              "bbox_pt": [
+                42.0,
+                317.0,
+                79.5,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    42.0,
+                    317.0,
+                    49.5,
+                    332.0
+                  ],
+                  "code_hex": "57",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 59,
+                  "text": "W"
+                },
+                {
+                  "bbox_pt": [
+                    49.5,
+                    317.0,
+                    57.0,
+                    332.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 60,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    57.0,
+                    317.0,
+                    64.5,
+                    332.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 61,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    64.5,
+                    317.0,
+                    72.0,
+                    332.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 62,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    72.0,
+                    317.0,
+                    79.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 63,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "Write"
+            },
+            {
+              "bbox_pt": [
+                87.0,
+                317.0,
+                109.5,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    87.0,
+                    317.0,
+                    94.5,
+                    332.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 65,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    94.5,
+                    317.0,
+                    102.0,
+                    332.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 66,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    102.0,
+                    317.0,
+                    109.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 67,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                117.0,
+                317.0,
+                177.0,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    117.0,
+                    317.0,
+                    124.5,
+                    332.0
+                  ],
+                  "code_hex": "6d",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 69,
+                  "text": "m"
+                },
+                {
+                  "bbox_pt": [
+                    124.5,
+                    317.0,
+                    132.0,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 70,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    132.0,
+                    317.0,
+                    139.5,
+                    332.0
+                  ],
+                  "code_hex": "61",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 71,
+                  "text": "a"
+                },
+                {
+                  "bbox_pt": [
+                    139.5,
+                    317.0,
+                    147.0,
+                    332.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 72,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    147.0,
+                    317.0,
+                    154.5,
+                    332.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 73,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    154.5,
+                    317.0,
+                    162.0,
+                    332.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 74,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    162.0,
+                    317.0,
+                    169.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 75,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    169.5,
+                    317.0,
+                    177.0,
+                    332.0
+                  ],
+                  "code_hex": "64",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 76,
+                  "text": "d"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "measured"
+            },
+            {
+              "bbox_pt": [
+                184.5,
+                317.0,
+                222.0,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    184.5,
+                    317.0,
+                    192.0,
+                    332.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 78,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    192.0,
+                    317.0,
+                    199.5,
+                    332.0
+                  ],
+                  "code_hex": "6e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 79,
+                  "text": "n"
+                },
+                {
+                  "bbox_pt": [
+                    199.5,
+                    317.0,
+                    207.0,
+                    332.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 80,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    207.0,
+                    317.0,
+                    214.5,
+                    332.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 81,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    214.5,
+                    317.0,
+                    222.0,
+                    332.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 82,
+                  "text": "s"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "units"
+            },
+            {
+              "bbox_pt": [
+                229.5,
+                317.0,
+                274.5,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    229.5,
+                    317.0,
+                    237.0,
+                    332.0
+                  ],
+                  "code_hex": "62",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 84,
+                  "text": "b"
+                },
+                {
+                  "bbox_pt": [
+                    237.0,
+                    317.0,
+                    244.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 85,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    244.5,
+                    317.0,
+                    252.0,
+                    332.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 86,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    252.0,
+                    317.0,
+                    259.5,
+                    332.0
+                  ],
+                  "code_hex": "69",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 87,
+                  "text": "i"
+                },
+                {
+                  "bbox_pt": [
+                    259.5,
+                    317.0,
+                    267.0,
+                    332.0
+                  ],
+                  "code_hex": "64",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 88,
+                  "text": "d"
+                },
+                {
+                  "bbox_pt": [
+                    267.0,
+                    317.0,
+                    274.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 89,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "beside"
+            },
+            {
+              "bbox_pt": [
+                282.0,
+                317.0,
+                304.5,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    282.0,
+                    317.0,
+                    289.5,
+                    332.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 91,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    289.5,
+                    317.0,
+                    297.0,
+                    332.0
+                  ],
+                  "code_hex": "68",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 92,
+                  "text": "h"
+                },
+                {
+                  "bbox_pt": [
+                    297.0,
+                    317.0,
+                    304.5,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 93,
+                  "text": "e"
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "the"
+            },
+            {
+              "bbox_pt": [
+                312.0,
+                317.0,
+                364.5,
+                332.0
+              ],
+              "font": "Helvetica",
+              "glyphs": [
+                {
+                  "bbox_pt": [
+                    312.0,
+                    317.0,
+                    319.5,
+                    332.0
+                  ],
+                  "code_hex": "72",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 95,
+                  "text": "r"
+                },
+                {
+                  "bbox_pt": [
+                    319.5,
+                    317.0,
+                    327.0,
+                    332.0
+                  ],
+                  "code_hex": "65",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 96,
+                  "text": "e"
+                },
+                {
+                  "bbox_pt": [
+                    327.0,
+                    317.0,
+                    334.5,
+                    332.0
+                  ],
+                  "code_hex": "73",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 97,
+                  "text": "s"
+                },
+                {
+                  "bbox_pt": [
+                    334.5,
+                    317.0,
+                    342.0,
+                    332.0
+                  ],
+                  "code_hex": "75",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 98,
+                  "text": "u"
+                },
+                {
+                  "bbox_pt": [
+                    342.0,
+                    317.0,
+                    349.5,
+                    332.0
+                  ],
+                  "code_hex": "6c",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 99,
+                  "text": "l"
+                },
+                {
+                  "bbox_pt": [
+                    349.5,
+                    317.0,
+                    357.0,
+                    332.0
+                  ],
+                  "code_hex": "74",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 100,
+                  "text": "t"
+                },
+                {
+                  "bbox_pt": [
+                    357.0,
+                    317.0,
+                    364.5,
+                    332.0
+                  ],
+                  "code_hex": "2e",
+                  "font": "Helvetica",
+                  "has_to_unicode": false,
+                  "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+                  "source": "text-layer",
+                  "stream_index": 101,
+                  "text": "."
+                }
+              ],
+              "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+              "source": "text-layer",
+              "text": "result."
+            }
+          ]
+        }
+      ],
+      "page": 2,
+      "regions": [
+        {
+          "bbox_pt": [
+            42.0,
+            63.0,
+            394.5,
+            78.0
+          ],
+          "id": "p0002-text-0001",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "text": "Separate the calculation from the instructions.",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            147.0,
+            136.2,
+            220.5,
+            157.2
+          ],
+          "crop_bbox_pt": [
+            139.0,
+            128.0,
+            228.5,
+            165.5
+          ],
+          "id": "p0002-formula-0002",
+          "image": "crops/p0002-formula-0002.png",
+          "routing_reason": "Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.",
+          "source": "formula-candidate",
+          "type": "formula"
+        },
+        {
+          "bbox_pt": [
+            151.0,
+            218.2,
+            203.5,
+            239.2
+          ],
+          "crop_bbox_pt": [
+            143.0,
+            210.0,
+            211.5,
+            247.5
+          ],
+          "id": "p0002-formula-0003",
+          "image": "crops/p0002-formula-0003.png",
+          "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+          "source": "formula-candidate",
+          "type": "formula"
+        },
+        {
+          "bbox_pt": [
+            42.0,
+            317.0,
+            364.5,
+            332.0
+          ],
+          "id": "p0002-text-0004",
+          "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+          "source": "text-layer",
+          "text": "Write the measured units beside the result.",
+          "type": "text"
+        }
+      ],
+      "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+      "source": "text-layer",
+      "width_pt": 420.0
+    }
+  ],
+  "render_dpi": 144,
+  "schema": 2,
+  "source_sha256": "67bcbc8c8a0547f1950c33b5fedd9e99d1d0b1b3f09e238c3f5c5a8bdf45c1b8",
+  "units": "pt-top-left"
+}

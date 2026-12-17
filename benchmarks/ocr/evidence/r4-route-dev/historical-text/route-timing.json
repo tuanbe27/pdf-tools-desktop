@@ -1,0 +1,24 @@
+{
+  "elapsed_ms": 835.5829,
+  "extract_ms": 6.0431,
+  "formula_candidates": 8,
+  "ocr_requests": 0,
+  "ocr_wall_ms": 0.0,
+  "page_raster": [
+    {
+      "page": 1,
+      "raster_and_crop_ms": 334.07419999999996
+    },
+    {
+      "page": 2,
+      "raster_and_crop_ms": 225.9335
+    },
+    {
+      "page": 3,
+      "raster_and_crop_ms": 210.15030000000002
+    }
+  ],
+  "peak_parent_working_set_bytes": 212131840,
+  "raster_ms": 771.3316,
+  "rasterized_bytes": 54564
+}

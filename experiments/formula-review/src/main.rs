@@ -1,6 +1,10 @@
 mod ocr;
 mod pdf_text;
 #[cfg(windows)]
+mod pdf_raster;
+#[cfg(windows)]
+mod pdf_route;
+#[cfg(windows)]
 mod resize;
 use base64::{engine::general_purpose::STANDARD, Engine};
 use serde::de::{Deserializer, Error, MapAccess, Visitor};
@@ -120,6 +124,10 @@ fn write_review_page(output:&Path,data:serde_json::Value)->Result<()> {
 fn main() -> Result<()> {
     let args:Vec<_>=env::args_os().skip(1).collect();
     match args.as_slice(){
+        #[cfg(windows)]
+        [verb,input,out,flag] if verb=="extract" && flag=="--route" => pdf_route::run(input.as_ref(),out.as_ref()),
+        #[cfg(not(windows))]
+        [verb,_,_,flag] if verb=="extract" && flag=="--route" => Err("Định tuyến và OCR PDF yêu cầu Windows.".into()),
         [verb,input,out] if verb=="extract" => pdf_text::extract(input.as_ref(),out.as_ref()),
         [verb,input] if verb=="--dev-lopdf-plain" => pdf_text::plain_dev(input.as_ref()),
         [verb,input,out,flags @ ..] if verb=="ocr-vie" => {
@@ -135,7 +143,7 @@ fn main() -> Result<()> {
         [verb,pred,crops,out] if verb=="review" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,true),
         [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,false),
         [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true,false),
-        _ => Err("Usage: gon-pdf-ocr extract input.pdf new-output-dir | gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] [--suggestions] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
+        _ => Err("Usage: gon-pdf-ocr extract input.pdf new-output-dir [--route] | gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] [--suggestions] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
     }
 }
 

@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "height_pt": 595.0,
+      "lines": [],
+      "page": 1,
+      "regions": [
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            420.0,
+            595.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            420.0,
+            595.0
+          ],
+          "id": "p0001-text-0001",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "OCR không tìm thấy dòng chữ nào; so ảnh gốc.",
+          "source": "ocr-text",
+          "type": "text"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 420.0
+    }
+  ],
+  "render_dpi": 144,
+  "schema": 2,
+  "source_sha256": "7c6ea06aec8d19dd3fab5d9dc878420a77303a4de750736ef54352a3553298a0",
+  "units": "pt-top-left"
+}

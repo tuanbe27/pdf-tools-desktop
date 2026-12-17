@@ -56,7 +56,7 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
-const {demo,rows,suggestionReview=false}=JSON.parse(el('source').textContent);
+const {demo,rows,suggestionReview=false,rasterImages={}}=JSON.parse(el('source').textContent);
 el('demo').hidden=!demo;
 let index=0, dirty=false, imageReady=false;
 const draft=()=>rows.map(({id,hash,raw,informational})=>({id,hash,raw,edited:raw??'',checked:!!informational}));
@@ -95,8 +95,8 @@ const refresh=()=>{
   el('state').textContent=row().checked?'Đã duyệt':(row().edited!==(row().raw??'')?'Đã sửa · Chưa duyệt':'Chưa duyệt');
   el('accept').disabled=!imageReady||!row().edited.trim()||row().checked;
   el('pending').disabled=done===records.length;
-  el('export').disabled=done!==records.length||!imageReady;
-  el('reset').disabled=!row().checked&&row().edited===(row().raw??'');
+  el('export').disabled=done!==records.length||!imageReady||!rows.some(r=>!r.informational);
+  el('reset').disabled=!!rows[index].informational||(!row().checked&&row().edited===(row().raw??''));
   el('prev').disabled=index===0;el('next').disabled=index===records.length-1;
   records.forEach((x,i)=>el('choice').options[i].textContent=(x.checked?'✓ ':'')+x.id);
   el('choice').selectedIndex=index;
@@ -109,13 +109,14 @@ function show(i){
   crop.classList.remove('zoom');crop.setAttribute('aria-pressed','false');
   el('warning').hidden=true;
   crop.onload=()=>{imageReady=true;refresh()};
-  crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=false;refresh()};
-  const pdfText=!!rows[i].sourceLabel&&!rows[i].png;
-  el('pdf-source').hidden=!pdfText;
-  el('pdf-source').textContent=pdfText?rows[i].sourceLabel:'';
+  crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=!!rows[index].informational;refresh()};
+  const image=rows[i].png||(rows[i].imageKey?Object.hasOwn(rasterImages,rows[i].imageKey)&&rasterImages[rows[i].imageKey]:null);
+  const pdfText=!!rows[i].sourceLabel&&!image;
+  el('pdf-source').hidden=!rows[i].sourceLabel;
+  el('pdf-source').textContent=rows[i].sourceLabel??'';
   crop.parentElement.style.display=pdfText?'none':'';
   if(pdfText){crop.onload=null;crop.onerror=null;crop.removeAttribute('src');imageReady=true;}
-  else{crop.src='data:image/png;base64,'+rows[i].png;}
+  else{crop.src='data:image/png;base64,'+image;}
   renderReview();
   el('label').textContent=rows[i].kind==='text'?'Bản của bạn · Tiếng Việt':'Bản của bạn · LaTeX';
   el('edited').value=row().edited;
@@ -186,8 +187,8 @@ function renderReview(){
   if(suggestionReview) updateAdvice();
 }
 el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);
-el('reset').onclick=()=>{decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
-el('accept').onclick=()=>{row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
+el('reset').onclick=()=>{if(rows[index].informational)return;decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
+el('accept').onclick=()=>{if(rows[index].informational)return;row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
 function download(name,contents,type){
   const link=document.createElement('a');
   const url=URL.createObjectURL(new Blob([contents],{type}));
@@ -201,6 +202,7 @@ const detailed=el('format').querySelector('[value="review-json"]');detailed.hidd
 el('export').onclick=()=>{
   const format=el('format').value;
   const output=records.filter((_,i)=>!rows[i].informational);
+  if (!output.length) return;
   const mime=['json','review-json'].includes(format)?'application/json':'text/plain;charset=utf-8';
   let contents;
   if(format==='json'){

@@ -286,7 +286,7 @@ pub(crate) struct Word {
     pub route:TextRoute,
 }
 pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>}
 
 #[derive(Clone)]
 struct State{
@@ -295,12 +295,16 @@ struct State{
 impl Default for State{
     fn default()->Self{Self{transform:ID,font:vec![],size:0.,space:0.,charspace:0.,scale:1.,rise:0.,leading:0.}}
 }
-fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<Vec<Glyph>>{
+fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>)>{
     let bytes=doc.get_page_content(id)?;
     if bytes.len()>STREAM_LIMIT{return Err("Nội dung trang vượt giới hạn.".into());}
     let ops=Content::decode(&bytes)?.operations;
     if ops.len()>OP_LIMIT{return Err("Quá nhiều lệnh nội dung PDF.".into());}
     let fonts=doc.get_page_fonts(id)?;
+    let (direct, inherited)=doc.get_page_resources(id)?;
+    let xobjects:Vec<_>=direct.into_iter().chain(inherited.iter().filter_map(|&id|doc.get_dictionary(id).ok()))
+        .filter_map(|resource|pdf_dict(doc,resource,b"XObject")).collect();
+    let mut images=Vec::new();
     let mut cached=BTreeMap::new();
     let mut s=State::default();
     let mut stack=vec![];
@@ -315,6 +319,17 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             "q"=>{if stack.len()>=64{return Err("Quá nhiều lớp trạng thái PDF.".into());} stack.push(s.clone());}
             "Q"=>{if let Some(old)=stack.pop(){s=old;}}
             "cm"=>{if let Some(m)=numbers(a){s.transform=multiply(s.transform,m);}}
+            "Do"=>{
+                let obj=a.first().and_then(|o|o.as_name().ok())
+                    .and_then(|key|xobjects.iter().find_map(|d|d.get_deref(key,doc).ok()))
+                    .and_then(|o|o.as_stream().ok());
+                if obj.is_some_and(|o|pdf_name(&o.dict,b"Subtype")==Some(b"Image")){
+                    if let Some(rect)=g.bbox(s.transform,1.,0.,1.){
+                        if images.len()>=200{return Err("Quá nhiều ảnh trên một trang PDF.".into());}
+                        images.push(rect);
+                    }
+                }
+            }
             "BT"=>{tm=ID;lm=ID;active=true;}
             "ET"=>active=false,
             "Tf"=>{if let Some((name,size))=a.first().and_then(|x|x.as_name().ok()).zip(n(1)){s.font=name.to_vec();s.size=size;}}
@@ -384,7 +399,7 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             _=>{}
         }
     }
-    Ok(glyphs)
+    Ok((glyphs,images))
 }
 fn mid(b:Rect)->f64{(b[1]+b[3])/2.}
 fn height(b:Rect)->f64{b[3]-b[1]}
@@ -492,11 +507,11 @@ pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
     for (page,id) in doc.get_pages(){
         if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
-        let glyphs=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
+        let (glyphs,images)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
         let lines=reading_order(glyphs,page,geom.width)?;
         let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route});
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images});
     }
     Ok((pages,source_sha))
 }
@@ -543,7 +558,14 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
         Ok(())
     }
     put(&out.join("predictions.json"),&predictions)?;
-    let structured=pages.iter().map(|p|{
+    let structured=pages.iter().map(page_structure).collect::<Vec<_>>();
+    put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({"schema":1,"units":"pt-top-left","source_sha256":source_sha,"pages":structured}))?)?;
+    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true}))?;
+    Ok(())
+}
+
+
+pub(crate) fn page_structure(p:&Page)->serde_json::Value{
         let lines=p.lines.iter().map(|l|{
             let words=l.words.iter().map(|w|{
                 let glyphs=w.glyphs.iter().map(|g|json!({"bbox_pt":g.bbox_pt,"text":g.text,"font":g.font,
@@ -558,12 +580,7 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
         }).collect::<Vec<_>>();
         json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines,
             "source":p.route.source(),"routing_reason":p.route.reason()})
-    }).collect::<Vec<_>>();
-    put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({"schema":1,"units":"pt-top-left","source_sha256":source_sha,"pages":structured}))?)?;
-    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true}))?;
-    Ok(())
 }
-
 
 #[cfg(test)]
 mod tests {
