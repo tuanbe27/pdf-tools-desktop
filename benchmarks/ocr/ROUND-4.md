@@ -1,6 +1,6 @@
-# Gọn PDF · OCR vòng 4 (đang kiểm)
+# Gọn PDF · OCR vòng 4
 
-Đã hoàn tất lượt đo Windows trên DEV và holdout R4. Chữ Unicode/TCVN3/VNI đạt điểm quan sát; bố cục, scan và công thức chưa đạt. GitHub CI tách riêng, chưa xác nhận xanh. Không đổi mặc định OCR Lab hay app Gọn PDF 0.1.
+Đã hoàn tất lượt đo Windows trên DEV và holdout R4. Chữ Unicode/TCVN3/VNI đạt điểm quan sát; bố cục, scan và công thức chưa đạt. [CI Windows của PR #4](https://github.com/tuanbe27/pdf-tools-desktop/actions/runs/49983082296/attempts/2) đã xanh trên commit `19d290b` được gộp. Không đổi mặc định OCR Lab hay app Gọn PDF 0.1.
 
 ## Bộ holdout đã khóa
 
@@ -74,6 +74,6 @@ INT8 trên 15 crop: **8.227,36 ms** đầu-cuối từ PNG đến LaTeX, xác mi
 
 ## Kiểm thử và vòng sau
 
-Windows: app chính cargo test offline release **1/1**; OCR Lab có feature `formula-ort` **23/23**; Python chấm **11/11** kiểm thử vòng 4 và 72 đầu vào tổng hợp vòng 3; Chrome offline smoke và soát PDF dev qua, 0 HTTP/JS errors. Không thêm mã vào `src/` của app chính. Chạy lại trên Windows: 1/1 app, 23/23 Lab feature, 72 đầu vào tự kiểm vòng 3, 11/11 bộ chấm vòng 4; smoke Chrome 159.0.8154.59, 0 HTTP(S), 0 lỗi JS. Chưa xác nhận CI Windows xanh; lượt trước không khởi chạy vì Billing & plans.
+Windows: app chính cargo test offline release **1/1**; OCR Lab có feature `formula-ort` **23/23**; Python chấm **11/11** kiểm thử vòng 4 và 72 đầu vào tổng hợp vòng 3; Chrome offline smoke và soát PDF dev qua, 0 HTTP/JS errors. Không thêm mã vào `src/` của app chính. Chạy lại trên Windows: 1/1 app, 23/23 Lab feature, 72 đầu vào tự kiểm vòng 3, 11/11 bộ chấm vòng 4; smoke Chrome 159.0.8154.59, 0 HTTP(S), 0 lỗi JS. CI Windows lượt 2 đã xanh; lượt 1 không khởi chạy vì hạn mức.
 
 **Hướng vòng 5 sau khi đã hoàn tất lần đo R4:** dựng bộ dev riêng tái hiện các font/CMap làm rơi toàn trang sang OCR; tách cột trước khi OCR fallback, thêm detector cho phân số và kiểm các ký hiệu chỉ số. Không chỉnh theo nhãn holdout đã mở. Giữ nguyên cổng soát PNG; chỉ tính cải thiện thay vì gộp bộ dễ với bộ khó.

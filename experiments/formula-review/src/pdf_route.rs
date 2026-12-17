@@ -1,11 +1,13 @@
 //! Stage 4 route selection. Inference is only text OCR, and only for missing/bad text.
-use crate::{pdf_raster::{self, Renderer}, pdf_text::{self, Line, Page, Word}, Result};
+use crate::{pdf_raster::{self, Renderer}, pdf_text::{self, Line, Page}, Result};
 use base64::{engine::general_purpose::STANDARD, Engine};
 use serde_json::json;
 use sha2::{Digest, Sha256};
 use std::{collections::BTreeMap, fs, io::Write, path::Path, time::Instant};
 pub type Rect=[f64;4];
 const FORMULA_FONT:&str="Vùng có font ký hiệu toán; cần so ảnh công thức.";
+const FORMULA_UNMAPPED:&str="Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.";
+const FORMULA_FRACTION:&str="Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.";
 const FORMULA_SYMBOL:&str="Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.";
 const IMAGE:&str="Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.";
 const FROM_SCAN:&str="Không có lớp chữ dùng được; OCR toàn trang offline.";
@@ -21,32 +23,31 @@ struct Region {
     text:Option<String>,
     image:Option<String>,
     crop_bbox_pt:Option<Rect>,
+    good_glyphs:usize,
+    missing_glyphs:usize,
 }
 impl Region {
     fn new(kind:&'static str,source:&'static str,reason:&'static str,bbox_pt:Rect,text:Option<String>)->Self{
-        Self{id:String::new(),kind,source,routing_reason:reason,bbox_pt,text,image:None,crop_bbox_pt:None}
+        Self{id:String::new(),kind,source,routing_reason:reason,bbox_pt,text,image:None,crop_bbox_pt:None,good_glyphs:0,missing_glyphs:0}
     }
     fn json(&self)->serde_json::Value{
         let mut row=json!({"id":self.id,"type":self.kind,"source":self.source,
-            "routing_reason":self.routing_reason,"bbox_pt":self.bbox_pt});
+            "routing_reason":self.routing_reason,"bbox_pt":self.bbox_pt,
+            "good_glyphs":self.good_glyphs,"missing_glyphs":self.missing_glyphs});
         if let Some(text)=&self.text{row["text"]=json!(text);}
         if let Some(image)=&self.image{row["image"]=json!(image);}
         if let Some(b)=self.crop_bbox_pt{row["crop_bbox_pt"]=json!(b);}
         row
     }
-    fn needs_raster(&self)->bool {self.source=="ocr-text"||self.source=="formula-candidate"}
+    fn needs_raster(&self)->bool {matches!(self.source,"ocr-text"|"formula-candidate"|"symbol-review")}
 }
 fn union(a:Rect,b:Rect)->Rect{[a[0].min(b[0]),a[1].min(b[1]),a[2].max(b[2]),a[3].max(b[3])]}
 fn page_bounds(p:&Page)->Rect{[0.,0.,p.width_pt,p.height_pt]}
 fn expanded(r:Rect,p:Rect,pad:f64)->Rect{
     [(r[0]-pad).max(0.),(r[1]-pad).max(0.),(r[2]+pad).min(p[2]),(r[3]+pad).min(p[3])]
 }
-fn math_font(name:&str)->bool {
-    let base=name.split_once('+').map_or(name,|(_,rest)|rest);
-    let s:String=base.chars().filter(|c|c.is_ascii_alphanumeric()).flat_map(char::to_lowercase).collect();
-    s=="symbol"||s=="mtextra"||s.starts_with("cambriamath")||s.starts_with("stixtwomath")||
-        s.starts_with("cmsy")||s.starts_with("cmex")||s.starts_with("latinmodernmath")
-}
+#[cfg(test)]
+use pdf_text::math_name as math_font;
 fn density(text:&str)->bool {
     let mut ops=0usize;
     let mut strong=false;
@@ -59,75 +60,147 @@ fn density(text:&str)->bool {
     }
     strong&&ops>=2&&ops*5>=n
 }
-fn math_word(w:&Word)->bool{w.glyphs.iter().any(|g|math_font(&g.font))}
-fn text_prefix(w:&Word)->Option<&'static str>{match w.route.source(){
-    "text-layer"|"text-layer-converted"=>None,
-    _=>Some(w.route.reason()),
-}}
-fn from_word_run(words:&[Word], fallback:&Line, is_math:bool)->Region {
-    let rect=words.iter().map(|w|w.bbox_pt).reduce(union).unwrap_or(fallback.bbox_pt);
-    if is_math {return Region::new("formula","formula-candidate",FORMULA_FONT,rect,None);}
-    if let Some(reason)=words.iter().find_map(text_prefix){
-        return Region::new("text","ocr-text",reason,rect,None);
-    }
-    let route=words.iter().find(|w|w.route.source()=="text-layer-converted").map_or(fallback.route,|w|w.route);
-    let source=if route.source()=="ocr-text" {"text-layer"}else{route.source()};
-    Region::new("text",source,
-        if route.source()=="ocr-text" {"Đọc phần dùng được trong lớp chữ; vùng liền kề cần so riêng."}else{route.reason()},
-        rect,Some(words.iter().map(|w|w.text.as_str()).collect::<Vec<_>>().join(" ")))
+fn valid(route:pdf_text::TextRoute)->bool {
+    matches!(route.source(),"text-layer"|"text-layer-converted")
 }
-fn append_line(result:&mut Vec<Region>,l:&Line){
-    // The line-level legacy audit sees patterns that no individual word can certify.
-    if matches!(l.route,pdf_text::TextRoute::Suspicious){
+fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
+    use pdf_text::TextRoute::*;
+    if l.route==Suspicious {
         result.push(Region::new("text","ocr-text",l.route.reason(),l.bbox_pt,None));
         return;
     }
-    let math=l.words.iter().any(math_word);
-    if density(&l.text) {
-        result.push(Region::new("formula","formula-candidate",if math{FORMULA_FONT}else{FORMULA_SYMBOL},l.bbox_pt,None));
+    let glyphs=l.words.iter().flat_map(|w|&w.glyphs);
+    let mut math_glyphs=0;
+    let mut prose_glyphs=0;
+    for g in glyphs.clone() {if g.math{math_glyphs+=1;}else if g.text.chars().any(char::is_alphabetic){prose_glyphs+=1;}}
+    let near_rule=bars.iter().any(|b| {
+        l.bbox_pt[0]<=b[2]+4. && l.bbox_pt[2]>=b[0]-4.
+            && l.bbox_pt[1]<=b[3]+16. && l.bbox_pt[3]>=b[1]-16.
+    });
+    let inline_variable=math_glyphs>0&&math_glyphs<=2&&prose_glyphs>=6&&!near_rule;
+    if inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
+        let mut r=Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,Some(l.text.clone()));
+        r.good_glyphs=glyphs.count();
+        result.push(r);return;
+    }
+    if glyphs.clone().all(|g|valid(g.route)) && density(&l.text) {
+        let mut r=Region::new("formula","formula-candidate",FORMULA_SYMBOL,l.bbox_pt,None);
+        r.good_glyphs=glyphs.count();result.push(r);
         return;
     }
-    if !math&&l.words.iter().all(|w|w.route.source()==l.route.source()){
-        result.push(Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,
-            (l.route.source()!="ocr-text").then(||l.text.clone())));
-        return;
+    let mut active:Option<Region>=None;
+    for w in &l.words {
+        // On mixed text only OCR uncertain runs when a majority of this word is missing.
+        // Never place a good glyph inside such a run; private-use symbols go to review.
+        let nonmath=w.glyphs.iter().filter(|g|!g.math);
+        let miss=nonmath.clone().filter(|g| !valid(g.route)&&g.route!=UnknownSymbol).count();
+        let local_ocr=miss>nonmath.count()/2;
+        for (j,g) in w.glyphs.iter().enumerate() {
+            let good=valid(g.route);
+            let (kind,source,reason)=if g.math {
+                ("formula","formula-candidate",if good{FORMULA_FONT}else{FORMULA_UNMAPPED})
+            }else if good {
+                ("text",g.route.source(),g.route.reason())
+            }else if g.route==UnknownSymbol||!local_ocr {
+                ("symbol","symbol-review",UnknownSymbol.reason())
+            }else {
+                ("text","ocr-text",g.route.reason())
+            };
+            if active.as_ref().is_some_and(|r|r.kind!=kind||r.source!=source) {
+                result.extend(active.take());
+            }
+            let r=active.get_or_insert_with(||Region::new(kind,source,reason,g.bbox_pt,
+                good.then_some(String::new()).filter(|_|kind=="text")));
+            r.bbox_pt=union(r.bbox_pt,g.bbox_pt);
+            r.good_glyphs+=usize::from(good); r.missing_glyphs+=usize::from(!good);
+            if kind=="formula"&&!good{r.routing_reason=FORMULA_UNMAPPED;}
+            if let Some(t)=&mut r.text{if j==0&&!t.is_empty(){t.push(' ');}t.push_str(&g.text);}
+        }
     }
-    // Keep adjacent reliable words; raster only the exact run selected by fonts or a bad mapping.
-    let mut start=0;
-    while start<l.words.len(){
-        let m=math_word(&l.words[start]);
-        let bad=text_prefix(&l.words[start]).is_some();
-        let mut end=start+1;
-        while end<l.words.len() && math_word(&l.words[end])==m
-            && (m||text_prefix(&l.words[end]).is_some()==bad) {end+=1;}
-        result.push(from_word_run(&l.words[start..end],l,m));
-        start=end;
-    }
+    result.extend(active);
+}
+pub(crate) fn withheld_formula_boxes(p:&Page)->Vec<Rect>{
+    if !p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs)
+        .any(|g|g.math&&!valid(g.route)){return Vec::new();}
+    plan(p).2.into_iter().filter(|r|r.kind=="formula"&&r.missing_glyphs>0).map(|r|r.bbox_pt).collect()
 }
 fn formula_col(a:Rect,b:Rect)->bool{
     let overlap=a[2].min(b[2])-a[0].max(b[0]);
     let gap=(a[1]-b[3]).max(b[1]-a[3]);
     overlap>0.5*(a[2]-a[0]).min(b[2]-b[0]) && gap<=0.55*(a[3]-a[1]).max(b[3]-b[1])
 }
+fn midpoint_y(r:Rect)->f64{(r[1]+r[3])/2.}
+fn overlap_x(b:Rect,c:Rect)->f64{b[2].min(c[2])-b[0].max(c[0])}
+fn fuse_fraction_bars(regions:&mut Vec<Region>,page:&Page){
+    for &bar in &page.horizontal_rules {
+        let mid=midpoint_y(bar);
+        let mut above=false;
+        let mut below=false;
+        for g in page.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs) {
+            if !g.math || overlap_x(bar,g.bbox_pt)<=0. {continue;}
+            let y=midpoint_y(g.bbox_pt);
+            above|=(1. ..=18.).contains(&(mid-y));
+            below|=(1. ..=18.).contains(&(y-mid));
+            if above&&below{break;}
+        }
+        if !above||!below{continue;}
+        let seeds:Vec<_>=regions.iter().enumerate().filter_map(|(i,r)| {
+            (r.kind=="formula" && overlap_x(bar,r.bbox_pt)>0.
+                && r.bbox_pt[1]<=mid+17. && r.bbox_pt[3]>=mid-17.).then_some(i)
+        }).collect();
+        if seeds.is_empty(){continue;}
+        let mut picked=vec![false;regions.len()];
+        let mut b=bar;
+        for i in seeds {picked[i]=true;b=union(b,regions[i].bbox_pt);}
+        // Keep an adjacent baseline term (e.g. =m) with its fraction, without taking
+        // the surrounding prose or unrelated formula lines in the same column.
+        for _ in 0..3 {
+            for (i,r) in regions.iter().enumerate() {
+                let c=r.bbox_pt;
+                if r.kind=="formula"&&!picked[i]&&(midpoint_y(c)-mid).abs()<=8.
+                    && (b[0]-c[2]).max(c[0]-b[2])<=9. && (c[0]-bar[0]).abs()<=90. {
+                    picked[i]=true;b=union(b,c);
+                }
+            }
+        }
+        let mut region=Region::new("formula","formula-candidate",FORMULA_FRACTION,b,None);
+        let insertion=picked.iter().position(|v|*v).unwrap_or(0);
+        for (r,used) in regions.iter().zip(&picked){if *used{
+            region.good_glyphs+=r.good_glyphs;
+            region.missing_glyphs+=r.missing_glyphs;
+        }}
+        if region.missing_glyphs>0{region.routing_reason=FORMULA_UNMAPPED;}
+        let mut i=0;
+        regions.retain(|_|{let keep=!picked[i];i+=1;keep});
+        regions.insert(insertion,region);
+    }
+}
 fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
     let mut regions=Vec::new();
-    for line in &page.lines {append_line(&mut regions,line);}
+    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules);}
     // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
     let mut merged:Vec<Region>=Vec::new();
     for r in regions {
         if r.kind=="formula"{
-            if let Some(last)=merged.last_mut(){
-                if last.kind=="formula"&&formula_col(last.bbox_pt,r.bbox_pt){
+            if let Some(last)=merged.iter_mut().rev().take(8)
+                .find(|earlier|earlier.kind=="formula"&&formula_col(earlier.bbox_pt,r.bbox_pt)){
+                {
                     last.bbox_pt=union(last.bbox_pt,r.bbox_pt);
+                    last.good_glyphs+=r.good_glyphs;last.missing_glyphs+=r.missing_glyphs;
+                    if last.missing_glyphs>0{last.routing_reason=FORMULA_UNMAPPED;}
                     continue;
                 }
             }
         }
         merged.push(r);
     }
+    fuse_fraction_bars(&mut merged,page);
     let has_good=merged.iter().any(|r|matches!(r.source,"text-layer"|"text-layer-converted"));
     let has_math=merged.iter().any(|r|r.kind=="formula");
-    let (source,reason)=if !has_good&&!has_math{
+    let only_symbols=!merged.is_empty()&&merged.iter().all(|r|r.source=="symbol-review");
+    let (source,reason)=if only_symbols {
+        ("symbol-review",pdf_text::TextRoute::UnknownSymbol.reason())
+    }else if !has_good&&!has_math{
         let reason=if matches!(page.route,pdf_text::TextRoute::MissingLayer){FROM_SCAN}else{page.route.reason()};
         merged=vec![Region::new("text","ocr-text",reason,page_bounds(page),None)];
         ("ocr-text",reason)
@@ -211,7 +284,10 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let (pages,sha)=pdf_text::read(input)?;
     let extract_ms=ms(start);
     if pages.is_empty(){return Err("PDF không có trang để định tuyến.".into());}
-    let mut planned:Vec<_>=pages.iter().map(plan).collect();
+    let mut page_plan_ms=Vec::new();
+    let mut planned:Vec<_>=pages.iter().map(|p| {
+        let ts=Instant::now();let result=plan(p);page_plan_ms.push(ms(ts));result
+    }).collect();
     let total_jobs=planned.iter().flat_map(|x|&x.2).filter(|x|x.needs_raster()).count();
     if total_jobs>JOB_LIMIT{return Err("Quá nhiều vùng cần raster cùng lúc; hãy chia tài liệu thành tệp nhỏ hơn.".into());}
     fs::create_dir(out).map_err(|_|"Hãy dùng thư mục kết quả mới, chưa tồn tại.")?;
@@ -228,10 +304,24 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let mut formula_count=0;
     let render_start=Instant::now();
     let mut page_raster_ms=Vec::new();
+    let mut job_count=total_jobs;
     for (page,(_,_,regions)) in pages.iter().zip(&mut planned){
         if !regions.iter().any(Region::needs_raster){continue;}
         let ts=Instant::now();
         let image=raster.as_ref().ok_or("Thiếu bộ render.")?.page(page.page,page.width_pt,page.height_pt)?;
+        if page.lines.is_empty() {
+            if let Some(index)=regions.iter().position(|r|r.source=="ocr-text"){
+                if let Some(columns)=pdf_raster::scan_columns(&image,page_bounds(page)){
+                    let extra=columns.len()-1;
+                    if job_count+extra<=JOB_LIMIT {
+                        job_count+=extra;
+                        regions.splice(index..index+1,columns.into_iter().map(|b|Region::new("text","ocr-text",
+                            "Trang scan có khoảng trắng dọc ổn định; OCR từng cột theo thứ tự.",b,None)));
+                        assign_ids(page.page,regions);
+                    }
+                }
+            }
+        }
         for r in regions.iter_mut().filter(|r|r.needs_raster()){
             let full=page_bounds(page);
             // Base-14 math fonts can lack widths; include an 8 pt raster guard without inflating detector IoU.
@@ -247,7 +337,7 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
                 r.image=Some(format!("ocr-inputs/{file}"));
             }else{
                 put(&crops.join(&file),&bytes)?;
-                formula_count+=1;
+                formula_count+=usize::from(r.kind=="formula");
                 r.image=Some(format!("crops/{file}"));
             }
             r.crop_bbox_pt=Some(bounds);
@@ -269,7 +359,9 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     let mut reviews=Vec::new();
     let mut predictions=BTreeMap::new();
     let mut result=Vec::new();
+    let mut page_active_ms=Vec::new();
     for (page,(source,reason,regions)) in pages.iter().zip(planned){
+        let ts=Instant::now();
         let mut finalized=Vec::new();
         for r in regions {
             if r.source!="ocr-text" {
@@ -296,6 +388,8 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
                     let b=points(exact_crop,data.width_px,data.height_px,line.bbox_px)?;
                     let mut next=Region::new("text","ocr-text",r.routing_reason,b,Some(line.text));
                     next.image=r.image.clone();
+                    next.good_glyphs=r.good_glyphs;
+                    next.missing_glyphs=r.missing_glyphs;
                     next.crop_bbox_pt=Some(exact_crop);
                     finalized.push((next,Some(r.id.clone())));
                 }
@@ -311,9 +405,10 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
             }
             if let Some(text)=&r.text{predictions.insert(r.id.clone(),text.clone());}
             let hash=Sha256::digest(format!("{sha}:{}:{:?}:{:?}",r.id,r.bbox_pt,r.image).as_bytes());
-            reviews.push(json!({"id":r.id,"kind":r.kind,"raw":r.text,"hash":format!("{hash:x}"),
+            reviews.push(json!({"id":r.id,"kind":if r.kind=="symbol"{"text"}else{r.kind},"raw":r.text,"hash":format!("{hash:x}"),
                 "png":null,"imageKey":key,"source":r.source,"routing_reason":r.routing_reason,
-                "informational":r.kind=="text"&&r.text.is_none(),
+                "informational":(r.kind=="text"&&r.text.is_none())||r.kind=="symbol",
+                "unknownSymbol":r.kind=="symbol",
                 "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)}));
         }
         let mut entry=pdf_text::page_structure(page);
@@ -321,6 +416,12 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         entry["routing_reason"]=json!(reason);
         entry["regions"]=json!(finalized.into_iter().map(|(r,_)|r.json()).collect::<Vec<_>>());
         result.push(entry);
+        let raster=page_raster_ms.iter().find(|v|v["page"].as_u64()==Some(u64::from(page.page)))
+            .and_then(|v|v["raster_and_crop_ms"].as_f64()).unwrap_or(0.);
+        let plan=page_plan_ms[page_active_ms.len()];
+        let assemble=ms(ts);
+        page_active_ms.push(json!({"page":page.page,"extract_ms":page.extract_ms,"plan_ms":plan,
+            "raster_ms":raster,"assemble_ms":assemble,"active_excludes_shared_ocr_ms":page.extract_ms+plan+raster+assemble}));
     }
     if !ocr.is_empty()||!raw.is_empty(){return Err("Kết quả OCR thừa vùng ngoài yêu cầu.".into());}
     let pred=serde_json::to_vec_pretty(&predictions)?;
@@ -330,12 +431,12 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         "schema":2,"units":"pt-top-left","source_sha256":sha,"render_dpi":pdf_raster::DPI,"pages":result
     }))?)?;
     crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":reviews,
-        "pdfTextReview":true,"rasterImages":image_data}))?;
+        "pdfTextReview":true,"pdfSourceNote":pdf_text::review_note(&pages),"rasterImages":image_data}))?;
     put(&out.join("route-timing.json"),&serde_json::to_vec_pretty(&json!({
         "extract_ms":extract_ms,"raster_ms":render_ms,"ocr_wall_ms":ocr_wall_ms,
         "elapsed_ms":ms(start),"formula_candidates":formula_count,"ocr_requests":ocr_count,
         "peak_parent_working_set_bytes":own_peak(),"rasterized_bytes":raster_size,
-        "page_raster":page_raster_ms
+        "page_raster":page_raster_ms,"page_active":page_active_ms
     }))?)?;
     println!("Đã định tuyến {} trang: {} yêu cầu OCR chữ, {} ứng viên công thức.",pages.len(),ocr_count,formula_count);
     Ok(())
@@ -352,16 +453,16 @@ mod tests{
     }
     #[test]
     fn preserves_documented_broken_layer_reasons() {
-        use pdf_text::TextRoute::*;
+        use pdf_text::{TextRoute::*,Word};
         let b=[30.,40.,150.,56.];
         let line=Line{id:"control".into(),bbox_pt:b,text:"Kh«ng râ".into(),
             words:vec![Word{bbox_pt:b,text:"Kh«ng râ".into(),font:"Helvetica".into(),glyphs:vec![],route:Simple}],route:Suspicious};
         let mut desired=Vec::new();
-        append_line(&mut desired,&line);
+        append_line(&mut desired,&line,&[]);
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
-        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],route:Suspicious};
+        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,horizontal_rules:vec![],extract_ms:0.,route:Suspicious};
         let (source,reason,regions)=plan(&page);
         assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
         assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);

@@ -4,6 +4,9 @@ use crate::{read_bounded, Result};
 #[path = "legacy_pdf.rs"]
 mod legacy;
 use legacy::LegacyFont;
+#[path = "cmap_r5.rs"]
+mod cmap_r5;
+use cmap_r5::Cmap;
 use lopdf::{content::Content, Dictionary, Document, Encoding, Object};
 use serde_json::json;
 use sha2::Digest;
@@ -90,12 +93,14 @@ pub(crate) enum TextRoute {
     BrokenCmap,
     BadCode,
     Suspicious,
+    UnknownSymbol,
 }
 impl TextRoute {
     pub(crate) fn source(self) -> &'static str {
         match self {
             Self::Native | Self::Simple => "text-layer",
             Self::Tcvn3 | Self::Vni | Self::MixedLegacy => "text-layer-converted",
+            Self::UnknownSymbol => "symbol-review",
             _ => "ocr-text",
         }
     }
@@ -110,12 +115,19 @@ impl TextRoute {
             Self::MissingMap => "Không có ánh xạ Unicode hoặc bảng mã đáng tin cậy; chờ OCR.",
             Self::BrokenCmap => "ToUnicode hỏng, thiếu ánh xạ hoặc trả về ký tự không dùng được; chờ OCR.",
             Self::BadCode => "Có byte không hợp lệ trong bảng mã chữ của phông; chờ OCR.",
+            Self::UnknownSymbol => "Ký hiệu chưa rõ; so với ảnh gốc.",
             Self::Suspicious => "Lớp chữ có dấu hiệu sai bảng mã; chờ OCR.",
         }
     }
     fn merge(self, other: Self) -> Self {
-        if self.source() == "ocr-text" { return self; }
-        if other.source() == "ocr-text" { return other; }
+        if self == Self::Suspicious || other == Self::Suspicious { return Self::Suspicious; }
+        let good = |r:Self| matches!(r.source(),"text-layer"|"text-layer-converted");
+        match (good(self),good(other)) {
+            (true,false)=>return self,
+            (false,true)=>return other,
+            (false,false)=>return if self==Self::UnknownSymbol {other}else{self},
+            _=>{}
+        }
         match (self, other) {
             (Self::Tcvn3, Self::Vni) | (Self::Vni, Self::Tcvn3)
             | (Self::MixedLegacy, _) | (_, Self::MixedLegacy) => Self::MixedLegacy,
@@ -127,6 +139,34 @@ impl TextRoute {
     }
 }
 
+fn private_use(c:char)->bool {
+    matches!(c,'\u{e000}'..='\u{f8ff}'|'\u{f0000}'..='\u{ffffd}'|'\u{100000}'..='\u{10fffd}')
+}
+pub(crate) fn math_name(name:&str)->bool {
+    let base=name.split_once('+').map_or(name,|(_,rest)|rest);
+    let s:String=base.chars().filter(|c|c.is_ascii_alphanumeric()).flat_map(char::to_lowercase).collect();
+    s=="mtextra"||s.starts_with("cambriamath")||s.starts_with("stixtwomath")||
+        s.starts_with("cmsy")||s.starts_with("cmex")||s.starts_with("latinmodernmath")
+}
+fn has_math_table(data:&[u8])->bool {
+    if !data.starts_with(b"\0\x01\0\0") && !data.starts_with(b"OTTO") {return false;}
+    let Some(n)=data.get(4..6)else{return false;};
+    let count=u16::from_be_bytes([n[0],n[1]]) as usize;
+    if count > 256 {return false;}
+    data.get(12..12+count*16).is_some_and(|t|t.chunks_exact(16).any(|r| {
+        let offset=u32::from_be_bytes([r[8],r[9],r[10],r[11]]) as usize;
+        let len=u32::from_be_bytes([r[12],r[13],r[14],r[15]]) as usize;
+        &r[..4]==b"MATH" && len>=10 && offset.checked_add(len).is_some_and(|end|end<=data.len())
+    }))
+}
+fn symbol_subset(name:&str)->&str {
+    name.split_once('+').filter(|(pre,_)|pre.len()==6&&pre.bytes().all(|b|b.is_ascii_uppercase()))
+        .map_or(name,|(_,base)|base)
+}
+// Adobe PDF Reference, Appendix D, Symbol Encoding: octal 267 = 0xB7 = bullet.
+fn adobe_symbol(code:u8)->Option<char> {
+    match code {0xb7=>Some('•'),_=>None}
+}
 fn usable_unicode(text: &str) -> bool {
     !text.is_empty() && text.chars().all(|ch| !ch.is_control()
         && !matches!(ch, '�' | '\u{e000}'..='\u{f8ff}' | '\u{f0000}'..='\u{ffffd}' | '\u{100000}'..='\u{10fffd}'))
@@ -136,8 +176,13 @@ struct Font<'a>{
     name:String,
     to_unicode:bool,
     cid:bool,
+    math:bool,
+    symbol:bool,
+    adobe_symbol:bool,
     legacy:Option<LegacyFont>,
     encoding:Option<Encoding<'a>>,
+    cmap:Option<Cmap>,
+    cmap_ref:Option<lopdf::ObjectId>,
     widths:BTreeMap<u32,f64>,
     default_width:f64,
     ascent:f64,
@@ -147,19 +192,15 @@ impl<'a> Font<'a>{
     fn from_pdf(doc:&'a Document,d:&'a Dictionary)->Self{
         let cid=pdf_name(d,b"Subtype")==Some(b"Type0");
         let to_unicode=d.has(b"ToUnicode");
-        let encoding=if to_unicode{
-            let mut clean=d.clone();
-            clean.remove(b"Encoding");
-            if bounded_cmap(doc,d) {
-                // Prefer an explicit ToUnicode over the simple font encoding.
-                match clean.get_font_encoding(doc){
-                    Ok(Encoding::UnicodeMapEncoding(map))=>Some(Encoding::UnicodeMapEncoding(map)),
-                    _=>None,
-                }
-            }else{None}
-        }else if !cid && (!d.has(b"Encoding")||pdf_name(d,b"Encoding").is_some()){
+        let cmap_ref=d.get(b"ToUnicode").ok().and_then(|v|v.as_reference().ok());
+        let cmap=if to_unicode {
+            Some(d.get_deref(b"ToUnicode",doc).ok().and_then(|v|v.as_stream().ok())
+                .and_then(|v|v.get_plain_content().ok())
+                .map_or_else(Cmap::bad,|data|Cmap::parse(&data)))
+        } else {None};
+        let encoding=if !to_unicode && !cid && (!d.has(b"Encoding")||pdf_name(d,b"Encoding").is_some()){
             d.get_font_encoding(doc).ok()
-        }else{None};
+        } else {None};
         let resolve=|o:&'a Object|if let Object::Reference(id)=o{doc.get_object(*id).ok()}else{Some(o)};
         let descendant=d.get_deref(b"DescendantFonts",doc).ok().and_then(|o|o.as_array().ok())
             .and_then(|a|a.first()).and_then(resolve).and_then(|o|o.as_dict().ok());
@@ -190,12 +231,20 @@ impl<'a> Font<'a>{
         }
         let font_name=pdf_name(d,b"BaseFont").or_else(||pdf_name(d,b"Name")).unwrap_or(b"?");
         let name:String=String::from_utf8_lossy(font_name).chars().take(160).collect();
+        let base=symbol_subset(&name);
+        let symbol=matches!(base,"Symbol"|"SymbolMT"|"Wingdings"|"Wingdings-Regular");
+        let adobe_symbol=!cid && !to_unicode && matches!(base,"Symbol"|"SymbolMT")
+            && (!d.has(b"Encoding")||pdf_name(d,b"Encoding")==Some(b"SymbolEncoding"));
+        let math=math_name(&name)||descriptor.and_then(|v|v.get_deref(b"FontFile2",doc).ok())
+            .and_then(|v|v.as_stream().ok()).filter(|v|v.content.len()<=1<<20)
+            .and_then(|v|v.get_plain_content().ok()).filter(|v|v.len()<=2<<20)
+            .is_some_and(|data|has_math_table(&data));
         let simple=matches!(pdf_name(d,b"Subtype"),Some(b"TrueType"|b"Type1"|b"MMType1"|b"Type3"));
         // A PDF /Type0 CID is not an original legacy byte. A present but
         // damaged CMap is also not permission to infer a different code page.
         let legacy=if !to_unicode && simple {LegacyFont::identify(&name)}else{None};
         Self{
-            name,to_unicode,cid,legacy,encoding,widths,
+            name,to_unicode,cid,math,symbol,adobe_symbol,legacy,encoding,cmap,cmap_ref,widths,
             default_width: if cid {pdf_num(metrics,b"DW").unwrap_or(1000.)}else{descriptor.and_then(|f|pdf_num(f,b"MissingWidth")).filter(|x|*x>0.).unwrap_or(500.)},
             ascent:descriptor.and_then(|f|pdf_num(f,b"Ascent")).filter(|x|*x>0. && *x<3500.).unwrap_or(800.)/1000.,
             descent:descriptor.and_then(|f|pdf_num(f,b"Descent")).filter(|x|*x<0. && *x> -3500.).unwrap_or(-200.)/1000.,
@@ -212,18 +261,22 @@ impl<'a> Font<'a>{
                 None=>("�".into(),1,TextRoute::BadCode),
             };
         }
-        match &self.encoding{
-            Some(Encoding::UnicodeMapEncoding(map))=>{
-                let mut code=0;
-                for (i,b) in bytes.iter().take(4).enumerate(){
-                    code=code*256+u32::from(*b);
-                    if let Some(v)=map.get(code,(i+1)as u8){
-                        let text=String::from_utf16_lossy(&v);
-                        let route=if usable_unicode(&text){TextRoute::Native}else{TextRoute::BrokenCmap};
-                        return (text,i+1,route);
-                    }
-                }
+        if let Some(map)=&self.cmap {
+            let (mapped,width)=map.next(bytes,if self.cid{2}else{1});
+            return match mapped {
+                Some(value) if value.chars().any(private_use) => ("�".into(),width,TextRoute::UnknownSymbol),
+                Some(value)=>(value.to_owned(),width,
+                    if usable_unicode(value){TextRoute::Native}else{TextRoute::BrokenCmap}),
+                None=>("�".into(),width,TextRoute::BrokenCmap),
+            };
+        }
+        if self.symbol {
+            if self.adobe_symbol {
+                if let Some(ch)=adobe_symbol(bytes[0]){return (ch.to_string(),1,TextRoute::Simple);}
             }
+            return ("�".into(),if self.cid{2.min(bytes.len())}else{1},TextRoute::UnknownSymbol);
+        }
+        match &self.encoding{
             Some(e @ Encoding::OneByteEncoding(_))=>{
                 if let Some(text)=Document::decode_text(e,&bytes[..1]).ok().filter(|s|usable_unicode(s)){
                     return (text,1,TextRoute::Simple);
@@ -237,42 +290,11 @@ impl<'a> Font<'a>{
     }
 }
 
-// Reject huge ranges before lopdf constructs its reverse CMap. Conservative:
- // unsupported range syntax leaves the original code and a replacement glyph.
-fn bounded_cmap(doc:&Document,dict:&Dictionary)->bool{
-    let Ok(stream)=dict.get_deref(b"ToUnicode",doc).and_then(Object::as_stream) else{return false;};
-    let Ok(data)=stream.get_plain_content() else{return false;};
-    if data.len()>1<<20{return false;}
-    let Ok(text)=std::str::from_utf8(&data)else{return false;};
-    let mut total=0u32;
-    for section in text.split("beginbfrange").skip(1){
-        let Some((mut body,_))=section.split_once("endbfrange")else{return false;};
-        fn hex(input:&mut &str)->Option<u32>{
-            let (raw,tail)=input.trim_start().strip_prefix('<')?.split_once('>')?;
-            *input=tail;
-            u32::from_str_radix(raw.trim(),16).ok()
-        }
-        while !body.trim().is_empty(){
-            let (Some(start),Some(end))=(hex(&mut body),hex(&mut body))else{return false;};
-            let Some(size)=end.checked_sub(start).and_then(|n|n.checked_add(1))else{return false;};
-            total=total.saturating_add(size);
-            if total>65536{return false;}
-            if let Some(array)=body.trim_start().strip_prefix('['){
-                let Some((_,tail))=array.split_once(']')else{return false;};
-                body=tail;
-            }else{
-                let Some((_,tail))=body.trim_start().strip_prefix('<').and_then(|s|s.split_once('>'))else{return false;};
-                body=tail;
-            }
-        }
-    }
-    true
-}
-
 pub(crate) struct Glyph {
     pub bbox_pt:Rect,
     pub text:String,
     pub font:String,
+    pub math:bool,
     pub code_hex:String,
     pub has_to_unicode:bool,
     pub stream_index:usize,
@@ -286,7 +308,7 @@ pub(crate) struct Word {
     pub route:TextRoute,
 }
 pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>,pub print_to_pdf:bool,pub horizontal_rules:Vec<Rect>,pub extract_ms:f64}
 
 #[derive(Clone)]
 struct State{
@@ -295,7 +317,7 @@ struct State{
 impl Default for State{
     fn default()->Self{Self{transform:ID,font:vec![],size:0.,space:0.,charspace:0.,scale:1.,rise:0.,leading:0.}}
 }
-fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>)>{
+fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>,Vec<(String,usize)>,Vec<Rect>)>{
     let bytes=doc.get_page_content(id)?;
     if bytes.len()>STREAM_LIMIT{return Err("Nội dung trang vượt giới hạn.".into());}
     let ops=Content::decode(&bytes)?.operations;
@@ -312,6 +334,10 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
     let mut active=false;
     let mut glyphs=vec![];
     let mut attempts=0usize;
+    let mut horizontal_rules=vec![];
+    let mut candidate_rules=vec![];
+    let mut pen=None;
+    let is_rule=|r:&Rect|(5. ..=90.).contains(&(r[2]-r[0]))&&(0.05..=1.6).contains(&(r[3]-r[1]));
     for op in ops{
         let a=&op.operands;
         let n=|i:usize|a.get(i).and_then(number);
@@ -319,6 +345,34 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             "q"=>{if stack.len()>=64{return Err("Quá nhiều lớp trạng thái PDF.".into());} stack.push(s.clone());}
             "Q"=>{if let Some(old)=stack.pop(){s=old;}}
             "cm"=>{if let Some(m)=numbers(a){s.transform=multiply(s.transform,m);}}
+            "re"=>{
+                pen=None;
+                if candidate_rules.len()<24{
+                    if let Some([x,y,w,h])=numbers(a){
+                        let box_=g.bbox(shift(s.transform,x,y),w,0.,h);
+                        if let Some(r)=box_.filter(is_rule){candidate_rules.push(r);}
+                    }
+                }
+            }
+            "m"=>{pen=numbers::<2>(a);}
+            "l"=>{
+                if let Some([x,y])=numbers::<2>(a){
+                    if let Some([x0,y0])=pen{
+                        if (y-y0).abs()<0.04&&candidate_rules.len()<24{
+                            if let Some(r)=g.bbox(shift(s.transform,x0,y0),x-x0,-0.25,0.25).filter(is_rule){
+                                candidate_rules.push(r);
+                            }
+                        }
+                    }
+                    pen=Some([x,y]);
+                }
+            }
+            "S"|"s"|"f"|"F"|"f*"|"B"|"B*"|"b"|"b*"=>{
+                let room=256usize.saturating_sub(horizontal_rules.len());
+                horizontal_rules.extend(candidate_rules.drain(..).take(room));
+                pen=None;
+            }
+            "n"|"c"|"v"|"y"=>{candidate_rules.clear();pen=None;}
             "Do"=>{
                 let obj=a.first().and_then(|o|o.as_name().ok())
                     .and_then(|key|xobjects.iter().find_map(|d|d.get_deref(key,doc).ok()))
@@ -384,11 +438,11 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
                                     // PDF widths below still apply per byte.
                                 }else{
                                     let index=glyphs.len();
-                                    glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex,has_to_unicode:false,stream_index:attempts-1,route});
+                                    glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),math:f.math,code_hex,has_to_unicode:false,stream_index:attempts-1,route});
                                     pending_vni=Some((code[0],index));
                                 }
                             }else{
-                                glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex,has_to_unicode:f.to_unicode,stream_index:attempts-1,route});
+                                glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),math:f.math,code_hex,has_to_unicode:f.to_unicode,stream_index:attempts-1,route});
                             }
                         }else{pending_vni=None;}
                         let space=if code==b" "{s.space}else{0.};
@@ -399,7 +453,18 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             _=>{}
         }
     }
-    Ok((glyphs,images))
+    let mut warnings=BTreeMap::new();
+    for (alias,font) in cached {
+        if let Some(f)=font {
+            if let Some(cmap)=&f.cmap {
+                if cmap.warnings>0 {
+                    let inline=if f.cmap_ref.is_none(){Some(alias)}else{None};
+                    warnings.insert((f.name,f.cmap_ref,inline),cmap.warnings);
+                }
+            }
+        }
+    }
+    Ok((glyphs,images,warnings.into_iter().map(|((font,_,_),count)|(font,count)).collect(),horizontal_rules))
 }
 fn mid(b:Rect)->f64{(b[1]+b[3])/2.}
 fn height(b:Rect)->f64{b[3]-b[1]}
@@ -502,16 +567,27 @@ fn open_pdf(path:&Path)->Result<(Document,String)>{
 }
 pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
     let (doc,source_sha)=open_pdf(path)?;
+    let print_to_pdf=doc.trailer.get_deref(b"Info",&doc).ok().and_then(|p|p.as_dict().ok())
+        .is_some_and(|info|[b"Producer".as_slice(),b"Creator".as_slice()].iter().any(|key| {
+            let Some(raw)=info.get_deref(key,&doc).ok().and_then(|v|v.as_str().ok())else{return false;};
+            let text=if let Some(bytes)=raw.strip_prefix(&[0xfe,0xff]){
+                String::from_utf16_lossy(&bytes.chunks_exact(2)
+                    .map(|u|u16::from_be_bytes([u[0],u[1]])).collect::<Vec<_>>())
+            }else{String::from_utf8_lossy(raw).into_owned()};
+            let text=text.to_ascii_lowercase();
+            text.contains("microsoft")&&text.contains("print to pdf")
+        }));
     let mut pages=vec![];
     let mut remaining=GLYPH_LIMIT;
     for (page,id) in doc.get_pages(){
+        let page_start=std::time::Instant::now();
         if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
-        let (glyphs,images)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
+        let (glyphs,images,cmap_warnings,horizontal_rules)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
         let lines=reading_order(glyphs,page,geom.width)?;
         let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images});
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings,print_to_pdf,horizontal_rules,extract_ms:page_start.elapsed().as_secs_f64()*1000.});
     }
     Ok((pages,source_sha))
 }
@@ -527,6 +603,29 @@ pub(crate) fn plain_dev(input:&Path)->Result<()>{
     Ok(())
 }
 pub(crate) fn extract(input:&Path,out:&Path)->Result<()>{let (pages,sha)=read(input)?;write_output(&pages,&sha,out)}
+pub(crate) const PRINT_NOTE:&str="PDF tạo bằng Microsoft Print to PDF. Nên dùng «Lưu dưới dạng PDF» trong Word để giữ lớp chữ và ánh xạ công thức.";
+pub(crate) fn review_note(pages:&[Page])->Option<&'static str>{
+    pages.iter().any(|p|p.print_to_pdf).then_some(PRINT_NOTE)
+}
+fn masked_text<'a>(g:&'a Glyph,masks:&[Rect])->&'a str{
+    let x=(g.bbox_pt[0]+g.bbox_pt[2])/2.;
+    let y=mid(g.bbox_pt);
+    if g.route==TextRoute::UnknownSymbol ||
+        (g.math && masks.iter().any(|b|x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3])) {""} else {&g.text}
+}
+fn word_text(w:&Word,masks:&[Rect])->String{
+    w.glyphs.iter().map(|g|masked_text(g,masks)).collect()
+}
+fn line_text(l:&Line,masks:&[Rect])->String{
+    if masks.is_empty()&&!l.words.iter().flat_map(|w|&w.glyphs).any(|g|g.route==TextRoute::UnknownSymbol){return l.text.clone();}
+    l.words.iter().map(|w|word_text(w,masks)).filter(|t|!t.is_empty()).collect::<Vec<_>>().join(" ")
+}
+fn formula_masks(p:&Page)->Vec<Rect>{
+    #[cfg(windows)]
+    {crate::pdf_route::withheld_formula_boxes(p)}
+    #[cfg(not(windows))]
+    {let _=p;Vec::new()}
+}
 pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
     let row_hash=|key:&str|format!("{:x}",sha2::Sha256::digest(format!("{source_sha}:{key}").as_bytes()));
     let mut rows=vec![];
@@ -538,13 +637,17 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
                 "source":p.route.source(),"routing_reason":p.route.reason(),
                 "sourceLabel":format!("Trang {} · {}",p.page,p.route.reason())}));
         }
+        let masks=formula_masks(p);
         for l in &p.lines{
+            let visible=line_text(l,&masks);
+            let unknown=l.words.iter().flat_map(|w|&w.glyphs).any(|g|g.route==TextRoute::UnknownSymbol);
             if rows.len()>=crate::MAX_ROWS || l.text.len()>16384{return Err("Quá nhiều dòng hoặc dòng quá dài để soát.".into());}
-            predictions.insert(l.id.clone(),l.text.as_str());
-            let pending=l.route.source()=="ocr-text";
-            rows.push(json!({"id":l.id,"kind":"text","hash":row_hash(&l.id),"raw":(!pending).then_some(l.text.as_str()),
+            if !visible.is_empty(){predictions.insert(l.id.clone(),visible.clone());}
+            let pending=l.route.source()=="ocr-text"||visible.is_empty();
+            rows.push(json!({"id":l.id,"kind":"text","hash":row_hash(&l.id),"raw":(!pending).then_some(visible.as_str()),
                 "png":null,"informational":pending,"source":l.route.source(),"routing_reason":l.route.reason(),
-                "sourceLabel":format!("Trang {} · {} Mở PDF nguồn để đối chiếu.",p.page,l.route.reason())}));
+                "unknownSymbol":unknown&&visible.is_empty(),
+                "sourceLabel":format!("Trang {} · {} {}Mở PDF nguồn để đối chiếu.",p.page,l.route.reason(),if unknown{"Ký hiệu chưa rõ. "}else{""})}));
         }
     }
     if rows.is_empty()||rows.len()>crate::MAX_ROWS{return Err("Không có trang hoặc quá nhiều dòng để soát.".into());}
@@ -560,26 +663,30 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
     put(&out.join("predictions.json"),&predictions)?;
     let structured=pages.iter().map(page_structure).collect::<Vec<_>>();
     put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({"schema":1,"units":"pt-top-left","source_sha256":source_sha,"pages":structured}))?)?;
-    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true}))?;
+    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true,"pdfSourceNote":review_note(pages)}))?;
     Ok(())
 }
 
 
 pub(crate) fn page_structure(p:&Page)->serde_json::Value{
+        let masks=formula_masks(p);
         let lines=p.lines.iter().map(|l|{
             let words=l.words.iter().map(|w|{
-                let glyphs=w.glyphs.iter().map(|g|json!({"bbox_pt":g.bbox_pt,"text":g.text,"font":g.font,
+                let glyphs=w.glyphs.iter().map(|g|json!({"bbox_pt":g.bbox_pt,"text":masked_text(g,&masks),"font":g.font,"math_font":g.math,
                     "code_hex":g.code_hex,"has_to_unicode":g.has_to_unicode,"stream_index":g.stream_index,
                     "source":g.route.source(),"routing_reason":g.route.reason()})).collect::<Vec<_>>();
-                json!({"bbox_pt":w.bbox_pt,"text":w.text,"font":w.font,"glyphs":glyphs,
+                json!({"bbox_pt":w.bbox_pt,"text":word_text(w,&masks),"font":w.font,"glyphs":glyphs,
                     "source":w.route.source(),"routing_reason":w.route.reason()})
             }).collect::<Vec<_>>();
-            json!({"id":l.id,"bbox_pt":l.bbox_pt,"text":l.text,"words":words,
+            json!({"id":l.id,"bbox_pt":l.bbox_pt,"text":line_text(l,&masks),"words":words,
                 "source":l.route.source(),"routing_reason":l.route.reason(),
                 "status":if l.route.source()=="ocr-text"{"pending-ocr"}else{"ready-text"}})
         }).collect::<Vec<_>>();
-        json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines,
-            "source":p.route.source(),"routing_reason":p.route.reason()})
+        json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines,"print_to_pdf":p.print_to_pdf,
+                "source":p.route.source(),"routing_reason":p.route.reason(),
+            "cmap_warnings":p.cmap_warnings.iter().map(|(font,entries)|json!({
+                "font":font,"entries":entries,"reason":"Bỏ mục ToUnicode không hợp lệ; giữ các mục đọc được."
+            })).collect::<Vec<_>>()})
 }
 
 #[cfg(test)]
@@ -588,7 +695,44 @@ mod tests {
 
     fn item(text: &str, x: f64, y: f64) -> Glyph {
         Glyph{bbox_pt:[x,y,x+text.len() as f64*5.,y+10.],text:text.into(),
-            font:"DevFont".into(),code_hex:"41".into(),has_to_unicode:true,stream_index:0,route:TextRoute::Native}
+            font:"DevFont".into(),math:false,code_hex:"41".into(),has_to_unicode:true,stream_index:0,route:TextRoute::Native}
+    }
+    #[test]
+    fn preserves_all_visible_glyphs_despite_six_bad_entries() {
+        let path=Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/r5-six-malformed-ranges.pdf");
+        let (pages,_)=read(&path).unwrap();
+        assert_eq!(pages.len(),1);
+        assert_eq!(pages[0].lines.iter().map(|l|l.text.as_str()).collect::<Vec<_>>(),
+            ["Van ban thu nghiem CMap."]);
+        assert_eq!(pages[0].route,TextRoute::Native);
+        assert_eq!(pages[0].cmap_warnings.iter().map(|(_,n)|n).sum::<usize>(),6);
+    }
+
+    #[test]
+    fn adobe_symbol_only_decodes_the_published_bullet_byte() {
+        assert_eq!(adobe_symbol(0xb7),Some('•'));
+        for value in 0..=255 { if value!=0xb7 {assert_eq!(adobe_symbol(value),None);} }
+        let d=Document::new();
+        let mut font=Dictionary::new();
+        font.set("Subtype",Object::Name(b"Type1".to_vec()));
+        font.set("BaseFont",Object::Name(b"Symbol".to_vec()));
+        assert_eq!(Font::from_pdf(&d,&font).next(&[0xb7]).0,"•");
+        font.set("Encoding",Object::Name(b"WinAnsiEncoding".to_vec()));
+        assert_eq!(Font::from_pdf(&d,&font).next(&[0xb7]).2,TextRoute::UnknownSymbol);
+        font.set("BaseFont",Object::Name(b"Wingdings".to_vec()));
+        assert_eq!(Font::from_pdf(&d,&font).next(&[0xb7]).2,TextRoute::UnknownSymbol);
+    }
+    #[test]
+    fn masks_only_math_and_unknown_symbols_not_adjacent_good_text() {
+        let mask=[[0.,0.,100.,20.]];
+        let word=item("good",0.,2.);
+        let mut symbol=item("�",1.,2.);
+        symbol.route=TextRoute::UnknownSymbol;
+        let mut math=item("7",2.,2.);
+        math.math=true;
+        assert_eq!(masked_text(&word,&mask),"good");
+        assert_eq!(masked_text(&symbol,&[]),"");
+        assert_eq!(masked_text(&math,&mask),"");
     }
     #[test]
     fn normal_page_flip_and_rotate() {

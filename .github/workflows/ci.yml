@@ -21,6 +21,13 @@ jobs:
       - name: Test OCR Lab
         working-directory: experiments/formula-review
         run: cargo test --locked
+      - name: Build OCR Lab with formula-ort
+        working-directory: experiments/formula-review
+        run: cargo build --locked --features formula-ort
+      - name: Test OCR Lab with formula-ort
+        working-directory: experiments/formula-review
+        # Tests requiring local DLL/model fixtures skip explicitly when absent.
+        run: cargo test --locked --features formula-ort -- --show-output
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

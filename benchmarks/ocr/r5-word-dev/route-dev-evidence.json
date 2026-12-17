@@ -1,0 +1,1302 @@
+{
+  "free-export.pdf": {
+    "sha256": "226695cd2bfa4900a1a49288a4e44d6e49d273e0eb0a1ea524ab5a06a1b4e174",
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              71.91919271469112,
+              274.87400298267596,
+              86.4919926643372
+            ],
+            "good_glyphs": 22,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D01 Đo độ dài ở vườn trường.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              98.55920736312862,
+              314.4480012901127,
+              113.1320073127747
+            ],
+            "good_glyphs": 28,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D02 office offline: fi fl; 6,25 m.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              125.31921712875362,
+              233.47399995401503,
+              139.8920170783997
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• D03 Bình hứng nước.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              141.99920980453487,
+              259.8740028671921,
+              156.57200975418095
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• D04 Thước có vạch chia.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              169.23920003890987,
+              136.24399509429932,
+              183.81199998855595
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D05 Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              184.23920003890987,
+              156.04399814605713,
+              198.81199998855595
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D07 Dây đỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              97.58399963378906,
+              203.31921712875362,
+              262.60399223715075,
+              217.8920170783997
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D09 Hộp ghi chú màu xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              162.6199951171875,
+              238.07686688518527,
+              167.27515509510042,
+              258.1548751087189
+            ],
+            "crop_bbox_pt": [
+              154.5,
+              230.0,
+              175.5,
+              266.5
+            ],
+            "good_glyphs": 2,
+            "id": "p0001-formula-0008",
+            "image": "crops/p0001-formula-0008.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              239.58917562484737,
+              156.04399814605713,
+              254.16197557449345
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D10 Tỷ số:",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              741.4991983604431,
+              215.47399995401503,
+              756.0719983100892
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              169.23920003890987,
+              378.69400730133054,
+              183.81199998855595
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D06 Giá trị",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              184.23920003890987,
+              378.6739875391123,
+              198.81199998855595
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D08 17,2 cm",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              71.91919271469112,
+              248.47399995401503,
+              86.4919926643372
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D12 Cột trái: Sương sớm.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              98.55920736312862,
+              235.2440009899438,
+              113.1320073127747
+            ],
+            "good_glyphs": 18,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D13 Nhiệt kế: 16,8 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              98.55920736312862,
+              489.0939888291059,
+              113.1320073127747
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D14 Cột phải: Trời quang.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              125.31921712875362,
+              449.49398885220273,
+              139.8920170783997
+            ],
+            "good_glyphs": 15,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D15 Điện trở: 32 Ω.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              741.4991983604431,
+              215.47399995401503,
+              756.0719983100892
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 334.8422,
+      "extract_ms": 4.42,
+      "formula_candidates": 1,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 277.5783
+        }
+      ],
+      "peak_parent_working_set_bytes": 182226944,
+      "raster_ms": 277.7636,
+      "rasterized_bytes": 1122
+    }
+  },
+  "free-print.pdf": {
+    "sha256": "c6f834c0168f9717c6887a10e84530a8ca8dae00a434008ea9b827eb5950ea7b",
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.0,
+              71.92054176807403,
+              274.5695008635523,
+              86.46572034358974
+            ],
+            "good_glyphs": 22,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D01 Đo độ dài ở vườn trường.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              98.56053925037384,
+              314.12797895908386,
+              113.10571782588954
+            ],
+            "good_glyphs": 28,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D02 office offline: fi fl; 6,25 m.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              125.48583132147792,
+              95.05775527739524,
+              138.97317872786527
+            ],
+            "crop_bbox_pt": [
+              87.0,
+              122.0,
+              98.5,
+              142.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-symbol-0003",
+            "image": "crops/p0001-symbol-0003.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              108.0,
+              125.32054520130157,
+              233.28687909364714,
+              139.86572377681728
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D03 Bình hứng nước.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              142.16583544135096,
+              95.05775527739524,
+              155.65318284773832
+            ],
+            "crop_bbox_pt": [
+              87.0,
+              139.0,
+              98.5,
+              159.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-symbol-0005",
+            "image": "crops/p0001-symbol-0005.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              108.0,
+              142.00054932117462,
+              259.6224675750735,
+              156.54572789669032
+            ],
+            "good_glyphs": 19,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D04 Thước có vạch chia.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              169.24054337024688,
+              136.21144709587097,
+              183.7857219457626
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D05 Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              184.24055481433868,
+              156.01144251823425,
+              198.78573338985439
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D07 Dây đỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              97.56000137329102,
+              203.32053375720977,
+              262.4468827557565,
+              217.86571233272548
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D09 Hộp ghi chú màu xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              162.60000228881836,
+              238.08475694203378,
+              167.23832239294052,
+              258.10150743341444
+            ],
+            "crop_bbox_pt": [
+              154.5,
+              230.0,
+              175.5,
+              266.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-formula-0010",
+            "image": "crops/p0001-formula-0010.png",
+            "missing_glyphs": 2,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              239.56053925037384,
+              155.89406657695775,
+              254.10571782588954
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D10 Tỷ số:",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              741.400558476448,
+              215.28687909364712,
+              755.9457370519638
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              169.24054337024688,
+              378.61144480705264,
+              183.7857219457626
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0013",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D06 Giá trị",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              184.24055481433868,
+              378.50551138401045,
+              198.78573338985439
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0014",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D08 17,2 cm",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.0,
+              71.92054176807403,
+              248.23391238212602,
+              86.46572034358974
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D12 Cột trái: Sương sớm.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              98.56053925037384,
+              235.01102276802075,
+              113.10571782588954
+            ],
+            "good_glyphs": 18,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D13 Nhiệt kế: 16,8 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              98.56053925037384,
+              488.73516644239385,
+              113.10571782588954
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D14 Cột phải: Trời quang.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              125.32054520130157,
+              449.2868790936468,
+              139.86572377681728
+            ],
+            "good_glyphs": 15,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D15 Điện trở: 32 Ω.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              741.400558476448,
+              215.28687909364712,
+              755.9457370519638
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 324.0877,
+      "extract_ms": 4.432099999999999,
+      "formula_candidates": 1,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 281.9968
+        }
+      ],
+      "peak_parent_working_set_bytes": 181407744,
+      "raster_ms": 282.1476,
+      "rasterized_bytes": 2171
+    }
+  },
+  "windows-export.pdf": {
+    "sha256": "5b030276dd6d8638b4daac87be29e8bc6473c520b262800584bcd174b25353cd",
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              72.46882200717926,
+              239.63920177653435,
+              84.77842196464542
+            ],
+            "good_glyphs": 22,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D01 Đo độ dài ở vườn trường.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              97.06879759311676,
+              234.84672157478337,
+              109.37839755058292
+            ],
+            "good_glyphs": 28,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D02 office offline: fi fl; 6,25 m.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              121.04481468677523,
+              215.03912729722262,
+              134.5246546401978
+            ],
+            "good_glyphs": 17,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• D03 Bình hứng nước.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              136.52479515552523,
+              231.47720047950747,
+              150.0046351089478
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "• D04 Thước có vạch chia.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              162.46882200717926,
+              134.79824364089967,
+              174.77842196464542
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D05 Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              175.66877317905426,
+              148.23824608230592,
+              187.97837313652042
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D07 Dây đỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              97.58399963378906,
+              192.94880247592926,
+              233.93983355426803,
+              205.25840243339542
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D09 Hộp ghi chú màu xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              146.3000030517578,
+              226.91683270549777,
+              150.95516302967073,
+              246.96487266731265
+            ],
+            "crop_bbox_pt": [
+              138.0,
+              218.5,
+              159.0,
+              255.0
+            ],
+            "good_glyphs": 2,
+            "id": "p0001-formula-0008",
+            "image": "crops/p0001-formula-0008.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              229.66877317905426,
+              143.2491126651764,
+              241.97837313652042
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D10 Tỷ số:",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              743.8488001871109,
+              195.20935936129095,
+              756.1584001445771
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0010",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              162.46882200717926,
+              358.800886095047,
+              174.77842196464542
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D06 Giá trị",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.04998779296875,
+              175.66877317905426,
+              368.5143075771332,
+              187.97837313652042
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D08 17,2 cm",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": false,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              72.46882200717926,
+              217.07914422848822,
+              84.77842196464542
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D12 Cột trái: Sương sớm.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              97.06879759311676,
+              199.6567949581147,
+              109.37839755058292
+            ],
+            "good_glyphs": 18,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D13 Nhiệt kế: 16,8 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              97.06879759311676,
+              451.12119376182557,
+              109.37839755058292
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D14 Cột phải: Trời quang.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.07000732421875,
+              121.54877806186676,
+              419.63945209407797,
+              133.85837801933292
+            ],
+            "good_glyphs": 15,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D15 Điện trở: 32 Ω.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.02400207519531,
+              743.8488001871109,
+              195.20935936129095,
+              756.1584001445771
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 332.1439,
+      "extract_ms": 4.5205,
+      "formula_candidates": 1,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 275.3467
+        }
+      ],
+      "peak_parent_working_set_bytes": 182263808,
+      "raster_ms": 275.5154,
+      "rasterized_bytes": 1542
+    }
+  },
+  "windows-print.pdf": {
+    "sha256": "429a1e8bd1ad053166dda82aef25d492f575f07360cca4f089a88a9c8669e8d2",
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 1,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.0,
+              72.46773604273801,
+              239.38796280903594,
+              84.7650233838558
+            ],
+            "good_glyphs": 22,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D01 Đo độ dài ở vườn trường.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              97.06773833155637,
+              234.7181994764527,
+              109.36502567267416
+            ],
+            "good_glyphs": 28,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D02 office offline: fi fl; 6,25 m.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              121.04583269476893,
+              95.05775527739524,
+              134.5331801011563
+            ],
+            "crop_bbox_pt": [
+              87.0,
+              118.0,
+              98.5,
+              138.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-symbol-0003",
+            "image": "crops/p0001-symbol-0003.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              108.04250903606415,
+              122.14774016261106,
+              214.84906557213571,
+              134.44502750372885
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D03 Bình hứng nước.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              136.52583223700526,
+              95.05775527739524,
+              150.01317964339262
+            ],
+            "crop_bbox_pt": [
+              87.0,
+              133.5,
+              98.5,
+              153.5
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-symbol-0005",
+            "image": "crops/p0001-symbol-0005.png",
+            "missing_glyphs": 1,
+            "routing_reason": "Ký hiệu chưa rõ; so với ảnh gốc.",
+            "source": "symbol-review",
+            "type": "symbol"
+          },
+          {
+            "bbox_pt": [
+              108.04250903606415,
+              137.6277397048474,
+              231.33441909444807,
+              149.92502704596518
+            ],
+            "good_glyphs": 19,
+            "id": "p0001-text-0006",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D04 Thước có vạch chia.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              162.467736042738,
+              134.71876242509546,
+              174.7650233838558
+            ],
+            "good_glyphs": 6,
+            "id": "p0001-text-0007",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D05 Mẫu",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              175.66774062037473,
+              148.20660735225678,
+              187.96502796149252
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0008",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D07 Dây đỏ",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              97.56000137329102,
+              192.94773558497434,
+              233.77500475061493,
+              205.24502292609213
+            ],
+            "good_glyphs": 20,
+            "id": "p0001-text-0009",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D09 Hộp ghi chú màu xanh.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              146.2799949645996,
+              226.9247532799244,
+              150.91831506872177,
+              246.94150377130507
+            ],
+            "crop_bbox_pt": [
+              138.0,
+              218.5,
+              159.0,
+              255.0
+            ],
+            "good_glyphs": 0,
+            "id": "p0001-formula-0010",
+            "image": "crops/p0001-formula-0010.png",
+            "missing_glyphs": 2,
+            "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+            "source": "formula-candidate",
+            "type": "formula"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              229.66772917628293,
+              143.13204115558088,
+              241.96501651740073
+            ],
+            "good_glyphs": 8,
+            "id": "p0001-text-0011",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D10 Tỷ số:",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              743.7477538955212,
+              195.07341964599263,
+              756.045041236639
+            ],
+            "good_glyphs": 16,
+            "id": "p0001-text-0012",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              305.99925922647174,
+              162.467736042738,
+              358.6408224263618,
+              174.7650233838558
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0013",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D06 Giá trị",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              306.0,
+              175.66774062037473,
+              368.40403293820566,
+              187.96502796149252
+            ],
+            "good_glyphs": 9,
+            "id": "p0001-text-0014",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D08 17,2 cm",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 792.0,
+        "page": 2,
+        "print_to_pdf": true,
+        "regions": [
+          {
+            "bbox_pt": [
+              90.0,
+              72.46773604273801,
+              216.9322938253068,
+              84.7650233838558
+            ],
+            "good_glyphs": 20,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D12 Cột trái: Sương sớm.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              97.06773833155637,
+              199.52086453049753,
+              109.36502567267416
+            ],
+            "good_glyphs": 18,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D13 Nhiệt kế: 16,8 °C.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              97.06773833155637,
+              450.86191809222396,
+              109.36502567267416
+            ],
+            "good_glyphs": 21,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D14 Cột phải: Trời quang.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              324.0,
+              121.5477378737927,
+              419.52771576762325,
+              133.8450252149105
+            ],
+            "good_glyphs": 15,
+            "id": "p0002-text-0004",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D15 Điện trở: 32 Ω.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              90.0,
+              743.7477538955212,
+              195.07341964599263,
+              756.045041236639
+            ],
+            "good_glyphs": 16,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "D11 Chân trang mẫu.",
+            "type": "text"
+          }
+        ],
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 612.0
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 318.9017,
+      "extract_ms": 4.6664,
+      "formula_candidates": 1,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 276.3548
+        }
+      ],
+      "peak_parent_working_set_bytes": 174866432,
+      "raster_ms": 276.5048,
+      "rasterized_bytes": 2577
+    }
+  }
+}

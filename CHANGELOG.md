@@ -4,6 +4,10 @@
 
 ## [Chưa phát hành]
 
+### Sửa
+- OCR Lab: giữ các ánh xạ ToUnicode hợp lệ khi có mục hỏng. Với extract và --route, giữ phần chữ dùng được, tách ký hiệu chưa rõ và soát toàn vùng công thức thiếu ánh xạ. Màn soát khuyến nghị cách Lưu dưới dạng PDF cho tệp in bằng Microsoft Print to PDF.
+- OCR Lab: gom hai vế phân số quanh vạch và giữ biến ngắn trong câu khi không phải vùng công thức. Thử tách cột ở trang scan có dải trắng rõ. Không đổi mặc định của Gọn PDF 0.1.
+
 ### Thêm
 - OCR Lab: lệnh thử nghiệm `extract` ưu tiên lớp chữ PDF, hỗ trợ TCVN3/VNI và định tuyến có giải thích. Cờ `--route` dùng WinRT để cắt vùng và chỉ OCR chữ khi lớp chữ không dùng được. Mặc định không đổi.
 - OCR Lab: khi bật `--suggestions`, nhắc soát vùng trộn ký hiệu hoặc nhiều ký tự chưa chắc; không tự đổi engine, cắt ảnh hay sửa chữ.

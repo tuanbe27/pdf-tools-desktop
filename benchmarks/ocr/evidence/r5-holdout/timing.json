@@ -1,0 +1,454 @@
+{
+  "free-export.pdf": {
+    "exit_code": 0,
+    "wall_ms": 1866.683500004001,
+    "elapsed_ms": 1815.2151999999999,
+    "extract_ms": 16.426099999999998,
+    "formula_candidates": 8,
+    "ocr_requests": 0,
+    "ocr_wall_ms": 0.0,
+    "page_active": [
+      {
+        "active_excludes_shared_ocr_ms": 307.6298,
+        "assemble_ms": 1.1269,
+        "extract_ms": 2.6032,
+        "page": 1,
+        "plan_ms": 0.0315,
+        "raster_ms": 303.8682
+      },
+      {
+        "active_excludes_shared_ocr_ms": 191.5484,
+        "assemble_ms": 0.4989,
+        "extract_ms": 1.684,
+        "page": 2,
+        "plan_ms": 0.012,
+        "raster_ms": 189.3535
+      },
+      {
+        "active_excludes_shared_ocr_ms": 215.2542,
+        "assemble_ms": 0.7815,
+        "extract_ms": 1.9385,
+        "page": 3,
+        "plan_ms": 0.0152,
+        "raster_ms": 212.519
+      },
+      {
+        "active_excludes_shared_ocr_ms": 191.2857,
+        "assemble_ms": 0.6684,
+        "extract_ms": 1.3901000000000001,
+        "page": 4,
+        "plan_ms": 0.0121,
+        "raster_ms": 189.2151
+      },
+      {
+        "active_excludes_shared_ocr_ms": 212.02399999999997,
+        "assemble_ms": 0.5592,
+        "extract_ms": 1.5349000000000002,
+        "page": 5,
+        "plan_ms": 0.0101,
+        "raster_ms": 209.91979999999998
+      },
+      {
+        "active_excludes_shared_ocr_ms": 210.6661,
+        "assemble_ms": 0.5691999999999999,
+        "extract_ms": 1.4471,
+        "page": 6,
+        "plan_ms": 0.0087,
+        "raster_ms": 208.6411
+      },
+      {
+        "active_excludes_shared_ocr_ms": 198.09610000000004,
+        "assemble_ms": 0.4686,
+        "extract_ms": 1.5709,
+        "page": 7,
+        "plan_ms": 0.0073,
+        "raster_ms": 196.04930000000002
+      },
+      {
+        "active_excludes_shared_ocr_ms": 209.07809999999998,
+        "assemble_ms": 0.5725,
+        "extract_ms": 1.5865,
+        "page": 8,
+        "plan_ms": 0.0086,
+        "raster_ms": 206.91049999999998
+      }
+    ],
+    "page_raster": [
+      {
+        "page": 1,
+        "raster_and_crop_ms": 303.8682
+      },
+      {
+        "page": 2,
+        "raster_and_crop_ms": 189.3535
+      },
+      {
+        "page": 3,
+        "raster_and_crop_ms": 212.519
+      },
+      {
+        "page": 4,
+        "raster_and_crop_ms": 189.2151
+      },
+      {
+        "page": 5,
+        "raster_and_crop_ms": 209.91979999999998
+      },
+      {
+        "page": 6,
+        "raster_and_crop_ms": 208.6411
+      },
+      {
+        "page": 7,
+        "raster_and_crop_ms": 196.04930000000002
+      },
+      {
+        "page": 8,
+        "raster_and_crop_ms": 206.91049999999998
+      }
+    ],
+    "peak_parent_working_set_bytes": 297345024,
+    "raster_ms": 1719.3834,
+    "rasterized_bytes": 15280
+  },
+  "free-print.pdf": {
+    "exit_code": 0,
+    "wall_ms": 1860.0331000052392,
+    "elapsed_ms": 1815.1283999999998,
+    "extract_ms": 22.166700000000002,
+    "formula_candidates": 8,
+    "ocr_requests": 0,
+    "ocr_wall_ms": 0.0,
+    "page_active": [
+      {
+        "active_excludes_shared_ocr_ms": 314.8738,
+        "assemble_ms": 1.4566,
+        "extract_ms": 2.6584999999999996,
+        "page": 1,
+        "plan_ms": 0.0399,
+        "raster_ms": 310.71880000000004
+      },
+      {
+        "active_excludes_shared_ocr_ms": 196.2778,
+        "assemble_ms": 0.532,
+        "extract_ms": 2.0799999999999996,
+        "page": 2,
+        "plan_ms": 0.022,
+        "raster_ms": 193.6438
+      },
+      {
+        "active_excludes_shared_ocr_ms": 213.5342,
+        "assemble_ms": 0.8164,
+        "extract_ms": 2.5113000000000003,
+        "page": 3,
+        "plan_ms": 0.0233,
+        "raster_ms": 210.1832
+      },
+      {
+        "active_excludes_shared_ocr_ms": 200.94839999999996,
+        "assemble_ms": 0.6870999999999999,
+        "extract_ms": 4.3602,
+        "page": 4,
+        "plan_ms": 0.016399999999999998,
+        "raster_ms": 195.88469999999998
+      },
+      {
+        "active_excludes_shared_ocr_ms": 202.8564,
+        "assemble_ms": 0.553,
+        "extract_ms": 2.1573,
+        "page": 5,
+        "plan_ms": 0.015099999999999999,
+        "raster_ms": 200.131
+      },
+      {
+        "active_excludes_shared_ocr_ms": 201.16790000000003,
+        "assemble_ms": 0.5723,
+        "extract_ms": 2.1769,
+        "page": 6,
+        "plan_ms": 0.011399999999999999,
+        "raster_ms": 198.40730000000002
+      },
+      {
+        "active_excludes_shared_ocr_ms": 216.32340000000002,
+        "assemble_ms": 0.4678,
+        "extract_ms": 2.098,
+        "page": 7,
+        "plan_ms": 0.0081,
+        "raster_ms": 213.7495
+      },
+      {
+        "active_excludes_shared_ocr_ms": 212.7932,
+        "assemble_ms": 0.5877,
+        "extract_ms": 2.2274,
+        "page": 8,
+        "plan_ms": 0.009000000000000001,
+        "raster_ms": 209.9691
+      }
+    ],
+    "page_raster": [
+      {
+        "page": 1,
+        "raster_and_crop_ms": 310.71880000000004
+      },
+      {
+        "page": 2,
+        "raster_and_crop_ms": 193.6438
+      },
+      {
+        "page": 3,
+        "raster_and_crop_ms": 210.1832
+      },
+      {
+        "page": 4,
+        "raster_and_crop_ms": 195.88469999999998
+      },
+      {
+        "page": 5,
+        "raster_and_crop_ms": 200.131
+      },
+      {
+        "page": 6,
+        "raster_and_crop_ms": 198.40730000000002
+      },
+      {
+        "page": 7,
+        "raster_and_crop_ms": 213.7495
+      },
+      {
+        "page": 8,
+        "raster_and_crop_ms": 209.9691
+      }
+    ],
+    "peak_parent_working_set_bytes": 267976704,
+    "raster_ms": 1736.0624,
+    "rasterized_bytes": 16312
+  },
+  "windows-export.pdf": {
+    "exit_code": 0,
+    "wall_ms": 1902.6407999917865,
+    "elapsed_ms": 1858.4154,
+    "extract_ms": 22.5149,
+    "formula_candidates": 8,
+    "ocr_requests": 0,
+    "ocr_wall_ms": 0.0,
+    "page_active": [
+      {
+        "active_excludes_shared_ocr_ms": 332.4531999999999,
+        "assemble_ms": 1.3785,
+        "extract_ms": 2.6444,
+        "page": 1,
+        "plan_ms": 0.0432,
+        "raster_ms": 328.3871
+      },
+      {
+        "active_excludes_shared_ocr_ms": 205.4254,
+        "assemble_ms": 0.5407,
+        "extract_ms": 2.1129000000000002,
+        "page": 2,
+        "plan_ms": 0.0249,
+        "raster_ms": 202.7469
+      },
+      {
+        "active_excludes_shared_ocr_ms": 212.85989999999998,
+        "assemble_ms": 0.7676999999999999,
+        "extract_ms": 3.6999,
+        "page": 3,
+        "plan_ms": 0.026,
+        "raster_ms": 208.3663
+      },
+      {
+        "active_excludes_shared_ocr_ms": 189.19710000000003,
+        "assemble_ms": 0.7221000000000001,
+        "extract_ms": 2.1531,
+        "page": 4,
+        "plan_ms": 0.0184,
+        "raster_ms": 186.3035
+      },
+      {
+        "active_excludes_shared_ocr_ms": 201.2554,
+        "assemble_ms": 0.5599,
+        "extract_ms": 1.5173999999999999,
+        "page": 5,
+        "plan_ms": 0.011,
+        "raster_ms": 199.1671
+      },
+      {
+        "active_excludes_shared_ocr_ms": 217.4667,
+        "assemble_ms": 0.5553,
+        "extract_ms": 1.7546,
+        "page": 6,
+        "plan_ms": 0.010499999999999999,
+        "raster_ms": 215.14630000000002
+      },
+      {
+        "active_excludes_shared_ocr_ms": 219.0669,
+        "assemble_ms": 0.483,
+        "extract_ms": 2.9727,
+        "page": 7,
+        "plan_ms": 0.0078,
+        "raster_ms": 215.6034
+      },
+      {
+        "active_excludes_shared_ocr_ms": 208.26749999999998,
+        "assemble_ms": 0.5726,
+        "extract_ms": 2.0406999999999997,
+        "page": 8,
+        "plan_ms": 0.009300000000000001,
+        "raster_ms": 205.64489999999998
+      }
+    ],
+    "page_raster": [
+      {
+        "page": 1,
+        "raster_and_crop_ms": 328.3871
+      },
+      {
+        "page": 2,
+        "raster_and_crop_ms": 202.7469
+      },
+      {
+        "page": 3,
+        "raster_and_crop_ms": 208.3663
+      },
+      {
+        "page": 4,
+        "raster_and_crop_ms": 186.3035
+      },
+      {
+        "page": 5,
+        "raster_and_crop_ms": 199.1671
+      },
+      {
+        "page": 6,
+        "raster_and_crop_ms": 215.14630000000002
+      },
+      {
+        "page": 7,
+        "raster_and_crop_ms": 215.6034
+      },
+      {
+        "page": 8,
+        "raster_and_crop_ms": 205.64489999999998
+      }
+    ],
+    "peak_parent_working_set_bytes": 295890944,
+    "raster_ms": 1764.971,
+    "rasterized_bytes": 17182
+  },
+  "windows-print.pdf": {
+    "exit_code": 0,
+    "wall_ms": 1913.6119000031613,
+    "elapsed_ms": 1873.2798000000003,
+    "extract_ms": 33.081399999999995,
+    "formula_candidates": 8,
+    "ocr_requests": 0,
+    "ocr_wall_ms": 0.0,
+    "page_active": [
+      {
+        "active_excludes_shared_ocr_ms": 304.7154,
+        "assemble_ms": 1.3839,
+        "extract_ms": 3.5629,
+        "page": 1,
+        "plan_ms": 0.0344,
+        "raster_ms": 299.7342
+      },
+      {
+        "active_excludes_shared_ocr_ms": 214.70119999999997,
+        "assemble_ms": 0.5622999999999999,
+        "extract_ms": 3.6444,
+        "page": 2,
+        "plan_ms": 0.0207,
+        "raster_ms": 210.47379999999998
+      },
+      {
+        "active_excludes_shared_ocr_ms": 199.77689999999998,
+        "assemble_ms": 0.8284,
+        "extract_ms": 4.6673,
+        "page": 3,
+        "plan_ms": 0.0167,
+        "raster_ms": 194.2645
+      },
+      {
+        "active_excludes_shared_ocr_ms": 204.3797,
+        "assemble_ms": 0.7062999999999999,
+        "extract_ms": 2.8447,
+        "page": 4,
+        "plan_ms": 0.013600000000000001,
+        "raster_ms": 200.8151
+      },
+      {
+        "active_excludes_shared_ocr_ms": 201.9732,
+        "assemble_ms": 0.5539,
+        "extract_ms": 2.8975,
+        "page": 5,
+        "plan_ms": 0.0106,
+        "raster_ms": 198.5112
+      },
+      {
+        "active_excludes_shared_ocr_ms": 223.1757,
+        "assemble_ms": 0.579,
+        "extract_ms": 3.7428,
+        "page": 6,
+        "plan_ms": 0.0097,
+        "raster_ms": 218.8442
+      },
+      {
+        "active_excludes_shared_ocr_ms": 248.86679999999998,
+        "assemble_ms": 0.4617,
+        "extract_ms": 3.9552,
+        "page": 7,
+        "plan_ms": 0.008,
+        "raster_ms": 244.44189999999998
+      },
+      {
+        "active_excludes_shared_ocr_ms": 213.8105,
+        "assemble_ms": 0.5879,
+        "extract_ms": 2.5663,
+        "page": 8,
+        "plan_ms": 0.0084,
+        "raster_ms": 210.6479
+      }
+    ],
+    "page_raster": [
+      {
+        "page": 1,
+        "raster_and_crop_ms": 299.7342
+      },
+      {
+        "page": 2,
+        "raster_and_crop_ms": 210.47379999999998
+      },
+      {
+        "page": 3,
+        "raster_and_crop_ms": 194.2645
+      },
+      {
+        "page": 4,
+        "raster_and_crop_ms": 200.8151
+      },
+      {
+        "page": 5,
+        "raster_and_crop_ms": 198.5112
+      },
+      {
+        "page": 6,
+        "raster_and_crop_ms": 218.8442
+      },
+      {
+        "page": 7,
+        "raster_and_crop_ms": 244.44189999999998
+      },
+      {
+        "page": 8,
+        "raster_and_crop_ms": 210.6479
+      }
+    ],
+    "peak_parent_working_set_bytes": 262537216,
+    "raster_ms": 1780.6811,
+    "rasterized_bytes": 18290
+  },
+  "formula": {
+    "exit_code": 0,
+    "wall_ms": 20101.531199994497
+  }
+}

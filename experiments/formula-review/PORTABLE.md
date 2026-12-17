@@ -46,3 +46,12 @@ Lệnh `ocr-vie` (không phải `review`) nhận thêm `--suggestions`:
 Lệnh này cho phép soát gợi ý đơn vị/ký hiệu và dấu thập phân. Nền vàng là vị trí cần kiểm tra, không phải lỗi chắc chắn. Chọn **Áp dụng** hoặc **Bỏ qua**, rồi kiểm tra ảnh trước khi duyệt. Dạng **JSON soát chi tiết** lưu cả OCR thô, gợi ý và bản đã sửa; JSON thông thường không đổi.
 
 Giới hạn: chưa DOCX/Equation, chưa tái dựng đề, chưa OCR viết tay. Giữ PNG và kết quả OCR thô khi sửa; không chạy LaTeX, không gửi API. Tối đa 2 MiB và 8 triệu điểm ảnh/ảnh, tổng 32 MiB, tối đa 200 vùng. Một worker, dừng khi xong hoặc quá 5 phút. RAM ghi trong timing.json là RSS lấy mẫu riêng tiến trình Node, không phải tổng cả máy.
+
+### Tài liệu Word
+
+Ưu tiên **Lưu dưới dạng PDF** trong Word, thay cho **Microsoft Print to PDF**.
+Kiểu in có thể không giữ ánh xạ của một số glyph công thức. Nếu thấy nguồn
+Microsoft Print to PDF trong metadata, màn soát hiện khuyến nghị này;
+không thay đổi nội dung theo tên phần mềm tạo PDF. Chữ có ánh xạ hợp lệ
+vẫn dùng lớp chữ. Ký hiệu chưa rõ được đánh dấu; công thức thiếu ánh xạ
+chỉ đưa ảnh của toàn vùng vào soát hoặc +M tùy chọn, không xuất chữ dở dang.
