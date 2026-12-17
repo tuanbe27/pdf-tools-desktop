@@ -1,0 +1,9 @@
+{
+  "dataset": "R4 Unicode reused as DEV",
+  "judgments": [
+    {"id":"1:4","changes_meaning":false,"reason":"Chỉ có thêm ngoặc nhóm LaTeX bên ngoài phân số."},
+    {"id":"4:4","changes_meaning":false,"reason":"Chỉ có thêm ngoặc nhóm LaTeX bên ngoài phân số."},
+    {"id":"6:4","changes_meaning":true,"reason":"Chỉ số dưới đ bị đổi thành d."},
+    {"id":"7:4","changes_meaning":false,"reason":"Dấu phẩy thập phân vẫn giữ nguyên; chỉ bỏ ngoặc trình bày."}
+  ]
+}

@@ -1,0 +1,1763 @@
+{
+  "config": {
+    "exe_sha256": "d903c27b9752ccbaea81458b413c069aeeb3975d8fbdeecee1400d70ba0df816",
+    "input_sha256": "1f3bc32b08fa1e57bf67efad654a8f0b40eba542aac54538df9547d20d49f151"
+  },
+  "r4_fp": [
+    {
+      "page": 1,
+      "id": "p0001-formula-0004",
+      "bbox_pt": [
+        281.69000244140625,
+        161.1641087007523,
+        288.9087224626541,
+        174.1370687389374
+      ],
+      "formula_iou": 0.09327366463342086,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 1,
+      "id": "p0001-formula-0005",
+      "bbox_pt": [
+        292.8699951171875,
+        171.00413555622106,
+        313.4898375797272,
+        183.97709559440614
+      ],
+      "formula_iou": 0.2664300355041752,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 1,
+      "id": "p0001-formula-0006",
+      "bbox_pt": [
+        281.80999755859375,
+        179.76414532184606,
+        288.79543757915496,
+        192.73710536003114
+      ],
+      "formula_iou": 0.09025939423817664,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 4,
+      "id": "p0004-formula-0004",
+      "bbox_pt": [
+        274.9700012207031,
+        164.0441135835648,
+        291.88280246257784,
+        177.0170736217499
+      ],
+      "formula_iou": 0.1545637491063066,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 4,
+      "id": "p0004-formula-0005",
+      "bbox_pt": [
+        295.75,
+        173.88414043903356,
+        319.9304873561859,
+        186.85710047721864
+      ],
+      "formula_iou": 0.2209821263514983,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 4,
+      "id": "p0004-formula-0006",
+      "bbox_pt": [
+        279.5299987792969,
+        182.64415020465856,
+        287.04679880142214,
+        195.61711024284364
+      ],
+      "formula_iou": 0.06869493679659815,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 7,
+      "id": "p0007-formula-0004",
+      "bbox_pt": [
+        275.3299865722656,
+        163.6841282320023,
+        284.9149951171875,
+        178.4179829101563
+      ],
+      "formula_iou": 0.09075985044096095,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 7,
+      "id": "p0007-formula-0005",
+      "bbox_pt": [
+        290.5899963378906,
+        173.52415508747106,
+        320.92984002113343,
+        186.49711512565614
+      ],
+      "formula_iou": 0.25295110825916806,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 7,
+      "id": "p0007-formula-0006",
+      "bbox_pt": [
+        274.25,
+        182.28416485309606,
+        282.35000002384186,
+        195.25712489128114
+      ],
+      "formula_iou": 0.06753190262535229,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    },
+    {
+      "page": 7,
+      "id": "p0007-formula-0007",
+      "bbox_pt": [
+        280.7300109863281,
+        188.00895849609378,
+        286.1750109863281,
+        197.0179584960938
+      ],
+      "formula_iou": 0.03152530929615683,
+      "text_iou": 0.0,
+      "category": "fragment/misaligned formula"
+    }
+  ],
+  "layout": {
+    "pages": [
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 1,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              232.20500122070314,
+              85.56196337890628
+            ],
+            "good_glyphs": 13,
+            "id": "p0001-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đốm sáng bên cửa",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              366.4314291524886,
+              117.85710047721864
+            ],
+            "good_glyphs": 43,
+            "id": "p0001-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              310.604234676361,
+              148.09709071159364
+            ],
+            "good_glyphs": 36,
+            "id": "p0001-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              281.69000244140625,
+              161.1641087007523,
+              313.4898375797272,
+              192.73710536003114
+            ],
+            "crop_bbox_pt": [
+              273.48162354541427,
+              153.007264415895,
+              321.97836483226104,
+              201.00954344833266
+            ],
+            "good_glyphs": 4,
+            "id": "p0001-formula-0004",
+            "image": "crops/p0001-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "{\\frac{a}{b}}\\leq3"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              204.90797066688538,
+              362.49607482910136,
+              220.09709071159364
+            ],
+            "good_glyphs": 47,
+            "id": "p0001-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 2,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              255.54500610351565,
+              85.56196337890628
+            ],
+            "good_glyphs": 15,
+            "id": "p0002-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Bánh xe của mô hình",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              382.2426499414444,
+              117.85710047721864
+            ],
+            "good_glyphs": 41,
+            "id": "p0002-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              346.04678247034553,
+              148.09709071159364
+            ],
+            "good_glyphs": 41,
+            "id": "p0002-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              270.5299987792969,
+              165.36412090778356,
+              324.409838848114,
+              178.33708094596864
+            ],
+            "crop_bbox_pt": [
+              262.4823626349954,
+              157.0074543352648,
+              332.47765933766084,
+              186.50885499061712
+            ],
+            "good_glyphs": 6,
+            "id": "p0002-formula-0004",
+            "image": "crops/p0002-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "s=2\\pi R n"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              193.50800728797913,
+              382.1629722547532,
+              208.6971273326874
+            ],
+            "good_glyphs": 45,
+            "id": "p0002-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 3,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              310.60700305175783,
+              85.56196337890628
+            ],
+            "good_glyphs": 20,
+            "id": "p0003-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đường chéo trên tấm kính",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              409.52674537494784,
+              117.85710047721864
+            ],
+            "good_glyphs": 48,
+            "id": "p0003-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              365.2299952507019,
+              148.09709071159364
+            ],
+            "good_glyphs": 45,
+            "id": "p0003-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              271.8500061035156,
+              167.60899511718753,
+              322.80099633789064,
+              181.45707606315614
+            ],
+            "crop_bbox_pt": [
+              263.48229544503346,
+              159.50757303487094,
+              330.97776012260374,
+              189.50899743014446
+            ],
+            "good_glyphs": 6,
+            "id": "p0003-formula-0004",
+            "image": "crops/p0003-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "\\sqrt{p^{2}+q^{2}}"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              197.10798287391663,
+              359.0068061113358,
+              212.2971029186249
+            ],
+            "good_glyphs": 42,
+            "id": "p0003-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 4,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              253.6100012191534,
+              85.56196337890628
+            ],
+            "good_glyphs": 15,
+            "id": "p0004-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Độ dốc ở sân trường",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              337.16526783615353,
+              117.85710047721864
+            ],
+            "good_glyphs": 39,
+            "id": "p0004-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              338.15000712871563,
+              148.09709071159364
+            ],
+            "good_glyphs": 38,
+            "id": "p0004-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              274.9700012207031,
+              164.0441135835648,
+              319.9304873561859,
+              195.61711024284364
+            ],
+            "crop_bbox_pt": [
+              266.4820938751477,
+              156.00740685542235,
+              327.9779616924895,
+              204.00968588786
+            ],
+            "good_glyphs": 5,
+            "id": "p0004-formula-0004",
+            "image": "crops/p0004-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "{\\frac{-h}{d}}=m"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              207.90797066688538,
+              338.24674659565096,
+              223.09709071159364
+            ],
+            "good_glyphs": 38,
+            "id": "p0004-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 5,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              273.2270024414062,
+              85.56196337890628
+            ],
+            "good_glyphs": 18,
+            "id": "p0005-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Thẻ số trong chiếc hộp",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              357.2068200399727,
+              117.85710047721864
+            ],
+            "good_glyphs": 43,
+            "id": "p0005-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              343.0468224720657,
+              148.09709071159364
+            ],
+            "good_glyphs": 40,
+            "id": "p0005-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              263.92999267578125,
+              165.36412090778356,
+              331.2498473453522,
+              180.09797558593755
+            ],
+            "crop_bbox_pt": [
+              255.48283296472886,
+              157.0074543352648,
+              339.4771890079274,
+              188.50894995030202
+            ],
+            "good_glyphs": 7,
+            "id": "p0005-formula-0004",
+            "image": "crops/p0005-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "n_{A}-n_{B}=7"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              193.50800728797913,
+              330.41368375778194,
+              208.6971273326874
+            ],
+            "good_glyphs": 37,
+            "id": "p0005-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 6,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              275.099,
+              85.56196337890628
+            ],
+            "good_glyphs": 18,
+            "id": "p0006-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Quãng nghỉ của con lắc",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              326.24674659565096,
+              117.85710047721864
+            ],
+            "good_glyphs": 37,
+            "id": "p0006-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              354.5821637582779,
+              148.09709071159364
+            ],
+            "good_glyphs": 43,
+            "id": "p0006-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              264.4100036621094,
+              165.36412090778356,
+              330.2649890136719,
+              180.09797558593755
+            ],
+            "crop_bbox_pt": [
+              255.9827993697479,
+              157.0074543352648,
+              338.4772561978893,
+              188.50894995030202
+            ],
+            "good_glyphs": 8,
+            "id": "p0006-formula-0004",
+            "image": "crops/p0006-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "\\varDelta t=t_{s}-t_{\\mathrm{d}}"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              193.50800728797913,
+              302.4867865800858,
+              208.6971273326874
+            ],
+            "good_glyphs": 35,
+            "id": "p0006-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 7,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              266.9389963378906,
+              85.56196337890628
+            ],
+            "good_glyphs": 17,
+            "id": "p0007-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Khối gỗ nổi trên nước",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              367.5268334583938,
+              117.85710047721864
+            ],
+            "good_glyphs": 43,
+            "id": "p0007-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              327.4468024597876,
+              148.09709071159364
+            ],
+            "good_glyphs": 40,
+            "id": "p0007-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "So sánh thể tích phần chìm với thể tích toàn khối.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              274.25,
+              163.6841282320023,
+              320.92984002113343,
+              197.0179584960938
+            ],
+            "crop_bbox_pt": [
+              265.98212747012866,
+              155.50738311550114,
+              328.9778945025276,
+              205.50975710762367
+            ],
+            "good_glyphs": 8,
+            "id": "p0007-formula-0004",
+            "image": "crops/p0007-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "\\frac{V_{c}}{V_{k}}=0,4"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              210.06800484657288,
+              366.5514352369308,
+              225.25712489128114
+            ],
+            "good_glyphs": 46,
+            "id": "p0007-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "cmap_warnings": [],
+        "height_pt": 842.0399780273438,
+        "page": 8,
+        "print_to_pdf": false,
+        "routing_reason": "Ưu tiên các vùng lớp chữ dùng được; chỉ raster vùng cần soát.",
+        "source": "text-layer",
+        "width_pt": 594.9600219726562,
+        "regions": [
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              60.949963378906205,
+              275.44999755704407,
+              85.56196337890628
+            ],
+            "good_glyphs": 17,
+            "id": "p0008-text-0001",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Đồ thị của đoạn đường",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              102.66798043251038,
+              312.9267527040839,
+              117.85710047721864
+            ],
+            "good_glyphs": 37,
+            "id": "p0008-text-0002",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              132.90797066688538,
+              301.49241225719453,
+              148.09709071159364
+            ],
+            "good_glyphs": 37,
+            "id": "p0008-text-0003",
+            "missing_glyphs": 0,
+            "routing_reason": "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            "source": "text-layer",
+            "text": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+            "type": "text"
+          },
+          {
+            "bbox_pt": [
+              252.1699981689453,
+              163.64897314453128,
+              342.66905100822447,
+              178.33708094596864
+            ],
+            "crop_bbox_pt": [
+              243.98360564929098,
+              155.50738311550114,
+              350.9764163233653,
+              186.50885499061712
+            ],
+            "good_glyphs": 9,
+            "id": "p0008-formula-0004",
+            "image": "crops/p0008-formula-0004.png",
+            "missing_glyphs": 0,
+            "routing_reason": "Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.",
+            "source": "formula-candidate",
+            "type": "formula",
+            "latex": "x^{2}-5x+6=u"
+          },
+          {
+            "bbox_pt": [
+              56.06399917602539,
+              193.50800728797913,
+              312.0867926836014,
+              208.6971273326874
+            ],
+            "good_glyphs": 36,
+            "id": "p0008-text-0005",
+            "missing_glyphs": 0,
+            "routing_reason": "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            "source": "text-layer",
+            "text": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "render_dpi": 144,
+    "schema": 2,
+    "source_sha256": "1f3bc32b08fa1e57bf67efad654a8f0b40eba542aac54538df9547d20d49f151",
+    "units": "pt-top-left"
+  },
+  "score": {
+    "schema": 1,
+    "group": "unicode",
+    "pages": [
+      {
+        "page": 1,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 2,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 3,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 4,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 5,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 6,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 7,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      },
+      {
+        "page": 8,
+        "expected_source": "text-layer",
+        "actual_source": "text-layer"
+      }
+    ],
+    "cases": [
+      {
+        "id": "1:1",
+        "type": "text",
+        "expected": "Đốm sáng bên cửa",
+        "actual": "Đốm sáng bên cửa",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:2",
+        "type": "text",
+        "expected": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+        "actual": "Một tấm bìa chắn bớt ánh sáng rọi qua ô cửa sổ phía tây.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:3",
+        "type": "text",
+        "expected": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+        "actual": "Gọi bề rộng của hai dải sáng trên nền là a và b.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "1:4",
+        "type": "formula",
+        "expected": "\\frac{a}{b}\\leq 3",
+        "actual": "{\\frac{a}{b}}\\leq3",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "1:5",
+        "type": "text",
+        "expected": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+        "actual": "Ghi bề rộng theo xăng-ti-mét rồi giải thích cách so sánh.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:1",
+        "type": "text",
+        "expected": "Bánh xe của mô hình",
+        "actual": "Bánh xe của mô hình",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:2",
+        "type": "text",
+        "expected": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+        "actual": "Nhóm đặt một vạch mực ở mép bánh xe để đếm vòng quay.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:3",
+        "type": "text",
+        "expected": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+        "actual": "Kí hiệu R là bán kính, còn n là số vòng quay trọn vẹn.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "2:4",
+        "type": "formula",
+        "expected": "s=2\\pi Rn",
+        "actual": "s=2\\pi R n",
+        "detected": true,
+        "exact": true,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": []
+      },
+      {
+        "id": "2:5",
+        "type": "text",
+        "expected": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+        "actual": "Trình bày kết quả khi mô hình lăn trên một mặt bàn phẳng.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:1",
+        "type": "text",
+        "expected": "Đường chéo trên tấm kính",
+        "actual": "Đường chéo trên tấm kính",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:2",
+        "type": "text",
+        "expected": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+        "actual": "Hai cạnh vuông góc của tấm kính được đo bằng cùng một thước.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:3",
+        "type": "text",
+        "expected": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+        "actual": "Đặt tên hai cạnh là p và q, rồi tính chiều dài đường chéo.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "3:4",
+        "type": "formula",
+        "expected": "\\sqrt{p^2+q^2}",
+        "actual": "\\sqrt{p^{2}+q^{2}}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": [
+          "superscript_subscript"
+        ]
+      },
+      {
+        "id": "3:5",
+        "type": "text",
+        "expected": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+        "actual": "Đối chiếu biểu thức đã in với phép đo và mô tả kết quả.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:1",
+        "type": "text",
+        "expected": "Độ dốc ở sân trường",
+        "actual": "Độ dốc ở sân trường",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:2",
+        "type": "text",
+        "expected": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+        "actual": "Một đoạn dốc nối bậc thềm với con đường lát gạch.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:3",
+        "type": "text",
+        "expected": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+        "actual": "Dùng độ tăng cao h và độ dài theo phương ngang d.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "4:4",
+        "type": "formula",
+        "expected": "\\frac{-h}{d}=m",
+        "actual": "{\\frac{-h}{d}}=m",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "other"
+        ]
+      },
+      {
+        "id": "4:5",
+        "type": "text",
+        "expected": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+        "actual": "Nêu hướng quan sát tương ứng với dấu của độ dốc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:1",
+        "type": "text",
+        "expected": "Thẻ số trong chiếc hộp",
+        "actual": "Thẻ số trong chiếc hộp",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:2",
+        "type": "text",
+        "expected": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+        "actual": "Các thẻ được xếp thành hai chồng trên bàn thí nghiệm.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:3",
+        "type": "text",
+        "expected": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+        "actual": "Ghi mối liên hệ giữa số thẻ ở hai chồng đã đánh dấu.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "5:4",
+        "type": "formula",
+        "expected": "n_A-n_B=7",
+        "actual": "n_{A}-n_{B}=7",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": [
+          "superscript_subscript"
+        ]
+      },
+      {
+        "id": "5:5",
+        "type": "text",
+        "expected": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+        "actual": "Tìm một cặp số thẻ phù hợp và nêu cách kiểm tra.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:1",
+        "type": "text",
+        "expected": "Quãng nghỉ của con lắc",
+        "actual": "Quãng nghỉ của con lắc",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:2",
+        "type": "text",
+        "expected": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+        "actual": "Đặt đồng hồ ở bên phải và lấy một vị trí làm mốc.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:3",
+        "type": "text",
+        "expected": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+        "actual": "Dùng hai thời điểm ghi được để tính khoảng thời gian.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "6:4",
+        "type": "formula",
+        "expected": "\\Delta t=t_s-t_{\\text{đ}}",
+        "actual": "\\varDelta t=t_{s}-t_{\\mathrm{d}}",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "greek",
+          "superscript_subscript"
+        ]
+      },
+      {
+        "id": "6:5",
+        "type": "text",
+        "expected": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+        "actual": "Đừng đổi thứ tự hai mốc khi ghi lại phép trừ.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:1",
+        "type": "text",
+        "expected": "Khối gỗ nổi trên nước",
+        "actual": "Khối gỗ nổi trên nước",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:2",
+        "type": "text",
+        "expected": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+        "actual": "Một phần của khối gỗ nhô lên khỏi mặt nước trong chậu.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:3",
+        "type": "text",
+        "expected": "So sánh thể tích phần chìm với thể tích toàn khối.",
+        "actual": "So sánh thể tích phần chìm với thể tích toàn khối.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "7:4",
+        "type": "formula",
+        "expected": "\\frac{V_c}{V_k}=0{,}4",
+        "actual": "\\frac{V_{c}}{V_{k}}=0,4",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": false,
+        "meaning_review": null,
+        "error_groups": [
+          "decimal",
+          "superscript_subscript"
+        ]
+      },
+      {
+        "id": "7:5",
+        "type": "text",
+        "expected": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+        "actual": "Diễn đạt lại tỉ lệ bằng lời, không đổi dấu phẩy thập phân.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:1",
+        "type": "text",
+        "expected": "Đồ thị của đoạn đường",
+        "actual": "Đồ thị của đoạn đường",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:2",
+        "type": "text",
+        "expected": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+        "actual": "Cả lớp đánh dấu hai vị trí của xe trên giấy kẻ ô.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:3",
+        "type": "text",
+        "expected": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+        "actual": "Kí hiệu x là vị trí còn u là giá trị cần xác định.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      },
+      {
+        "id": "8:4",
+        "type": "formula",
+        "expected": "x^2-5x+6=u",
+        "actual": "x^{2}-5x+6=u",
+        "detected": true,
+        "exact": false,
+        "safe_normalized_exact": true,
+        "meaning_review": null,
+        "error_groups": [
+          "superscript_subscript"
+        ]
+      },
+      {
+        "id": "8:5",
+        "type": "text",
+        "expected": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+        "actual": "Nêu đơn vị đã dùng trên trục ngang của đồ thị.",
+        "exact": true,
+        "edits": 0,
+        "error_groups": []
+      }
+    ],
+    "page_source": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100.0,
+      "wilson95_pct": [
+        67.5592,
+        100.0
+      ]
+    },
+    "text_exact": {
+      "correct": 32,
+      "total": 32,
+      "pct": 100.0,
+      "wilson95_pct": [
+        89.2821,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 1415,
+      "pct": 0.0
+    },
+    "unmatched_text_outputs": 0,
+    "text_error_groups": {},
+    "reading_order": {
+      "text_positions_correct": 32,
+      "text_positions_total": 32,
+      "all_positions_correct": 40,
+      "all_positions_total": 40,
+      "pairs_correct": 48,
+      "pairs_total": 48
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      },
+      "recall": {
+        "correct": 8,
+        "total": 8,
+        "pct": 100.0,
+        "wilson95_pct": [
+          67.5592,
+          100.0
+        ]
+      }
+    },
+    "formula_token_exact": {
+      "correct": 1,
+      "total": 8,
+      "pct": 12.5,
+      "wilson95_pct": [
+        2.2417,
+        47.0888
+      ]
+    },
+    "formula_safe_normalized_exact": {
+      "correct": 4,
+      "total": 8,
+      "pct": 50.0,
+      "wilson95_pct": [
+        21.5216,
+        78.4784
+      ]
+    },
+    "formula_raw_outputs": 8,
+    "formula_error_groups": {
+      "other": 2,
+      "superscript_subscript": 5,
+      "greek": 1,
+      "decimal": 1
+    },
+    "formula_meaning_review": {
+      "confirmed_changes": 0,
+      "reviewed_nonmatches": 0,
+      "nonmatches_unreviewed": [
+        "1:4",
+        "4:4",
+        "6:4",
+        "7:4"
+      ],
+      "categories": {}
+    }
+  },
+  "timing": {
+    "elapsed_ms": 1852.8224,
+    "extract_ms": 21.3332,
+    "formula_candidates": 8,
+    "ocr_requests": 0,
+    "ocr_wall_ms": 0.0,
+    "page_raster": [
+      {
+        "page": 1,
+        "raster_and_crop_ms": 352.9927
+      },
+      {
+        "page": 2,
+        "raster_and_crop_ms": 208.1409
+      },
+      {
+        "page": 3,
+        "raster_and_crop_ms": 202.1832
+      },
+      {
+        "page": 4,
+        "raster_and_crop_ms": 221.3913
+      },
+      {
+        "page": 5,
+        "raster_and_crop_ms": 201.6833
+      },
+      {
+        "page": 6,
+        "raster_and_crop_ms": 202.40959999999998
+      },
+      {
+        "page": 7,
+        "raster_and_crop_ms": 184.1283
+      },
+      {
+        "page": 8,
+        "raster_and_crop_ms": 190.7582
+      }
+    ],
+    "peak_parent_working_set_bytes": 209481728,
+    "raster_ms": 1766.1047999999998,
+    "rasterized_bytes": 28578
+  },
+  "formula_raw": {
+    "budget_failure": null,
+    "budget_ok": true,
+    "dll_sha256": "348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042",
+    "init_ms": 1470.1253000000002,
+    "model_sha256": "e7b3430185f01b293b3aca3ef7bfcbf38a325406ed5493f35aa4f0141a061464",
+    "peak_working_set_bytes": 1034764288,
+    "predictions": {
+      "p0001-formula-0004": "{\\frac{a}{b}}\\leq3",
+      "p0002-formula-0004": "s=2\\pi R n",
+      "p0003-formula-0004": "\\sqrt{p^{2}+q^{2}}",
+      "p0004-formula-0004": "{\\frac{-h}{d}}=m",
+      "p0005-formula-0004": "n_{A}-n_{B}=7",
+      "p0006-formula-0004": "\\varDelta t=t_{s}-t_{\\mathrm{d}}",
+      "p0007-formula-0004": "\\frac{V_{c}}{V_{k}}=0,4",
+      "p0008-formula-0004": "x^{2}-5x+6=u"
+    },
+    "samples": [
+      {
+        "decode_ms": 0.0231,
+        "id": "p0001-formula-0004",
+        "infer_ms": 456.96229999999997,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 12.472900000000001,
+        "total_ms": 469.4585
+      },
+      {
+        "decode_ms": 0.0088,
+        "id": "p0002-formula-0004",
+        "infer_ms": 424.59770000000003,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 14.8138,
+        "total_ms": 439.4206
+      },
+      {
+        "decode_ms": 0.011399999999999999,
+        "id": "p0003-formula-0004",
+        "infer_ms": 626.6912,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 14.521799999999999,
+        "total_ms": 641.2244999999999
+      },
+      {
+        "decode_ms": 0.012700000000000001,
+        "id": "p0004-formula-0004",
+        "infer_ms": 772.9608,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 9.456900000000001,
+        "total_ms": 782.4307
+      },
+      {
+        "decode_ms": 0.012700000000000001,
+        "id": "p0005-formula-0004",
+        "infer_ms": 780.9935,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 14.4425,
+        "total_ms": 795.449
+      },
+      {
+        "decode_ms": 0.0171,
+        "id": "p0006-formula-0004",
+        "infer_ms": 816.6949,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 17.4738,
+        "total_ms": 834.1862
+      },
+      {
+        "decode_ms": 0.017,
+        "id": "p0007-formula-0004",
+        "infer_ms": 865.5828,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 11.3886,
+        "total_ms": 876.9886
+      },
+      {
+        "decode_ms": 0.0086,
+        "id": "p0008-formula-0004",
+        "infer_ms": 734.8951000000001,
+        "peak_working_set_bytes": 1034764288,
+        "prepare_ms": 20.3135,
+        "total_ms": 755.2175
+      }
+    ],
+    "startup_ram_bytes": 2231312384,
+    "tokens": {
+      "p0001-formula-0004": [
+        0,
+        113,
+        243,
+        82,
+        707,
+        243,
+        113,
+        281,
+        243,
+        115,
+        243,
+        113,
+        311,
+        243,
+        115,
+        243,
+        115,
+        507,
+        82,
+        1387,
+        243,
+        41,
+        2
+      ],
+      "p0002-formula-0004": [
+        0,
+        105,
+        243,
+        51,
+        243,
+        40,
+        243,
+        82,
+        1278,
+        416,
+        331,
+        2
+      ],
+      "p0003-formula-0004": [
+        0,
+        82,
+        2186,
+        243,
+        113,
+        298,
+        243,
+        84,
+        243,
+        113,
+        243,
+        40,
+        243,
+        115,
+        243,
+        33,
+        1293,
+        243,
+        84,
+        243,
+        113,
+        243,
+        40,
+        243,
+        115,
+        243,
+        115,
+        2
+      ],
+      "p0004-formula-0004": [
+        0,
+        113,
+        243,
+        82,
+        707,
+        243,
+        113,
+        243,
+        35,
+        341,
+        243,
+        115,
+        243,
+        113,
+        309,
+        243,
+        115,
+        243,
+        115,
+        243,
+        51,
+        310,
+        2
+      ],
+      "p0005-formula-0004": [
+        0,
+        100,
+        243,
+        85,
+        243,
+        113,
+        351,
+        243,
+        115,
+        243,
+        35,
+        331,
+        243,
+        85,
+        243,
+        113,
+        410,
+        243,
+        115,
+        243,
+        51,
+        243,
+        45,
+        2
+      ],
+      "p0006-formula-0004": [
+        0,
+        82,
+        1901,
+        1926,
+        279,
+        243,
+        51,
+        279,
+        243,
+        85,
+        243,
+        113,
+        288,
+        243,
+        115,
+        243,
+        35,
+        279,
+        243,
+        85,
+        243,
+        113,
+        243,
+        82,
+        1407,
+        243,
+        113,
+        309,
+        243,
+        115,
+        243,
+        115,
+        2
+      ],
+      "p0007-formula-0004": [
+        0,
+        82,
+        707,
+        243,
+        113,
+        580,
+        243,
+        85,
+        243,
+        113,
+        292,
+        243,
+        115,
+        243,
+        115,
+        243,
+        113,
+        580,
+        243,
+        85,
+        243,
+        113,
+        497,
+        243,
+        115,
+        243,
+        115,
+        243,
+        51,
+        243,
+        38,
+        243,
+        34,
+        507,
+        42,
+        2
+      ],
+      "p0008-formula-0004": [
+        0,
+        110,
+        84,
+        113,
+        40,
+        115,
+        35,
+        43,
+        110,
+        33,
+        44,
+        51,
+        107,
+        2
+      ]
+    },
+    "variant": "int8",
+    "verify_ms": 431.63,
+    "vocab_sha256": "2c5eefd1921bcf78e8947a2d37ba689dfd98c78d2c10795014abf5b54dfd3dd0"
+  }
+}

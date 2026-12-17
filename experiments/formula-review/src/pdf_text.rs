@@ -308,7 +308,7 @@ pub(crate) struct Word {
     pub route:TextRoute,
 }
 pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>,pub print_to_pdf:bool}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>,pub print_to_pdf:bool,pub horizontal_rules:Vec<Rect>}
 
 #[derive(Clone)]
 struct State{
@@ -317,7 +317,7 @@ struct State{
 impl Default for State{
     fn default()->Self{Self{transform:ID,font:vec![],size:0.,space:0.,charspace:0.,scale:1.,rise:0.,leading:0.}}
 }
-fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>,Vec<(String,usize)>)>{
+fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>,Vec<(String,usize)>,Vec<Rect>)>{
     let bytes=doc.get_page_content(id)?;
     if bytes.len()>STREAM_LIMIT{return Err("Nội dung trang vượt giới hạn.".into());}
     let ops=Content::decode(&bytes)?.operations;
@@ -334,6 +334,10 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
     let mut active=false;
     let mut glyphs=vec![];
     let mut attempts=0usize;
+    let mut horizontal_rules=vec![];
+    let mut candidate_rules=vec![];
+    let mut pen=None;
+    let is_rule=|r:&Rect|(5. ..=90.).contains(&(r[2]-r[0]))&&(0.05..=1.6).contains(&(r[3]-r[1]));
     for op in ops{
         let a=&op.operands;
         let n=|i:usize|a.get(i).and_then(number);
@@ -341,6 +345,34 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             "q"=>{if stack.len()>=64{return Err("Quá nhiều lớp trạng thái PDF.".into());} stack.push(s.clone());}
             "Q"=>{if let Some(old)=stack.pop(){s=old;}}
             "cm"=>{if let Some(m)=numbers(a){s.transform=multiply(s.transform,m);}}
+            "re"=>{
+                pen=None;
+                if candidate_rules.len()<24{
+                    if let Some([x,y,w,h])=numbers(a){
+                        let box_=g.bbox(shift(s.transform,x,y),w,0.,h);
+                        if let Some(r)=box_.filter(is_rule){candidate_rules.push(r);}
+                    }
+                }
+            }
+            "m"=>{pen=numbers::<2>(a);}
+            "l"=>{
+                if let Some([x,y])=numbers::<2>(a){
+                    if let Some([x0,y0])=pen{
+                        if (y-y0).abs()<0.04&&candidate_rules.len()<24{
+                            if let Some(r)=g.bbox(shift(s.transform,x0,y0),x-x0,-0.25,0.25).filter(is_rule){
+                                candidate_rules.push(r);
+                            }
+                        }
+                    }
+                    pen=Some([x,y]);
+                }
+            }
+            "S"|"s"|"f"|"F"|"f*"|"B"|"B*"|"b"|"b*"=>{
+                let room=256usize.saturating_sub(horizontal_rules.len());
+                horizontal_rules.extend(candidate_rules.drain(..).take(room));
+                pen=None;
+            }
+            "n"|"c"|"v"|"y"=>{candidate_rules.clear();pen=None;}
             "Do"=>{
                 let obj=a.first().and_then(|o|o.as_name().ok())
                     .and_then(|key|xobjects.iter().find_map(|d|d.get_deref(key,doc).ok()))
@@ -432,7 +464,7 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             }
         }
     }
-    Ok((glyphs,images,warnings.into_iter().map(|((font,_,_),count)|(font,count)).collect()))
+    Ok((glyphs,images,warnings.into_iter().map(|((font,_,_),count)|(font,count)).collect(),horizontal_rules))
 }
 fn mid(b:Rect)->f64{(b[1]+b[3])/2.}
 fn height(b:Rect)->f64{b[3]-b[1]}
@@ -550,11 +582,11 @@ pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
     for (page,id) in doc.get_pages(){
         if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
-        let (glyphs,images,cmap_warnings)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
+        let (glyphs,images,cmap_warnings,horizontal_rules)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
         let lines=reading_order(glyphs,page,geom.width)?;
         let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings,print_to_pdf});
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings,print_to_pdf,horizontal_rules});
     }
     Ok((pages,source_sha))
 }

@@ -7,6 +7,7 @@ use std::{collections::BTreeMap, fs, io::Write, path::Path, time::Instant};
 pub type Rect=[f64;4];
 const FORMULA_FONT:&str="Vùng có font ký hiệu toán; cần so ảnh công thức.";
 const FORMULA_UNMAPPED:&str="Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.";
+const FORMULA_FRACTION:&str="Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.";
 const FORMULA_SYMBOL:&str="Vùng có mật độ ký hiệu toán cao; cần so ảnh công thức.";
 const IMAGE:&str="Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.";
 const FROM_SCAN:&str="Không có lớp chữ dùng được; OCR toàn trang offline.";
@@ -62,13 +63,26 @@ fn density(text:&str)->bool {
 fn valid(route:pdf_text::TextRoute)->bool {
     matches!(route.source(),"text-layer"|"text-layer-converted")
 }
-fn append_line(result:&mut Vec<Region>,l:&Line){
+fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
     use pdf_text::TextRoute::*;
     if l.route==Suspicious {
         result.push(Region::new("text","ocr-text",l.route.reason(),l.bbox_pt,None));
         return;
     }
     let glyphs=l.words.iter().flat_map(|w|&w.glyphs);
+    let mut math_glyphs=0;
+    let mut prose_glyphs=0;
+    for g in glyphs.clone() {if g.math{math_glyphs+=1;}else if g.text.chars().any(char::is_alphabetic){prose_glyphs+=1;}}
+    let near_rule=bars.iter().any(|b| {
+        l.bbox_pt[0]<=b[2]+4. && l.bbox_pt[2]>=b[0]-4.
+            && l.bbox_pt[1]<=b[3]+16. && l.bbox_pt[3]>=b[1]-16.
+    });
+    let inline_variable=math_glyphs>0&&math_glyphs<=2&&prose_glyphs>=6&&!near_rule;
+    if inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
+        let mut r=Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,Some(l.text.clone()));
+        r.good_glyphs=glyphs.count();
+        result.push(r);return;
+    }
     if glyphs.clone().all(|g|valid(g.route)) && density(&l.text) {
         let mut r=Region::new("formula","formula-candidate",FORMULA_SYMBOL,l.bbox_pt,None);
         r.good_glyphs=glyphs.count();result.push(r);
@@ -115,9 +129,55 @@ fn formula_col(a:Rect,b:Rect)->bool{
     let gap=(a[1]-b[3]).max(b[1]-a[3]);
     overlap>0.5*(a[2]-a[0]).min(b[2]-b[0]) && gap<=0.55*(a[3]-a[1]).max(b[3]-b[1])
 }
+fn midpoint_y(r:Rect)->f64{(r[1]+r[3])/2.}
+fn overlap_x(b:Rect,c:Rect)->f64{b[2].min(c[2])-b[0].max(c[0])}
+fn fuse_fraction_bars(regions:&mut Vec<Region>,page:&Page){
+    for &bar in &page.horizontal_rules {
+        let mid=midpoint_y(bar);
+        let mut above=false;
+        let mut below=false;
+        for g in page.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs) {
+            if !g.math || overlap_x(bar,g.bbox_pt)<=0. {continue;}
+            let y=midpoint_y(g.bbox_pt);
+            above|=(1. ..=18.).contains(&(mid-y));
+            below|=(1. ..=18.).contains(&(y-mid));
+            if above&&below{break;}
+        }
+        if !above||!below{continue;}
+        let seeds:Vec<_>=regions.iter().enumerate().filter_map(|(i,r)| {
+            (r.kind=="formula" && overlap_x(bar,r.bbox_pt)>0.
+                && r.bbox_pt[1]<=mid+17. && r.bbox_pt[3]>=mid-17.).then_some(i)
+        }).collect();
+        if seeds.is_empty(){continue;}
+        let mut picked=vec![false;regions.len()];
+        let mut b=bar;
+        for i in seeds {picked[i]=true;b=union(b,regions[i].bbox_pt);}
+        // Keep an adjacent baseline term (e.g. =m) with its fraction, without taking
+        // the surrounding prose or unrelated formula lines in the same column.
+        for _ in 0..3 {
+            for (i,r) in regions.iter().enumerate() {
+                let c=r.bbox_pt;
+                if r.kind=="formula"&&!picked[i]&&(midpoint_y(c)-mid).abs()<=8.
+                    && (b[0]-c[2]).max(c[0]-b[2])<=9. && (c[0]-bar[0]).abs()<=90. {
+                    picked[i]=true;b=union(b,c);
+                }
+            }
+        }
+        let mut region=Region::new("formula","formula-candidate",FORMULA_FRACTION,b,None);
+        let insertion=picked.iter().position(|v|*v).unwrap_or(0);
+        for (r,used) in regions.iter().zip(&picked){if *used{
+            region.good_glyphs+=r.good_glyphs;
+            region.missing_glyphs+=r.missing_glyphs;
+        }}
+        if region.missing_glyphs>0{region.routing_reason=FORMULA_UNMAPPED;}
+        let mut i=0;
+        regions.retain(|_|{let keep=!picked[i];i+=1;keep});
+        regions.insert(insertion,region);
+    }
+}
 fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
     let mut regions=Vec::new();
-    for line in &page.lines {append_line(&mut regions,line);}
+    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules);}
     // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
     let mut merged:Vec<Region>=Vec::new();
     for r in regions {
@@ -134,6 +194,7 @@ fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
         }
         merged.push(r);
     }
+    fuse_fraction_bars(&mut merged,page);
     let has_good=merged.iter().any(|r|matches!(r.source,"text-layer"|"text-layer-converted"));
     let has_math=merged.iter().any(|r|r.kind=="formula");
     let only_symbols=!merged.is_empty()&&merged.iter().all(|r|r.source=="symbol-review");
@@ -372,11 +433,11 @@ mod tests{
         let line=Line{id:"control".into(),bbox_pt:b,text:"Kh«ng râ".into(),
             words:vec![Word{bbox_pt:b,text:"Kh«ng râ".into(),font:"Helvetica".into(),glyphs:vec![],route:Simple}],route:Suspicious};
         let mut desired=Vec::new();
-        append_line(&mut desired,&line);
+        append_line(&mut desired,&line,&[]);
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
-        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,route:Suspicious};
+        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,horizontal_rules:vec![],route:Suspicious};
         let (source,reason,regions)=plan(&page);
         assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
         assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);
