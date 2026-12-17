@@ -1,0 +1,6050 @@
+{
+  "quang-hoc-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 218,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 23,
+        "total": 25,
+        "pct": 92.0,
+        "wilson95_pct": [
+          75.0339,
+          97.778
+        ]
+      },
+      "recall": {
+        "correct": 23,
+        "total": 24,
+        "pct": 95.8333,
+        "wilson95_pct": [
+          79.7582,
+          99.2607
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 2,
+        "pct": 100.0,
+        "wilson95_pct": [
+          34.238,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 21,
+        "pct": 4.7619,
+        "wilson95_pct": [
+          0.8456,
+          22.6694
+        ]
+      },
+      "missing_or_not_run": 1,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 14,
+        "plusm_disagrees": 1,
+        "plusm": 8,
+        "none": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 10,
+          "plusm": 2
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 10,
+          "pct": 10.0,
+          "wilson95_pct": [
+            1.7876,
+            40.415
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 4,
+          "plusm_disagrees": 1,
+          "plusm": 6,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 55,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 53,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 49,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "quang-hoc-1-m0",
+        "expected": "\\frac{47}{59}",
+        "actual": "\\frac{47}{59}",
+        "raw_plusm": "\\frac{47}{59}",
+        "rebuilt": "\\frac{47}{59}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-1-m1",
+        "expected": "2\\frac{1}{67}",
+        "actual": "2{\\frac{1}{67}}",
+        "raw_plusm": "2{\\frac{1}{67}}",
+        "rebuilt": "2\\frac{1}{67}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-1-m3",
+        "expected": "\\frac{\\frac{47}{67}}{59}",
+        "actual": "\\frac{\\frac{47}{67}}{59}",
+        "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+        "rebuilt": "\\frac{\\frac{47}{67}}{59}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-1-m4",
+        "expected": "m_{59}",
+        "actual": "m_{59}",
+        "raw_plusm": "m_{59}",
+        "rebuilt": "m_{59}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-1-m5",
+        "expected": "\\frac{59}{67}^{2}",
+        "actual": "\\frac{59^{2}}{67}",
+        "raw_plusm": "\\frac{59^{2}}{67}",
+        "rebuilt": "(\\frac{59}{67})^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "quang-hoc-2-m0",
+        "expected": "-7,79",
+        "actual": "-7.79",
+        "raw_plusm": "-7.79",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "quang-hoc-2-m1",
+        "expected": "\\frac{73}{79}",
+        "actual": "\\frac{73}{79}",
+        "raw_plusm": "\\frac{73}{79}",
+        "rebuilt": "\\frac{73}{79}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-2-m2",
+        "expected": "\\beta=7,79",
+        "actual": "\\beta=7{,}79",
+        "raw_plusm": "\\beta=7{,}79",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "quang-hoc-2-m3",
+        "expected": "3\\frac{2}{83}",
+        "actual": "3{\\frac{2}{83}}",
+        "raw_plusm": "3{\\frac{2}{83}}",
+        "rebuilt": "3\\frac{2}{83}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-2-m5",
+        "expected": "v_{79}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none",
+        "review_state": "missing_region",
+        "review_reason": null
+      },
+      {
+        "id": "quang-hoc-3-m0",
+        "expected": "-\\frac{89}{101}",
+        "actual": "-{\\frac{89}{101}}",
+        "raw_plusm": "-{\\frac{89}{101}}",
+        "rebuilt": "-\\frac{89}{101}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-3-m1",
+        "expected": "\\frac{\\frac{89}{101}}{97}",
+        "actual": "\\frac{\\frac{89}{101}}{97}",
+        "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+        "rebuilt": "\\frac{\\frac{89}{101}}{97}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-3-m2",
+        "expected": "\\sqrt{89}",
+        "actual": "\\sqrt{89}",
+        "raw_plusm": "\\sqrt{89}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-3-m3",
+        "expected": "m_{5}=8,97",
+        "actual": "m_{5}=8{,}97",
+        "raw_plusm": "m_{5}=8{,}97",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-3-m4",
+        "expected": "\\frac{89}{97}",
+        "actual": "\\frac{89}{97}",
+        "raw_plusm": "\\frac{89}{97}",
+        "rebuilt": "\\frac{89}{97}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-3-m5",
+        "expected": "\\gamma_{101}",
+        "actual": "\\gamma_{101}",
+        "raw_plusm": "\\gamma_{101}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "quang-hoc-4-m0",
+        "expected": "\\frac{103}{107+109}",
+        "actual": "\\frac{103}{107+109}",
+        "raw_plusm": "\\frac{103}{107+109}",
+        "rebuilt": "\\frac{103}{107+109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-4-m1",
+        "expected": "5\\frac{4}{109}",
+        "actual": "5\\frac{4}{109}",
+        "raw_plusm": "5\\frac{4}{109}",
+        "rebuilt": "5\\frac{4}{109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-4-m2",
+        "expected": "\\sqrt{v^{107}}",
+        "actual": "\\sqrt{v^{107}}",
+        "raw_plusm": "\\sqrt{v^{107}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-4-m3",
+        "expected": "\\delta=9,107",
+        "actual": "\\delta=9{,}107",
+        "raw_plusm": "\\delta=9{,}107",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "quang-hoc-4-m4",
+        "expected": "-\\frac{103}{109}",
+        "actual": "-{\\frac{103}{109}}",
+        "raw_plusm": "-{\\frac{103}{109}}",
+        "rebuilt": "-\\frac{103}{109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-4-m5",
+        "expected": "0\\frac{103}{109}",
+        "actual": "0{\\frac{103}{109}}",
+        "raw_plusm": "0{\\frac{103}{109}}",
+        "rebuilt": "0\\frac{103}{109}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0002-formula-0010",
+        "page": 2,
+        "bbox_pt": [
+          298.3699951171875,
+          597.7398363676072,
+          313.3599999576062,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.49776403333970254,
+        "nearest_formula_id": "quang-hoc-2-m5",
+        "prediction": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "𝑣79",
+          "raw_plusm": "v_{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "v_{79}",
+          "result_source": "both_agree",
+          "review_state": "confirmed",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false
+        },
+        "review_state": "confirmed"
+      },
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.3299865722656,
+          597.7398363676072,
+          302.1259865522385,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2327425836971328,
+        "nearest_formula_id": "quang-hoc-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{10}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 673.0223000049591,
+        "elapsed_ms": 327.8899,
+        "extract_ms": 7.7779,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 152.02949999999998,
+            "assemble_ms": 1.0836999999999999,
+            "extract_ms": 1.2903,
+            "page": 1,
+            "plan_ms": 0.0533,
+            "raster_ms": 149.60219999999998
+          },
+          {
+            "active_excludes_shared_ocr_ms": 36.8374,
+            "assemble_ms": 0.5818000000000001,
+            "extract_ms": 1.0402,
+            "page": 2,
+            "plan_ms": 0.0111,
+            "raster_ms": 35.2043
+          },
+          {
+            "active_excludes_shared_ocr_ms": 42.644999999999996,
+            "assemble_ms": 0.679,
+            "extract_ms": 1.8265,
+            "page": 3,
+            "plan_ms": 0.0223,
+            "raster_ms": 40.1172
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.4342,
+            "assemble_ms": 0.6891999999999999,
+            "extract_ms": 1.0243,
+            "page": 4,
+            "plan_ms": 0.011399999999999999,
+            "raster_ms": 37.7093
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 149.60219999999998
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 35.2043
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 40.1172
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 37.7093
+          }
+        ],
+        "peak_parent_working_set_bytes": 83664896,
+        "raster_ms": 263.3507,
+        "rasterized_bytes": 38400
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2647.0704000093974
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 39.28359999554232
+      },
+      "model_verify_ms": 374.5779,
+      "model_init_ms": 1346.1621,
+      "max_child_ws_bytes": 1034735616,
+      "warm_n": 2,
+      "warm_median_ms": 406.63145000000003,
+      "warm_p95_ms": 424.0488,
+      "warm_max_ms": 424.0488
+    },
+    "states": {
+      "confirmed": 14,
+      "different": 3,
+      "image_required": 6,
+      "missing_region": 1
+    },
+    "wrong_by_state": {
+      "different": 2
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 10,
+      "total": 24,
+      "pct": 41.6667,
+      "wilson95_pct": [
+        24.4676,
+        61.1653
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 14,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        21.5311
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 21,
+      "pct": 4.7619,
+      "wilson95_pct": [
+        0.8456,
+        22.6694
+      ]
+    }
+  },
+  "quang-hoc-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 218,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "meaning_changes_warning": 1,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 1,
+        "total": 2,
+        "pct": 50.0,
+        "wilson95_pct": [
+          9.4531,
+          90.5469
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 0,
+        "total": 22,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          14.8655
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 18,
+      "sources": {
+        "plusm": 22,
+        "both_agree": 2
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 10,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 10,
+          "both_agree": 2
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 55,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 53,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 49,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "quang-hoc-1-m0",
+        "expected": "\\frac{47}{59}",
+        "actual": "\\frac{47}{59}",
+        "raw_plusm": "\\frac{47}{59}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-1-m1",
+        "expected": "2\\frac{1}{67}",
+        "actual": "2{\\frac{1}{67}}",
+        "raw_plusm": "2{\\frac{1}{67}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-1-m3",
+        "expected": "\\frac{\\frac{47}{67}}{59}",
+        "actual": "\\frac{\\frac{47}{67}}{59}",
+        "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-1-m4",
+        "expected": "m_{59}",
+        "actual": "m_{59}",
+        "raw_plusm": "m_{59}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-1-m5",
+        "expected": "\\frac{59}{67}^{2}",
+        "actual": "\\frac{59^{2}}{67}",
+        "raw_plusm": "\\frac{59^{2}}{67}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "quang-hoc-2-m0",
+        "expected": "-7,79",
+        "actual": "-7.79",
+        "raw_plusm": "-7.79",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "quang-hoc-2-m1",
+        "expected": "\\frac{73}{79}",
+        "actual": "\\frac{73}{79}",
+        "raw_plusm": "\\frac{73}{79}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-2-m2",
+        "expected": "\\beta=7,79",
+        "actual": "\\beta=7{,}79",
+        "raw_plusm": "\\beta=7{,}79",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "quang-hoc-2-m3",
+        "expected": "3\\frac{2}{83}",
+        "actual": "3{\\frac{2}{83}}",
+        "raw_plusm": "3{\\frac{2}{83}}",
+        "rebuilt": "3\\frac{2}{83}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "quang-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-2-m5",
+        "expected": "v_{79}",
+        "actual": "v_{79}",
+        "raw_plusm": "v_{79}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-3-m0",
+        "expected": "-\\frac{89}{101}",
+        "actual": "-{\\frac{89}{101}}",
+        "raw_plusm": "-{\\frac{89}{101}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-3-m1",
+        "expected": "\\frac{\\frac{89}{101}}{97}",
+        "actual": "\\frac{\\frac{89}{101}}{97}",
+        "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-3-m2",
+        "expected": "\\sqrt{89}",
+        "actual": "\\sqrt{89}",
+        "raw_plusm": "\\sqrt{89}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "quang-hoc-3-m3",
+        "expected": "m_{5}=8,97",
+        "actual": "m_{5}=8{,}97",
+        "raw_plusm": "m_{5}=8{,}97",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-3-m4",
+        "expected": "\\frac{89}{97}",
+        "actual": "\\frac{89}{97}",
+        "raw_plusm": "\\frac{89}{97}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-3-m5",
+        "expected": "\\gamma_{101}",
+        "actual": "\\gamma_{101}",
+        "raw_plusm": "\\gamma_{101}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-4-m0",
+        "expected": "\\frac{103}{107+109}",
+        "actual": "\\frac{103}{107+109}",
+        "raw_plusm": "\\frac{103}{107+109}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-4-m1",
+        "expected": "5\\frac{4}{109}",
+        "actual": "5\\frac{4}{109}",
+        "raw_plusm": "5\\frac{4}{109}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-4-m2",
+        "expected": "\\sqrt{v^{107}}",
+        "actual": "\\sqrt{v^{107}}",
+        "raw_plusm": "\\sqrt{v^{107}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-4-m3",
+        "expected": "\\delta=9,107",
+        "actual": "\\delta=9{,}107",
+        "raw_plusm": "\\delta=9{,}107",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "quang-hoc-4-m4",
+        "expected": "-\\frac{103}{109}",
+        "actual": "-{\\frac{103}{109}}",
+        "raw_plusm": "-{\\frac{103}{109}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "quang-hoc-4-m5",
+        "expected": "0\\frac{103}{109}",
+        "actual": "0\\frac{103}{109}",
+        "raw_plusm": "0\\frac{103}{109}",
+        "rebuilt": "0\\frac{103}{109}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "quang-hoc-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}9^{2}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 348.304100043606,
+        "elapsed_ms": 313.1843,
+        "extract_ms": 11.8504,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 144.1263,
+            "assemble_ms": 1.1336,
+            "extract_ms": 2.4556,
+            "page": 1,
+            "plan_ms": 0.0342,
+            "raster_ms": 140.50289999999998
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.472899999999996,
+            "assemble_ms": 0.6716,
+            "extract_ms": 2.2578,
+            "page": 2,
+            "plan_ms": 0.012,
+            "raster_ms": 38.5315
+          },
+          {
+            "active_excludes_shared_ocr_ms": 44.269499999999994,
+            "assemble_ms": 0.5004000000000001,
+            "extract_ms": 2.8674,
+            "page": 3,
+            "plan_ms": 0.013699999999999999,
+            "raster_ms": 40.888
+          },
+          {
+            "active_excludes_shared_ocr_ms": 42.747299999999996,
+            "assemble_ms": 0.5243,
+            "extract_ms": 1.9246999999999999,
+            "page": 4,
+            "plan_ms": 0.012,
+            "raster_ms": 40.2863
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 140.50289999999998
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 38.5315
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 40.888
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 40.2863
+          }
+        ],
+        "peak_parent_working_set_bytes": 81661952,
+        "raster_ms": 261.2652,
+        "rasterized_bytes": 42345
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2363.4711000486277
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 35.111700010020286
+      },
+      "model_verify_ms": 304.98940000000005,
+      "model_init_ms": 1163.1976,
+      "max_child_ws_bytes": 1034743808,
+      "warm_n": 2,
+      "warm_median_ms": 394.413,
+      "warm_p95_ms": 402.9137,
+      "warm_max_ms": 402.9137
+    },
+    "states": {
+      "image_required": 21,
+      "different": 1,
+      "confirmed": 2
+    },
+    "wrong_by_state": {
+      "image_required": 1,
+      "different": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 22,
+      "total": 24,
+      "pct": 91.6667,
+      "wilson95_pct": [
+        74.1512,
+        97.6841
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 2,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        65.762
+      ]
+    },
+    "false_different": {
+      "correct": 0,
+      "total": 22,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        14.8655
+      ]
+    }
+  },
+  "chuyen-dong-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 240,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "plusm_token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 2,
+        "pct": 100.0,
+        "wilson95_pct": [
+          34.238,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 2,
+        "total": 22,
+        "pct": 9.0909,
+        "wilson95_pct": [
+          2.5295,
+          27.8149
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 13,
+        "plusm_disagrees": 3,
+        "plusm": 8
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 8,
+          "plusm": 2,
+          "plusm_disagrees": 2
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 5,
+          "plusm_disagrees": 1,
+          "plusm": 6
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "chuyen-dong-1-m0",
+        "expected": "\\frac{43}{53}",
+        "actual": "\\frac{43}{53}",
+        "raw_plusm": "\\frac{43}{53}",
+        "rebuilt": "\\frac{43}{53}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-1-m1",
+        "expected": "2\\frac{1}{61}",
+        "actual": "2\\frac{1}{61}",
+        "raw_plusm": "2\\frac{1}{61}",
+        "rebuilt": "2\\frac{1}{61}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-1-m3",
+        "expected": "\\frac{\\frac{43}{61}}{53}",
+        "actual": "\\frac{\\frac{43}{61}}{53}",
+        "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+        "rebuilt": "\\frac{\\frac{43}{61}}{53}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-1-m4",
+        "expected": "m_{53}",
+        "actual": "m_{53}",
+        "raw_plusm": "m_{53}",
+        "rebuilt": "m_{53}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-1-m5",
+        "expected": "\\frac{53}{61}^{2}",
+        "actual": "\\frac{53^{2}}{61}",
+        "raw_plusm": "\\frac{53^{2}}{61}",
+        "rebuilt": "(\\frac{53}{61})^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "chuyen-dong-2-m0",
+        "expected": "-7,113",
+        "actual": "-7{,}113",
+        "raw_plusm": "-7{,}113",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-2-m1",
+        "expected": "\\frac{71}{113}",
+        "actual": "\\frac{71}{113}",
+        "raw_plusm": "\\frac{71}{113}",
+        "rebuilt": "\\frac{71}{113}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-2-m2",
+        "expected": "\\beta=7,113",
+        "actual": "\\beta=7{,}113",
+        "raw_plusm": "\\beta=7{,}113",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "chuyen-dong-2-m3",
+        "expected": "3\\frac{2}{127}",
+        "actual": "3{\\frac{2}{127}}",
+        "raw_plusm": "3{\\frac{2}{127}}",
+        "rebuilt": "3\\frac{2}{127}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-2-m5",
+        "expected": "v_{113}",
+        "actual": "v_{113}",
+        "raw_plusm": "v_{113}",
+        "rebuilt": "v_{113}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-3-m0",
+        "expected": "-\\frac{131}{139}",
+        "actual": "-\\frac{131}{139}",
+        "raw_plusm": "-\\frac{131}{139}",
+        "rebuilt": "-\\frac{131}{139}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-3-m1",
+        "expected": "\\frac{\\frac{131}{139}}{137}",
+        "actual": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+        "raw_plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+        "rebuilt": "\\frac{\\frac{131}{139}}{137}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "chuyen-dong-3-m2",
+        "expected": "\\sqrt{131}",
+        "actual": "\\sqrt{131}",
+        "raw_plusm": "\\sqrt{131}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-3-m3",
+        "expected": "m_{5}=8,137",
+        "actual": "m_{5}=8{,}137",
+        "raw_plusm": "m_{5}=8{,}137",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-3-m4",
+        "expected": "\\frac{131}{137}",
+        "actual": "\\frac{131}{137}",
+        "raw_plusm": "\\frac{131}{137}",
+        "rebuilt": "\\frac{131}{137}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-3-m5",
+        "expected": "\\gamma_{139}",
+        "actual": "\\gamma_{139}",
+        "raw_plusm": "\\gamma_{139}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "chuyen-dong-4-m0",
+        "expected": "\\frac{149}{151+157}",
+        "actual": "\\frac{149}{151{\\pm}157}",
+        "raw_plusm": "\\frac{149}{151{\\pm}157}",
+        "rebuilt": "\\frac{149}{151+157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "chuyen-dong-4-m1",
+        "expected": "5\\frac{4}{157}",
+        "actual": "5\\frac{4}{157}",
+        "raw_plusm": "5\\frac{4}{157}",
+        "rebuilt": "5\\frac{4}{157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-4-m2",
+        "expected": "\\sqrt{v^{151}}",
+        "actual": "\\sqrt{v^{151}}",
+        "raw_plusm": "\\sqrt{v^{151}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-4-m3",
+        "expected": "\\delta=9,151",
+        "actual": "\\delta=9{,}151",
+        "raw_plusm": "\\delta=9{,}151",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "chuyen-dong-4-m4",
+        "expected": "-\\frac{149}{157}",
+        "actual": "-{\\frac{149}{157}}",
+        "raw_plusm": "-{\\frac{149}{157}}",
+        "rebuilt": "-\\frac{149}{157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-4-m5",
+        "expected": "0\\frac{149}{157}",
+        "actual": "0{\\frac{149}{157}}",
+        "raw_plusm": "0{\\frac{149}{157}}",
+        "rebuilt": "0\\frac{149}{157}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.45001220703125,
+          597.7398363676072,
+          302.2460121870041,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.23949747002035768,
+        "nearest_formula_id": "chuyen-dong-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{13}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 354.0295999846421,
+        "elapsed_ms": 320.89459999999997,
+        "extract_ms": 9.416300000000001,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 143.2415,
+            "assemble_ms": 0.8511000000000001,
+            "extract_ms": 1.4638,
+            "page": 1,
+            "plan_ms": 0.036399999999999995,
+            "raster_ms": 140.8902
+          },
+          {
+            "active_excludes_shared_ocr_ms": 40.72390000000001,
+            "assemble_ms": 0.6655,
+            "extract_ms": 1.9407,
+            "page": 2,
+            "plan_ms": 0.0148,
+            "raster_ms": 38.102900000000005
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.55209999999999,
+            "assemble_ms": 0.7406999999999999,
+            "extract_ms": 2.2766,
+            "page": 3,
+            "plan_ms": 0.0155,
+            "raster_ms": 36.519299999999994
+          },
+          {
+            "active_excludes_shared_ocr_ms": 43.83839999999999,
+            "assemble_ms": 0.6493,
+            "extract_ms": 1.2249999999999999,
+            "page": 4,
+            "plan_ms": 0.0115,
+            "raster_ms": 41.9526
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 140.8902
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 38.102900000000005
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 36.519299999999994
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 41.9526
+          }
+        ],
+        "peak_parent_working_set_bytes": 83681280,
+        "raster_ms": 258.20480000000003,
+        "rasterized_bytes": 37100
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2270.702400011942
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 35.766599990893155
+      },
+      "model_verify_ms": 300.5181,
+      "model_init_ms": 1074.0974,
+      "max_child_ws_bytes": 1034866688,
+      "warm_n": 2,
+      "warm_median_ms": 392.24614999999994,
+      "warm_p95_ms": 402.22679999999997,
+      "warm_max_ms": 402.22679999999997
+    },
+    "states": {
+      "confirmed": 13,
+      "different": 4,
+      "image_required": 7
+    },
+    "wrong_by_state": {
+      "different": 2
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 11,
+      "total": 24,
+      "pct": 45.8333,
+      "wilson95_pct": [
+        27.8913,
+        64.9251
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 13,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        22.8095
+      ]
+    },
+    "false_different": {
+      "correct": 2,
+      "total": 22,
+      "pct": 9.0909,
+      "wilson95_pct": [
+        2.5295,
+        27.8149
+      ]
+    }
+  },
+  "chuyen-dong-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 240,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 17,
+        "total": 24,
+        "pct": 70.8333,
+        "wilson95_pct": [
+          50.8323,
+          85.0854
+        ]
+      },
+      "meaning_changes_warning": 1,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 1,
+        "total": 2,
+        "pct": 50.0,
+        "wilson95_pct": [
+          9.4531,
+          90.5469
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 0,
+        "total": 22,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          14.8655
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 18,
+      "sources": {
+        "plusm": 22,
+        "both_agree": 2
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 10,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 10,
+          "both_agree": 2
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "chuyen-dong-1-m0",
+        "expected": "\\frac{43}{53}",
+        "actual": "\\frac{43}{53}",
+        "raw_plusm": "\\frac{43}{53}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-1-m1",
+        "expected": "2\\frac{1}{61}",
+        "actual": "2\\frac{1}{61}",
+        "raw_plusm": "2\\frac{1}{61}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-1-m3",
+        "expected": "\\frac{\\frac{43}{61}}{53}",
+        "actual": "\\frac{\\frac{43}{61}}{53}",
+        "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-1-m4",
+        "expected": "m_{53}",
+        "actual": "m_{53}",
+        "raw_plusm": "m_{53}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-1-m5",
+        "expected": "\\frac{53}{61}^{2}",
+        "actual": "\\frac{53^{2}}{61}",
+        "raw_plusm": "\\frac{53^{2}}{61}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "chuyen-dong-2-m0",
+        "expected": "-7,113",
+        "actual": "-7.113",
+        "raw_plusm": "-7.113",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "chuyen-dong-2-m1",
+        "expected": "\\frac{71}{113}",
+        "actual": "\\frac{71}{113}",
+        "raw_plusm": "\\frac{71}{113}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-2-m2",
+        "expected": "\\beta=7,113",
+        "actual": "\\beta=7{,}113",
+        "raw_plusm": "\\beta=7{,}113",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "chuyen-dong-2-m3",
+        "expected": "3\\frac{2}{127}",
+        "actual": "3\\frac{2}{127}",
+        "raw_plusm": "3\\frac{2}{127}",
+        "rebuilt": "3\\frac{2}{127}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "chuyen-dong-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-2-m5",
+        "expected": "v_{113}",
+        "actual": "v_{113}",
+        "raw_plusm": "v_{113}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-3-m0",
+        "expected": "-\\frac{131}{139}",
+        "actual": "-\\frac{131}{139}",
+        "raw_plusm": "-\\frac{131}{139}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-3-m1",
+        "expected": "\\frac{\\frac{131}{139}}{137}",
+        "actual": "\\frac{\\frac{131}{139}}{137}",
+        "raw_plusm": "\\frac{\\frac{131}{139}}{137}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-3-m2",
+        "expected": "\\sqrt{131}",
+        "actual": "\\sqrt{131}",
+        "raw_plusm": "\\sqrt{131}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "chuyen-dong-3-m3",
+        "expected": "m_{5}=8,137",
+        "actual": "m_{5}=8{,}137",
+        "raw_plusm": "m_{5}=8{,}137",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-3-m4",
+        "expected": "\\frac{131}{137}",
+        "actual": "\\frac{131}{137}",
+        "raw_plusm": "\\frac{131}{137}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-3-m5",
+        "expected": "\\gamma_{139}",
+        "actual": "\\gamma_{139}",
+        "raw_plusm": "\\gamma_{139}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-4-m0",
+        "expected": "\\frac{149}{151+157}",
+        "actual": "\\frac{149}{151+157}",
+        "raw_plusm": "\\frac{149}{151+157}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-4-m1",
+        "expected": "5\\frac{4}{157}",
+        "actual": "5\\frac{4}{157}",
+        "raw_plusm": "5\\frac{4}{157}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-4-m2",
+        "expected": "\\sqrt{v^{151}}",
+        "actual": "\\sqrt{v^{151}}",
+        "raw_plusm": "\\sqrt{v^{151}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-4-m3",
+        "expected": "\\delta=9,151",
+        "actual": "\\delta=9{,}151",
+        "raw_plusm": "\\delta=9{,}151",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "chuyen-dong-4-m4",
+        "expected": "-\\frac{149}{157}",
+        "actual": "-{\\frac{149}{157}}",
+        "raw_plusm": "-{\\frac{149}{157}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "chuyen-dong-4-m5",
+        "expected": "0\\frac{149}{157}",
+        "actual": "0{\\frac{149}{157}}",
+        "raw_plusm": "0{\\frac{149}{157}}",
+        "rebuilt": "0\\frac{149}{157}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "chuyen-dong-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}3^{2}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 334.0328999911435,
+        "elapsed_ms": 299.21819999999997,
+        "extract_ms": 11.6645,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 138.83579999999998,
+            "assemble_ms": 0.8517,
+            "extract_ms": 2.4314,
+            "page": 1,
+            "plan_ms": 0.0307,
+            "raster_ms": 135.522
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.09479999999999,
+            "assemble_ms": 0.5353,
+            "extract_ms": 2.2361,
+            "page": 2,
+            "plan_ms": 0.0121,
+            "raster_ms": 36.311299999999996
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.44050000000001,
+            "assemble_ms": 0.5563,
+            "extract_ms": 2.7753,
+            "page": 3,
+            "plan_ms": 0.0144,
+            "raster_ms": 38.094500000000004
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.8039,
+            "assemble_ms": 0.6023,
+            "extract_ms": 1.8915,
+            "page": 4,
+            "plan_ms": 0.012799999999999999,
+            "raster_ms": 37.2973
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 135.522
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 36.311299999999996
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 38.094500000000004
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 37.2973
+          }
+        ],
+        "peak_parent_working_set_bytes": 81870848,
+        "raster_ms": 247.9579,
+        "rasterized_bytes": 41822
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2206.4419999951497
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 31.930700002703816
+      },
+      "model_verify_ms": 299.60409999999996,
+      "model_init_ms": 1021.6943000000001,
+      "max_child_ws_bytes": 1035632640,
+      "warm_n": 2,
+      "warm_median_ms": 391.2306,
+      "warm_p95_ms": 402.6202,
+      "warm_max_ms": 402.6202
+    },
+    "states": {
+      "image_required": 21,
+      "different": 1,
+      "confirmed": 2
+    },
+    "wrong_by_state": {
+      "image_required": 1,
+      "different": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 22,
+      "total": 24,
+      "pct": 91.6667,
+      "wilson95_pct": [
+        74.1512,
+        97.6841
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 2,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        65.762
+      ]
+    },
+    "false_different": {
+      "correct": 0,
+      "total": 22,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        14.8655
+      ]
+    }
+  },
+  "hinh-hoc-export.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 234,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 23,
+        "total": 25,
+        "pct": 92.0,
+        "wilson95_pct": [
+          75.0339,
+          97.778
+        ]
+      },
+      "recall": {
+        "correct": 23,
+        "total": 24,
+        "pct": 95.8333,
+        "wilson95_pct": [
+          79.7582,
+          99.2607
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "meaning_changes_warning": 3,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 3,
+        "total": 3,
+        "pct": 100.0,
+        "wilson95_pct": [
+          43.8503,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 20,
+        "pct": 5.0,
+        "wilson95_pct": [
+          0.8881,
+          23.6131
+        ]
+      },
+      "missing_or_not_run": 1,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 13,
+        "plusm_disagrees": 2,
+        "plusm": 8,
+        "none": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "plusm_token": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 10,
+          "total": 12,
+          "pct": 83.3333,
+          "wilson95_pct": [
+            55.1969,
+            95.3035
+          ]
+        },
+        "meaning_changes_warning": 2,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 9,
+          "plusm": 2,
+          "plusm_disagrees": 1
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 10,
+          "pct": 10.0,
+          "wilson95_pct": [
+            1.7876,
+            40.415
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 4,
+          "plusm_disagrees": 1,
+          "plusm": 6,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 54,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "hinh-hoc-1-m0",
+        "expected": "\\frac{41}{51}",
+        "actual": "\\frac{41}{51}",
+        "raw_plusm": "\\frac{41}{51}",
+        "rebuilt": "\\frac{41}{51}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-1-m1",
+        "expected": "2\\frac{1}{63}",
+        "actual": "2\\frac{1}{63}",
+        "raw_plusm": "2\\frac{1}{63}",
+        "rebuilt": "2\\frac{1}{63}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-1-m3",
+        "expected": "\\frac{\\frac{41}{63}}{51}",
+        "actual": "\\frac{\\frac{41}{63}}{51}",
+        "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+        "rebuilt": "\\frac{\\frac{41}{63}}{51}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-1-m4",
+        "expected": "m_{51}",
+        "actual": "m_{51}",
+        "raw_plusm": "m_{51}",
+        "rebuilt": "m_{51}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-1-m5",
+        "expected": "\\frac{51}{63}^{2}",
+        "actual": "\\frac{51^{2}}{63}",
+        "raw_plusm": "\\frac{51^{2}}{63}",
+        "rebuilt": "(\\frac{51}{63})^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "hinh-hoc-2-m0",
+        "expected": "-7,81",
+        "actual": "-7.81",
+        "raw_plusm": "-7.81",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "hinh-hoc-2-m1",
+        "expected": "\\frac{75}{81}",
+        "actual": "\\frac{75}{81}",
+        "raw_plusm": "\\frac{75}{81}",
+        "rebuilt": "\\frac{75}{81}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-2-m2",
+        "expected": "\\beta=7,81",
+        "actual": "\\beta=7{,}81",
+        "raw_plusm": "\\beta=7{,}81",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "hinh-hoc-2-m3",
+        "expected": "3\\frac{2}{91}",
+        "actual": "3{\\frac{2}{91}}",
+        "raw_plusm": "3{\\frac{2}{91}}",
+        "rebuilt": "3\\frac{2}{91}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-2-m5",
+        "expected": "v_{81}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none",
+        "review_state": "missing_region",
+        "review_reason": null
+      },
+      {
+        "id": "hinh-hoc-3-m0",
+        "expected": "-\\frac{93}{111}",
+        "actual": "-\\frac{93}{111}",
+        "raw_plusm": "-\\frac{93}{111}",
+        "rebuilt": "-\\frac{93}{111}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-3-m1",
+        "expected": "\\frac{\\frac{93}{111}}{99}",
+        "actual": "\\frac{\\frac{93}{111}}{99}",
+        "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+        "rebuilt": "\\frac{\\frac{93}{111}}{99}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-3-m2",
+        "expected": "\\sqrt{93}",
+        "actual": "\\sqrt{93}",
+        "raw_plusm": "\\sqrt{93}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-3-m3",
+        "expected": "m_{5}=8,99",
+        "actual": "m_{5}=8{,}99",
+        "raw_plusm": "m_{5}=8{,}99",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-3-m4",
+        "expected": "\\frac{93}{99}",
+        "actual": "\\frac{93}{99}",
+        "raw_plusm": "\\frac{93}{99}",
+        "rebuilt": "\\frac{93}{99}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-3-m5",
+        "expected": "\\gamma_{111}",
+        "actual": "\\gamma_{111}",
+        "raw_plusm": "\\gamma_{111}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "hinh-hoc-4-m0",
+        "expected": "\\frac{117}{121+123}",
+        "actual": "\\frac{117}{121{\\pm}123}",
+        "raw_plusm": "\\frac{117}{121{\\pm}123}",
+        "rebuilt": "\\frac{117}{121+123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees",
+        "review_state": "different",
+        "review_reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+      },
+      {
+        "id": "hinh-hoc-4-m1",
+        "expected": "5\\frac{4}{123}",
+        "actual": "5\\frac{4}{123}",
+        "raw_plusm": "5\\frac{4}{123}",
+        "rebuilt": "5\\frac{4}{123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-4-m2",
+        "expected": "\\sqrt{v^{121}}",
+        "actual": "\\sqrt{v^{121}}",
+        "raw_plusm": "\\sqrt{v^{121}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-4-m3",
+        "expected": "\\delta=9,121",
+        "actual": "\\delta=9{,}121",
+        "raw_plusm": "\\delta=9{,}121",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "hinh-hoc-4-m4",
+        "expected": "-\\frac{117}{123}",
+        "actual": "-\\frac{117}{123}",
+        "raw_plusm": "-\\frac{117}{123}",
+        "rebuilt": "-\\frac{117}{123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-4-m5",
+        "expected": "0\\frac{117}{123}",
+        "actual": "0{\\frac{117}{123}}",
+        "raw_plusm": "0{\\frac{117}{123}}",
+        "rebuilt": "0\\frac{117}{123}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0002-formula-0010",
+        "page": 2,
+        "bbox_pt": [
+          298.25,
+          597.7398363676072,
+          313.46512483935055,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.49039921446132295,
+        "nearest_formula_id": "hinh-hoc-2-m5",
+        "prediction": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "𝑣81",
+          "raw_plusm": "v_{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "v_{81}",
+          "result_source": "both_agree",
+          "review_state": "confirmed",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false
+        },
+        "review_state": "confirmed"
+      },
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.3299865722656,
+          597.7398363676072,
+          302.1259865522385,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2327425836971328,
+        "nearest_formula_id": "hinh-hoc-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{11}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 347.0448000007309,
+        "elapsed_ms": 312.5253,
+        "extract_ms": 7.6653,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 144.2897,
+            "assemble_ms": 0.862,
+            "extract_ms": 1.1826,
+            "page": 1,
+            "plan_ms": 0.0331,
+            "raster_ms": 142.21200000000002
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.92400000000001,
+            "assemble_ms": 0.4957,
+            "extract_ms": 1.0459,
+            "page": 2,
+            "plan_ms": 0.0145,
+            "raster_ms": 38.367900000000006
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.513200000000005,
+            "assemble_ms": 0.6028,
+            "extract_ms": 1.9316,
+            "page": 3,
+            "plan_ms": 0.0145,
+            "raster_ms": 36.9643
+          },
+          {
+            "active_excludes_shared_ocr_ms": 36.281800000000004,
+            "assemble_ms": 0.6566000000000001,
+            "extract_ms": 1.0826,
+            "page": 4,
+            "plan_ms": 0.011,
+            "raster_ms": 34.531600000000005
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 142.21200000000002
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 38.367900000000006
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 36.9643
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 34.531600000000005
+          }
+        ],
+        "peak_parent_working_set_bytes": 83464192,
+        "raster_ms": 252.7313,
+        "rasterized_bytes": 35854
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2221.210299991071
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 31.33119997801259
+      },
+      "model_verify_ms": 300.0238,
+      "model_init_ms": 1043.1526,
+      "max_child_ws_bytes": 1034768384,
+      "warm_n": 2,
+      "warm_median_ms": 391.9466,
+      "warm_p95_ms": 404.8694,
+      "warm_max_ms": 404.8694
+    },
+    "states": {
+      "confirmed": 13,
+      "different": 4,
+      "image_required": 6,
+      "missing_region": 1
+    },
+    "wrong_by_state": {
+      "different": 3
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 11,
+      "total": 24,
+      "pct": 45.8333,
+      "wilson95_pct": [
+        27.8913,
+        64.9251
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 13,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        22.8095
+      ]
+    },
+    "false_different": {
+      "correct": 1,
+      "total": 20,
+      "pct": 5.0,
+      "wilson95_pct": [
+        0.8881,
+        23.6131
+      ]
+    }
+  },
+  "hinh-hoc-print.pdf": {
+    "text_exact": {
+      "correct": 16,
+      "total": 16,
+      "pct": 100.0,
+      "wilson95_pct": [
+        80.6392,
+        100.0
+      ]
+    },
+    "text_cer": {
+      "edits": 0,
+      "chars": 234,
+      "pct": 0.0
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 24,
+        "total": 25,
+        "pct": 96.0,
+        "wilson95_pct": [
+          80.4559,
+          99.2904
+        ]
+      },
+      "recall": {
+        "correct": 24,
+        "total": 24,
+        "pct": 100.0,
+        "wilson95_pct": [
+          86.2024,
+          100.0
+        ]
+      }
+    },
+    "text_error_groups": {},
+    "formula": {
+      "token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "meaning_changes_warning": 1,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 1,
+        "total": 2,
+        "pct": 50.0,
+        "wilson95_pct": [
+          9.4531,
+          90.5469
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 0,
+        "total": 22,
+        "pct": 0.0,
+        "wilson95_pct": [
+          0.0,
+          14.8655
+        ]
+      },
+      "missing_or_not_run": 0,
+      "unreviewed": 0,
+      "unchecked": 18,
+      "sources": {
+        "plusm": 22,
+        "both_agree": 2
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 10,
+        "sources": {
+          "plusm": 12
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 11,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            25.8833
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 8,
+        "sources": {
+          "plusm": 10,
+          "both_agree": 2
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 62,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 54,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 60,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "hinh-hoc-1-m0",
+        "expected": "\\frac{41}{51}",
+        "actual": "\\frac{41}{51}",
+        "raw_plusm": "\\frac{41}{51}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-1-m1",
+        "expected": "2\\frac{1}{63}",
+        "actual": "2\\frac{1}{63}",
+        "raw_plusm": "2\\frac{1}{63}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-1-m3",
+        "expected": "\\frac{\\frac{41}{63}}{51}",
+        "actual": "\\frac{\\frac{41}{63}}{51}",
+        "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-1-m4",
+        "expected": "m_{51}",
+        "actual": "m_{51}",
+        "raw_plusm": "m_{51}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-1-m5",
+        "expected": "\\frac{51}{63}^{2}",
+        "actual": "\\frac{51^{2}}{63}",
+        "raw_plusm": "\\frac{51^{2}}{63}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+      },
+      {
+        "id": "hinh-hoc-2-m0",
+        "expected": "-7,81",
+        "actual": "-7.81",
+        "raw_plusm": "-7.81",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm",
+        "review_state": "different",
+        "review_reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+      },
+      {
+        "id": "hinh-hoc-2-m1",
+        "expected": "\\frac{75}{81}",
+        "actual": "\\frac{75}{81}",
+        "raw_plusm": "\\frac{75}{81}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-2-m2",
+        "expected": "\\beta=7,81",
+        "actual": "\\beta=7{,}81",
+        "raw_plusm": "\\beta=7{,}81",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "hinh-hoc-2-m3",
+        "expected": "3\\frac{2}{91}",
+        "actual": "3{\\frac{2}{91}}",
+        "raw_plusm": "3{\\frac{2}{91}}",
+        "rebuilt": "3\\frac{2}{91}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      },
+      {
+        "id": "hinh-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": "\\vec{v}",
+        "raw_plusm": "\\vec{v}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-2-m5",
+        "expected": "v_{81}",
+        "actual": "v_{81}",
+        "raw_plusm": "v_{81}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-3-m0",
+        "expected": "-\\frac{93}{111}",
+        "actual": "-{\\frac{93}{111}}",
+        "raw_plusm": "-{\\frac{93}{111}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-3-m1",
+        "expected": "\\frac{\\frac{93}{111}}{99}",
+        "actual": "\\frac{\\frac{93}{111}}{99}",
+        "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-3-m2",
+        "expected": "\\sqrt{93}",
+        "actual": "\\sqrt{93}",
+        "raw_plusm": "\\sqrt{93}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+      },
+      {
+        "id": "hinh-hoc-3-m3",
+        "expected": "m_{5}=8,99",
+        "actual": "m_{5}=8{,}99",
+        "raw_plusm": "m_{5}=8{,}99",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-3-m4",
+        "expected": "\\frac{93}{99}",
+        "actual": "\\frac{93}{99}",
+        "raw_plusm": "\\frac{93}{99}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-3-m5",
+        "expected": "\\gamma_{111}",
+        "actual": "\\gamma_{111}",
+        "raw_plusm": "\\gamma_{111}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-4-m0",
+        "expected": "\\frac{117}{121+123}",
+        "actual": "\\frac{117}{121{\\scriptstyle+}123}",
+        "raw_plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-4-m1",
+        "expected": "5\\frac{4}{123}",
+        "actual": "5\\frac{4}{123}",
+        "raw_plusm": "5\\frac{4}{123}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-4-m2",
+        "expected": "\\sqrt{v^{121}}",
+        "actual": "\\sqrt{v^{121}}",
+        "raw_plusm": "\\sqrt{v^{121}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-4-m3",
+        "expected": "\\delta=9,121",
+        "actual": "\\delta=9{,}121",
+        "raw_plusm": "\\delta=9{,}121",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+      },
+      {
+        "id": "hinh-hoc-4-m4",
+        "expected": "-\\frac{117}{123}",
+        "actual": "-{\\frac{117}{123}}",
+        "raw_plusm": "-{\\frac{117}{123}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm",
+        "review_state": "image_required",
+        "review_reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+      },
+      {
+        "id": "hinh-hoc-4-m5",
+        "expected": "0\\frac{117}{123}",
+        "actual": "0{\\frac{117}{123}}",
+        "raw_plusm": "0{\\frac{117}{123}}",
+        "rebuilt": "0\\frac{117}{123}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "equivalent",
+        "result_source": "both_agree",
+        "review_state": "confirmed",
+        "review_reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "hinh-hoc-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}1^{2}",
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "review_state": "image_required",
+          "status": "unchecked",
+          "warning": false
+        },
+        "review_state": "image_required"
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 333.9389000320807,
+        "elapsed_ms": 299.3268,
+        "extract_ms": 11.803700000000001,
+        "formula_candidates": 25,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 141.3621,
+            "assemble_ms": 0.5795,
+            "extract_ms": 2.4686999999999997,
+            "page": 1,
+            "plan_ms": 0.038,
+            "raster_ms": 138.2759
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.0951,
+            "assemble_ms": 0.4595,
+            "extract_ms": 2.1882,
+            "page": 2,
+            "plan_ms": 0.013600000000000001,
+            "raster_ms": 36.433800000000005
+          },
+          {
+            "active_excludes_shared_ocr_ms": 40.8791,
+            "assemble_ms": 0.49260000000000004,
+            "extract_ms": 2.815,
+            "page": 3,
+            "plan_ms": 0.0174,
+            "raster_ms": 37.5541
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.62950000000001,
+            "assemble_ms": 0.5153,
+            "extract_ms": 1.9816,
+            "page": 4,
+            "plan_ms": 0.013699999999999999,
+            "raster_ms": 37.118900000000004
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 138.2759
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 36.433800000000005
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 37.5541
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 37.118900000000004
+          }
+        ],
+        "peak_parent_working_set_bytes": 81833984,
+        "raster_ms": 249.9634,
+        "rasterized_bytes": 39959
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 2244.7194000124
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 33.78630004590377
+      },
+      "model_verify_ms": 302.7736,
+      "model_init_ms": 1042.2836,
+      "max_child_ws_bytes": 1035272192,
+      "warm_n": 2,
+      "warm_median_ms": 397.3285,
+      "warm_p95_ms": 408.8265,
+      "warm_max_ms": 408.8265
+    },
+    "states": {
+      "image_required": 21,
+      "different": 1,
+      "confirmed": 2
+    },
+    "wrong_by_state": {
+      "image_required": 1,
+      "different": 1
+    },
+    "unreviewed_by_state": {},
+    "review_burden": {
+      "correct": 22,
+      "total": 24,
+      "pct": 91.6667,
+      "wilson95_pct": [
+        74.1512,
+        97.6841
+      ]
+    },
+    "confirmed_wrong": {
+      "correct": 0,
+      "total": 2,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        65.762
+      ]
+    },
+    "false_different": {
+      "correct": 0,
+      "total": 22,
+      "pct": 0.0,
+      "wilson95_pct": [
+        0.0,
+        14.8655
+      ]
+    }
+  }
+}

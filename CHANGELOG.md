@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## OCR Lab · Vòng 7 (thử nghiệm, chưa phát hành)
+
+- Khi bật kiểm công thức: “Đã xác nhận”, “Bắt buộc so ảnh” hoặc
+  “Lệch”. Hai trạng thái sau phải mở ảnh và đánh dấu đã so rồi mới
+  duyệt; sửa nội dung sẽ bỏ dấu cũ. Giữ nguyên dự đoán thô.
+- Tách biến nội dòng khỏi chữ ở chế độ thử nghiệm và chỉ bỏ ngoặc
+  LaTeX không đổi nghĩa khi so sánh. App 0.1 và mặc định không đổi.
+
 ## OCR Lab · Vòng 6 (thử nghiệm, chưa phát hành)
 
 - Sau cờ, kiểm chéo ký tự của +M với lớp chữ, gắn SHA-256 ảnh, hiện

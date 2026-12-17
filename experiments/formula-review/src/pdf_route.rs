@@ -79,7 +79,7 @@ fn density(text:&str)->bool {
 fn valid(route:pdf_text::TextRoute)->bool {
     matches!(route.source(),"text-layer"|"text-layer-converted")
 }
-fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
+fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect],formula_check:bool){
     use pdf_text::TextRoute::*;
     if l.route==Suspicious {
         result.push(Region::new("text","ocr-text",l.route.reason(),l.bbox_pt,None));
@@ -94,7 +94,8 @@ fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
             && l.bbox_pt[1]<=b[3]+16. && l.bbox_pt[3]>=b[1]-16.
     });
     let inline_variable=math_glyphs>0&&math_glyphs<=2&&prose_glyphs>=6&&!near_rule;
-    if inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
+    // Keep the legacy plain route intact. Formula review needs the actual math crop.
+    if !formula_check && inline_variable && glyphs.clone().all(|g|valid(g.route)) && !density(&l.text) {
         let mut r=Region::new("text",l.route.source(),l.route.reason(),l.bbox_pt,Some(l.text.clone()));
         r.good_glyphs=glyphs.count();
         result.push(r);return;
@@ -193,7 +194,7 @@ fn fuse_fraction_bars(regions:&mut Vec<Region>,page:&Page){
 }
 fn plan(page:&Page,formula_check:bool)->(&'static str,&'static str,Vec<Region>){
     let mut regions=Vec::new();
-    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules);}
+    for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules,formula_check);}
     // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
     let mut merged:Vec<Region>=Vec::new();
     for r in regions {
@@ -536,6 +537,22 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
 #[cfg(test)]
 mod tests{
     use super::*;
+
+    #[test]
+    fn real_pdf_routes_inline_math_separately_without_changing_prose_or_default(){
+        let path=Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/r7-inline-notation.pdf");
+        let (pages,_)=pdf_text::read(&path).unwrap();
+        let page=&pages[0];
+        let old=plan(page,false).2;
+        assert!(old.iter().any(|r|r.text.as_deref()==Some("Compare v⃗")));
+        let regions=plan(page,true).2;
+        assert_eq!(regions.iter().filter(|r|r.text.as_deref()==Some("Compare")).count(),2);
+        assert!(regions.iter().any(|r|r.text.as_deref().is_some_and(|t|t.contains("Keep note")&&t.ends_with('1'))));
+        let layers:Vec<String>=regions.iter().filter(|r|r.kind=="formula").map(|r|
+            region_glyphs(page,r.bbox_pt).iter().map(|g|g.text.as_str()).collect()).collect();
+        assert!(layers.iter().any(|s|s=="v⃗"),"{layers:?}");
+        assert!(layers.iter().any(|s|s=="m2"),"{layers:?}");
+    }
     #[test]fn inline_crop_keeps_a_true_coefficient(){
         let bounds=[50.,40.,72.,62.]; // leading digit starts at 50
         let full=[0.,0.,200.,200.];
@@ -559,7 +576,7 @@ mod tests{
         let line=Line{id:"control".into(),bbox_pt:b,text:"Kh«ng râ".into(),
             words:vec![Word{bbox_pt:b,text:"Kh«ng râ".into(),font:"Helvetica".into(),glyphs:vec![],route:Simple}],route:Suspicious};
         let mut desired=Vec::new();
-        append_line(&mut desired,&line,&[]);
+        append_line(&mut desired,&line,&[],false);
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());

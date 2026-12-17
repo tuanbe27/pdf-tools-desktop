@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 225 200] /Contents 4 0 R /Resources << /Font << /T 5 0 R /M 6 0 R /N 8 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 297 >>
+stream
+BT /T 12 Tf 1 0 0 1 30 150 Tm (Compare) Tj ET
+BT /M 12 Tf 1 0 0 1 90 150 Tm (va) Tj ET
+BT /T 12 Tf 1 0 0 1 30 110 Tm (Compare) Tj ET
+BT /M 12 Tf 1 0 0 1 90 110 Tm (m) Tj ET
+BT /M 7 Tf 1 0 0 1 98 105 Tm (2) Tj ET
+BT /T 12 Tf 1 0 0 1 30 55 Tm (Keep note) Tj ET
+BT /N 12 Tf 1 0 0 1 98 55 Tm (1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /STIXTwoMath /Encoding /WinAnsiEncoding /ToUnicode 7 0 R >>
+endobj
+7 0 obj
+<< /Length 289 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin begincmap
+/CMapName /InlineFixture def /CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+4 beginbfchar
+<76> <0076>
+<61> <20D7>
+<6D> <006D>
+<32> <0032>
+endbfchar
+endcmap CMapName currentdict /CMap defineresource pop end end
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000258 00000 n 
+0000000606 00000 n 
+0000000705 00000 n 
+0000000821 00000 n 
+0000001161 00000 n 
+trailer
+<< /Root 1 0 R /Size 9 >>
+startxref
+1258
+%%EOF

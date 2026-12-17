@@ -1,8 +1,8 @@
-# Gọn PDF · OCR vòng 7, mốc dừng sau bước 5
+# Gọn PDF · OCR vòng 7
 
-**Chưa hoàn thành vòng 7.** Hai trong ba bản Lưu PDF trên DEV vượt
-ngưỡng 60% cần soát. Dừng theo phiếu; không làm bước 6–8, không
-chạy holdout R7, không phát hành. App 0.1 và chế độ mặc định không đổi.
+**Mốc lịch sử bước 5:** Hai trong ba bản Lưu PDF trên DEV vượt
+ngưỡng 60% cần soát. Đã dừng ở mốc đó, sau đó tiếp tục theo yêu cầu.
+Không phát hành. App 0.1 và chế độ mặc định không đổi.
 
 - [Chẩn đoán R6](r7-dev/DIAGNOSIS.md). DEV là holdout vòng 6 đã dùng.
 - [Holdout R7 đã khóa](holdout-r7/README.md) ở commit **1ed7ff3**,
@@ -113,3 +113,37 @@ cùng máy; không phải đo lại model. Điểm và Wilson trong `score-step6
 `b33ea446714d3d5a3b62ce20c880533bee284146bf11daa0b4bcd5b7b4202a49`.
 
     python -B benchmarks/ocr/r7-dev/score_review.py score benchmarks/ocr/evidence/r7-dev-review/checks-step6.json OUT_MOI.json
+
+## Bước 7 · tách biến nội dòng
+
+Fixture PDF tự tạo, không nhúng font: trước sửa 0/2 dòng “Compare” đứng
+riêng; sau sửa 2/2, giữ đủ vectơ và chỉ số trong vùng toán, giữ chữ số
+chú thích. Chỉ nhánh `--route --formula-check` đổi. Plain extract và
+`--route` cũ có cùng nội dung chuẩn hóa/hash trên 13 PDF tổng hợp R4–R6
+(26 cặp lượt chạy; bỏ timestamp/timing, không bỏ nội dung hay hộp).
+R6 DEV trong chế độ mới: chữ **14/16 → 16/16** và Times New Roman
+**3/4 → 4/4** ở từng PDF; CER 0. Không có tụt điểm chữ đã đo.
+
+| DEV | Xác nhận / So ảnh / Lệch / Chưa ghép | Cần soát (Wilson 95%) | Sai nghĩa / Xác nhận | Đúng nhưng Lệch |
+|---|---:|---:|---:|---:|
+| Quang học · Lưu | 14/6/3/1 | 10/24 (24,47–61,17%) | 0/14 | 1/21 |
+| Quang học · Print | 2/21/1/0 | 22/24 (74,15–97,68%) | 0/2 | 0/22 |
+| Chuyển động · Lưu | 13/7/4/0 | 11/24 (27,89–64,93%) | 0/13 | 2/22 |
+| Chuyển động · Print | 2/21/1/0 | 22/24 (74,15–97,68%) | 0/2 | 0/22 |
+| Hình học · Lưu | 13/6/4/1 | 11/24 (27,89–64,93%) | 0/13 | 1/20 |
+| Hình học · Print | 2/21/1/0 | 22/24 (74,15–97,68%) | 0/2 | 0/22 |
+
+Ba bản Lưu **41,6667% / 45,8333% / 45,8333%** qua ngưỡng 60%
+quan sát được. Chưa đạt mục tiêu mềm ≤40%. Print vẫn **91,6667%**.
+Mỗi PDF dùng lại 23 ảnh đúng SHA từ lượt R6 và chạy 2 ảnh mới bằng
+cùng +M INT8 và ORT offline. Đỉnh Working Set tuyệt đối của tiến trình con
+tối đa 1.035.632.640 byte, vùng mới chậm nhất 424,05 ms sau nạp; không
+dùng số của 2 ảnh/PDF thay cho đo đầu-cuối toàn bộ. Bảng chi tiết có
+trung vị/P95, lượt nạp, vùng chưa ghép trong JSON. Điểm chữ không bao gồm
+công thức được tách. SHA EXE: `e51d66111bdde4fa7c59d83acc72f8a6c828ddae1f443dca49cd40b707117440`.
+
+    python -B benchmarks/ocr/r7-dev/run_step7.py score benchmarks/ocr/evidence/r7-dev-review/step7-raw.json OUT_MOI.json
+
+Hồi quy OCR `--scan`: 18/18 rõ và 18/18 scan, CER 0 ở cả hai. Nội
+bộ Windows: 44/44 có formula-ort, 35/35 mặc định, 1/1 app, 72 kiểm
+scorer và Chrome offline xanh.
