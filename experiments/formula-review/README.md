@@ -73,6 +73,14 @@ Chạy từ gốc repo. Ví dụ với Rust GNU đã có trong thư mục riêng
 
 Lần đầu, bỏ `--offline` để tải Rust crates; được cần mạng khi **dựng** gói, không cần khi **dùng**. Node phải là bản Windows x64 có chữ ký OpenJS và tệp LICENSE cạnh bên. Mã nguồn ngoài không bị đưa vào bản phát hành Gọn PDF 0.1. Các lưu ý: tài nguyên npm được khóa; chỉ gói model vi 4.0.0, giữ các biến thể WASM để Tesseract tự chọn theo CPU. Gói cho thử nội bộ; nếu công khai cần rà lại bản vá của phiên bản runtime, chữ ký và các thông báo giấy phép đi kèm.
 
+Script đóng gói tự build offline và lấy giấy phép với cùng target/feature.
+Thêm -FormulaOrt để đóng gói bản thử nghiệm có công thức; ZIP tùy chọn
+không kèm bất kỳ model nào hay DLL. Đặt gói +M riêng theo
+[FORMULA-PACK.md](FORMULA-PACK.md). Nếu cần OCR chữ, dùng đúng tệp vi
+4.0.0 sẵn có từ gói mặc định, đặt vào
+ocr/node_modules/@tesseract.js-data/vie/4.0.0/vie.traineddata.gz.
+Gói mặc định vẫn kèm model vi như trước.
+
 Xem [benchmark vòng 3](../../benchmarks/ocr/ROUND-3.md) cho các cờ thử nghiệm. Model fine-tune và ONNX công thức không nằm trong ZIP/EXE OCR Lab đã đóng gói.
 
 ## Kiểm chéo công thức PDF (thử nghiệm R6, Windows)
