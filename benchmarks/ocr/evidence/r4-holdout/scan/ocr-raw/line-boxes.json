@@ -1,0 +1,554 @@
+{
+  "p0001-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Tách cát khỏi nước đục\n\n",
+        "bbox_px": [
+          168,
+          231,
+          891,
+          292
+        ]
+      },
+      {
+        "text": "Chuẩn bị một phễu nhỏ, giấy lọc và hai cốc có nhãn.\n",
+        "bbox_px": [
+          169,
+          535,
+          1139,
+          581
+        ]
+      },
+      {
+        "text": "Khuầấy cốc nước lẫn cát, rồi rót chậm vào phễu.\n",
+        "bbox_px": [
+          170,
+          730,
+          1048,
+          776
+        ]
+      },
+      {
+        "text": "Không để mực nước vượt mép của giấy lọc.\n\n",
+        "bbox_px": [
+          170,
+          925,
+          990,
+          972
+        ]
+      },
+      {
+        "text": "Mô tả vật còn lại trên giấy và nước đi qua phễu.\n",
+        "bbox_px": [
+          170,
+          1120,
+          1052,
+          1167
+        ]
+      },
+      {
+        "text": "Nêu lí do một phần bột mịn vẫn có thể đi qua.\n\n",
+        "bbox_px": [
+          170,
+          1315,
+          1011,
+          1361
+        ]
+      },
+      {
+        "text": "Phiều quan sát 01\n",
+        "bbox_px": [
+          170,
+          2231,
+          428,
+          2268
+        ]
+      }
+    ]
+  },
+  "p0002-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Thử cân băng với thước\n\n",
+        "bbox_px": [
+          169,
+          232,
+          913,
+          297
+        ]
+      },
+      {
+        "text": "Đặt tâm thước lên trên một giá hẹp có mặt phẳng.\n\n",
+        "bbox_px": [
+          168,
+          534,
+          1094,
+          581
+        ]
+      },
+      {
+        "text": "Treo hai túi hạt ở gần hai đầu thước.\n\n",
+        "bbox_px": [
+          168,
+          729,
+          849,
+          776
+        ]
+      },
+      {
+        "text": "Thêm hạt từng ít một đến khi hai đầu ngang nhau.\n\n",
+        "bbox_px": [
+          168,
+          925,
+          1098,
+          971
+        ]
+      },
+      {
+        "text": "Ghi lại khoảng cách của các túi tới tâm thước.\n\n",
+        "bbox_px": [
+          170,
+          1125,
+          1022,
+          1167
+        ]
+      },
+      {
+        "text": "Giải thích vì sao số hạt hai bên không nhất thiết bằng nhau.\n",
+        "bbox_px": [
+          170,
+          1315,
+          1273,
+          1362
+        ]
+      },
+      {
+        "text": "Phiếu quan sát 02\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2267
+        ]
+      }
+    ]
+  },
+  "p0003-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Độ mở của chiêc kẹp\n\n",
+        "bbox_px": [
+          167,
+          231,
+          816,
+          295
+        ]
+      },
+      {
+        "text": "Dùng giấy kẻ ô để đánh dầu độ mở ban đầu của kẹp.\n\n",
+        "bbox_px": [
+          170,
+          535,
+          1156,
+          581
+        ]
+      },
+      {
+        "text": "Bóp nhẹ hai tay cầm và đọc số ô giữa hai đầu kẹp.\n\n",
+        "bbox_px": [
+          170,
+          730,
+          1109,
+          776
+        ]
+      },
+      {
+        "text": "Lặp lại ba lằn với cùng một vị trí đặt ngón tay.\n\n",
+        "bbox_px": [
+          170,
+          925,
+          1012,
+          973
+        ]
+      },
+      {
+        "text": "Khoanh tròn số đo lớn nhất nhưng đừng bỏ hai số còn lại.\n",
+        "bbox_px": [
+          170,
+          1120,
+          1242,
+          1167
+        ]
+      },
+      {
+        "text": "Đề xuất một cách đo không cần nhìn trực tiếp vào đầu kẹp.\n",
+        "bbox_px": [
+          167,
+          1315,
+          1266,
+          1362
+        ]
+      },
+      {
+        "text": "Phiều quan sát 03\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2268
+        ]
+      }
+    ]
+  },
+  "p0004-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Vẽ đường đi khi trời mưa\n\n",
+        "bbox_px": [
+          168,
+          232,
+          938,
+          297
+        ]
+      },
+      {
+        "text": "Trên tấm bìa dốc, chấm một giọt nước gần cạnh trên.\n",
+        "bbox_px": [
+          168,
+          534,
+          1160,
+          581
+        ]
+      },
+      {
+        "text": "Đánh dầu nơi giọt dừng lại trước khi bìa khô.\n\n",
+        "bbox_px": [
+          168,
+          729,
+          1001,
+          776
+        ]
+      },
+      {
+        "text": "Đồi góc của tắm bìa và tiếp tục với một giọt cùng cỡ.\n\n",
+        "bbox_px": [
+          168,
+          924,
+          1145,
+          971
+        ]
+      },
+      {
+        "text": "Mô tả vị trí giọt dừng theo chiều nghiêng của bìa.\n\n",
+        "bbox_px": [
+          170,
+          1120,
+          1076,
+          1167
+        ]
+      },
+      {
+        "text": "Giữ giấy thắm ở cạnh dưới để nước không tràn xuống bàn.\n",
+        "bbox_px": [
+          170,
+          1315,
+          1269,
+          1362
+        ]
+      },
+      {
+        "text": "Phiếu quan sát 04\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2267
+        ]
+      }
+    ]
+  },
+  "p0005-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Đêm lượt dao động\n\n",
+        "bbox_px": [
+          167,
+          231,
+          761,
+          296
+        ]
+      },
+      {
+        "text": "Treo một vòng kim loại nhỏ vào sợi chỉ mềm.\n\n",
+        "bbox_px": [
+          168,
+          535,
+          1002,
+          581
+        ]
+      },
+      {
+        "text": "Kéo vòng ra khỏi vị trí nghỉ một đoạn vừa đủ.\n\n",
+        "bbox_px": [
+          170,
+          735,
+          1002,
+          776
+        ]
+      },
+      {
+        "text": "Thả tay không đẩy và đếm khi vòng trở lại đúng móc.\n\n",
+        "bbox_px": [
+          168,
+          925,
+          1153,
+          972
+        ]
+      },
+      {
+        "text": "Cần đo nhiều lượt để giảm ảnh hưởng của thao tác bắm giờ.\n",
+        "bbox_px": [
+          169,
+          1120,
+          1299,
+          1167
+        ]
+      },
+      {
+        "text": "Thử đổi chiều dài sợi chỉ rồi viết lại số đo mới.\n\n",
+        "bbox_px": [
+          168,
+          1315,
+          1022,
+          1359
+        ]
+      },
+      {
+        "text": "Phiều quan sát 05\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2268
+        ]
+      }
+    ]
+  },
+  "p0006-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Vạch chia trên côc đo\n\n",
+        "bbox_px": [
+          168,
+          232,
+          828,
+          293
+        ]
+      },
+      {
+        "text": "Đặt cốc đo rỗng trên mặt bàn phẳng.\n\n",
+        "bbox_px": [
+          168,
+          534,
+          848,
+          581
+        ]
+      },
+      {
+        "text": "Rót nước đến ngay dưới một vạch chia rồi dừng.\n\n",
+        "bbox_px": [
+          171,
+          729,
+          1076,
+          776
+        ]
+      },
+      {
+        "text": "Hạ mắt xuống ngang mặt nước và nhìn phần lõm ở giữa.\n",
+        "bbox_px": [
+          171,
+          925,
+          1227,
+          971
+        ]
+      },
+      {
+        "text": "Đọc và ghi lại thể tích, kèm đơn vị trên thành cóc.\n\n",
+        "bbox_px": [
+          168,
+          1120,
+          1085,
+          1167
+        ]
+      },
+      {
+        "text": "So sánh với số đọc khi nhìn chếch từ trên xuống.\n\n",
+        "bbox_px": [
+          169,
+          1315,
+          1078,
+          1362
+        ]
+      },
+      {
+        "text": "Phiếu quan sát 06\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2267
+        ]
+      }
+    ]
+  },
+  "p0007-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Nhận ra tiêng vang ngăn\n\n",
+        "bbox_px": [
+          172,
+          231,
+          919,
+          296
+        ]
+      },
+      {
+        "text": "Đứng cách tấm vách phẳng một khoảng đã biết.\n\n",
+        "bbox_px": [
+          167,
+          535,
+          1060,
+          582
+        ]
+      },
+      {
+        "text": "Vỗ tay một lằn; nghe tiếng trở lại sau tiếng đầu.\n\n",
+        "bbox_px": [
+          168,
+          730,
+          1046,
+          776
+        ]
+      },
+      {
+        "text": "Bước xa thêm rồi thử lại ở chỗ không có người qua lại.\n",
+        "bbox_px": [
+          170,
+          925,
+          1187,
+          972
+        ]
+      },
+      {
+        "text": "Mô tả thay đồi về khoảng ngắt giữa hai tiếng nghe được.\n",
+        "bbox_px": [
+          170,
+          1120,
+          1222,
+          1168
+        ]
+      },
+      {
+        "text": "Trao đổi xem tai có dễ tách hai tiếng ở cả hai vị trí.\n\n",
+        "bbox_px": [
+          168,
+          1315,
+          1106,
+          1362
+        ]
+      },
+      {
+        "text": "Phiều quan sát 07\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2268
+        ]
+      }
+    ]
+  },
+  "p0008-text-0001": {
+    "width_px": 1785,
+    "height_px": 2526,
+    "lines": [
+      {
+        "text": "Mẫu khôi lượng riêng\n\n",
+        "bbox_px": [
+          172,
+          232,
+          818,
+          297
+        ]
+      },
+      {
+        "text": "Cân một khói sáp nhỏ đã được lau khô.\n\n",
+        "bbox_px": [
+          169,
+          534,
+          901,
+          581
+        ]
+      },
+      {
+        "text": "Nhấn khối sáp dưới nước bằng một que mảnh.\n\n",
+        "bbox_px": [
+          170,
+          729,
+          1041,
+          776
+        ]
+      },
+      {
+        "text": "Đọc thể tích nước dâng thêm trước khi nhắc que ra.\n\n",
+        "bbox_px": [
+          168,
+          924,
+          1134,
+          971
+        ]
+      },
+      {
+        "text": "Ghi cả khối lượng và thể tích với đơn vị phù hợp.\n\n",
+        "bbox_px": [
+          170,
+          1120,
+          1079,
+          1166
+        ]
+      },
+      {
+        "text": "Giải thích vì sao cần đo riêng phần nước chiếm chỗ bởi que.\n",
+        "bbox_px": [
+          170,
+          1315,
+          1293,
+          1362
+        ]
+      },
+      {
+        "text": "Phiếu quan sát 08\n",
+        "bbox_px": [
+          170,
+          2231,
+          432,
+          2267
+        ]
+      }
+    ]
+  }
+}

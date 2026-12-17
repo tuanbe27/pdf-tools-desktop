@@ -1,0 +1,409 @@
+{
+  "schema": 1,
+  "group": "tcvn3",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 2,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 3,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 4,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 5,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 6,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 7,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 8,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "ĐỘ LỆCH CỦA THƯỚC",
+      "actual": "ĐỘ LỆCH CỦA THƯỚC",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Ước lượng độ rộng của vết phấn theo vạch chia.",
+      "actual": "Ước lượng độ rộng của vết phấn theo vạch chia.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Đặt đầu thước ở mép trái rồi đọc đến mép phải.",
+      "actual": "Đặt đầu thước ở mép trái rồi đọc đến mép phải.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:4",
+      "type": "text",
+      "expected": "Thử đo lại khi thước bị nghiêng về phía bảng.",
+      "actual": "Thử đo lại khi thước bị nghiêng về phía bảng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "CHÙM SÁNG HẸP",
+      "actual": "CHÙM SÁNG HẸP",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:2",
+      "type": "text",
+      "expected": "Đưa tấm bìa có khe nhỏ đến gần ngọn đèn.",
+      "actual": "Đưa tấm bìa có khe nhỏ đến gần ngọn đèn.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:3",
+      "type": "text",
+      "expected": "Nhận xét bề rộng vệt sáng ở hai đầu hành lang.",
+      "actual": "Nhận xét bề rộng vệt sáng ở hai đầu hành lang.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:4",
+      "type": "text",
+      "expected": "Nếu dời màn hứng ra xa thì vệt sáng đổi thế nào?",
+      "actual": "Nếu dời màn hứng ra xa thì vệt sáng đổi thế nào?",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "ĐƯỜNG ĐI CỦA NƯỚC",
+      "actual": "ĐƯỜNG ĐI CỦA NƯỚC",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Rót nước chậm vào cốc hẹp đặt trên mặt phẳng.",
+      "actual": "Rót nước chậm vào cốc hẹp đặt trên mặt phẳng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Đánh dấu mực nước mới sau mỗi lượt rót.",
+      "actual": "Đánh dấu mực nước mới sau mỗi lượt rót.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:4",
+      "type": "text",
+      "expected": "Hãy so độ chênh giữa hai dấu liên tiếp.",
+      "actual": "Hãy so độ chênh giữa hai dấu liên tiếp.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "HÌNH VUÔNG LỆCH GÓC",
+      "actual": "HÌNH VUÔNG LỆCH GÓC",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Vẽ hình vuông lên giấy rồi gấp qua hai đỉnh đối diện.",
+      "actual": "Vẽ hình vuông lên giấy rồi gấp qua hai đỉnh đối diện.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "Mở tờ giấy và nhận xét độ dài hai đoạn vừa tạo.",
+      "actual": "Mở tờ giấy và nhận xét độ dài hai đoạn vừa tạo.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:4",
+      "type": "text",
+      "expected": "Đổi vị trí góc gấp nhưng giữ nguyên cạnh.",
+      "actual": "Đổi vị trí góc gấp nhưng giữ nguyên cạnh.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:1",
+      "type": "text",
+      "expected": "KHE HỞ GIỮA HAI TẤM",
+      "actual": "KHE HỞ GIỮA HAI TẤM",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:2",
+      "type": "text",
+      "expected": "Luồn dải giấy mỏng vào khe giữa hai miếng gỗ.",
+      "actual": "Luồn dải giấy mỏng vào khe giữa hai miếng gỗ.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:3",
+      "type": "text",
+      "expected": "Thêm từng lớp giấy đến khi dải giấy không lọt.",
+      "actual": "Thêm từng lớp giấy đến khi dải giấy không lọt.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:4",
+      "type": "text",
+      "expected": "Giải thích vì sao không được đẩy quá mạnh.",
+      "actual": "Giải thích vì sao không được đẩy quá mạnh.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:1",
+      "type": "text",
+      "expected": "ĐIỂM TỰA CỦA THANH",
+      "actual": "ĐIỂM TỰA CỦA THANH",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:2",
+      "type": "text",
+      "expected": "Đặt vật nhẹ ở một đầu và giữ yên thanh ngang.",
+      "actual": "Đặt vật nhẹ ở một đầu và giữ yên thanh ngang.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:3",
+      "type": "text",
+      "expected": "Dịch điểm tựa về phía đầu thanh có vật nặng.",
+      "actual": "Dịch điểm tựa về phía đầu thanh có vật nặng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:4",
+      "type": "text",
+      "expected": "Bỏ tay ra rồi nhận xét đầu nào hạ xuống.",
+      "actual": "Bỏ tay ra rồi nhận xét đầu nào hạ xuống.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:1",
+      "type": "text",
+      "expected": "VẠCH MÀU TRÊN ĐĨA",
+      "actual": "VẠCH MÀU TRÊN ĐĨA",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:2",
+      "type": "text",
+      "expected": "Đánh dấu một vạch đỏ sát viền của chiếc đĩa.",
+      "actual": "Đánh dấu một vạch đỏ sát viền của chiếc đĩa.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:3",
+      "type": "text",
+      "expected": "Quay đĩa đều và đếm số lần vạch đi ngang mắt.",
+      "actual": "Quay đĩa đều và đếm số lần vạch đi ngang mắt.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:4",
+      "type": "text",
+      "expected": "Đổi sang đĩa rộng hơn và lặp lại phép thử.",
+      "actual": "Đổi sang đĩa rộng hơn và lặp lại phép thử.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:1",
+      "type": "text",
+      "expected": "MẶT GƯƠNG ĐẶT THẤP",
+      "actual": "MẶT GƯƠNG ĐẶT THẤP",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:2",
+      "type": "text",
+      "expected": "Đặt gương sát sàn và hướng mặt gương về phía cửa.",
+      "actual": "Đặt gương sát sàn và hướng mặt gương về phía cửa.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:3",
+      "type": "text",
+      "expected": "Hạ thấp mắt cho đến khi nhìn rõ mép cửa.",
+      "actual": "Hạ thấp mắt cho đến khi nhìn rõ mép cửa.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:4",
+      "type": "text",
+      "expected": "Ghi độ cao mắt và khoảng cách đến gương.",
+      "actual": "Ghi độ cao mắt và khoảng cách đến gương.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    }
+  ],
+  "page_source": {
+    "correct": 8,
+    "total": 8,
+    "pct": 100.0,
+    "wilson95_pct": [
+      67.5592,
+      100.0
+    ]
+  },
+  "text_exact": {
+    "correct": 32,
+    "total": 32,
+    "pct": 100.0,
+    "wilson95_pct": [
+      89.2821,
+      100.0
+    ]
+  },
+  "text_cer": {
+    "edits": 0,
+    "chars": 1195,
+    "pct": 0.0
+  },
+  "unmatched_text_outputs": 0,
+  "text_error_groups": {},
+  "reading_order": {
+    "text_positions_correct": 32,
+    "text_positions_total": 32,
+    "all_positions_correct": 32,
+    "all_positions_total": 32,
+    "pairs_correct": 48,
+    "pairs_total": 48
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    },
+    "recall": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    }
+  },
+  "formula_token_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_raw_outputs": 0,
+  "formula_error_groups": {},
+  "formula_meaning_review": {
+    "confirmed_changes": 0,
+    "reviewed_nonmatches": 0,
+    "nonmatches_unreviewed": [],
+    "categories": {}
+  },
+  "input_sha256": {
+    "expected": "d6fca8176157f158c08be5495225bbb2fe211655b2c5e86823955a5f0efe19df",
+    "actual": "5fe87eee3f9d5993917ebc00dfdbaf78303524be84211af62ec656f2aef1ce41",
+    "meaning_review": null
+  }
+}

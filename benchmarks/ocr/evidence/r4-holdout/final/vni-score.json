@@ -1,0 +1,409 @@
+{
+  "schema": 1,
+  "group": "vni",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 2,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 3,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 4,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 5,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 6,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 7,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    },
+    {
+      "page": 8,
+      "expected_source": "text-layer-converted",
+      "actual_source": "text-layer-converted"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "ĐƯỜNG GẤP TRÊN BẢN ĐỒ",
+      "actual": "ĐƯỜNG GẤP TRÊN BẢN ĐỒ",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Gập góc bản đồ sao cho hai mép dọc trùng nhau.",
+      "actual": "Gập góc bản đồ sao cho hai mép dọc trùng nhau.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Mở bản đồ và tìm điểm nằm giữa nếp gấp mới.",
+      "actual": "Mở bản đồ và tìm điểm nằm giữa nếp gấp mới.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:4",
+      "type": "text",
+      "expected": "Hãy đánh dấu vị trí đó bằng bút chì mềm.",
+      "actual": "Hãy đánh dấu vị trí đó bằng bút chì mềm.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "BỀ MẶT CỦA VIÊN SỎI",
+      "actual": "BỀ MẶT CỦA VIÊN SỎI",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:2",
+      "type": "text",
+      "expected": "Thả viên sỏi vào bình chia độ có sẵn nước.",
+      "actual": "Thả viên sỏi vào bình chia độ có sẵn nước.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:3",
+      "type": "text",
+      "expected": "Đọc vạch mới khi mặt nước đã đứng yên.",
+      "actual": "Đọc vạch mới khi mặt nước đã đứng yên.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:4",
+      "type": "text",
+      "expected": "Lấy sỏi ra và đối chiếu với vạch ban đầu.",
+      "actual": "Lấy sỏi ra và đối chiếu với vạch ban đầu.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "SỢI DÂY DƯỚI ÁNH NẮNG",
+      "actual": "SỢI DÂY DƯỚI ÁNH NẮNG",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Căng một sợi dây giữa hai cọc thấp trên sân.",
+      "actual": "Căng một sợi dây giữa hai cọc thấp trên sân.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Đo bóng của dây trước khi đổi chiều của cọc.",
+      "actual": "Đo bóng của dây trước khi đổi chiều của cọc.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:4",
+      "type": "text",
+      "expected": "Lặp lại vào buổi chiều và so hai kết quả.",
+      "actual": "Lặp lại vào buổi chiều và so hai kết quả.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "ĐỘ DỐC CỦA MÁNG GỖ",
+      "actual": "ĐỘ DỐC CỦA MÁNG GỖ",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Nâng một đầu máng lên cao hơn đầu còn lại.",
+      "actual": "Nâng một đầu máng lên cao hơn đầu còn lại.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "Đặt viên bi sát mép trên rồi buông nhẹ tay.",
+      "actual": "Đặt viên bi sát mép trên rồi buông nhẹ tay.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:4",
+      "type": "text",
+      "expected": "Giữ nguyên viên bi khi tăng độ dốc của máng.",
+      "actual": "Giữ nguyên viên bi khi tăng độ dốc của máng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:1",
+      "type": "text",
+      "expected": "HỘP GIẤY VÀ QUẢ CẦU",
+      "actual": "HỘP GIẤY VÀ QUẢ CẦU",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:2",
+      "type": "text",
+      "expected": "Đặt quả cầu giấy giữa đáy hộp không có nắp.",
+      "actual": "Đặt quả cầu giấy giữa đáy hộp không có nắp.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:3",
+      "type": "text",
+      "expected": "Đẩy hộp về phía trước bằng hai ngón tay.",
+      "actual": "Đẩy hộp về phía trước bằng hai ngón tay.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:4",
+      "type": "text",
+      "expected": "Nhận xét quả cầu dịch theo hướng nào.",
+      "actual": "Nhận xét quả cầu dịch theo hướng nào.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:1",
+      "type": "text",
+      "expected": "KHOẢNG TRỐNG DƯỚI CẦU",
+      "actual": "KHOẢNG TRỐNG DƯỚI CẦU",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:2",
+      "type": "text",
+      "expected": "Đo khoảng trống từ mặt nước tới đáy cây cầu.",
+      "actual": "Đo khoảng trống từ mặt nước tới đáy cây cầu.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:3",
+      "type": "text",
+      "expected": "Đổi vị trí thước nhưng không chạm mặt nước.",
+      "actual": "Đổi vị trí thước nhưng không chạm mặt nước.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:4",
+      "type": "text",
+      "expected": "Giải thích kết quả khi thước không thẳng đứng.",
+      "actual": "Giải thích kết quả khi thước không thẳng đứng.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:1",
+      "type": "text",
+      "expected": "ĐƯỜNG VIỀN CỦA LÁ",
+      "actual": "ĐƯỜNG VIỀN CỦA LÁ",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:2",
+      "type": "text",
+      "expected": "Trải chiếc lá lên giấy ô vuông rồi đồ lại mép.",
+      "actual": "Trải chiếc lá lên giấy ô vuông rồi đồ lại mép.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:3",
+      "type": "text",
+      "expected": "Đếm riêng những ô mà viền lá đi qua.",
+      "actual": "Đếm riêng những ô mà viền lá đi qua.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:4",
+      "type": "text",
+      "expected": "So kết quả khi đổi sang tờ giấy ô nhỏ hơn.",
+      "actual": "So kết quả khi đổi sang tờ giấy ô nhỏ hơn.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:1",
+      "type": "text",
+      "expected": "HƠI NƯỚC BÁM TRÊN NẮP",
+      "actual": "HƠI NƯỚC BÁM TRÊN NẮP",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:2",
+      "type": "text",
+      "expected": "Úp nắp trong lên miệng bình có nước ấm.",
+      "actual": "Úp nắp trong lên miệng bình có nước ấm.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:3",
+      "type": "text",
+      "expected": "Đợi một lát rồi quan sát giọt nước xuất hiện.",
+      "actual": "Đợi một lát rồi quan sát giọt nước xuất hiện.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:4",
+      "type": "text",
+      "expected": "Dự đoán điều gì xảy ra khi nắp nóng hơn.",
+      "actual": "Dự đoán điều gì xảy ra khi nắp nóng hơn.",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    }
+  ],
+  "page_source": {
+    "correct": 8,
+    "total": 8,
+    "pct": 100.0,
+    "wilson95_pct": [
+      67.5592,
+      100.0
+    ]
+  },
+  "text_exact": {
+    "correct": 32,
+    "total": 32,
+    "pct": 100.0,
+    "wilson95_pct": [
+      89.2821,
+      100.0
+    ]
+  },
+  "text_cer": {
+    "edits": 0,
+    "chars": 1166,
+    "pct": 0.0
+  },
+  "unmatched_text_outputs": 0,
+  "text_error_groups": {},
+  "reading_order": {
+    "text_positions_correct": 32,
+    "text_positions_total": 32,
+    "all_positions_correct": 32,
+    "all_positions_total": 32,
+    "pairs_correct": 48,
+    "pairs_total": 48
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    },
+    "recall": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    }
+  },
+  "formula_token_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_raw_outputs": 0,
+  "formula_error_groups": {},
+  "formula_meaning_review": {
+    "confirmed_changes": 0,
+    "reviewed_nonmatches": 0,
+    "nonmatches_unreviewed": [],
+    "categories": {}
+  },
+  "input_sha256": {
+    "expected": "d6fca8176157f158c08be5495225bbb2fe211655b2c5e86823955a5f0efe19df",
+    "actual": "140fa60a107ccdbcedce59b078b30749d45d2064a189ba1cbceaecb550e527bb",
+    "meaning_review": null
+  }
+}

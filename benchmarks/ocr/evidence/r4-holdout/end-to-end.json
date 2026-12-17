@@ -1,0 +1,26 @@
+{
+  "formula": {
+    "available_ram_bytes": 1955577856,
+    "skipped": "RAM below 2 GiB before the single formula launch"
+  },
+  "layout": {
+    "elapsed_ms": 10588.52809999371,
+    "exit_code": 0
+  },
+  "scan": {
+    "elapsed_ms": 8210.466900025494,
+    "exit_code": 0
+  },
+  "tcvn3": {
+    "elapsed_ms": 37.485199980437756,
+    "exit_code": 0
+  },
+  "unicode": {
+    "elapsed_ms": 2266.371999983676,
+    "exit_code": 0
+  },
+  "vni": {
+    "elapsed_ms": 36.00790002383292,
+    "exit_code": 0
+  }
+}

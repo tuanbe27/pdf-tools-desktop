@@ -1,0 +1,674 @@
+{
+  "schema": 1,
+  "group": "scan",
+  "pages": [
+    {
+      "page": 1,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 2,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 3,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 4,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 5,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 6,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 7,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    },
+    {
+      "page": 8,
+      "expected_source": "ocr-text",
+      "actual_source": "ocr-text"
+    }
+  ],
+  "cases": [
+    {
+      "id": "1:1",
+      "type": "text",
+      "expected": "Tách cát khỏi nước đục",
+      "actual": "Tách cát khỏi nước đục\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:2",
+      "type": "text",
+      "expected": "Chuẩn bị một phễu nhỏ, giấy lọc và hai cốc có nhãn.",
+      "actual": "Chuẩn bị một phễu nhỏ, giấy lọc và hai cốc có nhãn.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:3",
+      "type": "text",
+      "expected": "Khuấy cốc nước lẫn cát, rồi rót chậm vào phễu.",
+      "actual": "Khuầấy cốc nước lẫn cát, rồi rót chậm vào phễu.\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "1:4",
+      "type": "text",
+      "expected": "Không để mực nước vượt mép của giấy lọc.",
+      "actual": "Không để mực nước vượt mép của giấy lọc.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:5",
+      "type": "text",
+      "expected": "Mô tả vật còn lại trên giấy và nước đi qua phễu.",
+      "actual": "Mô tả vật còn lại trên giấy và nước đi qua phễu.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:6",
+      "type": "text",
+      "expected": "Nêu lí do một phần bột mịn vẫn có thể đi qua.",
+      "actual": "Nêu lí do một phần bột mịn vẫn có thể đi qua.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "1:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 01",
+      "actual": "Phiều quan sát 01\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "2:1",
+      "type": "text",
+      "expected": "Thử cân bằng với thước",
+      "actual": "Thử cân băng với thước\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "2:2",
+      "type": "text",
+      "expected": "Đặt tâm thước lên trên một giá hẹp có mặt phẳng.",
+      "actual": "Đặt tâm thước lên trên một giá hẹp có mặt phẳng.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:3",
+      "type": "text",
+      "expected": "Treo hai túi hạt ở gần hai đầu thước.",
+      "actual": "Treo hai túi hạt ở gần hai đầu thước.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:4",
+      "type": "text",
+      "expected": "Thêm hạt từng ít một đến khi hai đầu ngang nhau.",
+      "actual": "Thêm hạt từng ít một đến khi hai đầu ngang nhau.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:5",
+      "type": "text",
+      "expected": "Ghi lại khoảng cách của các túi tới tâm thước.",
+      "actual": "Ghi lại khoảng cách của các túi tới tâm thước.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:6",
+      "type": "text",
+      "expected": "Giải thích vì sao số hạt hai bên không nhất thiết bằng nhau.",
+      "actual": "Giải thích vì sao số hạt hai bên không nhất thiết bằng nhau.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "2:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 02",
+      "actual": "Phiếu quan sát 02\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:1",
+      "type": "text",
+      "expected": "Độ mở của chiếc kẹp",
+      "actual": "Độ mở của chiêc kẹp\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "3:2",
+      "type": "text",
+      "expected": "Dùng giấy kẻ ô để đánh dấu độ mở ban đầu của kẹp.",
+      "actual": "Dùng giấy kẻ ô để đánh dầu độ mở ban đầu của kẹp.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "3:3",
+      "type": "text",
+      "expected": "Bóp nhẹ hai tay cầm và đọc số ô giữa hai đầu kẹp.",
+      "actual": "Bóp nhẹ hai tay cầm và đọc số ô giữa hai đầu kẹp.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:4",
+      "type": "text",
+      "expected": "Lặp lại ba lần với cùng một vị trí đặt ngón tay.",
+      "actual": "Lặp lại ba lằn với cùng một vị trí đặt ngón tay.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "3:5",
+      "type": "text",
+      "expected": "Khoanh tròn số đo lớn nhất nhưng đừng bỏ hai số còn lại.",
+      "actual": "Khoanh tròn số đo lớn nhất nhưng đừng bỏ hai số còn lại.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:6",
+      "type": "text",
+      "expected": "Đề xuất một cách đo không cần nhìn trực tiếp vào đầu kẹp.",
+      "actual": "Đề xuất một cách đo không cần nhìn trực tiếp vào đầu kẹp.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "3:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 03",
+      "actual": "Phiều quan sát 03\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "4:1",
+      "type": "text",
+      "expected": "Vẽ đường đi khi trời mưa",
+      "actual": "Vẽ đường đi khi trời mưa\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:2",
+      "type": "text",
+      "expected": "Trên tấm bìa dốc, chấm một giọt nước gần cạnh trên.",
+      "actual": "Trên tấm bìa dốc, chấm một giọt nước gần cạnh trên.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:3",
+      "type": "text",
+      "expected": "Đánh dấu nơi giọt dừng lại trước khi bìa khô.",
+      "actual": "Đánh dầu nơi giọt dừng lại trước khi bìa khô.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "4:4",
+      "type": "text",
+      "expected": "Đổi góc của tấm bìa và tiếp tục với một giọt cùng cỡ.",
+      "actual": "Đồi góc của tắm bìa và tiếp tục với một giọt cùng cỡ.\n\n",
+      "exact": false,
+      "edits": 2,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "4:5",
+      "type": "text",
+      "expected": "Mô tả vị trí giọt dừng theo chiều nghiêng của bìa.",
+      "actual": "Mô tả vị trí giọt dừng theo chiều nghiêng của bìa.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "4:6",
+      "type": "text",
+      "expected": "Giữ giấy thấm ở cạnh dưới để nước không tràn xuống bàn.",
+      "actual": "Giữ giấy thắm ở cạnh dưới để nước không tràn xuống bàn.\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "4:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 04",
+      "actual": "Phiếu quan sát 04\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:1",
+      "type": "text",
+      "expected": "Đếm lượt dao động",
+      "actual": "Đêm lượt dao động\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "5:2",
+      "type": "text",
+      "expected": "Treo một vòng kim loại nhỏ vào sợi chỉ mềm.",
+      "actual": "Treo một vòng kim loại nhỏ vào sợi chỉ mềm.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:3",
+      "type": "text",
+      "expected": "Kéo vòng ra khỏi vị trí nghỉ một đoạn vừa đủ.",
+      "actual": "Kéo vòng ra khỏi vị trí nghỉ một đoạn vừa đủ.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:4",
+      "type": "text",
+      "expected": "Thả tay không đẩy và đếm khi vòng trở lại đúng mốc.",
+      "actual": "Thả tay không đẩy và đếm khi vòng trở lại đúng móc.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "5:5",
+      "type": "text",
+      "expected": "Cần đo nhiều lượt để giảm ảnh hưởng của thao tác bấm giờ.",
+      "actual": "Cần đo nhiều lượt để giảm ảnh hưởng của thao tác bắm giờ.\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "5:6",
+      "type": "text",
+      "expected": "Thử đổi chiều dài sợi chỉ rồi viết lại số đo mới.",
+      "actual": "Thử đổi chiều dài sợi chỉ rồi viết lại số đo mới.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "5:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 05",
+      "actual": "Phiều quan sát 05\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "6:1",
+      "type": "text",
+      "expected": "Vạch chia trên cốc đo",
+      "actual": "Vạch chia trên côc đo\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "6:2",
+      "type": "text",
+      "expected": "Đặt cốc đo rỗng trên mặt bàn phẳng.",
+      "actual": "Đặt cốc đo rỗng trên mặt bàn phẳng.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:3",
+      "type": "text",
+      "expected": "Rót nước đến ngay dưới một vạch chia rồi dừng.",
+      "actual": "Rót nước đến ngay dưới một vạch chia rồi dừng.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:4",
+      "type": "text",
+      "expected": "Hạ mắt xuống ngang mặt nước và nhìn phần lõm ở giữa.",
+      "actual": "Hạ mắt xuống ngang mặt nước và nhìn phần lõm ở giữa.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:5",
+      "type": "text",
+      "expected": "Đọc và ghi lại thể tích, kèm đơn vị trên thành cốc.",
+      "actual": "Đọc và ghi lại thể tích, kèm đơn vị trên thành cóc.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "6:6",
+      "type": "text",
+      "expected": "So sánh với số đọc khi nhìn chếch từ trên xuống.",
+      "actual": "So sánh với số đọc khi nhìn chếch từ trên xuống.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "6:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 06",
+      "actual": "Phiếu quan sát 06\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:1",
+      "type": "text",
+      "expected": "Nhận ra tiếng vang ngắn",
+      "actual": "Nhận ra tiêng vang ngăn\n\n",
+      "exact": false,
+      "edits": 2,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "7:2",
+      "type": "text",
+      "expected": "Đứng cách tấm vách phẳng một khoảng đã biết.",
+      "actual": "Đứng cách tấm vách phẳng một khoảng đã biết.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:3",
+      "type": "text",
+      "expected": "Vỗ tay một lần; nghe tiếng trở lại sau tiếng đầu.",
+      "actual": "Vỗ tay một lằn; nghe tiếng trở lại sau tiếng đầu.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "7:4",
+      "type": "text",
+      "expected": "Bước xa thêm rồi thử lại ở chỗ không có người qua lại.",
+      "actual": "Bước xa thêm rồi thử lại ở chỗ không có người qua lại.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:5",
+      "type": "text",
+      "expected": "Mô tả thay đổi về khoảng ngắt giữa hai tiếng nghe được.",
+      "actual": "Mô tả thay đồi về khoảng ngắt giữa hai tiếng nghe được.\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "7:6",
+      "type": "text",
+      "expected": "Trao đổi xem tai có dễ tách hai tiếng ở cả hai vị trí.",
+      "actual": "Trao đổi xem tai có dễ tách hai tiếng ở cả hai vị trí.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "7:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 07",
+      "actual": "Phiều quan sát 07\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "8:1",
+      "type": "text",
+      "expected": "Mẫu khối lượng riêng",
+      "actual": "Mẫu khôi lượng riêng\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "8:2",
+      "type": "text",
+      "expected": "Cân một khối sáp nhỏ đã được lau khô.",
+      "actual": "Cân một khói sáp nhỏ đã được lau khô.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "8:3",
+      "type": "text",
+      "expected": "Nhấn khối sáp dưới nước bằng một que mảnh.",
+      "actual": "Nhấn khối sáp dưới nước bằng một que mảnh.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:4",
+      "type": "text",
+      "expected": "Đọc thể tích nước dâng thêm trước khi nhấc que ra.",
+      "actual": "Đọc thể tích nước dâng thêm trước khi nhắc que ra.\n\n",
+      "exact": false,
+      "edits": 1,
+      "error_groups": [
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "8:5",
+      "type": "text",
+      "expected": "Ghi cả khối lượng và thể tích với đơn vị phù hợp.",
+      "actual": "Ghi cả khối lượng và thể tích với đơn vị phù hợp.\n\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:6",
+      "type": "text",
+      "expected": "Giải thích vì sao cần đo riêng phần nước chiếm chỗ bởi que.",
+      "actual": "Giải thích vì sao cần đo riêng phần nước chiếm chỗ bởi que.\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    },
+    {
+      "id": "8:7",
+      "type": "text",
+      "expected": "Phiếu quan sát 08",
+      "actual": "Phiếu quan sát 08\n",
+      "exact": true,
+      "edits": 0,
+      "error_groups": []
+    }
+  ],
+  "page_source": {
+    "correct": 8,
+    "total": 8,
+    "pct": 100.0,
+    "wilson95_pct": [
+      67.5592,
+      100.0
+    ]
+  },
+  "text_exact": {
+    "correct": 33,
+    "total": 56,
+    "pct": 58.9286,
+    "wilson95_pct": [
+      45.8776,
+      70.8332
+    ]
+  },
+  "text_cer": {
+    "edits": 25,
+    "chars": 2256,
+    "pct": 1.1082
+  },
+  "unmatched_text_outputs": 0,
+  "text_error_groups": {
+    "other": 1,
+    "vietnamese_diacritics": 22
+  },
+  "reading_order": {
+    "text_positions_correct": 56,
+    "text_positions_total": 56,
+    "all_positions_correct": 56,
+    "all_positions_total": 56,
+    "pairs_correct": 168,
+    "pairs_total": 168
+  },
+  "formula_detection": {
+    "min_iou": 0.5,
+    "precision": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    },
+    "recall": {
+      "correct": 0,
+      "total": 0,
+      "pct": null,
+      "wilson95_pct": null
+    }
+  },
+  "formula_token_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_safe_normalized_exact": {
+    "correct": 0,
+    "total": 0,
+    "pct": null,
+    "wilson95_pct": null
+  },
+  "formula_raw_outputs": 0,
+  "formula_error_groups": {},
+  "formula_meaning_review": {
+    "confirmed_changes": 0,
+    "reviewed_nonmatches": 0,
+    "nonmatches_unreviewed": [],
+    "categories": {}
+  },
+  "input_sha256": {
+    "expected": "56849566b1a802b017f37fa67d6704b17c27496442182293654c4d0b9129fea6",
+    "actual": "f465bd0cb5d6301e248a6448a17c101b3a547a6edaf668411c8063ed7a32bd4c",
+    "meaning_review": null
+  }
+}

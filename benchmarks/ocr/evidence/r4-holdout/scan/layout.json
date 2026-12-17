@@ -1,0 +1,1304 @@
+{
+  "pages": [
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 1,
+      "regions": [
+        {
+          "bbox_pt": [
+            56.0,
+            77.0,
+            297.0,
+            97.33333333333333
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0001",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Tách cát khỏi nước đục\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.33333333333333,
+            178.33333333333334,
+            379.66666666666663,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0002",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Chuẩn bị một phễu nhỏ, giấy lọc và hai cốc có nhãn.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            243.33333333333331,
+            349.33333333333337,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0003",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Khuầấy cốc nước lẫn cát, rồi rót chậm vào phễu.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            308.33333333333337,
+            330.0,
+            324.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0004",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Không để mực nước vượt mép của giấy lọc.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            373.3333333333333,
+            350.6666666666667,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0005",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Mô tả vật còn lại trên giấy và nước đi qua phễu.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            438.33333333333337,
+            337.0,
+            453.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0006",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Nêu lí do một phần bột mịn vẫn có thể đi qua.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            142.66666666666669,
+            756.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0001-text-0007",
+          "image": "ocr-inputs/p0001-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiều quan sát 01\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            594.9986572265625,
+            842.0
+          ],
+          "id": "p0001-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 2,
+      "regions": [
+        {
+          "bbox_pt": [
+            56.33333333333333,
+            77.33333333333334,
+            304.3333333333333,
+            99.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0001",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Thử cân băng với thước\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            178.0,
+            364.6666666666667,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0002",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đặt tâm thước lên trên một giá hẹp có mặt phẳng.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            243.00000000000003,
+            283.0,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0003",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Treo hai túi hạt ở gần hai đầu thước.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            308.33333333333337,
+            366.0,
+            323.66666666666663
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0004",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Thêm hạt từng ít một đến khi hai đầu ngang nhau.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            375.0,
+            340.66666666666663,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0005",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Ghi lại khoảng cách của các túi tới tâm thước.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            438.33333333333337,
+            424.33333333333337,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0006",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Giải thích vì sao số hạt hai bên không nhất thiết bằng nhau.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            755.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0002-text-0007",
+          "image": "ocr-inputs/p0002-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiếu quan sát 02\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.007080078125,
+            594.9952392578125,
+            842.0
+          ],
+          "id": "p0002-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 3,
+      "regions": [
+        {
+          "bbox_pt": [
+            55.666666666666664,
+            77.0,
+            272.0,
+            98.33333333333334
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0001",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Độ mở của chiêc kẹp\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            178.33333333333334,
+            385.33333333333337,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0002",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Dùng giấy kẻ ô để đánh dầu độ mở ban đầu của kẹp.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            243.33333333333331,
+            369.6666666666667,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0003",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Bóp nhẹ hai tay cầm và đọc số ô giữa hai đầu kẹp.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            308.33333333333337,
+            337.3333333333333,
+            324.33333333333337
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0004",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Lặp lại ba lằn với cùng một vị trí đặt ngón tay.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            373.3333333333333,
+            414.0,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0005",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Khoanh tròn số đo lớn nhất nhưng đừng bỏ hai số còn lại.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            55.666666666666664,
+            438.33333333333337,
+            422.0,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0006",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đề xuất một cách đo không cần nhìn trực tiếp vào đầu kẹp.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            756.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0003-text-0007",
+          "image": "ocr-inputs/p0003-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiều quan sát 03\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            594.9986572265625,
+            842.0
+          ],
+          "id": "p0003-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 4,
+      "regions": [
+        {
+          "bbox_pt": [
+            56.0,
+            77.33333333333334,
+            312.6666666666667,
+            99.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0001",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Vẽ đường đi khi trời mưa\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            178.0,
+            386.6666666666667,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0002",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Trên tấm bìa dốc, chấm một giọt nước gần cạnh trên.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            243.00000000000003,
+            333.6666666666667,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0003",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đánh dầu nơi giọt dừng lại trước khi bìa khô.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            308.0,
+            381.6666666666667,
+            323.66666666666663
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0004",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đồi góc của tắm bìa và tiếp tục với một giọt cùng cỡ.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            373.3333333333333,
+            358.66666666666663,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0005",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Mô tả vị trí giọt dừng theo chiều nghiêng của bìa.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            438.33333333333337,
+            423.0,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0006",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Giữ giấy thắm ở cạnh dưới để nước không tràn xuống bàn.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            755.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0004-text-0007",
+          "image": "ocr-inputs/p0004-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiếu quan sát 04\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.007080078125,
+            594.9952392578125,
+            842.0
+          ],
+          "id": "p0004-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 5,
+      "regions": [
+        {
+          "bbox_pt": [
+            55.666666666666664,
+            77.0,
+            253.66666666666666,
+            98.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0001",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đêm lượt dao động\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            178.33333333333334,
+            334.0,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0002",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Treo một vòng kim loại nhỏ vào sợi chỉ mềm.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            245.00000000000003,
+            334.0,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0003",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Kéo vòng ra khỏi vị trí nghỉ một đoạn vừa đủ.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            308.33333333333337,
+            384.33333333333337,
+            324.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0004",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Thả tay không đẩy và đếm khi vòng trở lại đúng móc.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.33333333333333,
+            373.3333333333333,
+            433.0,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0005",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Cần đo nhiều lượt để giảm ảnh hưởng của thao tác bắm giờ.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            438.33333333333337,
+            340.66666666666663,
+            453.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0006",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Thử đổi chiều dài sợi chỉ rồi viết lại số đo mới.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            756.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0005-text-0007",
+          "image": "ocr-inputs/p0005-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiều quan sát 05\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            594.9986572265625,
+            842.0
+          ],
+          "id": "p0005-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 6,
+      "regions": [
+        {
+          "bbox_pt": [
+            56.0,
+            77.33333333333334,
+            276.0,
+            97.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0001",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Vạch chia trên côc đo\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            178.0,
+            282.66666666666663,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0002",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đặt cốc đo rỗng trên mặt bàn phẳng.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            57.00000000000001,
+            243.00000000000003,
+            358.66666666666663,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0003",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Rót nước đến ngay dưới một vạch chia rồi dừng.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            57.00000000000001,
+            308.33333333333337,
+            409.0,
+            323.66666666666663
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0004",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Hạ mắt xuống ngang mặt nước và nhìn phần lõm ở giữa.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            373.3333333333333,
+            361.66666666666663,
+            389.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0005",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc và ghi lại thể tích, kèm đơn vị trên thành cóc.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.33333333333333,
+            438.33333333333337,
+            359.3333333333333,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0006",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "So sánh với số đọc khi nhìn chếch từ trên xuống.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            755.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0006-text-0007",
+          "image": "ocr-inputs/p0006-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiếu quan sát 06\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.007080078125,
+            594.9952392578125,
+            842.0
+          ],
+          "id": "p0006-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 7,
+      "regions": [
+        {
+          "bbox_pt": [
+            57.333333333333336,
+            77.0,
+            306.3333333333333,
+            98.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0001",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Nhận ra tiêng vang ngăn\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            55.666666666666664,
+            178.33333333333334,
+            353.3333333333333,
+            194.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0002",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đứng cách tấm vách phẳng một khoảng đã biết.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            243.33333333333331,
+            348.6666666666667,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0003",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Vỗ tay một lằn; nghe tiếng trở lại sau tiếng đầu.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            308.33333333333337,
+            395.66666666666663,
+            324.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0004",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Bước xa thêm rồi thử lại ở chỗ không có người qua lại.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            373.3333333333333,
+            407.3333333333333,
+            389.3333333333333
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0005",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Mô tả thay đồi về khoảng ngắt giữa hai tiếng nghe được.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            438.33333333333337,
+            368.6666666666667,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0006",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Trao đổi xem tai có dễ tách hai tiếng ở cả hai vị trí.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            756.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0007-text-0007",
+          "image": "ocr-inputs/p0007-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiều quan sát 07\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.0,
+            594.9986572265625,
+            842.0
+          ],
+          "id": "p0007-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    },
+    {
+      "height_pt": 842.0,
+      "lines": [],
+      "page": 8,
+      "regions": [
+        {
+          "bbox_pt": [
+            57.333333333333336,
+            77.33333333333334,
+            272.66666666666663,
+            99.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0001",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Mẫu khôi lượng riêng\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.33333333333333,
+            178.0,
+            300.3333333333333,
+            193.66666666666666
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0002",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Cân một khói sáp nhỏ đã được lau khô.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            243.00000000000003,
+            347.0,
+            258.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0003",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Nhấn khối sáp dưới nước bằng một que mảnh.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.0,
+            308.0,
+            378.0,
+            323.66666666666663
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0004",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Đọc thể tích nước dâng thêm trước khi nhắc que ra.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            373.3333333333333,
+            359.66666666666663,
+            388.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0005",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Ghi cả khối lượng và thể tích với đơn vị phù hợp.\n\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            438.33333333333337,
+            431.0,
+            454.0
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0006",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Giải thích vì sao cần đo riêng phần nước chiếm chỗ bởi que.\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            56.666666666666664,
+            743.6666666666666,
+            144.0,
+            755.6666666666667
+          ],
+          "crop_bbox_pt": [
+            0.0,
+            0.0,
+            595.0,
+            842.0
+          ],
+          "id": "p0008-text-0007",
+          "image": "ocr-inputs/p0008-text-0001.png",
+          "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+          "source": "ocr-text",
+          "text": "Phiếu quan sát 08\n",
+          "type": "text"
+        },
+        {
+          "bbox_pt": [
+            0.0,
+            0.007080078125,
+            594.9952392578125,
+            842.0
+          ],
+          "id": "p0008-image-0008",
+          "routing_reason": "Ảnh XObject trong PDF; không chạy OCR chữ trên hình minh họa.",
+          "source": "image",
+          "type": "image"
+        }
+      ],
+      "routing_reason": "Không có lớp chữ dùng được; OCR toàn trang offline.",
+      "source": "ocr-text",
+      "width_pt": 595.0
+    }
+  ],
+  "render_dpi": 144,
+  "schema": 2,
+  "source_sha256": "d6eac95dea5fd51268045dbf7453daa302da1230f3d98de6d1348ec1f953b44b",
+  "units": "pt-top-left"
+}
