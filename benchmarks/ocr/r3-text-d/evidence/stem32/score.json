@@ -1,0 +1,592 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "text",
+  "groups": {
+    "text/clear": {
+      "n": 16,
+      "exact": 0,
+      "wrong": 16,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 2,
+        "superscript_subscript": 0,
+        "unit": 1,
+        "decimal": 0,
+        "whitespace": 3,
+        "vietnamese_diacritics": 2,
+        "other": 16
+      },
+      "normalized_error_groups": {
+        "greek": 2,
+        "superscript_subscript": 0,
+        "unit": 1,
+        "decimal": 0,
+        "whitespace": 3,
+        "vietnamese_diacritics": 2,
+        "other": 16
+      },
+      "edits": 91,
+      "chars": 620,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        19.3608
+      ],
+      "cer_pct": 14.6774
+    },
+    "text/scan": {
+      "n": 16,
+      "exact": 0,
+      "wrong": 16,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 4,
+        "superscript_subscript": 1,
+        "unit": 4,
+        "decimal": 1,
+        "whitespace": 14,
+        "vietnamese_diacritics": 2,
+        "other": 16
+      },
+      "normalized_error_groups": {
+        "greek": 4,
+        "superscript_subscript": 1,
+        "unit": 4,
+        "decimal": 1,
+        "whitespace": 14,
+        "vietnamese_diacritics": 2,
+        "other": 16
+      },
+      "edits": 339,
+      "chars": 620,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        19.3608
+      ],
+      "cer_pct": 54.6774
+    }
+  },
+  "cases": [
+    {
+      "id": "H01-text-clear",
+      "status": "wrong",
+      "expected": "Điền số thích hợp vào chỗ trống.",
+      "actual": "Đin s thích hp vào ch trng.",
+      "edits": 5,
+      "chars": 32,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H01-text-scan",
+      "status": "wrong",
+      "expected": "Điền số thích hợp vào chỗ trống.",
+      "actual": "n s thích  trg",
+      "edits": 19,
+      "chars": 32,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H02-text-clear",
+      "status": "wrong",
+      "expected": "Tính chu vi của hình chữ nhật.",
+      "actual": "Tính chu vi ca hình ch nht.",
+      "edits": 3,
+      "chars": 30,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H02-text-scan",
+      "status": "wrong",
+      "expected": "Tính chu vi của hình chữ nhật.",
+      "actual": "Tính chu vi a hinh ch n",
+      "edits": 8,
+      "chars": 30,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "H03-text-clear",
+      "status": "wrong",
+      "expected": "Rút gọn phân thức rồi nêu điều kiện xác định.",
+      "actual": "Rút gn phn thc r nêu đu kin xác đnh.",
+      "edits": 9,
+      "chars": 45,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H03-text-scan",
+      "status": "wrong",
+      "expected": "Rút gọn phân thức rồi nêu điều kiện xác định.",
+      "actual": "Rú gn ân thc đ k c đ",
+      "edits": 25,
+      "chars": 45,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H04-text-clear",
+      "status": "wrong",
+      "expected": "Biểu diễn các điểm trên mặt phẳng tọa độ.",
+      "actual": "Biu din các đim trên m phng ta đ.",
+      "edits": 8,
+      "chars": 41,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H04-text-scan",
+      "status": "wrong",
+      "expected": "Biểu diễn các điểm trên mặt phẳng tọa độ.",
+      "actual": "Biu dn cc đm ê m phg  ",
+      "edits": 21,
+      "chars": 41,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H05-text-clear",
+      "status": "wrong",
+      "expected": "Chứng minh hai góc ở đáy bằng nhau.",
+      "actual": "Chng minh hai góc  đáy băng nhau.",
+      "edits": 4,
+      "chars": 35,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H05-text-scan",
+      "status": "wrong",
+      "expected": "Chứng minh hai góc ở đáy bằng nhau.",
+      "actual": "Chng mnh hai gcđy bng nhu.",
+      "edits": 9,
+      "chars": 35,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H06-text-clear",
+      "status": "wrong",
+      "expected": "Vẽ đồ thị và xác định giao điểm với trục hoành.",
+      "actual": "V đ th và xác đnh giao đim vi trc hoành.",
+      "edits": 7,
+      "chars": 47,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H06-text-scan",
+      "status": "wrong",
+      "expected": "Vẽ đồ thị và xác định giao điểm với trục hoành.",
+      "actual": "   đ v",
+      "edits": 44,
+      "chars": 47,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H07-text-clear",
+      "status": "wrong",
+      "expected": "Hãy so sánh kết quả đo của hai nhóm.",
+      "actual": "Hy so sánh kt qu đo ca hai nhóm.",
+      "edits": 4,
+      "chars": 36,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H07-text-scan",
+      "status": "wrong",
+      "expected": "Hãy so sánh kết quả đo của hai nhóm.",
+      "actual": "Hy so snh kt q đ hai nhm.",
+      "edits": 11,
+      "chars": 36,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H08-text-clear",
+      "status": "wrong",
+      "expected": "Đọc nhiệt độ trên nhiệt kế trước khi đun.",
+      "actual": "Đ nhit đ trên nhit k trưc khi đun.",
+      "edits": 7,
+      "chars": 41,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H08-text-scan",
+      "status": "wrong",
+      "expected": "Đọc nhiệt độ trên nhiệt kế trước khi đun.",
+      "actual": "Đnn i k c  ",
+      "edits": 32,
+      "chars": 41,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H09-text-clear",
+      "status": "wrong",
+      "expected": "Tại sao vật nổi lên khi thả vào nước?",
+      "actual": "Ti sao vt n lên khi th vào nưc?",
+      "edits": 6,
+      "chars": 37,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H09-text-scan",
+      "status": "wrong",
+      "expected": "Tại sao vật nổi lên khi thả vào nước?",
+      "actual": "sν  k t ",
+      "edits": 32,
+      "chars": 37,
+      "error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H10-text-clear",
+      "status": "wrong",
+      "expected": "Cho điện trở R = 12 Ω và hiệu điện thế U = 6 V.",
+      "actual": "Cho đin tr R = 12 Ω và hiu đin th U = 6 V.",
+      "edits": 5,
+      "chars": 47,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H10-text-scan",
+      "status": "wrong",
+      "expected": "Cho điện trở R = 12 Ω và hiệu điện thế U = 6 V.",
+      "actual": "Cho d t = 12 Ω và hiu đin th U = 6V",
+      "edits": 13,
+      "chars": 47,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H11-text-clear",
+      "status": "wrong",
+      "expected": "Viết kết quả theo đơn vị m/s².",
+      "actual": "Vit kt qu theo đơn vm/s².",
+      "edits": 5,
+      "chars": 30,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H11-text-scan",
+      "status": "wrong",
+      "expected": "Viết kết quả theo đơn vị m/s².",
+      "actual": "Vi kt quå theo đơn v m/s³.",
+      "edits": 6,
+      "chars": 30,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit",
+        "vietnamese_diacritics"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit",
+        "vietnamese_diacritics"
+      ]
+    },
+    {
+      "id": "H12-text-clear",
+      "status": "wrong",
+      "expected": "Tần số góc ký hiệu là ω, không phải chữ w.",
+      "actual": "Tn s góc ký hiu là ω, không phi ch w.",
+      "edits": 5,
+      "chars": 42,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H12-text-scan",
+      "status": "wrong",
+      "expected": "Tần số góc ký hiệu là ω, không phải chữ w.",
+      "actual": " s gó ký hl kg h  w",
+      "edits": 25,
+      "chars": 42,
+      "error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H13-text-clear",
+      "status": "wrong",
+      "expected": "Đo đường kính của sợi dây theo đơn vị µm.",
+      "actual": "Đo đưng kính ca si dây theo đơn v μm.",
+      "edits": 5,
+      "chars": 41,
+      "error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "H13-text-scan",
+      "status": "wrong",
+      "expected": "Đo đường kính của sợi dây theo đơn vị µm.",
+      "actual": "đưng kính s đy theođ ν μ",
+      "edits": 20,
+      "chars": 41,
+      "error_groups": [
+        "greek",
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H14-text-clear",
+      "status": "wrong",
+      "expected": "Tính độ biến thiên nhiệt độ ΔT.",
+      "actual": "Tính đ bin thiên nhit đ ∆T.",
+      "edits": 5,
+      "chars": 31,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "H14-text-scan",
+      "status": "wrong",
+      "expected": "Tính độ biến thiên nhiệt độ ΔT.",
+      "actual": "Tính đ bin thin nht  T",
+      "edits": 10,
+      "chars": 31,
+      "error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H15-text-clear",
+      "status": "wrong",
+      "expected": "Ở nhiệt độ 25 °C, hãy ghi lại thể tích.",
+      "actual": "nhit đ 25 °C, hāy ghi i th tłích.",
+      "edits": 9,
+      "chars": 39,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H15-text-scan",
+      "status": "wrong",
+      "expected": "Ở nhiệt độ 25 °C, hãy ghi lại thể tích.",
+      "actual": "nhi đ° hy g i t.",
+      "edits": 23,
+      "chars": 39,
+      "error_groups": [
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "H16-text-clear",
+      "status": "wrong",
+      "expected": "Quãng đường bằng 3,5 km; thời gian là 12 phút.",
+      "actual": "Qung đưng bng 3,5 km; thi gian là 12 phút.",
+      "edits": 4,
+      "chars": 46,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H16-text-scan",
+      "status": "wrong",
+      "expected": "Quãng đường bằng 3,5 km; thời gian là 12 phút.",
+      "actual": "cQung eob",
+      "edits": 41,
+      "chars": 46,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    }
+  ],
+  "expected_sha256": "8ba4528af49caedfc0a7dccaedfbe68f600823387bf07acce6450be234f85eb7",
+  "predictions_sha256": "e0837e256f01018a839586bca7ec82407c0e8e0dcf5a595db7b8a68b165c357c"
+}

@@ -1,11 +1,11 @@
-use super::{generate, kind, read_bounded, valid_png, Result, MAX_PNG, MAX_ROWS};
+use super::{generate_review, kind, read_bounded, valid_png, Result, MAX_PNG, MAX_ROWS};
 use serde_json::json;
 use std::{
     env, fs, io::Write, path::{Path, PathBuf}, process::{Command, Stdio},
     thread, time::{Duration, Instant},
 };
 
-pub fn text(input: &Path, output: &Path, scan: bool) -> Result<()> {
+pub fn text(input: &Path, output: &Path, scan: bool, suggestions: bool) -> Result<()> {
     // Deliberately use only a trusted co-installed executable and script. No PATH or shell.
     let engine = env::current_exe()?.parent().ok_or("No executable directory")?.join("ocr");
     let node = engine.join("node.exe");
@@ -87,6 +87,7 @@ pub fn text(input: &Path, output: &Path, scan: bool) -> Result<()> {
     cmd.arg(runner).arg(&manifest).arg(&predictions)
         .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::inherit())
         .env_remove("NODE_OPTIONS").env_remove("NODE_PATH").env("GON_PDF_SCALE", if scan {"1.5"} else {"1"});
+    if suggestions { cmd.arg("--suggestions"); }
     let mut child = cmd.spawn()?;
     let status = loop {
         if let Some(status) = child.try_wait()? { break status; }
@@ -106,7 +107,8 @@ pub fn text(input: &Path, output: &Path, scan: bool) -> Result<()> {
     if !status.success() { return Err(format!("OCR failed ({status})").into()); }
     println!("OCR subprocess elapsed: {:.3} s", start.elapsed().as_secs_f64());
     let page = output.join("review.html");
-    generate(&predictions,&crops,&page,false,true)?;
+    let review_meta = output.join("review-meta.json");
+    generate_review(&predictions,&crops,&page,false,true,suggestions.then_some(review_meta.as_path()))?;
     println!("Open {}",page.display());
     Ok(())
 }

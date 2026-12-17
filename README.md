@@ -64,3 +64,5 @@ Xem [mục lục tài liệu](docs/README.md) trong thư mục mã nguồn để
 - [Bộ kiểm riêng: ký hiệu Toán–Lý và số thập phân](benchmarks/ocr/vie-stem-holdout/README.md)
 
 - [Benchmark công thức: Phiên bản S, +M và bộ kiểm riêng](benchmarks/ocr/formula/ROUND-2.md)
+
+- [OCR vòng 3: cấu hình, dữ liệu thô và kết quả holdout](benchmarks/ocr/ROUND-3.md)

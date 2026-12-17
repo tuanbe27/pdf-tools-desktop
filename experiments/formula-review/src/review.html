@@ -21,6 +21,8 @@ img{max-width:100%;cursor:zoom-in}img.zoom{max-width:none;width:155%;cursor:zoom
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px}.grid>div{min-width:0}
 textarea,pre{margin:0;font:17px/1.6 Consolas,monospace;padding:13px;min-height:115px;width:100%;overflow-wrap:anywhere;white-space:pre-wrap;display:block}
 pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:vertical}
+mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.decision p{flex:1 0 200px;overflow-wrap:anywhere}#advice{margin:0 0 14px}#advice h2{margin-bottom:2px}#mixed-hint{margin:0 0 14px;padding:8px 12px;border:1px solid #d4dfe3;border-radius:9px}
 #state{font-weight:600;color:#166457}#note{margin:10px 0;min-height:1.5em;color:#774611}#progress{font-size:16px}
 @media(max-width:660px){main{margin:20px auto;padding:0 12px}.grid{grid-template-columns:1fr;gap:12px}button,select{padding:8px 11px}textarea,pre{min-height:75px}#choice{width:100%}#accept{width:100%}}
 </style>
@@ -40,10 +42,12 @@ pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:ve
 <div><h2>Máy đọc được</h2><pre id="raw"></pre></div>
 <div><label for="edited" id="label">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
 </div>
+<p id="mixed-hint" role="status" hidden></p>
+<div id="advice" hidden><h2>Gợi ý, chưa áp dụng</h2><p>Vàng: vùng máy chưa chắc hoặc có gợi ý sửa. Luôn đối chiếu ảnh.</p><div id="suggestions"></div></div>
 <div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
 <button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
 </section>
-<div class="flex"><button id="save">Lưu bản nháp</button><button id="open">Mở bản nháp</button><input id="file" type="file" accept=".json" hidden><select id="format" aria-label="Định dạng xuất"><option value="json">JSON</option><option value="txt">Văn bản UTF-8 (.txt)</option><option value="md">Markdown (.md)</option><option value="tex">Công thức LaTeX (.tex)</option></select><button id="export" disabled>Xuất bản đã duyệt</button></div>
+<div class="flex"><button id="save">Lưu bản nháp</button><button id="open">Mở bản nháp</button><input id="file" type="file" accept=".json" hidden><select id="format" aria-label="Định dạng xuất"><option value="json">JSON</option><option value="review-json" hidden disabled>JSON soát chi tiết</option><option value="txt">Văn bản UTF-8 (.txt)</option><option value="md">Markdown (.md)</option><option value="tex">Công thức LaTeX (.tex)</option></select><button id="export" disabled>Xuất bản đã duyệt</button></div>
 <p id="note" role="status"></p>
 <p>Chạm ảnh để phóng to. Lưu nháp trước khi đóng, rồi mở lại tệp JSON để tiếp tục. Chỉ xuất khi đã duyệt hết. Không ghi đè kết quả gốc.</p>
 </main>
@@ -51,10 +55,33 @@ pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:ve
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
-const {demo,rows}=JSON.parse(el('source').textContent);
+const {demo,rows,suggestionReview=false}=JSON.parse(el('source').textContent);
 el('demo').hidden=!demo;
 let index=0, dirty=false, imageReady=false;
 const draft=()=>rows.map(({id,hash,raw})=>({id,hash,raw,edited:raw??'',checked:false}));
+const hasSpan=(s,n)=>s && Number.isInteger(s.start) && Number.isInteger(s.end) && 0<=s.start && s.start<s.end && s.end<=n;
+const available=rows.map((r)=>{
+  const raw=r.raw??'';
+  const meta=suggestionReview&&r.kind==='text'?r.review:null;
+  const range=Array.isArray(meta?.weak)?meta.weak.filter(s=>hasSpan(s,raw.length)&&Number.isFinite(s.confidence)).slice(0,512):[];
+  const choices=[];
+  if(Array.isArray(meta?.suggestions)) for(const s of meta.suggestions.slice(0,64)){
+    if(hasSpan(s,raw.length) && raw.slice(s.start,s.end)===s.from && typeof s.to==='string' && s.to.length<=32
+        && typeof s.reason==='string' && s.reason.length<=160 && (!choices.length || choices.at(-1).end<=s.start)) choices.push(s);
+  }
+  const hint=meta?.manualReviewHint;
+  const acceptedHint=['mixed-symbols','low-confidence','mixed-and-low-confidence'].includes(hint)?hint:null;
+  return {range,choices,hint:acceptedHint};
+});
+const project=(raw,choices)=>[...choices].reverse().reduce((s,c)=>s.slice(0,c.start)+c.to+s.slice(c.end),raw);
+let decisions=available.map(({choices})=>choices.map(()=>'pending'));
+const applyDecisions=(i,status=decisions[i])=>project(rows[i].raw??'',available[i].choices.filter((_,j)=>status[j]==='accepted'));
+function report(i){
+  const {range,choices}=available[i];
+  const record=records[i];
+  return {...record, suggested:project(record.raw??'',choices), lowConfidence:range,
+    suggestions:choices.map((s,j)=>({...s,decision:decisions[i][j]}))};
+}
 let records=draft();
 const row=()=>records[index];
 const say=message=>el('note').textContent=message;
@@ -83,7 +110,7 @@ function show(i){
   crop.onload=()=>{imageReady=true;refresh()};
   crop.onerror=()=>{imageReady=false;el('warning').hidden=false;row().checked=false;refresh()};
   crop.src='data:image/png;base64,'+rows[i].png;
-  el('raw').textContent=row().raw?.trim()?row().raw:'Chưa có kết quả';
+  renderReview();
   el('label').textContent=rows[i].kind==='text'?'Bản của bạn · Tiếng Việt':'Bản của bạn · LaTeX';
   el('edited').value=row().edited;
   refresh();
@@ -92,9 +119,67 @@ el('crop').onclick=()=>el('crop').setAttribute('aria-pressed',String(el('crop').
 el('crop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el('crop').click()}};
 el('choice').onchange=e=>show(e.target.selectedIndex);
 el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('pending').onclick=jump;
-function change(edited){row().edited=edited;row().checked=false;dirty=true;say('Có thay đổi chưa lưu.');refresh()}
+function change(edited){
+  row().edited=edited;row().checked=false;dirty=true;say('Có thay đổi chưa lưu.');refresh();
+  if(suggestionReview) updateAdvice();
+}
+function markRaw(raw, spans){
+  const box=el('raw');box.replaceChildren();
+  const bounds=[...new Set([0,raw.length,...spans.flatMap(s=>[s.start,s.end])])].sort((a,b)=>a-b);
+  for(let i=1;i<bounds.length;i++){
+    const a=bounds[i-1],b=bounds[i];
+    const relevant=spans.filter(s=>s.start<b&&a<s.end);
+    if(!relevant.length){box.append(document.createTextNode(raw.slice(a,b)));continue}
+    const mark=document.createElement('mark');
+    mark.textContent=raw.slice(a,b);
+    mark.title=relevant.map(s=>Object.hasOwn(s,'confidence')?'Điểm confidence ký tự dưới 95':s.reason).join(' · ');
+    box.append(mark);
+  }
+}
+function updateAdvice(){
+  const {choices}=available[index];
+  const wrap=el('suggestions');wrap.replaceChildren();
+  const canApply=row().edited===applyDecisions(index);
+  choices.forEach((c,j)=>{
+    const line=document.createElement('div');line.className='decision';
+    const note=document.createElement('p');
+    const labels={pending:'Chưa chọn',accepted:'Đã áp dụng',rejected:'Đã bỏ qua'};
+    const previous=decisions[index][j];
+    note.textContent=c.from+' → '+c.to+' · '+c.reason+' ('+labels[previous]+')';
+    const accept=document.createElement('button'),skip=document.createElement('button');
+    accept.textContent='Áp dụng';accept.disabled=!canApply||previous==='accepted';
+    skip.textContent='Bỏ qua';skip.disabled=previous==='rejected'||(!canApply&&previous==='accepted');
+    function decide(value){
+      const current=canApply?null:row().edited;
+      decisions[index][j]=value;
+      change(current??applyDecisions(index));
+      el('edited').value=row().edited;
+      wrap.children[j]?.querySelector(value==='accepted'?'button:last-child':'button:first-of-type')?.focus();
+    }
+    accept.onclick=()=>decide('accepted');
+    skip.onclick=()=>decide('rejected');
+    line.append(note,accept,skip);wrap.append(line);
+  });
+}
+function renderReview(){
+  const raw=row().raw??'';
+  const {range,choices}=available[index];
+  el('advice').hidden=!suggestionReview||!range.length&&!choices.length;
+  const hint=available[index].hint;
+  const hintBox=el('mixed-hint');
+  hintBox.hidden=!hint;
+  const explanations={
+    'mixed-symbols':'Dòng có dấu hiệu trộn chữ và ký hiệu toán.',
+    'low-confidence':'Nhiều ký tự có độ tin cậy thấp.',
+    'mixed-and-low-confidence':'Dòng có ký hiệu toán và nhiều ký tự có độ tin cậy thấp.'
+  };
+  hintBox.textContent=hint ? explanations[hint]+' Hãy so ảnh; nếu có biểu thức riêng, cân nhắc cắt thủ công để soát công thức. OCR Lab không tự tách hoặc đổi bộ nhận dạng.' : '';
+  if(raw.trim() && (range.length||choices.length)) markRaw(raw,[...range,...choices]);
+  else el('raw').textContent=raw.trim()?raw:'Chưa có kết quả';
+  if(suggestionReview) updateAdvice();
+}
 el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);
-el('reset').onclick=()=>{change(row().raw??'');el('edited').value=row().edited};
+el('reset').onclick=()=>{decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
 el('accept').onclick=()=>{row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
 function download(name,contents,type){
   const link=document.createElement('a');
@@ -103,14 +188,17 @@ function download(name,contents,type){
   setTimeout(()=>URL.revokeObjectURL(url),30000);
   say('Đã yêu cầu tải tệp. Hãy kiểm tra thư mục tải xuống trước khi đóng.');
 }
-el('save').onclick=()=>{download('gon-pdf-draft.json',JSON.stringify({version:1,demo,records},null,2),'application/json');dirty=false};
+el('save').onclick=()=>{download('gon-pdf-draft.json',JSON.stringify({version:suggestionReview?2:1,demo,records:suggestionReview?records.map((_,i)=>report(i)):records},null,2),'application/json');dirty=false};
 el('format').querySelector('[value="tex"]').disabled=!rows.some(x=>x.kind==='formula');
+const detailed=el('format').querySelector('[value="review-json"]');detailed.hidden=!suggestionReview;detailed.disabled=!suggestionReview;
 el('export').onclick=()=>{
   const format=el('format').value;
-  const mime=format==='json'?'application/json':'text/plain;charset=utf-8';
+  const mime=['json','review-json'].includes(format)?'application/json':'text/plain;charset=utf-8';
   let contents;
   if(format==='json'){
     contents=JSON.stringify(Object.fromEntries(records.map(x=>[x.id,x.edited])),null,2);
+  }else if(format==='review-json'&&suggestionReview){
+    contents=JSON.stringify({version:2,demo,records:records.map((_,i)=>report(i))},null,2);
   }else if(format==='txt'){
     contents=records.map(x=>x.id+'\n'+x.edited).join('\n\n');
   }else if(format==='md'){
@@ -123,7 +211,7 @@ el('export').onclick=()=>{
     if(!confirm('Tệp chỉ có các đoạn công thức bạn đã duyệt, không phải tài liệu TeX hoàn chỉnh. Chỉ biên dịch nếu tin cậy toàn bộ đầu vào. Tiếp tục?'))return;
     contents='% Excerpts only. Review before compiling.\n'+records.filter((_,i)=>rows[i].kind==='formula').map(x=>'% '+x.id+'\n'+x.edited).join('\n\n');
   }else{return}
-  download('gon-pdf-reviewed.'+format,contents+'\n',mime);
+  download((format==='review-json'?'gon-pdf-reviewed-detail.json':'gon-pdf-reviewed.'+format),contents+'\n',mime);
 };
 el('open').onclick=()=>el('file').click();
 el('file').onchange=async e=>{
@@ -132,15 +220,24 @@ el('file').onchange=async e=>{
   try{
     if(file.size>16*1024*1024)throw Error();
     const d=JSON.parse(await file.text());
-    if(d.version!==1||d.demo!==demo||!Array.isArray(d.records)||d.records.length!==rows.length)throw Error();
-    const next=draft();
+    if(d.version!==(suggestionReview?2:1)||d.demo!==demo||!Array.isArray(d.records)||d.records.length!==rows.length)throw Error();
+    const next=draft(); const nextDecisions=available.map(({choices})=>choices.map(()=>'pending'));
     next.forEach((x,i)=>{
       const r=d.records[i];
       if(r.id!==x.id||r.hash!==x.hash||r.raw!==x.raw||typeof r.edited!=='string'||r.edited.length>16384||typeof r.checked!=='boolean'||(r.checked&&!r.edited.trim()))throw Error();
+      if(suggestionReview){
+        const expected=available[i].choices;
+        if(!Array.isArray(r.suggestions)||r.suggestions.length!==expected.length||r.suggested!==project(x.raw??'',expected))throw Error();
+        r.suggestions.forEach((s,j)=>{
+          for(const key of ['start','end','from','to','reason']) if(s[key]!==expected[j][key]) throw Error();
+          if(!['pending','accepted','rejected'].includes(s.decision)) throw Error();
+          nextDecisions[i][j]=s.decision;
+        });
+      }
       x.edited=r.edited;x.checked=r.checked;
     });
     if(dirty&&!confirm('Mở bản nháp sẽ thay các sửa đổi chưa lưu. Tiếp tục?'))return;
-    records=next;dirty=false;show(Math.max(0,records.findIndex(x=>!x.checked)));say('Đã mở bản nháp.');
+    records=next;decisions=nextDecisions;dirty=false;show(Math.max(0,records.findIndex(x=>!x.checked)));say('Đã mở bản nháp.');
   }catch{say('Bản nháp không hợp lệ hoặc không khớp ảnh và kết quả gốc. Chưa thay dữ liệu.')}
 };
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});

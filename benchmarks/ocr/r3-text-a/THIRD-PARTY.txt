@@ -1,0 +1,19 @@
+Thông báo bên thứ ba, benchmark bước A (không đổi bản quyền repo)
+
+Tesseract.js 7.0.0 và tesseract.js-core 7.0.0: Apache-2.0.
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+
+Dữ liệu vie thực tế là @tesseract.js-data/vie 1.0.0, 4.0.0,
+nguồn https://github.com/naptha/tessdata/tree/gh-pages/4.0.0 .
+vie.traineddata.gz SHA-256 a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e
+vie.traineddata (giải gzip) SHA-256 164d9bed7e5a6444586d39434cc1adf4df976cfe23cffd6468e444c94703640a
+
+eng và grc: https://github.com/tesseract-ocr/tessdata_fast/tree/4.0.0
+https://github.com/tesseract-ocr/tessdata_fast/blob/4.0.0/LICENSE
+eng.traineddata SHA-256 7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2
+grc.traineddata SHA-256 57b735557eeb67503803cf9f99786dd0b62417931352601952a0b1a23b6c4759
+
+Nội dung giấy phép Apache-2.0 đã lưu tại
+experiments/formula-review/ocr/tessdata-LICENSE.txt.
+Các trọng số không được đưa vào Git, không kèm vào gói Windows ở bước A.

@@ -1,0 +1,283 @@
+{
+  "model_sha256": {
+    "inference.onnx": "7888113072263cb471b93f66dd5e2ad70548dc526fa1ace760d0d973dd121498",
+    "inference.yml": "0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84"
+  },
+  "manifest_sha256": "d799d8b51aa54edf7827d8bc6c13470374121a850b7ea4af086cfe0f397fcdee",
+  "suite": "regression36",
+  "projection": true,
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "os": "Windows-11-10.0.26100-SP0",
+  "versions": {
+    "python": "3.12.10",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.4",
+    "pillow": "12.1.1",
+    "pyyaml": "6.0.3",
+    "psutil": "7.2.2"
+  },
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "model_load_ms": 55.43469998519868,
+  "first_region_ms": 76.4433000003919,
+  "warm_median_ms": 84.43719998467714,
+  "warm_p95_ms_nearest_rank": 108.97020000265911,
+  "process_rss_sample_interval_ms": 10,
+  "process_rss_peak_sampled_bytes": 104886272,
+  "process_rss_samples": 190,
+  "cases": [
+    {
+      "id": "M01-text-clear",
+      "width": 793,
+      "lines": 2,
+      "prepare_ms": 17.043600033503026,
+      "total_ms": 76.4433000003919
+    },
+    {
+      "id": "M02-text-clear",
+      "width": 791,
+      "lines": 3,
+      "prepare_ms": 2.993799978867173,
+      "total_ms": 95.79479997046292
+    },
+    {
+      "id": "M03-text-clear",
+      "width": 795,
+      "lines": 2,
+      "prepare_ms": 1.63130002329126,
+      "total_ms": 59.47450001258403
+    },
+    {
+      "id": "M04-text-clear",
+      "width": 754,
+      "lines": 2,
+      "prepare_ms": 2.2660999675281346,
+      "total_ms": 73.94659996498376
+    },
+    {
+      "id": "M05-text-clear",
+      "width": 745,
+      "lines": 2,
+      "prepare_ms": 1.9434999558143318,
+      "total_ms": 56.86779995448887
+    },
+    {
+      "id": "M06-text-clear",
+      "width": 782,
+      "lines": 2,
+      "prepare_ms": 2.1753000328317285,
+      "total_ms": 76.37120003346354
+    },
+    {
+      "id": "M01-text-scan",
+      "width": 848,
+      "lines": 2,
+      "prepare_ms": 1.304800040088594,
+      "total_ms": 59.66740002622828
+    },
+    {
+      "id": "M02-text-scan",
+      "width": 845,
+      "lines": 3,
+      "prepare_ms": 1.727099996060133,
+      "total_ms": 102.18729998450726
+    },
+    {
+      "id": "M03-text-scan",
+      "width": 844,
+      "lines": 2,
+      "prepare_ms": 1.2793999630957842,
+      "total_ms": 60.144999995827675
+    },
+    {
+      "id": "M04-text-scan",
+      "width": 882,
+      "lines": 2,
+      "prepare_ms": 1.6637000371702015,
+      "total_ms": 87.9170999978669
+    },
+    {
+      "id": "M05-text-scan",
+      "width": 800,
+      "lines": 2,
+      "prepare_ms": 1.5432999935001135,
+      "total_ms": 63.819099974352866
+    },
+    {
+      "id": "M06-text-scan",
+      "width": 955,
+      "lines": 2,
+      "prepare_ms": 1.4813999878242612,
+      "total_ms": 86.91000001272187
+    },
+    {
+      "id": "P01-text-clear",
+      "width": 771,
+      "lines": 3,
+      "prepare_ms": 2.2554000024683774,
+      "total_ms": 95.86959995795041
+    },
+    {
+      "id": "P02-text-clear",
+      "width": 782,
+      "lines": 3,
+      "prepare_ms": 2.25060002412647,
+      "total_ms": 94.33220000937581
+    },
+    {
+      "id": "P03-text-clear",
+      "width": 814,
+      "lines": 3,
+      "prepare_ms": 2.2344999597407877,
+      "total_ms": 98.9191000116989
+    },
+    {
+      "id": "P04-text-clear",
+      "width": 788,
+      "lines": 3,
+      "prepare_ms": 2.3208000347949564,
+      "total_ms": 98.85760000906885
+    },
+    {
+      "id": "P05-text-clear",
+      "width": 738,
+      "lines": 3,
+      "prepare_ms": 3.0012999777682126,
+      "total_ms": 95.27380001964048
+    },
+    {
+      "id": "P06-text-clear",
+      "width": 773,
+      "lines": 2,
+      "prepare_ms": 2.20320001244545,
+      "total_ms": 81.43010002095252
+    },
+    {
+      "id": "P01-text-scan",
+      "width": 867,
+      "lines": 3,
+      "prepare_ms": 2.231399994343519,
+      "total_ms": 105.02909997012466
+    },
+    {
+      "id": "P02-text-scan",
+      "width": 840,
+      "lines": 3,
+      "prepare_ms": 1.7511000041849911,
+      "total_ms": 100.72869999567047
+    },
+    {
+      "id": "P03-text-scan",
+      "width": 888,
+      "lines": 3,
+      "prepare_ms": 2.1567000076174736,
+      "total_ms": 108.97020000265911
+    },
+    {
+      "id": "P04-text-scan",
+      "width": 867,
+      "lines": 3,
+      "prepare_ms": 1.7053000046871603,
+      "total_ms": 104.06790004344657
+    },
+    {
+      "id": "P05-text-scan",
+      "width": 795,
+      "lines": 3,
+      "prepare_ms": 1.7048000008799136,
+      "total_ms": 95.44140001526102
+    },
+    {
+      "id": "P06-text-scan",
+      "width": 848,
+      "lines": 2,
+      "prepare_ms": 1.5294000040739775,
+      "total_ms": 84.43719998467714
+    },
+    {
+      "id": "A01-text-clear",
+      "width": 772,
+      "lines": 2,
+      "prepare_ms": 1.9133000168949366,
+      "total_ms": 66.3040999788791
+    },
+    {
+      "id": "A02-text-clear",
+      "width": 796,
+      "lines": 3,
+      "prepare_ms": 2.477400004863739,
+      "total_ms": 101.33109998423606
+    },
+    {
+      "id": "A03-text-clear",
+      "width": 707,
+      "lines": 2,
+      "prepare_ms": 2.151799970306456,
+      "total_ms": 60.52349996753037
+    },
+    {
+      "id": "A04-text-clear",
+      "width": 767,
+      "lines": 2,
+      "prepare_ms": 1.6632999759167433,
+      "total_ms": 65.12410001596436
+    },
+    {
+      "id": "A05-text-clear",
+      "width": 805,
+      "lines": 2,
+      "prepare_ms": 1.9741000141948462,
+      "total_ms": 59.91650000214577
+    },
+    {
+      "id": "A06-text-clear",
+      "width": 737,
+      "lines": 2,
+      "prepare_ms": 1.6974000027403235,
+      "total_ms": 66.7570999939926
+    },
+    {
+      "id": "A01-text-scan",
+      "width": 864,
+      "lines": 2,
+      "prepare_ms": 1.67709996458143,
+      "total_ms": 75.85419999668375
+    },
+    {
+      "id": "A02-text-scan",
+      "width": 1028,
+      "lines": 3,
+      "prepare_ms": 2.2773000528104603,
+      "total_ms": 122.47060000663623
+    },
+    {
+      "id": "A03-text-scan",
+      "width": 759,
+      "lines": 2,
+      "prepare_ms": 1.2357999803498387,
+      "total_ms": 60.84330001613125
+    },
+    {
+      "id": "A04-text-scan",
+      "width": 895,
+      "lines": 2,
+      "prepare_ms": 1.7366999527439475,
+      "total_ms": 84.80439998675138
+    },
+    {
+      "id": "A05-text-scan",
+      "width": 823,
+      "lines": 2,
+      "prepare_ms": 1.6062000067904592,
+      "total_ms": 63.38440004037693
+    },
+    {
+      "id": "A06-text-scan",
+      "width": 800,
+      "lines": 2,
+      "prepare_ms": 1.4768000110052526,
+      "total_ms": 75.41780004976317
+    }
+  ]
+}

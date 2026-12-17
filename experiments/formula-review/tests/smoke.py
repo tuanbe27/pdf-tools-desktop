@@ -49,6 +49,7 @@ def run(folder):
         page.wait_for_selector("#accept:enabled")
         assert page.locator("#raw").inner_text() == RAW and page.title().startswith("Soát")
         assert page.locator("#demo").is_visible()
+        assert page.locator("#mixed-hint").is_hidden()
         for width, height in [(1366, 768), (768, 1024), (375, 812)]:
             page.set_viewport_size({"width": width, "height": height})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

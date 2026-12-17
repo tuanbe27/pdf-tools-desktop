@@ -1,0 +1,255 @@
+{
+  "model_sha256": {
+    "inference.onnx": "7888113072263cb471b93f66dd5e2ad70548dc526fa1ace760d0d973dd121498",
+    "inference.yml": "0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84"
+  },
+  "manifest_sha256": "8ba4528af49caedfc0a7dccaedfbe68f600823387bf07acce6450be234f85eb7",
+  "suite": "stem32",
+  "projection": true,
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "os": "Windows-11-10.0.26100-SP0",
+  "versions": {
+    "python": "3.12.10",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.4",
+    "pillow": "12.1.1",
+    "pyyaml": "6.0.3",
+    "psutil": "7.2.2"
+  },
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "model_load_ms": 59.60050004068762,
+  "first_region_ms": 46.6692999470979,
+  "warm_median_ms": 34.3661000370048,
+  "warm_p95_ms_nearest_rank": 57.218700007069856,
+  "process_rss_sample_interval_ms": 10,
+  "process_rss_peak_sampled_bytes": 102088704,
+  "process_rss_samples": 78,
+  "cases": [
+    {
+      "id": "H01-text-clear",
+      "width": 520,
+      "lines": 1,
+      "prepare_ms": 17.691299959551543,
+      "total_ms": 46.6692999470979
+    },
+    {
+      "id": "H01-text-scan",
+      "width": 499,
+      "lines": 1,
+      "prepare_ms": 0.8814000175334513,
+      "total_ms": 27.069600007962435
+    },
+    {
+      "id": "H02-text-clear",
+      "width": 546,
+      "lines": 1,
+      "prepare_ms": 1.0389999952167273,
+      "total_ms": 31.100799969863147
+    },
+    {
+      "id": "H02-text-scan",
+      "width": 573,
+      "lines": 1,
+      "prepare_ms": 1.1258000158704817,
+      "total_ms": 30.667299986816943
+    },
+    {
+      "id": "H03-text-clear",
+      "width": 800,
+      "lines": 1,
+      "prepare_ms": 1.3026000233367085,
+      "total_ms": 43.703600007575005
+    },
+    {
+      "id": "H03-text-scan",
+      "width": 758,
+      "lines": 1,
+      "prepare_ms": 1.2172999558970332,
+      "total_ms": 41.33539996109903
+    },
+    {
+      "id": "H04-text-clear",
+      "width": 567,
+      "lines": 1,
+      "prepare_ms": 1.2123999767936766,
+      "total_ms": 30.044800019823015
+    },
+    {
+      "id": "H04-text-scan",
+      "width": 603,
+      "lines": 1,
+      "prepare_ms": 0.8152000373229384,
+      "total_ms": 31.836500042118132
+    },
+    {
+      "id": "H05-text-clear",
+      "width": 604,
+      "lines": 1,
+      "prepare_ms": 0.9190000128000975,
+      "total_ms": 32.00850001303479
+    },
+    {
+      "id": "H05-text-scan",
+      "width": 640,
+      "lines": 1,
+      "prepare_ms": 1.1648000217974186,
+      "total_ms": 34.646500018425286
+    },
+    {
+      "id": "H06-text-clear",
+      "width": 639,
+      "lines": 1,
+      "prepare_ms": 1.3134999899193645,
+      "total_ms": 34.3661000370048
+    },
+    {
+      "id": "H06-text-scan",
+      "width": 677,
+      "lines": 1,
+      "prepare_ms": 1.061699993442744,
+      "total_ms": 37.20309998607263
+    },
+    {
+      "id": "H07-text-clear",
+      "width": 668,
+      "lines": 1,
+      "prepare_ms": 1.2641000212170184,
+      "total_ms": 35.596300032921135
+    },
+    {
+      "id": "H07-text-scan",
+      "width": 637,
+      "lines": 1,
+      "prepare_ms": 0.9231000440195203,
+      "total_ms": 33.80900004412979
+    },
+    {
+      "id": "H08-text-clear",
+      "width": 733,
+      "lines": 2,
+      "prepare_ms": 0.9860999998636544,
+      "total_ms": 57.218700007069856
+    },
+    {
+      "id": "H08-text-scan",
+      "width": 684,
+      "lines": 1,
+      "prepare_ms": 1.3694000081159174,
+      "total_ms": 37.66410000389442
+    },
+    {
+      "id": "H09-text-clear",
+      "width": 620,
+      "lines": 1,
+      "prepare_ms": 1.1197999701835215,
+      "total_ms": 35.51519999746233
+    },
+    {
+      "id": "H09-text-scan",
+      "width": 614,
+      "lines": 1,
+      "prepare_ms": 1.4029000303708017,
+      "total_ms": 34.22780003165826
+    },
+    {
+      "id": "H10-text-clear",
+      "width": 868,
+      "lines": 2,
+      "prepare_ms": 1.1804999667219818,
+      "total_ms": 63.31779999891296
+    },
+    {
+      "id": "H10-text-scan",
+      "width": 814,
+      "lines": 1,
+      "prepare_ms": 1.0183000122196972,
+      "total_ms": 43.29360002884641
+    },
+    {
+      "id": "H11-text-clear",
+      "width": 472,
+      "lines": 1,
+      "prepare_ms": 0.8766999817453325,
+      "total_ms": 26.128700003027916
+    },
+    {
+      "id": "H11-text-scan",
+      "width": 503,
+      "lines": 1,
+      "prepare_ms": 1.1650000233203173,
+      "total_ms": 27.14180003385991
+    },
+    {
+      "id": "H12-text-clear",
+      "width": 584,
+      "lines": 1,
+      "prepare_ms": 1.0006999946199358,
+      "total_ms": 31.012000050395727
+    },
+    {
+      "id": "H12-text-scan",
+      "width": 615,
+      "lines": 1,
+      "prepare_ms": 0.8271000115200877,
+      "total_ms": 32.813900033943355
+    },
+    {
+      "id": "H13-text-clear",
+      "width": 763,
+      "lines": 1,
+      "prepare_ms": 1.0991000453941524,
+      "total_ms": 41.62730003008619
+    },
+    {
+      "id": "H13-text-scan",
+      "width": 768,
+      "lines": 1,
+      "prepare_ms": 0.9269999573007226,
+      "total_ms": 42.752499983180314
+    },
+    {
+      "id": "H14-text-clear",
+      "width": 567,
+      "lines": 2,
+      "prepare_ms": 1.2667999835684896,
+      "total_ms": 46.80409998400137
+    },
+    {
+      "id": "H14-text-scan",
+      "width": 523,
+      "lines": 1,
+      "prepare_ms": 0.7928999839350581,
+      "total_ms": 28.345099999569356
+    },
+    {
+      "id": "H15-text-clear",
+      "width": 538,
+      "lines": 1,
+      "prepare_ms": 0.9259000071324408,
+      "total_ms": 29.016200045589358
+    },
+    {
+      "id": "H15-text-scan",
+      "width": 528,
+      "lines": 1,
+      "prepare_ms": 1.096900028642267,
+      "total_ms": 28.40539999306202
+    },
+    {
+      "id": "H16-text-clear",
+      "width": 647,
+      "lines": 1,
+      "prepare_ms": 1.2310000020079315,
+      "total_ms": 35.457000019960105
+    },
+    {
+      "id": "H16-text-scan",
+      "width": 758,
+      "lines": 1,
+      "prepare_ms": 1.0531999869272113,
+      "total_ms": 41.39559995383024
+    }
+  ]
+}

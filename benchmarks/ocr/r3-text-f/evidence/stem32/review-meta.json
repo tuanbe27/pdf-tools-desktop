@@ -1,0 +1,298 @@
+{
+  "H01-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H01-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H02-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H02-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H03-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H03-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H04-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H04-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H05-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H05-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H06-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 4,
+        "end": 5,
+        "confidence": 89
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H06-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 0,
+        "end": 1,
+        "confidence": 93
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H07-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H07-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H08-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H08-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H09-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H09-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H10-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": "mixed-symbols"
+  },
+  "H10-text-scan": {
+    "suggestions": [
+      {
+        "start": 20,
+        "end": 21,
+        "from": "©",
+        "to": "Ω",
+        "reason": "Sau số đo, có thể là ký hiệu ôm."
+      }
+    ],
+    "weak": [
+      {
+        "start": 20,
+        "end": 21,
+        "confidence": 89
+      }
+    ],
+    "manualReviewHint": "mixed-symbols"
+  },
+  "H11-text-clear": {
+    "suggestions": [
+      {
+        "start": 25,
+        "end": 29,
+        "from": "m/sˆ",
+        "to": "m/s²",
+        "reason": "Ký hiệu đơn vị bất thường; kiểm tra số mũ ² trên ảnh."
+      }
+    ],
+    "weak": [
+      {
+        "start": 28,
+        "end": 29,
+        "confidence": 81
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H11-text-scan": {
+    "suggestions": [
+      {
+        "start": 25,
+        "end": 29,
+        "from": "m/s°",
+        "to": "m/s²",
+        "reason": "Ký hiệu đơn vị bất thường; kiểm tra số mũ ² trên ảnh."
+      }
+    ],
+    "weak": [
+      {
+        "start": 28,
+        "end": 29,
+        "confidence": 89
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H12-text-clear": {
+    "suggestions": [
+      {
+        "start": 22,
+        "end": 23,
+        "from": "ø",
+        "to": "ω",
+        "reason": "Trong ngữ cảnh đại lượng góc, có thể là ω."
+      }
+    ],
+    "weak": [
+      {
+        "start": 22,
+        "end": 23,
+        "confidence": 86
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H12-text-scan": {
+    "suggestions": [
+      {
+        "start": 22,
+        "end": 23,
+        "from": "ø",
+        "to": "ω",
+        "reason": "Trong ngữ cảnh đại lượng góc, có thể là ω."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H13-text-clear": {
+    "suggestions": [
+      {
+        "start": 38,
+        "end": 40,
+        "from": "um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H13-text-scan": {
+    "suggestions": [
+      {
+        "start": 38,
+        "end": 40,
+        "from": "um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H14-text-clear": {
+    "suggestions": [
+      {
+        "start": 28,
+        "end": 30,
+        "from": "AT",
+        "to": "ΔT",
+        "reason": "Trong ngữ cảnh nhiệt độ, có thể là độ biến thiên ΔT."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H14-text-scan": {
+    "suggestions": [
+      {
+        "start": 28,
+        "end": 30,
+        "from": "AT",
+        "to": "ΔT",
+        "reason": "Trong ngữ cảnh nhiệt độ, có thể là độ biến thiên ΔT."
+      }
+    ],
+    "weak": [
+      {
+        "start": 0,
+        "end": 1,
+        "confidence": 94
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "H15-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H15-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H16-text-clear": {
+    "suggestions": [
+      {
+        "start": 18,
+        "end": 19,
+        "from": ".",
+        "to": ",",
+        "reason": "Số đo có đơn vị; kiểm tra dấu phẩy thập phân theo ảnh gốc."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "H16-text-scan": {
+    "suggestions": [
+      {
+        "start": 18,
+        "end": 19,
+        "from": ".",
+        "to": ",",
+        "reason": "Số đo có đơn vị; kiểm tra dấu phẩy thập phân theo ảnh gốc."
+      }
+    ],
+    "weak": [
+      {
+        "start": 0,
+        "end": 1,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  }
+}

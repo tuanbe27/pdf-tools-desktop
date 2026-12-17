@@ -1,0 +1,3520 @@
+{
+  "version": "gon-ocr-holdout-r3-1",
+  "seed": 87973,
+  "renderer": {
+    "matplotlib": "3.10.3",
+    "matplotlib_freetype": "2.6.1",
+    "pillow": "11.2.1",
+    "numpy": "2.2.6"
+  },
+  "fonts": {
+    "noto_serif_sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+    "bakoma_sha256": {
+      "cmb10.ttf": "074497b50c43ea57597181591f9893d38fc12a87e95104f5657fc2481f61a23a",
+      "cmex10.ttf": "af28f0c170723ac776a71bfa595aca09e98d15ae5c3d54ce19afd5619c96a905",
+      "cmmi10.ttf": "3092965b8811fd6a6765799664845181fc1dd1330b937f915808c485d316234d",
+      "cmr10.ttf": "4dd9761b058c009db9b2145f55ee6617d093c273dd3d6c5b3e43ff6110fa9bf6",
+      "cmss10.ttf": "7df91a83d05b2e471ec638cb0b435a360a3c792b09fc42a7da67e91f2e79115a",
+      "cmsy10.ttf": "bb226ed932f3f100cd0e52f5e4912ee553b41b69e7bfdb8d3854db0eb6605232",
+      "cmtt10.ttf": "6211f09ae93599991afda970c24669dad1a77e253d915624fbf212f702f071d7"
+    }
+  },
+  "cases": [
+    {
+      "id": "R3T01-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.",
+      "image": "crops/R3T01-text-clear.png",
+      "sha256": "f250e7437dd74cde06494b870d1f475503bc10f7986ca2cd5ff6311584bb9731",
+      "specimen": "R3T01",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T01-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.",
+      "image": "crops/R3T01-text-scan.png",
+      "sha256": "40ecaf931797137ade8d89a7b1d2f977e8fba02c8c67f45ae05eb0e4e64fd4a3",
+      "specimen": "R3T01",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T02-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Biên độ góc ban đầu của con lắc là 12°.",
+      "image": "crops/R3T02-text-clear.png",
+      "sha256": "47c708f335734bca3c4538bce7ab5c060420b0f1dadc1b752db892db04f72436",
+      "specimen": "R3T02",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T02-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Biên độ góc ban đầu của con lắc là 12°.",
+      "image": "crops/R3T02-text-scan.png",
+      "sha256": "70575b07bdc57080fc087eacbf05b7613e7d7f22d6a4b7ce10cff7da6ef17056",
+      "specimen": "R3T02",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T03-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 kJ.",
+      "image": "crops/R3T03-text-clear.png",
+      "sha256": "d1966f71ca14dab62167a9d5a2fc4f28fca9e57bd98a084c3da6f5c57efb58b9",
+      "specimen": "R3T03",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T03-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 kJ.",
+      "image": "crops/R3T03-text-scan.png",
+      "sha256": "d1ea398c35f5fca7947d449c30488cc16870ca9a18a664c66b0b015fce146077",
+      "specimen": "R3T03",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T04-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hai vật có cùng thể tích nhưng mật độ khác nhau.",
+      "image": "crops/R3T04-text-clear.png",
+      "sha256": "8ac8c1a703494a825ccc90d8a7f487d1676d26961756e05c40cdf18701cd5a9f",
+      "specimen": "R3T04",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T04-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hai vật có cùng thể tích nhưng mật độ khác nhau.",
+      "image": "crops/R3T04-text-scan.png",
+      "sha256": "75492b4236c629d66d80a141a20e21195255798b0e0444124e7eb7460077377c",
+      "specimen": "R3T04",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T05-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.",
+      "image": "crops/R3T05-text-clear.png",
+      "sha256": "86944591a2def9e66de59d48b945dc18313c5fbc642999dafe9ee3ae1769360d",
+      "specimen": "R3T05",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T05-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.",
+      "image": "crops/R3T05-text-scan.png",
+      "sha256": "da99cd45fbe08650e2fe12d2944d0add9c53c0f27abf7517d752b8907569dc82",
+      "specimen": "R3T05",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T06-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.",
+      "image": "crops/R3T06-text-clear.png",
+      "sha256": "14c6d3fd38ced290fc9f47749cac3afd9a349fb5f7bd747a3d027052f42faa1d",
+      "specimen": "R3T06",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T06-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.",
+      "image": "crops/R3T06-text-scan.png",
+      "sha256": "7c09a0457026b8c6df9906438c2327d2640b0343757cf2c48e3f2378189a9211",
+      "specimen": "R3T06",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T07-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.",
+      "image": "crops/R3T07-text-clear.png",
+      "sha256": "95778059762adbdf8156d79cd986ceb4c875ac52538aae6a933df16cff2e5fbe",
+      "specimen": "R3T07",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T07-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.",
+      "image": "crops/R3T07-text-scan.png",
+      "sha256": "1022341eb450b22dac3b2aaa58a0c97df10ee3a5f163848a88dd2fe4344a3aee",
+      "specimen": "R3T07",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T08-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Số đo lần thứ ba chênh với trung bình không quá 0,06.",
+      "image": "crops/R3T08-text-clear.png",
+      "sha256": "a1e01a7409bd58b2580c2376887bfbfe46086c26646508b8625a373efcecf774",
+      "specimen": "R3T08",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T08-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Số đo lần thứ ba chênh với trung bình không quá 0,06.",
+      "image": "crops/R3T08-text-scan.png",
+      "sha256": "f1a06ac6e1aadf41400adae155030f62ce98436b9e4f8ad9307c708b4218b7b5",
+      "specimen": "R3T08",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T09-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Chọn góc tới 37° và đo góc phản xạ tương ứng.",
+      "image": "crops/R3T09-text-clear.png",
+      "sha256": "f846162fa058fd924b9b0d170d8472f8b61d03723a4da0219ccac9cefc3563e4",
+      "specimen": "R3T09",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T09-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Chọn góc tới 37° và đo góc phản xạ tương ứng.",
+      "image": "crops/R3T09-text-scan.png",
+      "sha256": "ca0a2236fc3a0be4aeced97d95763dc306ff20fe0a17a7e48116285600a68a6e",
+      "specimen": "R3T09",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T10-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Điện trở của dây đồng tăng thêm 1,25 Ω sau khi nung.",
+      "image": "crops/R3T10-text-clear.png",
+      "sha256": "ec06800ab4b82eb77b12d2f32b312fcc5f359f74577ac7b7f2fccefd422c2fa8",
+      "specimen": "R3T10",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T10-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Điện trở của dây đồng tăng thêm 1,25 Ω sau khi nung.",
+      "image": "crops/R3T10-text-scan.png",
+      "sha256": "35eab1e21a2c9541e4746569728254e430f6271a6900da76451b07b9a38b83c0",
+      "specimen": "R3T10",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T11-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Dùng thang 8 kΩ để đo hai điện trở mắc nối tiếp.",
+      "image": "crops/R3T11-text-clear.png",
+      "sha256": "820a5c082bca0f9800f67b62f9063c511cf8f4fb44f849960c4a90c0a50096f4",
+      "specimen": "R3T11",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T11-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Dùng thang 8 kΩ để đo hai điện trở mắc nối tiếp.",
+      "image": "crops/R3T11-text-scan.png",
+      "sha256": "9988cf2770db0247573c750f5e622560c8b758d76e88cf254ba019644a290b97",
+      "specimen": "R3T11",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T12-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.",
+      "image": "crops/R3T12-text-clear.png",
+      "sha256": "5447ff0ded6805427531b9cec2a308ab705d309c24df5b92e0292046371fc439",
+      "specimen": "R3T12",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T12-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.",
+      "image": "crops/R3T12-text-scan.png",
+      "sha256": "bcebe3a12dea7adf0c4184fe10f7ae4c0ceab1fd50ac1a6d0bd5ebc09a1fa481",
+      "specimen": "R3T12",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T13-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.",
+      "image": "crops/R3T13-text-clear.png",
+      "sha256": "a409fa1b8b09071f56efa98d22569cb115b7eada33ed62450f1bb3d81f17a0a8",
+      "specimen": "R3T13",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T13-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.",
+      "image": "crops/R3T13-text-scan.png",
+      "sha256": "416e09df625230c90695a63f19cd0079641b8ff33ed4ea669ceed512d145c78c",
+      "specimen": "R3T13",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T14-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Tấm mẫu có nhiệt dung riêng 530 J/(kg·K).",
+      "image": "crops/R3T14-text-clear.png",
+      "sha256": "24a95100ecca7c7b100f7c3fdbc3d4c9f3dbbf38b3c5018dc980f47bd8e67787",
+      "specimen": "R3T14",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T14-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Tấm mẫu có nhiệt dung riêng 530 J/(kg·K).",
+      "image": "crops/R3T14-text-scan.png",
+      "sha256": "1b752d6b061bc3d3e512ab65eaec3970a600b2f6302aa3963f6b015c9dae240b",
+      "specimen": "R3T14",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T15-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s².",
+      "image": "crops/R3T15-text-clear.png",
+      "sha256": "3cdcf7832314f224f24941c4cd2824217c5032c43d5063cee3c94f01fa195433",
+      "specimen": "R3T15",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T15-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s².",
+      "image": "crops/R3T15-text-scan.png",
+      "sha256": "b725f1c98a6d403848969d7b6a00d19c85bf44140bd7679b75f9e9f084719705",
+      "specimen": "R3T15",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T16-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Điểm x₁ có hoành độ −1,75 trên đồ thị đã vẽ.",
+      "image": "crops/R3T16-text-clear.png",
+      "sha256": "3636d21239dfe8f8d12dd3e4f8e54637473dab253c6b2fc879aaef30ac106e51",
+      "specimen": "R3T16",
+      "tags": [
+        "script",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T16-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Điểm x₁ có hoành độ −1,75 trên đồ thị đã vẽ.",
+      "image": "crops/R3T16-text-scan.png",
+      "sha256": "762a7bc85e1ea68fa077d77e6064b506a265764b13daa93204211cdee9cb85cc",
+      "specimen": "R3T16",
+      "tags": [
+        "script",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T17-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Các giá trị x₂ và x₃ cách nhau 0,45 đơn vị.",
+      "image": "crops/R3T17-text-clear.png",
+      "sha256": "4a1d853d3a827c6d4b783dd07c7a1880730b995135029aa04a66d4cbf5c65963",
+      "specimen": "R3T17",
+      "tags": [
+        "script",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T17-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Các giá trị x₂ và x₃ cách nhau 0,45 đơn vị.",
+      "image": "crops/R3T17-text-scan.png",
+      "sha256": "a3915c9563aadb7ee7d29ea57af026eeaf2fd2aa17e895666315be3daf1db2c9",
+      "specimen": "R3T17",
+      "tags": [
+        "script",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T18-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Khi Δt tăng gấp đôi, hãy giữ vận tốc ban đầu.",
+      "image": "crops/R3T18-text-clear.png",
+      "sha256": "e23c22dc3176d5d53a51b19bfdeacaaaf1b7ecb9f8347eb69b68ffa79f91c535",
+      "specimen": "R3T18",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T18-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Khi Δt tăng gấp đôi, hãy giữ vận tốc ban đầu.",
+      "image": "crops/R3T18-text-scan.png",
+      "sha256": "30b41c9b38dc93c6019ccd1bd5020702aa5827eb5617c11f06987884d9f644bf",
+      "specimen": "R3T18",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T19-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Tính ΔT sau khi đổ 0,4 L nước vào bình cách nhiệt.",
+      "image": "crops/R3T19-text-clear.png",
+      "sha256": "1a7ed9e2f985857eaf81f5a2b66ff2a0aede169abe30a58d856c74ce6a88df4a",
+      "specimen": "R3T19",
+      "tags": [
+        "greek",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T19-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Tính ΔT sau khi đổ 0,4 L nước vào bình cách nhiệt.",
+      "image": "crops/R3T19-text-scan.png",
+      "sha256": "cf89a9fa4f2cf5165f5b9154fe3fb05acc937ebca8b9285ba12a14d59c8cd565",
+      "specimen": "R3T19",
+      "tags": [
+        "greek",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T20-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Ký hiệu ρ là khối lượng riêng của dung dịch.",
+      "image": "crops/R3T20-text-clear.png",
+      "sha256": "63ffcfc7043d8ff3472c5fb38acad1fd376f1514024b270c85d68bb507a36bc8",
+      "specimen": "R3T20",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T20-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Ký hiệu ρ là khối lượng riêng của dung dịch.",
+      "image": "crops/R3T20-text-scan.png",
+      "sha256": "d04140e80ec3bba8be93f9a7a6142f1dd49f6dcb17b16d3ed4543561208c813a",
+      "specimen": "R3T20",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T21-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Điều chỉnh bước sóng λ cho gần 0,64 µm.",
+      "image": "crops/R3T21-text-clear.png",
+      "sha256": "e9a958193091d3cfe596cd7a4429344d27622948236c6039cca49a314124a66f",
+      "specimen": "R3T21",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T21-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Điều chỉnh bước sóng λ cho gần 0,64 µm.",
+      "image": "crops/R3T21-text-scan.png",
+      "sha256": "5ec7bb5793fc63d290ef5d4e8917947fd96317591fde7f6eb5ae514d95570600",
+      "specimen": "R3T21",
+      "tags": [
+        "greek",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T22-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Với chu kì đã biết, hãy tính tần số góc ω.",
+      "image": "crops/R3T22-text-clear.png",
+      "sha256": "8bf0f3bc8d31ae859cbe24e0f2721b620373f3a797a1ef9856d9d304294aae7d",
+      "specimen": "R3T22",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T22-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Với chu kì đã biết, hãy tính tần số góc ω.",
+      "image": "crops/R3T22-text-scan.png",
+      "sha256": "9fa56d1bd7d41472ded3a181e90cc4eaaebc6be6a6f1e31568546e5b815600ce",
+      "specimen": "R3T22",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T23-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hãy lấy π bằng 3,1416 trong phép tính chu vi.",
+      "image": "crops/R3T23-text-clear.png",
+      "sha256": "8f8bee8ad4acc621a594939c9ffc5dca25d3e8fc84671ce148caaccb8f032400",
+      "specimen": "R3T23",
+      "tags": [
+        "greek",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T23-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hãy lấy π bằng 3,1416 trong phép tính chu vi.",
+      "image": "crops/R3T23-text-scan.png",
+      "sha256": "e4595361d4d8d07551555b6c4dbda80a610e28eacae400ee42d6b5d647b5ed1a",
+      "specimen": "R3T23",
+      "tags": [
+        "greek",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T24-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Góc lệch pha φ đổi dấu khi hoán đổi hai tín hiệu.",
+      "image": "crops/R3T24-text-clear.png",
+      "sha256": "eac34df25707fe8b355cdcc69be7504a2f47bdf988fc6dd2c7aad01c4413a035",
+      "specimen": "R3T24",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T24-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Góc lệch pha φ đổi dấu khi hoán đổi hai tín hiệu.",
+      "image": "crops/R3T24-text-scan.png",
+      "sha256": "5dba0cfcb76575d0963e594fd930d7d5fe0f9eec9cf15c7c8e33e934cdb4b6a7",
+      "specimen": "R3T24",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T25-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Chọn giá trị β thỏa mãn cả hai điều kiện.",
+      "image": "crops/R3T25-text-clear.png",
+      "sha256": "18a20f58f44f1866763eb50c6c03243aa5d2eb3de9c0d61964caae6876d9b3f9",
+      "specimen": "R3T25",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T25-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Chọn giá trị β thỏa mãn cả hai điều kiện.",
+      "image": "crops/R3T25-text-scan.png",
+      "sha256": "e27dfda347cf7739354276652a9e8745093b60971549860648d5eefda9099b85",
+      "specimen": "R3T25",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T26-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.",
+      "image": "crops/R3T26-text-clear.png",
+      "sha256": "6f5cc6e507183449bef2c1f6de99d48feda240200e008390eab6b210b7a1a1c0",
+      "specimen": "R3T26",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T26-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.",
+      "image": "crops/R3T26-text-scan.png",
+      "sha256": "318bd7c78502f750cea43fb6494ab84d9fb2f6b78ef8c3c88476b0298f8d6166",
+      "specimen": "R3T26",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T27-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?",
+      "image": "crops/R3T27-text-clear.png",
+      "sha256": "a88af486e887307e5c94fec304122eef83be1017f88ef8cc8a919aae6daefe08",
+      "specimen": "R3T27",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T27-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?",
+      "image": "crops/R3T27-text-scan.png",
+      "sha256": "d5c61cdf34636da687d75dd92b4969423a8131ba3ec4d1f15ea1fc58858405e3",
+      "specimen": "R3T27",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T28-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Xác định hướng của vectơ từ A đến trung điểm BC.",
+      "image": "crops/R3T28-text-clear.png",
+      "sha256": "f18160d63510cf8c2c10753fa31ad2d076cf9d5436aa3fdc5bc43eddb5c7aff1",
+      "specimen": "R3T28",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T28-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Xác định hướng của vectơ từ A đến trung điểm BC.",
+      "image": "crops/R3T28-text-scan.png",
+      "sha256": "be9e3c2d04bcd4a4596b495f59ac98f9cde26a64fbdfb5c1c89dd09b97117381",
+      "specimen": "R3T28",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T29-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.",
+      "image": "crops/R3T29-text-clear.png",
+      "sha256": "6a807aa99079ab9548a6ec9f4626a352c5a166c3fab07b6e138507a8b565a6c3",
+      "specimen": "R3T29",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T29-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.",
+      "image": "crops/R3T29-text-scan.png",
+      "sha256": "81b131d9472864813b876e2422e4be379f844cfa0266da256e6cd77a1be1dd7c",
+      "specimen": "R3T29",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T30-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hãy kiểm tra đáp số có đơn vị N·m hay không.",
+      "image": "crops/R3T30-text-clear.png",
+      "sha256": "2d510577be5623648627dc09847e40e9f29ec4a5ce5d48d4c5063b8bdd8c018d",
+      "specimen": "R3T30",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T30-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hãy kiểm tra đáp số có đơn vị N·m hay không.",
+      "image": "crops/R3T30-text-scan.png",
+      "sha256": "c4c1ee6ccbe9291ca438e0657c30e2fb24f62af1296b47e4e037d35aded9ddfb",
+      "specimen": "R3T30",
+      "tags": [
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T31-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?",
+      "image": "crops/R3T31-text-clear.png",
+      "sha256": "2d7b96ec402c68079822d4764138bbacd6824e55a0cf1cae0cfd1c78f5ff73d0",
+      "specimen": "R3T31",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T31-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?",
+      "image": "crops/R3T31-text-scan.png",
+      "sha256": "eddc2f07fd5b7fc892c1d509f9507cc46549735e5500595c93e4902f6b0c83ff",
+      "specimen": "R3T31",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T32-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.",
+      "image": "crops/R3T32-text-clear.png",
+      "sha256": "82948e35eb515bb82853400ad1bb35cba883e01c1ee6b91073f6e3d1cc4fe779",
+      "specimen": "R3T32",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T32-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.",
+      "image": "crops/R3T32-text-scan.png",
+      "sha256": "b8b4d3ebc6399e17e152d294b4c8818072a181f1bc54b9adfb9e5a5d1214c468",
+      "specimen": "R3T32",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T33-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.",
+      "image": "crops/R3T33-text-clear.png",
+      "sha256": "1aea8b8b5b9339cccab50faf79589010dfd68983e314bde0df41dad5cdb0e478",
+      "specimen": "R3T33",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T33-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.",
+      "image": "crops/R3T33-text-scan.png",
+      "sha256": "e75e8f4cdcb8fb5d516a6bd47676f1f346271bacdc01f13d3885b0eb12325dfc",
+      "specimen": "R3T33",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T34-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.",
+      "image": "crops/R3T34-text-clear.png",
+      "sha256": "9fb8e8bed1227537bb7107f0b9a7967a8a95ffa185b4973c3b463ddc01535e9a",
+      "specimen": "R3T34",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T34-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.",
+      "image": "crops/R3T34-text-scan.png",
+      "sha256": "f6b380fff8b529af75780422ca37a0607f329225ec693961bab5ef04c5b9b58c",
+      "specimen": "R3T34",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T35-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Dây có tiết diện 0,62 mm² và chiều dài 1,4 m.",
+      "image": "crops/R3T35-text-clear.png",
+      "sha256": "f210e77b10dfabdb525976b98ccfa6bb0a83c58cefabdc5873a92b8fb609d999",
+      "specimen": "R3T35",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T35-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Dây có tiết diện 0,62 mm² và chiều dài 1,4 m.",
+      "image": "crops/R3T35-text-scan.png",
+      "sha256": "23515046674188f83cc5110a00818c2bdcf79761ec121a2e4df94885b2c14b9e",
+      "specimen": "R3T35",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T36-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Thể tích của khối hộp chênh 0,75 cm³ giữa hai lần đo.",
+      "image": "crops/R3T36-text-clear.png",
+      "sha256": "c4eedf10622d30a6ba8e608a2b39a89ed81d80395bc1313c886b9283473c7a3d",
+      "specimen": "R3T36",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T36-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Thể tích của khối hộp chênh 0,75 cm³ giữa hai lần đo.",
+      "image": "crops/R3T36-text-scan.png",
+      "sha256": "0511e02b399a6daea9868ca067c0a12f104bbb2dddecf51c2f106290b0e4b692",
+      "specimen": "R3T36",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T37-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.",
+      "image": "crops/R3T37-text-clear.png",
+      "sha256": "d441d737b905f1c2331c08deeee84b67cf61c9794eff54c95e4395409d7226a4",
+      "specimen": "R3T37",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T37-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.",
+      "image": "crops/R3T37-text-scan.png",
+      "sha256": "3de2be60a1355b60297fde639eebd038ff7c604d56d0285cc927cd2f2fa61fac",
+      "specimen": "R3T37",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T38-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Bình kín giữ áp suất ở mức 98,7 kPa.",
+      "image": "crops/R3T38-text-clear.png",
+      "sha256": "7139516078203824be8c42a2ed8f9c55800fb7bd2a7a57a8d3aa5a800b6fc4ef",
+      "specimen": "R3T38",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T38-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Bình kín giữ áp suất ở mức 98,7 kPa.",
+      "image": "crops/R3T38-text-scan.png",
+      "sha256": "287e8c9774fc64b4dfb9e18f17e4b84019496cdc4423c238e79a93d1d0b1f4ab",
+      "specimen": "R3T38",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T39-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.",
+      "image": "crops/R3T39-text-clear.png",
+      "sha256": "86b8e0d212d19428fc712f8fe89bf153e0458bf23eb2987d41de0afc7a2be643",
+      "specimen": "R3T39",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T39-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.",
+      "image": "crops/R3T39-text-scan.png",
+      "sha256": "bf322ed7052aabdea4e791aaf70e5d7d59b20162d90102672074469133d92657",
+      "specimen": "R3T39",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T40-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nêu một cách ước lượng sai số cho phép đo này.",
+      "image": "crops/R3T40-text-clear.png",
+      "sha256": "253b001faa74bc26a183584e60602aa23c7c268772aa65a6efe3833f932baf96",
+      "specimen": "R3T40",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T40-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nêu một cách ước lượng sai số cho phép đo này.",
+      "image": "crops/R3T40-text-scan.png",
+      "sha256": "10660b230cdb841beff9e9ed5c68c7c344013e0ff92f57bbb870f81c76241676",
+      "specimen": "R3T40",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T41-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Vẽ tiếp tuyến tại điểm u₀ rồi so sánh độ dốc.",
+      "image": "crops/R3T41-text-clear.png",
+      "sha256": "441cf505900d4d67b74d3ad025695e77b7526f93f3f3c1952c82fe060d9452b9",
+      "specimen": "R3T41",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T41-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Vẽ tiếp tuyến tại điểm u₀ rồi so sánh độ dốc.",
+      "image": "crops/R3T41-text-scan.png",
+      "sha256": "07b6a529146e722d779efdf4339d1e49fc7f9f39e711c363ba138e1398981caa",
+      "specimen": "R3T41",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T42-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.",
+      "image": "crops/R3T42-text-clear.png",
+      "sha256": "8e1d45c4146ca902f51202ab925106ba1bcd3fbd3cf7fcfebf53080444f4ae95",
+      "specimen": "R3T42",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T42-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.",
+      "image": "crops/R3T42-text-scan.png",
+      "sha256": "d7c76244a681261eb992ada9a986764cfb4ff4ca91338c15074c7f2911029f7e",
+      "specimen": "R3T42",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T43-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.",
+      "image": "crops/R3T43-text-clear.png",
+      "sha256": "c7907e43d9b18e5c113e7f15598fe88c69bc1f8d3dc859d2b6b03a326c0bbcf3",
+      "specimen": "R3T43",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T43-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.",
+      "image": "crops/R3T43-text-scan.png",
+      "sha256": "c18e1e7860e64765af57bb1c45a136ef7d5db8430c37398b950491daa4537dd1",
+      "specimen": "R3T43",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T44-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Tách hệ phương trình thành hai phương trình dễ thế.",
+      "image": "crops/R3T44-text-clear.png",
+      "sha256": "283987256597883e9719085585a652b74712b545b57166f1b531b1e6923716c3",
+      "specimen": "R3T44",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T44-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Tách hệ phương trình thành hai phương trình dễ thế.",
+      "image": "crops/R3T44-text-scan.png",
+      "sha256": "a926f8a7f4d140b914d7a65a3fad367fc0302bb089ffb022c855c165a2c0c16c",
+      "specimen": "R3T44",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T45-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "So sánh tích hai nghiệm với hệ số tự do của đa thức.",
+      "image": "crops/R3T45-text-clear.png",
+      "sha256": "2545ef015bda65951ea1230cf2fcc57be7c2a028cdf4121a3d9f4bd56660d12a",
+      "specimen": "R3T45",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T45-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "So sánh tích hai nghiệm với hệ số tự do của đa thức.",
+      "image": "crops/R3T45-text-scan.png",
+      "sha256": "6d0964bee956e2d52ede7c2c78be9ce606f4aee8f6f53003cfb895957666a541",
+      "specimen": "R3T45",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T46-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.",
+      "image": "crops/R3T46-text-clear.png",
+      "sha256": "749c85ad3aebe00fb179e3e9979f9e09c75fc092e575bf3c6a5222492a6b2252",
+      "specimen": "R3T46",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T46-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.",
+      "image": "crops/R3T46-text-scan.png",
+      "sha256": "cf547dd9b5b201f4bcc2752a815c45a9b204ea28b393448ddedbbe3c3d4f7189",
+      "specimen": "R3T46",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T47-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.",
+      "image": "crops/R3T47-text-clear.png",
+      "sha256": "1115b3f5f061d165fbba22784bfea968193eabf65a5897e0d85fb507b975e173",
+      "specimen": "R3T47",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T47-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.",
+      "image": "crops/R3T47-text-scan.png",
+      "sha256": "d11bfe8924c4963eeafb34599150f8c31b43821314bb75677501dae8929a8923",
+      "specimen": "R3T47",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T48-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.",
+      "image": "crops/R3T48-text-clear.png",
+      "sha256": "1e799b3256242ce0ad07a387d0c1f0f97884f451f205ed5a51e4613123a84e93",
+      "specimen": "R3T48",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T48-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.",
+      "image": "crops/R3T48-text-scan.png",
+      "sha256": "29860aff9196f4cf5c1989bfdaf7a3e68ab641e8a6b756bc54ac8780cab287de",
+      "specimen": "R3T48",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T49-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đưa phân số về mẫu dương rồi mới cộng hai số.",
+      "image": "crops/R3T49-text-clear.png",
+      "sha256": "ed649e9c827d94d970223771907b9998893f4e69192cb25d2fcac9a90adce9b3",
+      "specimen": "R3T49",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T49-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đưa phân số về mẫu dương rồi mới cộng hai số.",
+      "image": "crops/R3T49-text-scan.png",
+      "sha256": "1c6f9e76d15616f63ca5d1089c4f25829ee5fecc3836f08609af16f81faf1c20",
+      "specimen": "R3T49",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T50-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.",
+      "image": "crops/R3T50-text-clear.png",
+      "sha256": "1563991aa3ebbec649f45bdb549d6f9aab0d0fa634ee6097e5e86a41f991c3c3",
+      "specimen": "R3T50",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T50-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.",
+      "image": "crops/R3T50-text-scan.png",
+      "sha256": "3c96c6e00434409705102bae1822149c32fc0688adc2deadd80f6d89c43dc365",
+      "specimen": "R3T50",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T51-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Biểu diễn biên độ A₀ theo biên độ A₁ đã đo.",
+      "image": "crops/R3T51-text-clear.png",
+      "sha256": "176aad363373966b4725a4649239eba54f57c9ca16a77fdb9161a94b6f311371",
+      "specimen": "R3T51",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T51-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Biểu diễn biên độ A₀ theo biên độ A₁ đã đo.",
+      "image": "crops/R3T51-text-scan.png",
+      "sha256": "6f63f90c500da04f21755dfa698df5e74c01d566bee5a48f55a18b692c10359f",
+      "specimen": "R3T51",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T52-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.",
+      "image": "crops/R3T52-text-clear.png",
+      "sha256": "1b14ff1d2ad4dfa19d2574ad5492b8df11a8e608dac652dcb5266f9c678d6903",
+      "specimen": "R3T52",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T52-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.",
+      "image": "crops/R3T52-text-scan.png",
+      "sha256": "03e7b9d06a90f36a28e587a965f1a58a799b742cc0f6799973f4619fb041ce39",
+      "specimen": "R3T52",
+      "tags": [
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T53-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.",
+      "image": "crops/R3T53-text-clear.png",
+      "sha256": "5a1030533f3e92ab511eeca90fc4f6a17026bfd2aa640ca5a13272c4c5035afd",
+      "specimen": "R3T53",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T53-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.",
+      "image": "crops/R3T53-text-scan.png",
+      "sha256": "749196ed0cd0a83427fa5e44104ab115e5b49661ea2bf59646ead42f575cde4f",
+      "specimen": "R3T53",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T54-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hệ số ma sát µ ghi ở góc phải của bảng đo.",
+      "image": "crops/R3T54-text-clear.png",
+      "sha256": "fb2222e9f27ce29b3406304f772df89ad068b9d64d81f3a9144c6c6580250181",
+      "specimen": "R3T54",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T54-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hệ số ma sát µ ghi ở góc phải của bảng đo.",
+      "image": "crops/R3T54-text-scan.png",
+      "sha256": "1157cc291285cc7fe8e5aa59c109634077f8b8cee4d54d83db0a9d104eb7689a",
+      "specimen": "R3T54",
+      "tags": [
+        "greek",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T55-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Viết 0,0035 km thành mét rồi tính diện tích.",
+      "image": "crops/R3T55-text-clear.png",
+      "sha256": "696ca771f594a0cb72a96739edc07658fa2b99fc8cfd396b531c4032d738cfcb",
+      "specimen": "R3T55",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T55-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Viết 0,0035 km thành mét rồi tính diện tích.",
+      "image": "crops/R3T55-text-scan.png",
+      "sha256": "6157b0d30504aa7a2d1bedb2f56a79dc8a2864634c08f404739b92307cc1ae2e",
+      "specimen": "R3T55",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T56-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Nút điều chỉnh tăng dòng điện thêm 250 µA mỗi nấc.",
+      "image": "crops/R3T56-text-clear.png",
+      "sha256": "993786f8da62a092ee74813b76badf8bb99b7f48547536e4c23d9b582a634958",
+      "specimen": "R3T56",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T56-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Nút điều chỉnh tăng dòng điện thêm 250 µA mỗi nấc.",
+      "image": "crops/R3T56-text-scan.png",
+      "sha256": "e7d2e73d19f6f41ff28c4abb8af5f49aed875bf1fa64513df0460553fcbccd71",
+      "specimen": "R3T56",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T57-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.",
+      "image": "crops/R3T57-text-clear.png",
+      "sha256": "e5590b64b540b2eb9dfe446b1348958dbd9f8feabe9a69b71e313706d0807515",
+      "specimen": "R3T57",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T57-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.",
+      "image": "crops/R3T57-text-scan.png",
+      "sha256": "db5c42e5e7254066d63ad34a2755d17d2f031aa1220892281663b99aab825fc4",
+      "specimen": "R3T57",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T58-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.",
+      "image": "crops/R3T58-text-clear.png",
+      "sha256": "4b5cb9c3d328fda94b8174be22bf183e7769e827b334a0d2c2381fbe63423188",
+      "specimen": "R3T58",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T58-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.",
+      "image": "crops/R3T58-text-scan.png",
+      "sha256": "42e73ed21312145dbebc303714a6fa9288701b5d1bb74f1b9f88c6ae4ad04508",
+      "specimen": "R3T58",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T59-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Khối lượng riêng 1,12 g/cm³ được ghi cho dung dịch B.",
+      "image": "crops/R3T59-text-clear.png",
+      "sha256": "1efe908fa28c8486d4abd6cf877de1d3283f2ed5e2e8b45f86e3d951384dfef7",
+      "specimen": "R3T59",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T59-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Khối lượng riêng 1,12 g/cm³ được ghi cho dung dịch B.",
+      "image": "crops/R3T59-text-scan.png",
+      "sha256": "2ebee8f1d209e3d035a1f34d38fbb037aca0c9131f7316ab0faf2cfc0024b9d8",
+      "specimen": "R3T59",
+      "tags": [
+        "script",
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T60-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.",
+      "image": "crops/R3T60-text-clear.png",
+      "sha256": "1907900d5f835fbe00f637b79555a07075631f920fbe1d4471a2089d64d87ed0",
+      "specimen": "R3T60",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T60-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.",
+      "image": "crops/R3T60-text-scan.png",
+      "sha256": "93f4186c6bf9149ed19e174879463894b0d0183c38cbfa36db13f5ab407270f0",
+      "specimen": "R3T60",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T61-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Hiệu điện thế đo ở hai đầu điện trở 2 kΩ cần đổi sang V.",
+      "image": "crops/R3T61-text-clear.png",
+      "sha256": "a4b75457c119d40e946e682585473cc7eada95b31525501a70867eedba833680",
+      "specimen": "R3T61",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T61-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Hiệu điện thế đo ở hai đầu điện trở 2 kΩ cần đổi sang V.",
+      "image": "crops/R3T61-text-scan.png",
+      "sha256": "4d5b362d5bf2e82420772e86e1eaf71680156ce94674005d513e35ab1f24438d",
+      "specimen": "R3T61",
+      "tags": [
+        "greek",
+        "units",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T62-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.",
+      "image": "crops/R3T62-text-clear.png",
+      "sha256": "b690f75b82cd6f379ceef809f0eb9b78dd8d947c7d68591d540792ea5b603419",
+      "specimen": "R3T62",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T62-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.",
+      "image": "crops/R3T62-text-scan.png",
+      "sha256": "3117e1fd210d35cf15abc0a3d96e4c993f74c287b094d0ef34606bd565d85d43",
+      "specimen": "R3T62",
+      "tags": [
+        "units",
+        "decimal",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T63-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Quan sát hướng chuyển động ngay trước thời điểm t₂.",
+      "image": "crops/R3T63-text-clear.png",
+      "sha256": "ae0e30ba2ca06b921b4bcdc297daa5e6f79f6927a425d12dcc2e39a4ca1a5242",
+      "specimen": "R3T63",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T63-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Quan sát hướng chuyển động ngay trước thời điểm t₂.",
+      "image": "crops/R3T63-text-scan.png",
+      "sha256": "4c6c281644d5462b3170ec7610af5c54ad3cc8d226b6959097e0f77cf693f02e",
+      "specimen": "R3T63",
+      "tags": [
+        "script",
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T64-text-clear",
+      "type": "text",
+      "quality": "clear",
+      "expected": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.",
+      "image": "crops/R3T64-text-clear.png",
+      "sha256": "055151da84b9aa589f10a9910680814b34aadc791da935424de95db2a1b13abb",
+      "specimen": "R3T64",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3T64-text-scan",
+      "type": "text",
+      "quality": "scan",
+      "expected": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.",
+      "image": "crops/R3T64-text-scan.png",
+      "sha256": "a7d29c1cd59c57125925d901582e52246a63dc9edd67bedf03cf918e2a4dafc2",
+      "specimen": "R3T64",
+      "tags": [
+        "whitespace",
+        "vietnamese"
+      ]
+    },
+    {
+      "id": "R3F01-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "a_{7}=a_{4}+3r",
+      "image": "crops/R3F01-formula-clear.png",
+      "sha256": "d2f6eef091786a563d11a46bc49c9d81124fc84e4e35b05f4ea94eb57fb748bf",
+      "specimen": "R3F01",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F01-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "a_{7}=a_{4}+3r",
+      "image": "crops/R3F01-formula-scan.png",
+      "sha256": "fda7d2983ad7ed52627cbb9bd29f8b280c5e6bf8655db2bb008766330a1f660d",
+      "specimen": "R3F01",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F02-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "b_{n+2}=4b_{n+1}-3b_n",
+      "image": "crops/R3F02-formula-clear.png",
+      "sha256": "a6327ae4de9d5ac5a0659bc0ace49173c5a85a395a629e6e69cb2c6311af1875",
+      "specimen": "R3F02",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F02-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "b_{n+2}=4b_{n+1}-3b_n",
+      "image": "crops/R3F02-formula-scan.png",
+      "sha256": "a9af8f1949c432d8ed6c2d1ef096821af11ac1ec37d84d3aed624a0e3edeba6b",
+      "specimen": "R3F02",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F03-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "p(3)=-2^{4}+5",
+      "image": "crops/R3F03-formula-clear.png",
+      "sha256": "cb4e9cd7d7c89ceb9a8f3a276de93b76c4a67fcdf361ab468df4e51d6fcdca06",
+      "specimen": "R3F03",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F03-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "p(3)=-2^{4}+5",
+      "image": "crops/R3F03-formula-scan.png",
+      "sha256": "bdb2721afabd6b85d2cbee825950bb7e7643bdbe7130efbe726ea7eb7343392a",
+      "specimen": "R3F03",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F04-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "q^{-3}=\\frac{1}{q^{3}}",
+      "image": "crops/R3F04-formula-clear.png",
+      "sha256": "0960f96106cf4c19f1cf3fadb9b7b912e42a21179f1a98105cac832ca70a0d2f",
+      "specimen": "R3F04",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F04-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "q^{-3}=\\frac{1}{q^{3}}",
+      "image": "crops/R3F04-formula-scan.png",
+      "sha256": "2f0d7ab9ee3b05184c7d41ad66ccdbe97f57019fec8e2fadd97d0a1f11ed86b8",
+      "specimen": "R3F04",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F05-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "(-5)^3+2^6=-61",
+      "image": "crops/R3F05-formula-clear.png",
+      "sha256": "6404511978f01bcba0683d78654a044d85991d50fb999d7dc87e1a0061d6efd2",
+      "specimen": "R3F05",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F05-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "(-5)^3+2^6=-61",
+      "image": "crops/R3F05-formula-scan.png",
+      "sha256": "b10d35dfeebce746932a3a6f616c328ed85ef680d0d1b17b322f2ee272b103b7",
+      "specimen": "R3F05",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F06-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\frac{7}{15}-\\frac{2}{9}=\\frac{11}{45}",
+      "image": "crops/R3F06-formula-clear.png",
+      "sha256": "0cb63820c54f37aba4cf70bcfd6965248c6cef77db4a7261bf9cf7fecda89e72",
+      "specimen": "R3F06",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F06-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\frac{7}{15}-\\frac{2}{9}=\\frac{11}{45}",
+      "image": "crops/R3F06-formula-scan.png",
+      "sha256": "598c1743bb33cfb0b224e2efb0c12bbe0f5694ffb0bff2828554c0cbb39726bb",
+      "specimen": "R3F06",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F07-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\frac{\\frac{5}{7}+1}{3}=\\frac{4}{7}",
+      "image": "crops/R3F07-formula-clear.png",
+      "sha256": "35b47d2620183a0709de3f704a60a0972fe4c99951746fc87cf01040c8cd101e",
+      "specimen": "R3F07",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F07-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\frac{\\frac{5}{7}+1}{3}=\\frac{4}{7}",
+      "image": "crops/R3F07-formula-scan.png",
+      "sha256": "32b917fe16f14cd48e39fe3fb0d3a4bde3d856845b47e31c51ecb1549d590fcf",
+      "specimen": "R3F07",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F08-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\frac{3k-8}{2k+9}=\\frac{4}{5}",
+      "image": "crops/R3F08-formula-clear.png",
+      "sha256": "c60094731a84d6c3bb99f0ed6d0e4b08f7b3fe9ee3a5de8429388811b8dc6655",
+      "specimen": "R3F08",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F08-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\frac{3k-8}{2k+9}=\\frac{4}{5}",
+      "image": "crops/R3F08-formula-scan.png",
+      "sha256": "5974ffe9880058cc4fb74f269d6905fd1de52431a72f7164b2a77c21a2a1ddcf",
+      "specimen": "R3F08",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F09-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sqrt{48}-\\sqrt{12}=2\\sqrt{3}",
+      "image": "crops/R3F09-formula-clear.png",
+      "sha256": "d2d4562f95958f5c07f4abc1f35e892283649bb3613b17a9cc7df57fcac5ff8b",
+      "specimen": "R3F09",
+      "tags": [
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F09-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sqrt{48}-\\sqrt{12}=2\\sqrt{3}",
+      "image": "crops/R3F09-formula-scan.png",
+      "sha256": "80a3a27438a7a53b7999ea3d3f1eaa334215382a67cbfcaab9b820e001fc6432",
+      "specimen": "R3F09",
+      "tags": [
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F10-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sqrt[3]{-125}=-5",
+      "image": "crops/R3F10-formula-clear.png",
+      "sha256": "61f5608e560825b05346bd9e4861edc09e0223f55e53807a23e265a040a9f9ad",
+      "specimen": "R3F10",
+      "tags": [
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F10-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sqrt[3]{-125}=-5",
+      "image": "crops/R3F10-formula-scan.png",
+      "sha256": "fba3157a21c85ef29470c7ecea8a0323d38723dd5a75822ea6bb38d4f1ee84ee",
+      "specimen": "R3F10",
+      "tags": [
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F11-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sqrt{w^2+4w+4}=\\left|w+2\\right|",
+      "image": "crops/R3F11-formula-clear.png",
+      "sha256": "40ef5c6e5301ac3949d81f25af627ce2bebab8cb50e7730108e3832e9b63d203",
+      "specimen": "R3F11",
+      "tags": [
+        "script",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F11-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sqrt{w^2+4w+4}=\\left|w+2\\right|",
+      "image": "crops/R3F11-formula-scan.png",
+      "sha256": "0a242e974b77413da5f35e66ea6225fe144b91a6d23d007b80a060a98f8e5d35",
+      "specimen": "R3F11",
+      "tags": [
+        "script",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F12-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sqrt{\\frac{9}{11}}=\\frac{3}{\\sqrt{11}}",
+      "image": "crops/R3F12-formula-clear.png",
+      "sha256": "b0f3d9b03c9bd1958576036291d6111962817d693a8ed271bc6d75d931b1813a",
+      "specimen": "R3F12",
+      "tags": [
+        "fraction",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F12-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sqrt{\\frac{9}{11}}=\\frac{3}{\\sqrt{11}}",
+      "image": "crops/R3F12-formula-scan.png",
+      "sha256": "20b3b3737719da8efb0920f7a362553eb074ae911faf03b51df76825a7f4491c",
+      "specimen": "R3F12",
+      "tags": [
+        "fraction",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F13-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\Omega_2=5\\Omega_1+\\Delta\\Omega",
+      "image": "crops/R3F13-formula-clear.png",
+      "sha256": "8ee7fbbc18bfffc62b87725a719fabb46abf898ad82eeda62fba3e503acc9d87",
+      "specimen": "R3F13",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F13-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\Omega_2=5\\Omega_1+\\Delta\\Omega",
+      "image": "crops/R3F13-formula-scan.png",
+      "sha256": "71f7716f00f4a7dcb65269f4197e01b628c3f3c5e3826d44b7587467ded2facd",
+      "specimen": "R3F13",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F14-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\Delta\\theta=\\theta_3-\\theta_2",
+      "image": "crops/R3F14-formula-clear.png",
+      "sha256": "7ffbc8c43aaf9d208e7e864b7342c5091e00366c637659a05d50a711ad73762e",
+      "specimen": "R3F14",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F14-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\Delta\\theta=\\theta_3-\\theta_2",
+      "image": "crops/R3F14-formula-scan.png",
+      "sha256": "b5846a6a984a7fdde896570dedbe8f1287df28b88e56b152cb91f987d0e336c7",
+      "specimen": "R3F14",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F15-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\lambda=\\frac{c_0}{\\nu_2}",
+      "image": "crops/R3F15-formula-clear.png",
+      "sha256": "abb26ebc4102f0df472ac553737e049428605c22c81520e896bd1f2d5ef53324",
+      "specimen": "R3F15",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F15-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\lambda=\\frac{c_0}{\\nu_2}",
+      "image": "crops/R3F15-formula-scan.png",
+      "sha256": "f4643519f81ed523f77099beaee0bf506faabf320c4fc11bfd5d646566b70f68",
+      "specimen": "R3F15",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F16-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\rho_2=\\frac{\\rho_1V_1+\\rho_0V_0}{V_1+V_0}",
+      "image": "crops/R3F16-formula-clear.png",
+      "sha256": "e6a758cc8e6e21d4bedfd3547062cde0b533e0ef31c27aeb175b1d3c6f6b4681",
+      "specimen": "R3F16",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F16-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\rho_2=\\frac{\\rho_1V_1+\\rho_0V_0}{V_1+V_0}",
+      "image": "crops/R3F16-formula-scan.png",
+      "sha256": "6cd25128bfb86e635a1a466c2bd289f292b0967c7ac24061601a93759b6bab2a",
+      "specimen": "R3F16",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F17-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\omega_0=\\sqrt{\\frac{\\kappa}{J}}",
+      "image": "crops/R3F17-formula-clear.png",
+      "sha256": "55ef653e3ff925995ee42108efdbe3080c8d6657da2e7b37d44af8d7e8615609",
+      "specimen": "R3F17",
+      "tags": [
+        "greek",
+        "script",
+        "fraction",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F17-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\omega_0=\\sqrt{\\frac{\\kappa}{J}}",
+      "image": "crops/R3F17-formula-scan.png",
+      "sha256": "3a9a2736dab6d51524ed10bca2a0147d09a6e56e107574ab10d584b6745552da",
+      "specimen": "R3F17",
+      "tags": [
+        "greek",
+        "script",
+        "fraction",
+        "radical"
+      ]
+    },
+    {
+      "id": "R3F18-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\beta_2=\\pi-\\alpha_1",
+      "image": "crops/R3F18-formula-clear.png",
+      "sha256": "8dc223b4497b90646d43e5ef8c1bd39a5ace15c8e2e35d479fc89784367e782f",
+      "specimen": "R3F18",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F18-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\beta_2=\\pi-\\alpha_1",
+      "image": "crops/R3F18-formula-scan.png",
+      "sha256": "f3acdc892cc4c2e7807b63487778d6841219136d6ab722010f8a2efea511e115",
+      "specimen": "R3F18",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F19-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\eta=\\frac{\\mu_0-\\mu_1}{1+\\mu_0}",
+      "image": "crops/R3F19-formula-clear.png",
+      "sha256": "3588a2a1feef644f525b8b21d4268a8ca1bdf9c87f0d2e48afebd244335b4158",
+      "specimen": "R3F19",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F19-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\eta=\\frac{\\mu_0-\\mu_1}{1+\\mu_0}",
+      "image": "crops/R3F19-formula-scan.png",
+      "sha256": "b2b0cb8ed6436d62ef4d82ee8c2e47d743df375e36d911a8ad88ec8f0d12b100",
+      "specimen": "R3F19",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F20-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sin(2\\phi)=2\\sin\\phi\\cos\\phi",
+      "image": "crops/R3F20-formula-clear.png",
+      "sha256": "05f6ec728ac97abd082ad25d85eac4dce6ababc089906b0af9c635f307836cce",
+      "specimen": "R3F20",
+      "tags": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3F20-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sin(2\\phi)=2\\sin\\phi\\cos\\phi",
+      "image": "crops/R3F20-formula-scan.png",
+      "sha256": "91271762917b1e81a131fa52afece68015c4bba6dcc29e02ec19cd1e89f134bc",
+      "specimen": "R3F20",
+      "tags": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3F21-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "r_0=6{,}28\\,\\mathrm{k}\\Omega",
+      "image": "crops/R3F21-formula-clear.png",
+      "sha256": "c8d5b9e6df393cdf85a7be29bfffc3ccdcab2d6c018290eb2c0251afdf0300d9",
+      "specimen": "R3F21",
+      "tags": [
+        "greek",
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F21-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "r_0=6{,}28\\,\\mathrm{k}\\Omega",
+      "image": "crops/R3F21-formula-scan.png",
+      "sha256": "7131d1f6ebbf10b668a6f8936c1f69008acc8176a5839122ebbd58f4e64f8967",
+      "specimen": "R3F21",
+      "tags": [
+        "greek",
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F22-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\ell=14{,}72\\,\\mu\\mathrm{m}",
+      "image": "crops/R3F22-formula-clear.png",
+      "sha256": "1de3b4020e029c681aabd5c029c48bc3a8c5a96544e4f828650c27f66d1aba03",
+      "specimen": "R3F22",
+      "tags": [
+        "greek",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F22-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\ell=14{,}72\\,\\mu\\mathrm{m}",
+      "image": "crops/R3F22-formula-scan.png",
+      "sha256": "719c87f7cbd0930a1080476545602f66349a9bee774df0a98fa8b0b7f7e73b6e",
+      "specimen": "R3F22",
+      "tags": [
+        "greek",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F23-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "t_f=27{,}35\\,{}^\\circ\\mathrm{C}",
+      "image": "crops/R3F23-formula-clear.png",
+      "sha256": "2bd897e774e4e603f6795dad0d9d70ae41add583a50bd85bf305e09cf1ea5933",
+      "specimen": "R3F23",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F23-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "t_f=27{,}35\\,{}^\\circ\\mathrm{C}",
+      "image": "crops/R3F23-formula-scan.png",
+      "sha256": "f435f5e3c272f9f092c0168dd375f9f9dc477b165d60c9f208de3159b8bfee2a",
+      "specimen": "R3F23",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F24-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "c_p=845\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})",
+      "image": "crops/R3F24-formula-clear.png",
+      "sha256": "6ddf3a92fe3d8a2dca4b146ea47fca5f92e8c6ed99bc2905b33ff05d7d052f9a",
+      "specimen": "R3F24",
+      "tags": [
+        "script",
+        "units"
+      ]
+    },
+    {
+      "id": "R3F24-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "c_p=845\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})",
+      "image": "crops/R3F24-formula-scan.png",
+      "sha256": "7785b48c8bee34cbe47de0a9016d970aba4101e5a9544d4fe1c5c51237231506",
+      "specimen": "R3F24",
+      "tags": [
+        "script",
+        "units"
+      ]
+    },
+    {
+      "id": "R3F25-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "a_y=-0{,}94\\,\\mathrm{m}/\\mathrm{s}^2",
+      "image": "crops/R3F25-formula-clear.png",
+      "sha256": "8dc5bdc003113177fd87269cfe79c73eee1fc86721d7fc88358d4b5d35cd35f9",
+      "specimen": "R3F25",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F25-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "a_y=-0{,}94\\,\\mathrm{m}/\\mathrm{s}^2",
+      "image": "crops/R3F25-formula-scan.png",
+      "sha256": "4f4515cdd6da8891e76fab5774eb2e0aed430c507b53a1d360d29d07bd5535ce",
+      "specimen": "R3F25",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F26-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "P_0=3{,}08\\,\\mathrm{W}",
+      "image": "crops/R3F26-formula-clear.png",
+      "sha256": "f828d54114fb32cf05428b05edf5d4131ca10901f8454aec6ae0bda685614094",
+      "specimen": "R3F26",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F26-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "P_0=3{,}08\\,\\mathrm{W}",
+      "image": "crops/R3F26-formula-scan.png",
+      "sha256": "40b711f363508fbf14529e22f8e45a981aa2e1fab70e78a1890f44f6cef61411",
+      "specimen": "R3F26",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F27-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "v_3=7{,}16\\,\\mathrm{km}/\\mathrm{h}",
+      "image": "crops/R3F27-formula-clear.png",
+      "sha256": "4b13a8d1fdabfdec12192a262dcd7b12841f13fdd87079c0ba2587526d18288e",
+      "specimen": "R3F27",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F27-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "v_3=7{,}16\\,\\mathrm{km}/\\mathrm{h}",
+      "image": "crops/R3F27-formula-scan.png",
+      "sha256": "0aea30c53e08bb06d94cc3c0736cc364024bc1adc777bb22bc38a9b83cf2f179",
+      "specimen": "R3F27",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F28-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "A_2=0{,}037\\,\\mathrm{m}^2",
+      "image": "crops/R3F28-formula-clear.png",
+      "sha256": "23971f58865e6ae733e07f79321dd8cf82dfda38b192c00ee12f013fcca17b74",
+      "specimen": "R3F28",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F28-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "A_2=0{,}037\\,\\mathrm{m}^2",
+      "image": "crops/R3F28-formula-scan.png",
+      "sha256": "bf0f9cc2244c1f14b3466fde239bdce7b120403f897df62cdbcae19b27c83c58",
+      "specimen": "R3F28",
+      "tags": [
+        "script",
+        "units",
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F29-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "U_2=I_1R_4",
+      "image": "crops/R3F29-formula-clear.png",
+      "sha256": "0a29cf0f2c099905c10eeafe61be3f085fb9a9d47f3a8a318e814f8537673b92",
+      "specimen": "R3F29",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F29-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "U_2=I_1R_4",
+      "image": "crops/R3F29-formula-scan.png",
+      "sha256": "b261e0cdf4435cbf187266907d5cc00906ac797dbf5d91a88a33da5286a08771",
+      "specimen": "R3F29",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F30-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "R_{\\mathrm{eq}}=\\frac{R_3R_5}{R_3+R_5}",
+      "image": "crops/R3F30-formula-clear.png",
+      "sha256": "216f68ef091789541099443df539d8dc3764dd6b05ec9de24104345d6509abf7",
+      "specimen": "R3F30",
+      "tags": [
+        "script",
+        "units",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F30-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "R_{\\mathrm{eq}}=\\frac{R_3R_5}{R_3+R_5}",
+      "image": "crops/R3F30-formula-scan.png",
+      "sha256": "790202d34716b64f944d90b1ee2b6717f9898afca76b0578a15d64213fcbf92d",
+      "specimen": "R3F30",
+      "tags": [
+        "script",
+        "units",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F31-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "T_2=\\frac{2\\pi}{\\omega_3}",
+      "image": "crops/R3F31-formula-clear.png",
+      "sha256": "d12d00d1cc8f80a92313b905d48030d51d50c1597715b527982e5cdb2a4aa228",
+      "specimen": "R3F31",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F31-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "T_2=\\frac{2\\pi}{\\omega_3}",
+      "image": "crops/R3F31-formula-scan.png",
+      "sha256": "d4e9d6f8e7cf6c098999dc18014a78d28f31814f95d8b383e702d31d6d4f0c2c",
+      "specimen": "R3F31",
+      "tags": [
+        "greek",
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F32-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "u(t)=U_0\\cos(\\omega_1t+\\phi_0)",
+      "image": "crops/R3F32-formula-clear.png",
+      "sha256": "1723e1ac8fea8a799b029773ff1b64879c9d0e4c80a0ca4178830879d93b01ff",
+      "specimen": "R3F32",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F32-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "u(t)=U_0\\cos(\\omega_1t+\\phi_0)",
+      "image": "crops/R3F32-formula-scan.png",
+      "sha256": "fc4f1327069486502cfb28fad50b844288aaa8b0193c3ccdf9a91ae7e48ba31a",
+      "specimen": "R3F32",
+      "tags": [
+        "greek",
+        "script"
+      ]
+    },
+    {
+      "id": "R3F33-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\vec{p}+\\vec{q}=\\vec{r}",
+      "image": "crops/R3F33-formula-clear.png",
+      "sha256": "d878311f0ed0ea8d80471ddab8a8164ed843b0b9c1cfe9ee1e43fa27c7e01ea5",
+      "specimen": "R3F33",
+      "tags": [
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F33-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\vec{p}+\\vec{q}=\\vec{r}",
+      "image": "crops/R3F33-formula-scan.png",
+      "sha256": "1a863917de702d26e02a0ba489a909f9693d629bbe50476f340f2295ef5dd7cf",
+      "specimen": "R3F33",
+      "tags": [
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F34-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\vec{u}\\cdot\\vec{v}=\\left|\\vec{u}\\right|\\left|\\vec{v}\\right|\\cos\\gamma",
+      "image": "crops/R3F34-formula-clear.png",
+      "sha256": "9e6f1380d8b173f437429e3ee59e8772d9deadf5c370853f309bcf11f6596263",
+      "specimen": "R3F34",
+      "tags": [
+        "greek",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F34-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\vec{u}\\cdot\\vec{v}=\\left|\\vec{u}\\right|\\left|\\vec{v}\\right|\\cos\\gamma",
+      "image": "crops/R3F34-formula-scan.png",
+      "sha256": "3c274efab991deee4e7077662e0dd1dd6b427126c8cfcbe88c91031491312513",
+      "specimen": "R3F34",
+      "tags": [
+        "greek",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F35-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\overrightarrow{PQ}=2\\overrightarrow{PR}-\\overrightarrow{PS}",
+      "image": "crops/R3F35-formula-clear.png",
+      "sha256": "684ddbb1db19b302db153edee362a4ba0451da28fb412b36ef15cd52a864abc5",
+      "specimen": "R3F35",
+      "tags": [
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F35-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\overrightarrow{PQ}=2\\overrightarrow{PR}-\\overrightarrow{PS}",
+      "image": "crops/R3F35-formula-scan.png",
+      "sha256": "ea685496e77a09e70a267aabdcd42502273443c6f30b61dd3a31c33076ac3f2b",
+      "specimen": "R3F35",
+      "tags": [
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F36-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\vec{a}=\\frac{\\vec{v}_3-\\vec{v}_1}{t_3-t_1}",
+      "image": "crops/R3F36-formula-clear.png",
+      "sha256": "12deff0dbfc7052d1efc481481b199dcfcb410736763a64688c0d906a52300bc",
+      "specimen": "R3F36",
+      "tags": [
+        "script",
+        "fraction",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F36-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\vec{a}=\\frac{\\vec{v}_3-\\vec{v}_1}{t_3-t_1}",
+      "image": "crops/R3F36-formula-scan.png",
+      "sha256": "28e04d346fae026f63bdd3049ae08899ac5da0ffba014f629310fe04068b829b",
+      "specimen": "R3F36",
+      "tags": [
+        "script",
+        "fraction",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F37-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\vec{F}=m_2\\vec{a}_2",
+      "image": "crops/R3F37-formula-clear.png",
+      "sha256": "bf71f628f2c6f9560159f3346fd7ab29087cdc8115efd56c5d95bda7ac077a93",
+      "specimen": "R3F37",
+      "tags": [
+        "script",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F37-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\vec{F}=m_2\\vec{a}_2",
+      "image": "crops/R3F37-formula-scan.png",
+      "sha256": "21e82543cdef4d6bcda615f82219750a6726c830c4336a423e37c91dd6c65ba4",
+      "specimen": "R3F37",
+      "tags": [
+        "script",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F38-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\left|\\vec{AB}\\right|=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}",
+      "image": "crops/R3F38-formula-clear.png",
+      "sha256": "98675ccf224d0f45fcfd4d19551bbe519708215165160c24308064132a47db9a",
+      "specimen": "R3F38",
+      "tags": [
+        "script",
+        "radical",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F38-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\left|\\vec{AB}\\right|=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}",
+      "image": "crops/R3F38-formula-scan.png",
+      "sha256": "e4c3d56386fc2ed2497180c9f120e22f8e2b5385d781f8db514dc3c748f2b97b",
+      "specimen": "R3F38",
+      "tags": [
+        "script",
+        "radical",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F39-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\hat{e}_1\\cdot\\hat{e}_2=0",
+      "image": "crops/R3F39-formula-clear.png",
+      "sha256": "516e50c33fb7ffd705ebe55e42c53fc70715bd5b5fd6262306c3fb36a80f4278",
+      "specimen": "R3F39",
+      "tags": [
+        "script",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F39-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\hat{e}_1\\cdot\\hat{e}_2=0",
+      "image": "crops/R3F39-formula-scan.png",
+      "sha256": "b5b55427b5506e4b6a379b7f79288aad40d260681e0ca1e345175abe90bad381",
+      "specimen": "R3F39",
+      "tags": [
+        "script",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F40-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\vec{z}=(4,-3,7)",
+      "image": "crops/R3F40-formula-clear.png",
+      "sha256": "a03df6842697ee27a49f4424de6d1ffadc80bae108d392e022fd3c78f5d8bed3",
+      "specimen": "R3F40",
+      "tags": [
+        "decimal",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F40-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\vec{z}=(4,-3,7)",
+      "image": "crops/R3F40-formula-scan.png",
+      "sha256": "af0ace9746b88828dc34eff8a0f3d557bbf908dbfdfca730c1589f2192d39623",
+      "specimen": "R3F40",
+      "tags": [
+        "decimal",
+        "vector"
+      ]
+    },
+    {
+      "id": "R3F41-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\lim_{s\\to 4}\\frac{s^2-16}{s-4}=8",
+      "image": "crops/R3F41-formula-clear.png",
+      "sha256": "1e47350ff81a007f928f01c6602d11f67033beef0a1aeab422ce176b3af51442",
+      "specimen": "R3F41",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F41-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\lim_{s\\to 4}\\frac{s^2-16}{s-4}=8",
+      "image": "crops/R3F41-formula-scan.png",
+      "sha256": "f8ff5ce30e4822ff9ce23ac837bea2762459c7707bf0442a28660f478520238c",
+      "specimen": "R3F41",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F42-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\lim_{h\\to 0}\\frac{(2+h)^3-8}{h}=12",
+      "image": "crops/R3F42-formula-clear.png",
+      "sha256": "90af7dea29b32ff46e065ad2b4ba99dde8c6b6b356efe699783945d5c1f69aae",
+      "specimen": "R3F42",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F42-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\lim_{h\\to 0}\\frac{(2+h)^3-8}{h}=12",
+      "image": "crops/R3F42-formula-scan.png",
+      "sha256": "904886c7c80452aed25273675f26ad938b359123b020cbf3b3128d70c8e06d29",
+      "specimen": "R3F42",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F43-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\lim_{n\\to\\infty}\\frac{3n+7}{4n-2}=\\frac{3}{4}",
+      "image": "crops/R3F43-formula-clear.png",
+      "sha256": "f63cbb56b834b2a13ce3d85e1b54003a402521877264b83a8be5925d4590b1ca",
+      "specimen": "R3F43",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F43-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\lim_{n\\to\\infty}\\frac{3n+7}{4n-2}=\\frac{3}{4}",
+      "image": "crops/R3F43-formula-scan.png",
+      "sha256": "c0bba9d63ff56bba5bd17cddc93634068292ec5e506d35e1efcb6ca6262206ff",
+      "specimen": "R3F43",
+      "tags": [
+        "script",
+        "fraction",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F44-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\lim_{r\\to 2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "image": "crops/R3F44-formula-clear.png",
+      "sha256": "6863377d079faa658ae6136f3e880720222a53d06650360e2b0eace2967440c0",
+      "specimen": "R3F44",
+      "tags": [
+        "script",
+        "fraction",
+        "radical",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F44-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\lim_{r\\to 2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "image": "crops/R3F44-formula-scan.png",
+      "sha256": "8fafd53c936677d1e0b03c5c5cbf43ae5521831814f113ecfaffb930b02c44c3",
+      "specimen": "R3F44",
+      "tags": [
+        "script",
+        "fraction",
+        "radical",
+        "limit"
+      ]
+    },
+    {
+      "id": "R3F45-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\int_{1}^{3}(2x+1)\\,dx=10",
+      "image": "crops/R3F45-formula-clear.png",
+      "sha256": "a7a60946a3579fb3c82967f27793b353b19080345322540ff3fa98167de31762",
+      "specimen": "R3F45",
+      "tags": [
+        "script",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F45-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\int_{1}^{3}(2x+1)\\,dx=10",
+      "image": "crops/R3F45-formula-scan.png",
+      "sha256": "f80ab6425689423737b775ee94915ac7d54140948db1f7d67ec230cacf538980",
+      "specimen": "R3F45",
+      "tags": [
+        "script",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F46-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\int_{0}^{\\pi}\\sin t\\,dt=2",
+      "image": "crops/R3F46-formula-clear.png",
+      "sha256": "da9fc62ac677cda8fb814157d3388ab47bf95b8c0260858d5a204e6d87d395a0",
+      "specimen": "R3F46",
+      "tags": [
+        "greek",
+        "script",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F46-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\int_{0}^{\\pi}\\sin t\\,dt=2",
+      "image": "crops/R3F46-formula-scan.png",
+      "sha256": "d7842025693a913bdbc4bfdcd9b6226b82bfc6c4a8acc69a3fa6ba1def930c10",
+      "specimen": "R3F46",
+      "tags": [
+        "greek",
+        "script",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F47-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\int_{-2}^{-1}y^2\\,dy=\\frac{7}{3}",
+      "image": "crops/R3F47-formula-clear.png",
+      "sha256": "21f9663938a7fd00030a1710e401ff35d23d467f78da33ca3daf328427ebd3f2",
+      "specimen": "R3F47",
+      "tags": [
+        "script",
+        "fraction",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F47-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\int_{-2}^{-1}y^2\\,dy=\\frac{7}{3}",
+      "image": "crops/R3F47-formula-scan.png",
+      "sha256": "b51ce13921657ac61a10382db61be067c63d2b635f2b46d4b4e5ca14cde0ceaf",
+      "specimen": "R3F47",
+      "tags": [
+        "script",
+        "fraction",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F48-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\int_{2}^{5}\\frac{du}{u}=\\log\\frac{5}{2}",
+      "image": "crops/R3F48-formula-clear.png",
+      "sha256": "e8d058766f733b4452f861175e88a1ce3ca2a0b9ec029f8353ba076800e08797",
+      "specimen": "R3F48",
+      "tags": [
+        "script",
+        "fraction",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F48-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\int_{2}^{5}\\frac{du}{u}=\\log\\frac{5}{2}",
+      "image": "crops/R3F48-formula-scan.png",
+      "sha256": "d057d0678a1bab62da6b6214e7145703ddebfbd37af999e9b346333ee585c69e",
+      "specimen": "R3F48",
+      "tags": [
+        "script",
+        "fraction",
+        "integral"
+      ]
+    },
+    {
+      "id": "R3F49-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\frac{d}{dt}(4t^3-t)=12t^2-1",
+      "image": "crops/R3F49-formula-clear.png",
+      "sha256": "2e11ead4db0ac3b4a7ae0ef3d3c64a3972f04f49c06935f0b2c0694036e09db4",
+      "specimen": "R3F49",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F49-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\frac{d}{dt}(4t^3-t)=12t^2-1",
+      "image": "crops/R3F49-formula-scan.png",
+      "sha256": "fd24a300340a4f57fc07018ad40bc4959a45ef757dbe3743af8c781791e7a96a",
+      "specimen": "R3F49",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F50-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\sum_{j=1}^{4}(3j-1)=26",
+      "image": "crops/R3F50-formula-clear.png",
+      "sha256": "eb25f75b94ce853a23608dd901e17471a64a6af113095d3d65da2d504b942823",
+      "specimen": "R3F50",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F50-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\sum_{j=1}^{4}(3j-1)=26",
+      "image": "crops/R3F50-formula-scan.png",
+      "sha256": "9d70eee5ebad717c9aca98796ce8db13435e648bfe58186ce90043223a5b161e",
+      "specimen": "R3F50",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F51-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\prod_{m=2}^{5}m=120",
+      "image": "crops/R3F51-formula-clear.png",
+      "sha256": "e73a8a0b7b434556a9f87fd4a9e891c4b173564e472a5bb7eaac1bd349e18e3c",
+      "specimen": "R3F51",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F51-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\prod_{m=2}^{5}m=120",
+      "image": "crops/R3F51-formula-scan.png",
+      "sha256": "27f0ec84a80df11584d51fcb9674c1e8c95032ed10d7116ff1cf3a06854065cc",
+      "specimen": "R3F51",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F52-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\log_5(125)-\\log_5(5)=2",
+      "image": "crops/R3F52-formula-clear.png",
+      "sha256": "b8771b665c5289be99468654c629b0b52bd6c83a48cf951873244f7ef2f83cc9",
+      "specimen": "R3F52",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F52-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\log_5(125)-\\log_5(5)=2",
+      "image": "crops/R3F52-formula-scan.png",
+      "sha256": "f33d49ff13281cb3faa43f085a55945dd16dfae5fea8dc9571fbcf3329e90af6",
+      "specimen": "R3F52",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F53-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "g(x)=\\frac{x^2-7x+12}{x-4}",
+      "image": "crops/R3F53-formula-clear.png",
+      "sha256": "022099adbd9687104ac1322eab1a017a9cb9607d291cd8ac7876aa0726992d43",
+      "specimen": "R3F53",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F53-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "g(x)=\\frac{x^2-7x+12}{x-4}",
+      "image": "crops/R3F53-formula-scan.png",
+      "sha256": "b177739c8c5ebfe17d312b0f648149eceb38655b10c7ad03aae120171575b327",
+      "specimen": "R3F53",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F54-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "(x-6)(x+3)=x^2-3x-18",
+      "image": "crops/R3F54-formula-clear.png",
+      "sha256": "3f3238e56c1b559f3cd662ffa5320fbf0e6b542bb617e16b44cb98fa72ce2289",
+      "specimen": "R3F54",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F54-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "(x-6)(x+3)=x^2-3x-18",
+      "image": "crops/R3F54-formula-scan.png",
+      "sha256": "e77bdfef44d2b595995fd4d55d5eec5c5371a97c14697cb07050f2568573c4c1",
+      "specimen": "R3F54",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F55-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\left(x-\\frac{2}{3}\\right)^2=\\frac{25}{9}",
+      "image": "crops/R3F55-formula-clear.png",
+      "sha256": "94f6b6b5d3d765c99b2b81fbbccb07a5770e8ebead861530d2ab2236fff361d7",
+      "specimen": "R3F55",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F55-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\left(x-\\frac{2}{3}\\right)^2=\\frac{25}{9}",
+      "image": "crops/R3F55-formula-scan.png",
+      "sha256": "24ffbeb0c9535f112aa39c39ad79a21985d06ee96e6377c0d61b7689f4fe8a1b",
+      "specimen": "R3F55",
+      "tags": [
+        "script",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F56-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "u_0^2-v_0^2=(u_0-v_0)(u_0+v_0)",
+      "image": "crops/R3F56-formula-clear.png",
+      "sha256": "022f2b25d156ef09286a119bd5f38dcb55080417d61bd0c7e8bbca2f131ce3b7",
+      "specimen": "R3F56",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F56-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "u_0^2-v_0^2=(u_0-v_0)(u_0+v_0)",
+      "image": "crops/R3F56-formula-scan.png",
+      "sha256": "b80b5cb8489a5c6564408c1414ea180ae606b15b9f82500241b39f4892ae37df",
+      "specimen": "R3F56",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F57-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\left|z-7\\right|\\leq 3",
+      "image": "crops/R3F57-formula-clear.png",
+      "sha256": "050d586a4ae70426bf0308ec33db094a0987a82de3abf83a0d5003c326cd8682",
+      "specimen": "R3F57",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "R3F57-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\left|z-7\\right|\\leq 3",
+      "image": "crops/R3F57-formula-scan.png",
+      "sha256": "fafaa3411f67447baa102d140773f0bbbfc0ea4b0878e9e802d5cb050a058d43",
+      "specimen": "R3F57",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "R3F58-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\frac{2-y}{y+6}>0",
+      "image": "crops/R3F58-formula-clear.png",
+      "sha256": "343eb075b5c35d598be357e6b068f7cec3fd9c57902aa9576fa7b1175e06e174",
+      "specimen": "R3F58",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F58-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\frac{2-y}{y+6}>0",
+      "image": "crops/R3F58-formula-scan.png",
+      "sha256": "92496f64f9b3876f55e789bfa1782c8983fda2bbc2daf2b61f5d235e54f79541",
+      "specimen": "R3F58",
+      "tags": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F59-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\cos^2\\psi-\\sin^2\\psi=\\cos(2\\psi)",
+      "image": "crops/R3F59-formula-clear.png",
+      "sha256": "5d7ad762372bb0d36bde16b1caac7c6cf83aabeff61268e0311bc2da27a33f46",
+      "specimen": "R3F59",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F59-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\cos^2\\psi-\\sin^2\\psi=\\cos(2\\psi)",
+      "image": "crops/R3F59-formula-scan.png",
+      "sha256": "750476a40ed652ae5c522e4efcbef65c02f65342b607ec521d496d7b117e9c87",
+      "specimen": "R3F59",
+      "tags": [
+        "script"
+      ]
+    },
+    {
+      "id": "R3F60-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "V=\\frac{\\pi d_3^2 h_2}{4}",
+      "image": "crops/R3F60-formula-clear.png",
+      "sha256": "817cddb4ba0632a08fcdfce0a9fe4089f6e7a92864df267b3da180d8a2a931ef",
+      "specimen": "R3F60",
+      "tags": [
+        "greek",
+        "script",
+        "units",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F60-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "V=\\frac{\\pi d_3^2 h_2}{4}",
+      "image": "crops/R3F60-formula-scan.png",
+      "sha256": "b0d0ac6cf76be80a0e2c96e41efa00c093ef9339516ac8a468e43a1a8b012094",
+      "specimen": "R3F60",
+      "tags": [
+        "greek",
+        "script",
+        "units",
+        "fraction"
+      ]
+    },
+    {
+      "id": "R3F61-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\begin{cases}3u-v=4\\\\2u+v=6\\end{cases}",
+      "image": "crops/R3F61-formula-clear.png",
+      "sha256": "a9cd30492c735af6d6c7b8e534cdcf0c9d86c2d472426eee5b694e4c65dfcd88",
+      "specimen": "R3F61",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F61-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\begin{cases}3u-v=4\\\\2u+v=6\\end{cases}",
+      "image": "crops/R3F61-formula-scan.png",
+      "sha256": "a08377bc0c600161f63c93630c5e1e0fc32f0b6d931ada82eebc5f5e50b4eb45",
+      "specimen": "R3F61",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F62-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\begin{cases}p+4q=1\\\\2p-q=9\\end{cases}",
+      "image": "crops/R3F62-formula-clear.png",
+      "sha256": "9ded23e8f598980827798003713a6554aa57de49b4a05f4539892c2a0d3930e2",
+      "specimen": "R3F62",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F62-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\begin{cases}p+4q=1\\\\2p-q=9\\end{cases}",
+      "image": "crops/R3F62-formula-scan.png",
+      "sha256": "87a24cd8d641d2856ccc5dc3feb0fc4b854f5306b782a24bcd323e11176bd717",
+      "specimen": "R3F62",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F63-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\begin{cases}5x-2y=11\\\\x+3y=-1\\end{cases}",
+      "image": "crops/R3F63-formula-clear.png",
+      "sha256": "c2aef18c781c6b5a6fbe5aa71e74be491f37c369fc58479a1e7ec9e3121d3d70",
+      "specimen": "R3F63",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F63-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\begin{cases}5x-2y=11\\\\x+3y=-1\\end{cases}",
+      "image": "crops/R3F63-formula-scan.png",
+      "sha256": "df7abd68d4071399a2ad9f1f9af5bfb2e0584877fae6c1707f847aff7b32a371",
+      "specimen": "R3F63",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F64-formula-clear",
+      "type": "formula",
+      "quality": "clear",
+      "expected": "\\begin{cases}2m+n=1\\\\4m-3n=7\\end{cases}",
+      "image": "crops/R3F64-formula-clear.png",
+      "sha256": "b73fceb7c570aa8bc2dcf8a6524cc151869388d79fab780207d617307c32d226",
+      "specimen": "R3F64",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "id": "R3F64-formula-scan",
+      "type": "formula",
+      "quality": "scan",
+      "expected": "\\begin{cases}2m+n=1\\\\4m-3n=7\\end{cases}",
+      "image": "crops/R3F64-formula-scan.png",
+      "sha256": "39b6f403e4e9232ef4fd5b11a9e479bc4fd26ca01f28e8fb49c2ef17a8087f0b",
+      "specimen": "R3F64",
+      "tags": [
+        "system"
+      ]
+    }
+  ]
+}

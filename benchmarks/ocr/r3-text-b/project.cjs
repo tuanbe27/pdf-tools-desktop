@@ -1,0 +1,21 @@
+"use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const {performance} = require("node:perf_hooks");
+const {suggest,project}=require("../../../experiments/formula-review/ocr/suggestions.cjs");
+const [predictionsFile,metaFile,newOutput,newTiming]=process.argv.slice(2);
+if(!newTiming) throw Error("Cần 4 tham số: raw.json review-meta.json new-projection.json new-timing.json");
+const raw=JSON.parse(fs.readFileSync(predictionsFile,"utf8"));
+const meta=JSON.parse(fs.readFileSync(metaFile,"utf8"));
+if(Object.keys(raw).length!==Object.keys(meta).length) throw Error("Số vùng không khớp");
+const timings=[];
+const entries=Object.entries(raw).map(([id,text])=>{
+  const start=performance.now();
+  const suggestions=suggest(text);
+  const projection=project(text,suggestions);
+  timings.push({id,ms:performance.now()-start});
+  if(!Object.hasOwn(meta,id)||JSON.stringify(suggestions)!==JSON.stringify(meta[id].suggestions)) throw Error("Gợi ý không khớp EXE: "+id);
+  return [id,projection];
+});
+fs.writeFileSync(newOutput,JSON.stringify(Object.fromEntries(entries),null,2)+"\n",{flag:"wx"});
+fs.writeFileSync(newTiming,JSON.stringify({node:process.version,items:timings},null,2)+"\n",{flag:"wx"});
