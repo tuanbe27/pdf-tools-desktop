@@ -1,0 +1,4592 @@
+{
+  "schema": "gonpdf-r6-frozen-v1",
+  "win_word": "Word 16.0.17932.20670 | Word COM 16.0 build 16.0.17932 | Windows 24H2 26100.10251",
+  "coordinates": "top-left PDF points from author windows and raster only; 144 dpi",
+  "engine_runs": 0,
+  "files": {
+    "quang-hoc-export.pdf": {
+      "document": "quang-hoc",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-1-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Độ dài.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                213.5,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-0",
+              "kind": "text",
+              "text": "Độ dài",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                182.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{47}{59}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.5,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{67}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{47}{67}}{59}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                410.0,
+                313.5,
+                442.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{59}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.0,
+                522.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{59}{67}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                588.0,
+                313.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-2-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Chùm sáng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                259.0,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-0",
+              "kind": "text",
+              "text": "Chùm sáng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                156.5,
+                168.5,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,79",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                246.0,
+                177.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{73}{79}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                227.5,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,79",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                285.5,
+                341.0,
+                326.0,
+                351.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{83}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                297.0,
+                418.5,
+                316.0,
+                442.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{79}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                299.5,
+                601.5,
+                313.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-3-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Từ lăng kính.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                86.5,
+                242.5,
+                98.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-0",
+              "kind": "text",
+              "text": "Từ lăng kính",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                157.5,
+                169.0,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{89}{101}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{89}{101}}{97}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{89}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                338.0,
+                315.5,
+                349.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,97",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                282.0,
+                427.0,
+                330.0,
+                436.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{89}{97}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                227.0,
+                526.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{101}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                601.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-4-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Mặt kính.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                73.0,
+                85.0,
+                292.5,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-0",
+              "kind": "text",
+              "text": "Mặt kính",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.0,
+                168.0,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{103}{107+109}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{109}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                273.5,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{107}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,107",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{103}{109}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{103}{109}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "ffb5cc73dc1cc99b3b31ff327116c5608b6c536116fe46f1d6d94b03b6a08967",
+      "bytes": 225458,
+      "source_docx_sha256": "858e8352e83cc9f48f4022bdb0321f0a962f727b4c04a2dff92459f15b0ea245",
+      "local_only": true
+    },
+    "quang-hoc-print.pdf": {
+      "document": "quang-hoc",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-1-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Độ dài.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                73.0,
+                85.5,
+                213.0,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-0",
+              "kind": "text",
+              "text": "Độ dài",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                182.5,
+                169.0,
+                211.5,
+                178.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{47}{59}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.0,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{67}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.0
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{47}{67}}{59}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                409.5,
+                313.5,
+                441.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{59}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.0,
+                522.5
+              ]
+            },
+            {
+              "id": "quang-hoc-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{59}{67}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                587.5,
+                313.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-2-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Chùm sáng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                259.0,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-0",
+              "kind": "text",
+              "text": "Chùm sáng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                156.5,
+                168.5,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,79",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                246.0,
+                177.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.5,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{73}{79}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                227.0,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,79",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                285.5,
+                340.5,
+                326.0,
+                350.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{83}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                296.5,
+                418.5,
+                316.0,
+                441.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{79}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                299.0,
+                601.0,
+                313.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-3-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Từ lăng kính.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                86.5,
+                242.5,
+                98.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-0",
+              "kind": "text",
+              "text": "Từ lăng kính",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                157.5,
+                169.0,
+                211.0,
+                178.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{89}{101}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{89}{101}}{97}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{89}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                338.0,
+                315.5,
+                349.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,97",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.5,
+                427.0,
+                330.0,
+                436.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{89}{97}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                227.0,
+                526.0
+              ]
+            },
+            {
+              "id": "quang-hoc-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{101}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                601.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "quang-hoc-4-title",
+              "kind": "text",
+              "text": "Sổ quan sát ánh sáng: Mặt kính.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                73.0,
+                85.0,
+                292.0,
+                98.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-0",
+              "kind": "text",
+              "text": "Mặt kính",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                160.0,
+                168.0,
+                211.0,
+                179.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{103}{107+109}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{109}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                273.5,
+                268.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{107}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,107",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{103}{109}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "quang-hoc-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{103}{109}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "c3a7bc86b6e2897dd60b20329813c7a3899185c4082741f17f80d5bbdc42b98a",
+      "bytes": 609439,
+      "source_docx_sha256": "858e8352e83cc9f48f4022bdb0321f0a962f727b4c04a2dff92459f15b0ea245",
+      "local_only": true
+    },
+    "chuyen-dong-export.pdf": {
+      "document": "chuyen-dong",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-1-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Vận tốc.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                255.0,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-0",
+              "kind": "text",
+              "text": "Vận tốc",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                178.0,
+                166.5,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{43}{53}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.5,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{61}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{43}{61}}{53}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                410.0,
+                313.5,
+                442.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{53}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.0,
+                522.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{53}{61}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                588.0,
+                313.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-2-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Đường thử.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                292.0,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-0",
+              "kind": "text",
+              "text": "Đường thử",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                158.0,
+                168.0,
+                212.0,
+                179.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,113",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                252.0,
+                177.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{71}{113}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,113",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                282.0,
+                341.0,
+                329.0,
+                351.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{127}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                294.0,
+                418.5,
+                319.0,
+                442.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{113}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                601.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-3-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Góc nghiêng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                86.5,
+                276.5,
+                98.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-0",
+              "kind": "text",
+              "text": "Góc nghiêng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                157.0,
+                169.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{131}{139}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{131}{139}}{137}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                234.5,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{131}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                293.5,
+                338.0,
+                318.5,
+                349.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,137",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                279.0,
+                427.0,
+                333.0,
+                436.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{131}{137}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                232.0,
+                526.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{139}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                601.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-4-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Mốc giờ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.0,
+                328.5,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-0",
+              "kind": "text",
+              "text": "Mốc giờ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                166.5,
+                166.5,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{149}{151+157}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{157}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                274.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{151}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,151",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{149}{157}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{149}{157}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "f834f0e50b182d25ab275f639f2232e9ff739ae07d7058bb12ec8391fdf02741",
+      "bytes": 236914,
+      "source_docx_sha256": "3f2c7165cee469b950070e8505b48af50e1b9c7026c64fe9845aaf30ec3f5df3",
+      "local_only": true
+    },
+    "chuyen-dong-print.pdf": {
+      "document": "chuyen-dong",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-1-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Vận tốc.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                254.5,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-0",
+              "kind": "text",
+              "text": "Vận tốc",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                178.0,
+                166.5,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{43}{53}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.0,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{61}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{43}{61}}{53}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                409.5,
+                313.5,
+                441.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{53}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                235.5,
+                522.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{53}{61}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                587.5,
+                313.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-2-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Đường thử.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                291.5,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-0",
+              "kind": "text",
+              "text": "Đường thử",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                158.0,
+                168.0,
+                211.5,
+                179.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,113",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                252.0,
+                177.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.5,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{71}{113}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,113",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                282.0,
+                340.5,
+                329.0,
+                350.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{127}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                293.5,
+                418.5,
+                319.0,
+                441.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{113}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                601.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-3-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Góc nghiêng.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                86.5,
+                276.0,
+                98.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-0",
+              "kind": "text",
+              "text": "Góc nghiêng",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                157.0,
+                169.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{131}{139}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{131}{139}}{137}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                234.5,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{131}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                293.5,
+                338.0,
+                318.5,
+                349.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,137",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                278.5,
+                427.0,
+                333.0,
+                436.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{131}{137}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                232.0,
+                526.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{139}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                601.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "chuyen-dong-4-title",
+              "kind": "text",
+              "text": "Đo chuyển động của xe giấy: Mốc giờ.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.0,
+                328.0,
+                98.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-0",
+              "kind": "text",
+              "text": "Mốc giờ",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                166.5,
+                166.5,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{149}{151+157}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{157}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                274.0,
+                268.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{151}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,151",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{149}{157}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "chuyen-dong-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{149}{157}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "80bb314ae4ba410083ed03addf85dd0e077d35b2d597e141e0e5eb1123875f17",
+      "bytes": 622089,
+      "source_docx_sha256": "3f2c7165cee469b950070e8505b48af50e1b9c7026c64fe9845aaf30ec3f5df3",
+      "local_only": true
+    },
+    "hinh-hoc-export.pdf": {
+      "document": "hinh-hoc",
+      "export_mode": "export",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-1-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Diện tích.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                246.5,
+                98.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-0",
+              "kind": "text",
+              "text": "Diện tích",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                172.0,
+                169.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{41}{51}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.5,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{63}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{41}{63}}{51}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                410.0,
+                313.5,
+                442.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{51}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.0,
+                522.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{51}{63}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                588.0,
+                313.5,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "TimesNewRomanPSMT"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-2-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Kích thước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                274.0,
+                96.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-0",
+              "kind": "text",
+              "text": "Kích thước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                158.5,
+                168.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,81",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                246.0,
+                177.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.0,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{75}{81}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                227.5,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,81",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                285.5,
+                341.0,
+                326.0,
+                351.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{91}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                297.0,
+                418.5,
+                316.0,
+                442.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{81}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                299.0,
+                601.5,
+                312.5,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "ArialMT",
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-3-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Cạnh bên.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                87.0,
+                248.5,
+                97.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-0",
+              "kind": "text",
+              "text": "Cạnh bên",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                170.5,
+                169.0,
+                211.0,
+                178.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{93}{111}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{93}{111}}{99}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{93}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                338.0,
+                315.5,
+                349.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,99",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                282.0,
+                427.0,
+                330.0,
+                436.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{93}{99}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                227.0,
+                526.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{111}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.0,
+                601.5,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDGEE+Calibri",
+            "BCDHEE+Calibri"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-4-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Chu vi.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.0,
+                314.5,
+                96.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-0",
+              "kind": "text",
+              "text": "Chu vi",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                173.5,
+                168.0,
+                211.5,
+                176.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{117}{121+123}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{123}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                274.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{121}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,121",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{117}{123}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{117}{123}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                614.0
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "BCDEEE+Cambria",
+            "BCDFEE+CambriaMath",
+            "BCDIEE+JetBrainsMono-Regular",
+            "BCDJEE+JetBrainsMono-Regular"
+          ]
+        }
+      ],
+      "producer": "Microsoft® Word 2024",
+      "sha256": "98a468bcfa5f84be41dcf7c71af50d2378682d679a8df9581a063b4f6e74eaf2",
+      "bytes": 230376,
+      "source_docx_sha256": "499d413108e81e310154f19daeec9ea2d6a8f6917c1b73873176f659cb37ee21",
+      "local_only": true
+    },
+    "hinh-hoc-print.pdf": {
+      "document": "hinh-hoc",
+      "export_mode": "print",
+      "pages": [
+        {
+          "page": 1,
+          "body_font": "Times New Roman",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-1-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Diện tích.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.5,
+                85.5,
+                246.0,
+                98.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-0",
+              "kind": "text",
+              "text": "Diện tích",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                172.0,
+                169.0,
+                211.5,
+                178.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{41}{51}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                218.0,
+                165.0,
+                227.0,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                184.0,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "2\\frac{1}{63}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                219.0,
+                251.0,
+                235.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m^{2}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                299.0,
+                339.0,
+                312.0,
+                348.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{\\frac{41}{63}}{51}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                299.0,
+                409.5,
+                313.5,
+                441.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.5,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "m_{51}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                515.5,
+                236.0,
+                522.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-1-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\frac{51}{63}^{2}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                297.5,
+                587.5,
+                313.5,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F1",
+            "CIDFont+F2",
+            "CIDFont+F3"
+          ]
+        },
+        {
+          "page": 2,
+          "body_font": "Arial",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-2-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Kích thước.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                273.5,
+                96.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-0",
+              "kind": "text",
+              "text": "Kích thước",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                158.5,
+                168.5,
+                212.0,
+                176.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-7,81",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                169.0,
+                246.0,
+                177.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                183.5,
+                254.5,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{75}{81}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                251.0,
+                227.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\beta=7,81",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                285.5,
+                340.5,
+                326.0,
+                350.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "3\\frac{2}{91}",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                296.5,
+                418.5,
+                316.0,
+                441.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                172.0,
+                512.5,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\vec{v}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.5,
+                512.0,
+                224.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-2-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "v_{81}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                299.0,
+                601.0,
+                312.5,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F4"
+          ]
+        },
+        {
+          "page": 3,
+          "body_font": "Calibri",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-3-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Cạnh bên.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                87.0,
+                248.0,
+                97.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-0",
+              "kind": "text",
+              "text": "Cạnh bên",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                170.5,
+                169.0,
+                211.0,
+                178.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{93}{111}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                219.0,
+                165.0,
+                242.0,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                185.5,
+                255.0,
+                211.5,
+                264.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{\\frac{93}{111}}{99}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                218.0,
+                245.5,
+                232.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{93}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                296.5,
+                338.0,
+                315.5,
+                349.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "m_{5}=8,99",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                281.5,
+                427.0,
+                330.0,
+                436.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                178.0,
+                513.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{93}{99}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                218.0,
+                509.0,
+                227.0,
+                526.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-3-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\gamma_{111}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                296.5,
+                601.0,
+                315.0,
+                608.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F5"
+          ]
+        },
+        {
+          "page": 4,
+          "body_font": "JetBrains Mono",
+          "expected_text_source": "text-layer",
+          "regions": [
+            {
+              "id": "hinh-hoc-4-title",
+              "kind": "text",
+              "text": "Đo chiều dài trên hình vẽ: Chu vi.",
+              "window": [
+                65,
+                68,
+                549,
+                112
+              ],
+              "bbox_pt": [
+                72.0,
+                85.5,
+                313.5,
+                96.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-0",
+              "kind": "text",
+              "text": "Chu vi",
+              "window": [
+                65,
+                117,
+                215,
+                191
+              ],
+              "bbox_pt": [
+                173.5,
+                168.0,
+                211.5,
+                176.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m0",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "\\frac{117}{121+123}",
+              "window": [
+                215,
+                117,
+                549,
+                191
+              ],
+              "bbox_pt": [
+                252.0,
+                165.0,
+                285.5,
+                182.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-1",
+              "kind": "text",
+              "text": "Giá trị",
+              "window": [
+                65,
+                203,
+                215,
+                277
+              ],
+              "bbox_pt": [
+                167.0,
+                254.0,
+                211.5,
+                265.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m1",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "5\\frac{4}{123}",
+              "window": [
+                215,
+                203,
+                549,
+                277
+              ],
+              "bbox_pt": [
+                253.0,
+                251.0,
+                274.0,
+                268.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m2",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\sqrt{v^{121}}",
+              "window": [
+                65,
+                289,
+                549,
+                363
+              ],
+              "bbox_pt": [
+                292.0,
+                336.5,
+                320.5,
+                350.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m3",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "\\delta=9,121",
+              "window": [
+                65,
+                375,
+                549,
+                449
+              ],
+              "bbox_pt": [
+                283.0,
+                427.0,
+                329.0,
+                436.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-text-4",
+              "kind": "text",
+              "text": "So sánh",
+              "window": [
+                65,
+                461,
+                215,
+                535
+              ],
+              "bbox_pt": [
+                167.0,
+                512.0,
+                211.0,
+                520.5
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m4",
+              "kind": "formula",
+              "placement": "inline",
+              "latex": "-\\frac{117}{123}",
+              "window": [
+                215,
+                461,
+                549,
+                535
+              ],
+              "bbox_pt": [
+                253.0,
+                509.0,
+                276.0,
+                526.0
+              ]
+            },
+            {
+              "id": "hinh-hoc-4-m5",
+              "kind": "formula",
+              "placement": "display",
+              "latex": "0\\frac{117}{123}",
+              "window": [
+                65,
+                547,
+                549,
+                621
+              ],
+              "bbox_pt": [
+                293.5,
+                590.5,
+                319.0,
+                613.5
+              ]
+            }
+          ],
+          "pdf_font_resources": [
+            "CIDFont+F2",
+            "CIDFont+F3",
+            "CIDFont+F6"
+          ]
+        }
+      ],
+      "producer": "Microsoft: Print To PDF",
+      "sha256": "b7d1b2f1daac9e8fa4ebada1935c544441c83e10e1ad20ac76b9380c16a4956a",
+      "bytes": 615668,
+      "source_docx_sha256": "499d413108e81e310154f19daeec9ea2d6a8f6917c1b73873176f659cb37ee21",
+      "local_only": true
+    }
+  }
+}
