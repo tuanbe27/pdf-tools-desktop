@@ -57,6 +57,15 @@ fn kind(id: &str) -> Option<&'static str> {
     }
 }
 fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: bool) -> Result<()> {
+    generate_review(predictions, crops, output, demo, mixed, None)
+}
+fn generate_review(
+    predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: bool, review_meta: Option<&Path>,
+) -> Result<()> {
+    let mut meta: BTreeMap<String, serde_json::Value> = match review_meta {
+        Some(path) => serde_json::from_slice(&read_bounded(path, 8 << 20)?)?,
+        None => BTreeMap::new(),
+    };
     if output.extension().and_then(|x| x.to_str())!=Some("html") {
         return Err("Use a new .html path for output".into())
     }
@@ -84,12 +93,16 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: 
         if !valid_png(&bytes) || total>32<<20 {return Err(format!("Invalid PNG header or batch too large at {id}").into())}
         let raw=predictions.remove(&id);
         if raw.as_deref().unwrap_or("").trim().is_empty(){empty+=1;}
-        rows.push(json!({"id": id, "kind": kind(&id), "raw": raw, "hash":format!("{:x}",Sha256::digest(&bytes)), "png": STANDARD.encode(bytes)}));
+        let review = meta.remove(&id);
+        let mut row = json!({"id": id, "kind": kind(&id), "raw": raw, "hash":format!("{:x}",Sha256::digest(&bytes)), "png": STANDARD.encode(bytes)});
+        if let Some(review) = review { row["review"] = review; }
+        rows.push(row);
     }
     // Allow the combined OCR template (which also includes text samples).
     if !mixed { predictions.retain(|id,_| kind(id)!=Some("text")); }
     if !predictions.is_empty(){return Err(format!("{} unexpected prediction key(s) without a matching crop", predictions.len()).into())}
-    let safe = json!({"demo":demo,"rows":rows}).to_string().replace('<',r"\u003c").replace('>',r"\u003e").replace('&',r"\u0026");
+    if !meta.is_empty() { return Err("Dữ liệu soát không khớp danh sách vùng.".into()); }
+    let safe = json!({"demo":demo,"rows":rows,"suggestionReview":review_meta.is_some()}).to_string().replace('<',r"\u003c").replace('>',r"\u003e").replace('&',r"\u0026");
     let (head,tail)=PAGE.split_once("<!--DATA-->").ok_or("Missing template marker")?;
     let mut file=fs::OpenOptions::new().write(true).create_new(true).open(output)?;
     file.write_all(head.as_bytes())?;
@@ -102,12 +115,20 @@ fn generate(predictions: &Path, crops: &Path, output: &Path, demo: bool, mixed: 
 fn main() -> Result<()> {
     let args:Vec<_>=env::args_os().skip(1).collect();
     match args.as_slice(){
-        [verb,input,out] if verb=="ocr-vie" => ocr::text(input.as_ref(),out.as_ref(),false),
-        [verb,input,out,flag] if verb=="ocr-vie" && flag=="--scan" => ocr::text(input.as_ref(),out.as_ref(),true),
+        [verb,input,out,flags @ ..] if verb=="ocr-vie" => {
+            let mut scan = false;
+            let mut suggestions = false;
+            for flag in flags {
+                if flag=="--scan" && !scan { scan = true; }
+                else if flag=="--suggestions" && !suggestions { suggestions = true; }
+                else { return Err("Tùy chọn OCR không hợp lệ hoặc bị lặp.".into()); }
+            }
+            ocr::text(input.as_ref(),out.as_ref(),scan,suggestions)
+        }
         [verb,pred,crops,out] if verb=="review" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,true),
         [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,false),
         [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true,false),
-        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
+        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] [--suggestions] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
     }
 }
 

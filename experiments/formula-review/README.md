@@ -33,6 +33,12 @@ Tùy chọn này thêm phóng ảnh 1,5× bằng GDI+ high-quality bicubic; khô
 
 1,5× đã được chọn sau khi thử trên bộ ban đầu, nên 36/36 không phải kết quả ngoài mẫu. Bộ độc lập đạt 20/32 sau phóng, không đạt mục tiêu 90% trên văn bản Toán–Lý đa dạng. Mười dòng chữ thường khớp ở cả hai cỡ sau phóng; sáu dòng có nhiều ký hiệu/số thập phân vẫn sai ở cả hai cỡ. Đầu ra gốc và thời gian của lượt chạy 1,5× trên bộ ban đầu ở [windows-scan-1p5](evidence/windows-scan-1p5). Thời gian đo ngoài: phóng 0,282 s trước khi Node chạy; Node child 3,334 s; đỉnh RSS **lấy mẫu** của Node 126.107.648 B (~120,27 MiB). Không cộng con số RSS của Node với đỉnh của xử lý GDI+ chạy trước đó.
 
+## Thử soát gợi ý theo ngữ cảnh
+
+    .\gon-pdf-ocr.exe ocr-vie "D:\Anh\dong.png" ".\lan-3-goi-y" --scan --suggestions
+
+`--suggestions` bật màn soát gợi ý; có thể dùng không có `--scan`. Chữ màu nền vàng là nơi có gợi ý hoặc điểm ký tự thấp, không phải lỗi đã chắc chắn. Chọn **Áp dụng** hoặc **Bỏ qua**, kiểm tra trên ảnh, rồi mới duyệt. Không tự thay kết quả chữ. Bản nháp và định dạng **JSON soát chi tiết** lưu OCR thô, gợi ý và trạng thái duyệt; JSON cũ giữ nguyên. Xem [bảng điểm và giới hạn trên hai bộ dev](../../benchmarks/ocr/r3-text-b/README.md).
+
 ## Benchmark OCR chữ mặc định, bản ZIP giải nén
 
 Windows x64, Ryzen 7 8845HS; Node v24.13.1, Tesseract.js + core 7.0.0, gói vi 1.0.0, dữ liệu 4.0.0 (SHA-256 `a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e`). Một lượt trên [bộ ảnh đề tự soạn](../../benchmarks/ocr/README.md), không đọc đáp án khi nhận dạng.

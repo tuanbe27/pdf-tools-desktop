@@ -14,4 +14,10 @@ Công thức: chương trình chỉ nhập LaTeX từ model riêng, không tự 
 
     .\gon-pdf-ocr.exe review ".\predictions.json" ".\crops" ".\soat.html"
 
+Lệnh `ocr-vie` (không phải `review`) nhận thêm `--suggestions`:
+
+    .\gon-pdf-ocr.exe ocr-vie "D:\Anh\dong-van-ban.png" ".\lan-3-goi-y" --scan --suggestions
+
+Lệnh này cho phép soát gợi ý đơn vị/ký hiệu và dấu thập phân. Nền vàng là vị trí cần kiểm tra, không phải lỗi chắc chắn. Chọn **Áp dụng** hoặc **Bỏ qua**, rồi kiểm tra ảnh trước khi duyệt. Dạng **JSON soát chi tiết** lưu cả OCR thô, gợi ý và bản đã sửa; JSON thông thường không đổi.
+
 Giới hạn: chưa DOCX/Equation, chưa tái dựng đề, chưa OCR viết tay. Giữ PNG và kết quả OCR thô khi sửa; không chạy LaTeX, không gửi API. Tối đa 2 MiB và 8 triệu điểm ảnh/ảnh, tổng 32 MiB, tối đa 200 vùng. Một worker, dừng khi xong hoặc quá 5 phút. RAM ghi trong timing.json là RSS lấy mẫu riêng tiến trình Node, không phải tổng cả máy.

@@ -5,6 +5,7 @@
 ## [Chưa phát hành]
 
 ### Thêm
+- OCR Lab: thử `--suggestions` để tô confidence thấp và soát gợi ý theo ngữ cảnh. Xuất JSON chi tiết, giữ nguyên OCR thô và mặc định.
 - `AGENTS.md`, `CLAUDE.md`, skill và subagent dự án trong `.claude/`.
 - `CONTRIBUTING.md`, `SECURITY.md`, mẫu PR, CI Windows, `.editorconfig`.
 - [docs/08-cau-truc-repo.md](docs/08-cau-truc-repo.md): sơ đồ thư mục và checklist trước khi công khai.

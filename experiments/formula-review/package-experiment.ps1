@@ -23,6 +23,7 @@ Copy-Item -LiteralPath $NodeExe -Destination (Join-Path $out 'ocr\node.exe')
 Copy-Item -LiteralPath $nodeLicense -Destination (Join-Path $licenses 'node-LICENSE.txt')
 Copy-Item -LiteralPath (Join-Path $root 'PORTABLE.md') -Destination (Join-Path $out 'README.md')
 Copy-Item -LiteralPath (Join-Path $root 'ocr\run.cjs') -Destination (Join-Path $out 'ocr\run.cjs')
+Copy-Item -LiteralPath (Join-Path $root 'ocr\suggestions.cjs') -Destination (Join-Path $out 'ocr\suggestions.cjs')
 Copy-Item -LiteralPath (Join-Path $root 'ocr\package-lock.json') -Destination (Join-Path $out 'ocr\package-lock.json')
 Get-ChildItem -LiteralPath (Join-Path $root 'ocr\node_modules') -Directory | Where-Object { $_.Name -notin @('tesseract.js-core','@tesseract.js-data') -and $_.Name -notlike '.*' } | ForEach-Object {
     Copy-Item -LiteralPath $_.FullName -Destination $moduleDest -Recurse
