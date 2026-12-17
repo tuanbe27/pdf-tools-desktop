@@ -1,0 +1,1 @@
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : Load model from variants/s-fp16.onnx failed:Type Error: Type (tensor(float16)) of output arg (p2o.pd_op.cast.0.0) of node (Cast.5) does not match expected type (tensor(float)).

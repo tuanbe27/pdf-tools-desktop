@@ -1,0 +1,41 @@
+Third-party acknowledgments for the developer-only ONNX benchmark
+=================================================================
+These notices identify external dependencies and weights; they do not change the
+all-rights-reserved status of this repository. No vendor model or runtime binary
+is committed or distributed by this experimental change.
+
+PaddleOCR / PaddleX / PaddlePaddle / Paddle2ONNX: Apache-2.0.
+Sources: https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/PaddlePaddle/PaddleX
+https://github.com/PaddlePaddle/Paddle
+https://github.com/PaddlePaddle/Paddle2ONNX
+
+Official model cards and pinned revisions, Apache-2.0:
+https://huggingface.co/PaddlePaddle/PP-FormulaNet-S/tree/0572450e501be9eb1b1cdb7e00fccf4b22fab4df
+S graph (inference.json): 2c8fc31a94d461a7325fe06e8cbaa5db6c5658c490f74d3d6116defe8c859d6f
+S weights: b6392296d16e2a9f414c0a751d7ccbd1bd9d8272b68aab72df1d3875f35a7489
+S YAML: 08b21c2d255041008266b8fb947758e9731eafff191568af21da5a4b9c9dd5a0
+https://huggingface.co/PaddlePaddle/PP-FormulaNet_plus-M/tree/712e6e2e4c313b1ea163be5c350127b82662c58d
++M graph: 8333a7f650766a748e273c550d278601dd19dfeee1c4b01038ff632f134d9884
++M weights: f16ef9b5c8227da70d3ec969a5195f4d62c1154427b883f4d6cff07633654041
++M YAML: 87b5f3d7f2b2fe553627d77b37f496608ca150ebd0ef62d362591edca47b5538
+Converted S FP32: a588f558afc23177bfdbf533904f5a2e0c02f3065d850d5844de0cf470f7939d
+Converted S FP16: cf4d7faf188fdad56ddc09af88c93dfd547b9f091bd70fa01c1189a409ee1b38
+Converted +M FP32: 1cad8bae0dc02c17bfb9a56221dba5f26c205180f8b798f0c22fba05e623e94b
+SHA-256 values are for exact bytes, not assertions about rebuilt artifacts.
+
+ONNX Runtime (Microsoft), MIT:
+https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0
+Windows x64 SDK archive: aaa1d04fcf86bd31e84b90bc0cbde80e632bd0720dcc5d8ba05c4fe45c09d127
+onnxruntime.dll: 348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042
+onnxruntime_providers_shared.dll: 6caf57ac07c9cf72fb4e73c5bb0fe156f02dd60bbbd7385530c9a5654f10f950
+Keep the SDK LICENSE and ThirdPartyNotices if subsequently distributing the DLLs.
+ONNX, Apache-2.0: https://github.com/onnx/onnx
+onnxconverter-common, MIT: https://github.com/microsoft/onnxconverter-common
+Polygraphy, Apache-2.0: https://github.com/NVIDIA/TensorRT/tree/main/tools/Polygraphy
+Rust ort/ort-sys 2.0.0-rc.15 and serde_json: MIT OR Apache-2.0.
+https://crates.io/crates/ort/2.0.0-rc.15
+https://crates.io/crates/ort-sys/2.0.0-rc.15
+https://crates.io/crates/serde_json
+Exact Rust dependency checksums: Cargo.lock. Pinned Python converter/runtime
+wheel URLs and hashes (developer setup, Linux): wheel-provenance.json.
