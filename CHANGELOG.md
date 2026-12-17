@@ -8,6 +8,7 @@
 - `AGENTS.md`, `CLAUDE.md`, skill và subagent dự án trong `.claude/`.
 - `CONTRIBUTING.md`, `SECURITY.md`, mẫu PR, CI Windows, `.editorconfig`.
 - [docs/08-cau-truc-repo.md](docs/08-cau-truc-repo.md): sơ đồ thư mục và checklist trước khi công khai.
+- Quyết định bản quyền: giữ mọi quyền, chưa thêm LICENSE mở.
 - Phiếu việc vòng 3 tăng độ chính xác OCR: [docs/phieu-gpt-tang-do-chinh-xac-ocr.md](docs/phieu-gpt-tang-do-chinh-xac-ocr.md).
 
 ## OCR Lab preview4 — 2026-12-17

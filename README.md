@@ -37,6 +37,10 @@ Windows x64; cargo build --release --locked. Máy phải có bộ linker của R
 
 Đây là bản chạy thử nội bộ. Không cam kết tương thích với mọi trình điều khiển GPU, PDF cũ/có lỗi hoặc phiên bản Windows. Chỉ đọc và xử lý tệp mình sở hữu hoặc có quyền sử dụng; giấy phép phần mềm không thay thế quyền đối với tài liệu.
 
+## Bản quyền
+
+© 2026 tuanbe27. Mọi quyền được bảo lưu. Repo chưa có giấy phép mã nguồn mở; không sao chép, phân phối hay dùng lại mã khi chưa được đồng ý. Phần mềm bên thứ ba đi kèm giữ giấy phép riêng (xem `THIRD-PARTY.txt` trong gói).
+
 ## Cấu trúc và đóng góp
 
 | Thư mục | Nội dung |

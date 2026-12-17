@@ -24,7 +24,7 @@ pdf-tools-desktop/
 ├── .github/                  CI, mẫu PR
 ├── package-portable.ps1      đóng gói ZIP app chính
 ├── AGENTS.md / CLAUDE.md     quy tắc cho agent
-└── README, CONTRIBUTING, SECURITY, CHANGELOG, LICENSE
+└── README, CONTRIBUTING, SECURITY, CHANGELOG (chưa có LICENSE: giữ bản quyền)
 ```
 
 Không commit (đã có trong `.gitignore`): `target/`, `release/`, `.tooling/` (Rust + MSYS2 cục bộ), `node_modules/`, `*.exe`, `*.zip`, model, traineddata, `private-inputs/`, `user-documents/`.
@@ -51,6 +51,9 @@ Dời thư mục phải sửa đường dẫn trong docs, README, script đóng 
 | Bộ nhớ agent, transcript, phiếu chứa dữ liệu thật | Không | Có thể lộ thông tin riêng |
 
 ## Checklist trước khi đổi repo sang public
+
+Quyết định hiện tại (17/12/2026): **giữ bản quyền, repo private, chưa thêm LICENSE**. Khi mở, dự kiến GPL-3.0 (AGPL-3.0 nếu có bản web) cho mã, CC BY 4.0 cho bộ benchmark.
+
 
 - [ ] Chọn giấy phép và thêm `LICENSE` (mã) + ghi giấy phép riêng cho dữ liệu benchmark nếu khác; cập nhật trường `license` trong hai `Cargo.toml`.
 - [ ] Chạy subagent `license-auditor` (hoặc tự làm theo nội dung của nó): phụ thuộc Rust/npm, font DejaVu, `tessdata-LICENSE.txt`, không có font Windows.
