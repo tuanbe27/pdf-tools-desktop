@@ -251,7 +251,7 @@ fn merge_script_pairs(page:&Page,items:&mut Vec<Region>){
             let glyphs=region_glyphs(page,bounds);
             let missing=a.missing_glyphs+b.missing_glyphs;
             if glyphs.len()==a.good_glyphs+b.good_glyphs+missing
-                && (if missing==0{crate::formula_geometry::rebuild(&glyphs,&[],bounds).is_some()}
+                && (if missing==0{crate::formula_geometry::rebuild_basic(&glyphs,&[],bounds).is_some()}
                     else{crate::formula_geometry::script_candidate(&glyphs)}){
                 let b=items.remove(i+1);items[i].bbox_pt=bounds;items[i].good_glyphs+=b.good_glyphs;
                 items[i].missing_glyphs=missing;
@@ -494,8 +494,9 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
                 if !fragment && !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
                     && glyphs.iter().all(|g|valid(g.route)){
                     row["formula_layer"]=json!(glyphs.iter().map(|g|g.text.as_str()).collect::<String>());
-                    if let Some(latex)=crate::formula_geometry::rebuild(&glyphs,&page.horizontal_rules,r.bbox_pt){
+                    if let Some((latex,proved))=crate::formula_geometry::rebuild_with_proof(&glyphs,&page.horizontal_rules,r.bbox_pt){
                         row["formula_rebuilt"]=json!(latex);
+                        if !proved {row["formula_geometry_advisory"]=json!(true);}
                     }
                 }
             }

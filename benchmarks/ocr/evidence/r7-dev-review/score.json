@@ -1,0 +1,4166 @@
+{
+  "quang-hoc-export.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 10,
+      "total": 24,
+      "pct": 41.6667,
+      "wilson95_pct": [
+        24.4676,
+        61.1653
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "confirmed": 8,
+          "different": 7,
+          "missing_region": 3,
+          "image_required": 6
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 8,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.4408
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 16,
+          "total": 24,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            46.7063,
+            82.0278
+          ]
+        },
+        "false_different": {
+          "correct": 6,
+          "total": 19,
+          "pct": 31.5789,
+          "wilson95_pct": [
+            15.3644,
+            53.9896
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": "\\frac{47}{59}"
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": "2\\frac{1}{67}"
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": "\\frac{\\frac{47}{67}}{59}"
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": "\\frac{73}{79}"
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": "-\\frac{89}{101}"
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": "\\frac{\\frac{89}{101}}{97}"
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": "\\frac{89}{97}"
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": "\\frac{103}{107+109}"
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": "5\\frac{4}{109}"
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": "-\\frac{103}{109}"
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{103}{109}}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.36944920554381544,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "m_{59}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49776403333970254,
+            "nearest_formula_id": "quang-hoc-2-m5",
+            "plusm": "v_{79}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "quang-hoc-3-m5",
+            "plusm": "\\gamma_{10}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "confirmed": 8,
+          "different": 7,
+          "missing_region": 3,
+          "image_required": 6
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 8,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.4408
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 16,
+          "total": 24,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            46.7063,
+            82.0278
+          ]
+        },
+        "false_different": {
+          "correct": 6,
+          "total": 19,
+          "pct": 31.5789,
+          "wilson95_pct": [
+            15.3644,
+            53.9896
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": "\\frac{47}{59}"
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": "2\\frac{1}{67}"
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": "\\frac{\\frac{47}{67}}{59}"
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": "\\frac{73}{79}"
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": "-\\frac{89}{101}"
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": "\\frac{\\frac{89}{101}}{97}"
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": "\\frac{89}{97}"
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": "\\frac{103}{107+109}"
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": "5\\frac{4}{109}"
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": "-\\frac{103}{109}"
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{103}{109}}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.36944920554381544,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "m_{59}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49776403333970254,
+            "nearest_formula_id": "quang-hoc-2-m5",
+            "plusm": "v_{79}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "quang-hoc-3-m5",
+            "plusm": "\\gamma_{10}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "confirmed": 8,
+          "different": 8,
+          "missing_region": 3,
+          "image_required": 5
+        },
+        "meaning_errors": {
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 8,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.4408
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 16,
+          "total": 24,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            46.7063,
+            82.0278
+          ]
+        },
+        "false_different": {
+          "correct": 6,
+          "total": 19,
+          "pct": 31.5789,
+          "wilson95_pct": [
+            15.3644,
+            53.9896
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": "\\frac{47}{59}"
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": "2\\frac{1}{67}"
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": "\\frac{\\frac{47}{67}}{59}"
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": "(\\frac{59}{67})^{2}"
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": "\\frac{73}{79}"
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": "-\\frac{89}{101}"
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": "\\frac{\\frac{89}{101}}{97}"
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": "\\frac{89}{97}"
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": "\\frac{103}{107+109}"
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": "5\\frac{4}{109}"
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": "-\\frac{103}{109}"
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{103}{109}}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.36944920554381544,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "m_{59}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49776403333970254,
+            "nearest_formula_id": "quang-hoc-2-m5",
+            "plusm": "v_{79}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "quang-hoc-3-m5",
+            "plusm": "\\gamma_{10}"
+          }
+        }
+      }
+    }
+  },
+  "quang-hoc-print.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 5,
+      "total": 24,
+      "pct": 20.8333,
+      "wilson95_pct": [
+        9.2448,
+        40.4705
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "image_required": 18,
+          "missing_region": 2,
+          "different": 3,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": "\\frac{59}{67}"
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "0\\frac{103}{109}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.3776299499319221,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "^{59}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "quang-hoc-1-m5",
+            "plusm": "\\mathrm{i}9^{2}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 2,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "0\\frac{103}{109}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.3776299499319221,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "^{59}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "quang-hoc-1-m5",
+            "plusm": "\\mathrm{i}9^{2}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 2,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "quang-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{47}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "2{\\frac{1}{67}}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{47}{67}}{59}",
+            "rebuilt": null
+          },
+          "quang-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{59^{2}}{67}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{73}{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}79",
+            "rebuilt": null
+          },
+          "quang-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{83}}",
+            "rebuilt": "3\\frac{2}{83}"
+          },
+          "quang-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "quang-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{79}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{89}{101}}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{89}{101}}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{89}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}97",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{89}{97}",
+            "rebuilt": null
+          },
+          "quang-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{101}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{103}{107+109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{109}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{107}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}107",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{103}{109}}",
+            "rebuilt": null
+          },
+          "quang-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "0\\frac{103}{109}",
+            "rebuilt": "0\\frac{103}{109}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.3776299499319221,
+            "nearest_formula_id": "quang-hoc-1-m4",
+            "plusm": "^{59}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "quang-hoc-1-m5",
+            "plusm": "\\mathrm{i}9^{2}"
+          }
+        }
+      }
+    }
+  },
+  "chuyen-dong-export.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 8,
+      "total": 24,
+      "pct": 33.3333,
+      "wilson95_pct": [
+        17.9722,
+        53.2937
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "confirmed": 9,
+          "missing_region": 2,
+          "image_required": 7,
+          "different": 6
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 15,
+          "total": 24,
+          "pct": 62.5,
+          "wilson95_pct": [
+            42.71,
+            78.8406
+          ]
+        },
+        "false_different": {
+          "correct": 5,
+          "total": 20,
+          "pct": 25.0,
+          "wilson95_pct": [
+            11.1862,
+            46.8701
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": "\\frac{43}{53}"
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": "2\\frac{1}{61}"
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": "\\frac{\\frac{43}{61}}{53}"
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": "\\frac{71}{113}"
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{127}}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": "v_{113}"
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": "-\\frac{131}{139}"
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+            "rebuilt": "\\frac{\\frac{131}{139}}{137}"
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": "\\frac{131}{137}"
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{149}{151{\\pm}157}",
+            "rebuilt": "\\frac{149}{151+157}"
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": "5\\frac{4}{157}"
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": "-\\frac{149}{157}"
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "m_{53}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.23949747002035768,
+            "nearest_formula_id": "chuyen-dong-3-m5",
+            "plusm": "\\gamma_{13}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "confirmed": 9,
+          "missing_region": 2,
+          "image_required": 7,
+          "different": 6
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 15,
+          "total": 24,
+          "pct": 62.5,
+          "wilson95_pct": [
+            42.71,
+            78.8406
+          ]
+        },
+        "false_different": {
+          "correct": 5,
+          "total": 20,
+          "pct": 25.0,
+          "wilson95_pct": [
+            11.1862,
+            46.8701
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": "\\frac{43}{53}"
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": "2\\frac{1}{61}"
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": "\\frac{\\frac{43}{61}}{53}"
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": "\\frac{71}{113}"
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{127}}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": "v_{113}"
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": "-\\frac{131}{139}"
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+            "rebuilt": "\\frac{\\frac{131}{139}}{137}"
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": "\\frac{131}{137}"
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{149}{151{\\pm}157}",
+            "rebuilt": "\\frac{149}{151+157}"
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": "5\\frac{4}{157}"
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": "-\\frac{149}{157}"
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "m_{53}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.23949747002035768,
+            "nearest_formula_id": "chuyen-dong-3-m5",
+            "plusm": "\\gamma_{13}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "confirmed": 9,
+          "missing_region": 2,
+          "different": 7,
+          "image_required": 6
+        },
+        "meaning_errors": {
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 15,
+          "total": 24,
+          "pct": 62.5,
+          "wilson95_pct": [
+            42.71,
+            78.8406
+          ]
+        },
+        "false_different": {
+          "correct": 5,
+          "total": 20,
+          "pct": 25.0,
+          "wilson95_pct": [
+            11.1862,
+            46.8701
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": "\\frac{43}{53}"
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": "2\\frac{1}{61}"
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": "\\frac{\\frac{43}{61}}{53}"
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": "(\\frac{53}{61})^{2}"
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": "\\frac{71}{113}"
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{127}}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": "v_{113}"
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": "-\\frac{131}{139}"
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+            "rebuilt": "\\frac{\\frac{131}{139}}{137}"
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": "\\frac{131}{137}"
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{149}{151{\\pm}157}",
+            "rebuilt": "\\frac{149}{151+157}"
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": "5\\frac{4}{157}"
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": "-\\frac{149}{157}"
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "m_{53}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.23949747002035768,
+            "nearest_formula_id": "chuyen-dong-3-m5",
+            "plusm": "\\gamma_{13}"
+          }
+        }
+      }
+    }
+  },
+  "chuyen-dong-print.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 5,
+      "total": 24,
+      "pct": 20.8333,
+      "wilson95_pct": [
+        9.2448,
+        40.4705
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "image_required": 18,
+          "missing_region": 2,
+          "different": 3,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": "\\frac{53}{61}"
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "3\\frac{2}{127}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{131}{139}}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{149}{151+157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.35272866893845267,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "^{53}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "chuyen-dong-1-m5",
+            "plusm": "\\mathrm{i}3^{2}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 2,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "3\\frac{2}{127}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{131}{139}}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{149}{151+157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.35272866893845267,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "^{53}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "chuyen-dong-1-m5",
+            "plusm": "\\mathrm{i}3^{2}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 2,
+          "confirmed": 1
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 23,
+          "total": 24,
+          "pct": 95.8333,
+          "wilson95_pct": [
+            79.7582,
+            99.2607
+          ]
+        },
+        "false_different": {
+          "correct": 1,
+          "total": 20,
+          "pct": 5.0,
+          "wilson95_pct": [
+            0.8881,
+            23.6131
+          ]
+        },
+        "cases": {
+          "chuyen-dong-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{43}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{43}{61}}{53}",
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{53^{2}}{61}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{71}{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}113",
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "3\\frac{2}{127}",
+            "rebuilt": "3\\frac{2}{127}"
+          },
+          "chuyen-dong-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "chuyen-dong-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{113}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "-\\frac{131}{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{131}{139}}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{131}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}137",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{131}{137}",
+            "rebuilt": null
+          },
+          "chuyen-dong-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{139}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{149}{151+157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{157}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{151}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}151",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{149}{157}}",
+            "rebuilt": null
+          },
+          "chuyen-dong-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{149}{157}}",
+            "rebuilt": "0\\frac{149}{157}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.35272866893845267,
+            "nearest_formula_id": "chuyen-dong-1-m4",
+            "plusm": "^{53}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "chuyen-dong-1-m5",
+            "plusm": "\\mathrm{i}3^{2}"
+          }
+        }
+      }
+    }
+  },
+  "hinh-hoc-export.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 8,
+      "total": 24,
+      "pct": 33.3333,
+      "wilson95_pct": [
+        17.9722,
+        53.2937
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "confirmed": 10,
+          "missing_region": 3,
+          "image_required": 6,
+          "different": 5
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 14,
+          "total": 24,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            38.8347,
+            75.5324
+          ]
+        },
+        "false_different": {
+          "correct": 3,
+          "total": 18,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            5.8366,
+            39.222
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": "\\frac{41}{51}"
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": "2\\frac{1}{63}"
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": "\\frac{\\frac{41}{63}}{51}"
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": "\\frac{75}{81}"
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{93}{111}",
+            "rebuilt": "-\\frac{93}{111}"
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": "\\frac{\\frac{93}{111}}{99}"
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": "\\frac{93}{99}"
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{117}{121{\\pm}123}",
+            "rebuilt": "\\frac{117}{121+123}"
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": "5\\frac{4}{123}"
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{117}{123}",
+            "rebuilt": "-\\frac{117}{123}"
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "m_{51}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49039921446132295,
+            "nearest_formula_id": "hinh-hoc-2-m5",
+            "plusm": "v_{81}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "hinh-hoc-3-m5",
+            "plusm": "\\gamma_{11}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "confirmed": 10,
+          "missing_region": 3,
+          "image_required": 6,
+          "different": 5
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 14,
+          "total": 24,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            38.8347,
+            75.5324
+          ]
+        },
+        "false_different": {
+          "correct": 3,
+          "total": 18,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            5.8366,
+            39.222
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": "\\frac{41}{51}"
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": "2\\frac{1}{63}"
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": "\\frac{\\frac{41}{63}}{51}"
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": "\\frac{75}{81}"
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{93}{111}",
+            "rebuilt": "-\\frac{93}{111}"
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": "\\frac{\\frac{93}{111}}{99}"
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": "\\frac{93}{99}"
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{117}{121{\\pm}123}",
+            "rebuilt": "\\frac{117}{121+123}"
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": "5\\frac{4}{123}"
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{117}{123}",
+            "rebuilt": "-\\frac{117}{123}"
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "m_{51}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49039921446132295,
+            "nearest_formula_id": "hinh-hoc-2-m5",
+            "plusm": "v_{81}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "hinh-hoc-3-m5",
+            "plusm": "\\gamma_{11}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "confirmed": 10,
+          "missing_region": 3,
+          "different": 6,
+          "image_required": 5
+        },
+        "meaning_errors": {
+          "different": 3
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 10,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            27.7533
+          ]
+        },
+        "mandatory_or_missing": {
+          "correct": 14,
+          "total": 24,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            38.8347,
+            75.5324
+          ]
+        },
+        "false_different": {
+          "correct": 3,
+          "total": 18,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            5.8366,
+            39.222
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": "\\frac{41}{51}"
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": "2\\frac{1}{63}"
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": "m^{2}"
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": "\\frac{\\frac{41}{63}}{51}"
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0010",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": "(\\frac{51}{63})^{2}"
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": "\\frac{75}{81}"
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{93}{111}",
+            "rebuilt": "-\\frac{93}{111}"
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": "\\frac{\\frac{93}{111}}{99}"
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": "\\frac{93}{99}"
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0011",
+            "state": "different",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{117}{121{\\pm}123}",
+            "rebuilt": "\\frac{117}{121+123}"
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": "5\\frac{4}{123}"
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "confirmed",
+            "meaning": "exact",
+            "plusm": "-\\frac{117}{123}",
+            "rebuilt": "-\\frac{117}{123}"
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "different",
+            "iou": 0.3648266213342394,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "m_{51}"
+          },
+          "p0002-formula-0009": {
+            "state": "confirmed",
+            "iou": 0.49039921446132295,
+            "nearest_formula_id": "hinh-hoc-2-m5",
+            "plusm": "v_{81}"
+          },
+          "p0003-formula-0010": {
+            "state": "image_required",
+            "iou": 0.2327425836971328,
+            "nearest_formula_id": "hinh-hoc-3-m5",
+            "plusm": "\\gamma_{11}"
+          }
+        }
+      }
+    }
+  },
+  "hinh-hoc-print.pdf": {
+    "r6_warning_or_missing_proxy": {
+      "correct": 6,
+      "total": 24,
+      "pct": 25.0,
+      "wilson95_pct": [
+        11.9994,
+        44.8994
+      ]
+    },
+    "r6_text_exact_unchanged": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "steps": {
+      "step3_virtual": {
+        "states": {
+          "image_required": 18,
+          "missing_region": 2,
+          "different": 4
+        },
+        "meaning_errors": {
+          "different": 2
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "mandatory_or_missing": {
+          "correct": 24,
+          "total": 24,
+          "pct": 100.0,
+          "wilson95_pct": [
+            86.2024,
+            100.0
+          ]
+        },
+        "false_different": {
+          "correct": 2,
+          "total": 20,
+          "pct": 10.0,
+          "wilson95_pct": [
+            2.7866,
+            30.1034
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": "\\frac{51}{63}"
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{93}{111}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{117}{123}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.37305605244740114,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "^{51}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "hinh-hoc-1-m5",
+            "plusm": "\\mathrm{i}1^{2}"
+          }
+        }
+      },
+      "after_step4": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 3
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "mandatory_or_missing": {
+          "correct": 24,
+          "total": 24,
+          "pct": 100.0,
+          "wilson95_pct": [
+            86.2024,
+            100.0
+          ]
+        },
+        "false_different": {
+          "correct": 2,
+          "total": 20,
+          "pct": 10.0,
+          "wilson95_pct": [
+            2.7866,
+            30.1034
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{93}{111}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{117}{123}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.37305605244740114,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "^{51}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "hinh-hoc-1-m5",
+            "plusm": "\\mathrm{i}1^{2}"
+          }
+        }
+      },
+      "after_step5": {
+        "states": {
+          "image_required": 19,
+          "missing_region": 2,
+          "different": 3
+        },
+        "meaning_errors": {
+          "image_required": 1,
+          "different": 1
+        },
+        "wrong_among_confirmed": {
+          "correct": 0,
+          "total": 0,
+          "pct": null,
+          "wilson95_pct": null
+        },
+        "mandatory_or_missing": {
+          "correct": 24,
+          "total": 24,
+          "pct": 100.0,
+          "wilson95_pct": [
+            86.2024,
+            100.0
+          ]
+        },
+        "false_different": {
+          "correct": 2,
+          "total": 20,
+          "pct": 10.0,
+          "wilson95_pct": [
+            2.7866,
+            30.1034
+          ]
+        },
+        "cases": {
+          "hinh-hoc-1-m0": {
+            "region": "p0001-formula-0002",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{41}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m1": {
+            "region": "p0001-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "2\\frac{1}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m2": {
+            "region": "p0001-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "m^{2}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m3": {
+            "region": "p0001-formula-0007",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{41}{63}}{51}",
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-1-m5": {
+            "region": "p0001-formula-0011",
+            "state": "image_required",
+            "meaning": "changed",
+            "plusm": "\\frac{51^{2}}{63}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m0": {
+            "region": "p0002-formula-0003",
+            "state": "different",
+            "meaning": "changed",
+            "plusm": "-7.81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m1": {
+            "region": "p0002-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{75}{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m2": {
+            "region": "p0002-formula-0006",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\beta=7{,}81",
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m3": {
+            "region": "p0002-formula-0007",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "3{\\frac{2}{91}}",
+            "rebuilt": "3\\frac{2}{91}"
+          },
+          "hinh-hoc-2-m4": {
+            "region": null,
+            "state": "missing_region",
+            "meaning": "missing",
+            "plusm": null,
+            "rebuilt": null
+          },
+          "hinh-hoc-2-m5": {
+            "region": "p0002-formula-0009",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "v_{81}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m0": {
+            "region": "p0003-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{93}{111}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m1": {
+            "region": "p0003-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{\\frac{93}{111}}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m2": {
+            "region": "p0003-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{93}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m3": {
+            "region": "p0003-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "m_{5}=8{,}99",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m4": {
+            "region": "p0003-formula-0008",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\frac{93}{99}",
+            "rebuilt": null
+          },
+          "hinh-hoc-3-m5": {
+            "region": "p0003-formula-0010",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\gamma_{111}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m0": {
+            "region": "p0004-formula-0002",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m1": {
+            "region": "p0004-formula-0004",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "5\\frac{4}{123}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m2": {
+            "region": "p0004-formula-0006",
+            "state": "image_required",
+            "meaning": "exact",
+            "plusm": "\\sqrt{v^{121}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m3": {
+            "region": "p0004-formula-0007",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "\\delta=9{,}121",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m4": {
+            "region": "p0004-formula-0008",
+            "state": "image_required",
+            "meaning": "equivalent",
+            "plusm": "-{\\frac{117}{123}}",
+            "rebuilt": null
+          },
+          "hinh-hoc-4-m5": {
+            "region": "p0004-formula-0010",
+            "state": "different",
+            "meaning": "equivalent",
+            "plusm": "0{\\frac{117}{123}}",
+            "rebuilt": "0\\frac{117}{123}"
+          }
+        },
+        "unmatched_predictions": {
+          "p0001-formula-0009": {
+            "state": "image_required",
+            "iou": 0.37305605244740114,
+            "nearest_formula_id": "hinh-hoc-1-m4",
+            "plusm": "^{51}"
+          },
+          "p0001-formula-0010": {
+            "state": "image_required",
+            "iou": 0.06372698436375086,
+            "nearest_formula_id": "hinh-hoc-1-m5",
+            "plusm": "\\mathrm{i}1^{2}"
+          }
+        }
+      }
+    }
+  }
+}

@@ -163,7 +163,12 @@ pub(crate) fn run(input:&Path,pred:&Path,out:&Path)->Result<()>{
             check["reconstructed"]=json!(rebuilt);
             let selected_source=use_structure(&mut check,rebuilt,raw);
             check["result_source"]=json!(selected_source);
-            let complete=r["missing_glyphs"].as_u64()==Some(0) && layer.is_some() && rebuilt.is_some();
+            let advisory=r["formula_geometry_advisory"]==true;
+            let complete=r["missing_glyphs"].as_u64()==Some(0) && layer.is_some() && rebuilt.is_some() && !advisory;
+            if advisory && check["status"]=="structures_match"{
+                check["reason"]=json!("Vị trí mũ gợi ý phạm vi nhưng không đủ xác nhận. Phải so ảnh trước khi duyệt.");
+                check["result_source"]=json!("plusm_advisory_scope");
+            }
             let fragment=r["formula_fragment"].as_bool().unwrap_or(false);
             let state=review_state(&check,complete,fragment);
             check["review_state"]=json!(state);

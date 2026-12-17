@@ -1,0 +1,2082 @@
+{
+  "after_step4": {
+    "quang-hoc-export.pdf": {
+      "source_sha256": "ffb5cc73dc1cc99b3b31ff327116c5608b6c536116fe46f1d6d94b03b6a08967",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{47}{59}",
+          "reconstructed": "\\frac{47}{59}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "2{\\frac{1}{67}}",
+          "reconstructed": "2\\frac{1}{67}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+          "reconstructed": "\\frac{\\frac{47}{67}}{59}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{59}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{59^{2}}{67}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.79",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{73}{79}",
+          "reconstructed": "\\frac{73}{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}79",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{83}}",
+          "reconstructed": "3\\frac{2}{83}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{79}",
+          "reconstructed": "v_{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{89}{101}}",
+          "reconstructed": "-\\frac{89}{101}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+          "reconstructed": "\\frac{\\frac{89}{101}}{97}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{89}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}97",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{89}{97}",
+          "reconstructed": "\\frac{89}{97}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{10}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{101}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{103}{107+109}",
+          "reconstructed": "\\frac{103}{107+109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{109}",
+          "reconstructed": "5\\frac{4}{109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{107}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}107",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{103}{109}}",
+          "reconstructed": "-\\frac{103}{109}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{103}{109}}",
+          "reconstructed": "0\\frac{103}{109}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "quang-hoc-print.pdf": {
+      "source_sha256": "c3a7bc86b6e2897dd60b20329813c7a3899185c4082741f17f80d5bbdc42b98a",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{47}{59}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2{\\frac{1}{67}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{59}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}9^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{59^{2}}{67}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.79",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{73}{79}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}79",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{83}}",
+          "reconstructed": "3\\frac{2}{83}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{79}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{89}{101}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{89}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}97",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{89}{97}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{101}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{103}{107+109}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{109}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{107}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}107",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{103}{109}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "0\\frac{103}{109}",
+          "reconstructed": "0\\frac{103}{109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        }
+      }
+    },
+    "chuyen-dong-export.pdf": {
+      "source_sha256": "f834f0e50b182d25ab275f639f2232e9ff739ae07d7058bb12ec8391fdf02741",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{43}{53}",
+          "reconstructed": "\\frac{43}{53}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "2\\frac{1}{61}",
+          "reconstructed": "2\\frac{1}{61}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+          "reconstructed": "\\frac{\\frac{43}{61}}{53}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{53}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{53^{2}}{61}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0002-formula-0003": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "-7{,}113",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{71}{113}",
+          "reconstructed": "\\frac{71}{113}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}113",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{127}}",
+          "reconstructed": "3\\frac{2}{127}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{113}",
+          "reconstructed": "v_{113}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{131}{139}",
+          "reconstructed": "-\\frac{131}{139}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+          "reconstructed": "\\frac{\\frac{131}{139}}{137}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{131}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}137",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{131}{137}",
+          "reconstructed": "\\frac{131}{137}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{13}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{139}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{149}{151{\\pm}157}",
+          "reconstructed": "\\frac{149}{151+157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{157}",
+          "reconstructed": "5\\frac{4}{157}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{151}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}151",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{149}{157}}",
+          "reconstructed": "-\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{149}{157}}",
+          "reconstructed": "0\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "chuyen-dong-print.pdf": {
+      "source_sha256": "80bb314ae4ba410083ed03addf85dd0e077d35b2d597e141e0e5eb1123875f17",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{43}{53}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2\\frac{1}{61}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{53}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}3^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{53^{2}}{61}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.113",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{71}{113}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}113",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "3\\frac{2}{127}",
+          "reconstructed": "3\\frac{2}{127}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{113}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-\\frac{131}{139}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{131}{139}}{137}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{131}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}137",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{131}{137}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{139}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{149}{151+157}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{157}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{151}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}151",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{149}{157}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{149}{157}}",
+          "reconstructed": "0\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "hinh-hoc-export.pdf": {
+      "source_sha256": "98a468bcfa5f84be41dcf7c71af50d2378682d679a8df9581a063b4f6e74eaf2",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{41}{51}",
+          "reconstructed": "\\frac{41}{51}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "2\\frac{1}{63}",
+          "reconstructed": "2\\frac{1}{63}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+          "reconstructed": "\\frac{\\frac{41}{63}}{51}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{51}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{51^{2}}{63}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.81",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{75}{81}",
+          "reconstructed": "\\frac{75}{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}81",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{91}}",
+          "reconstructed": "3\\frac{2}{91}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{81}",
+          "reconstructed": "v_{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{93}{111}",
+          "reconstructed": "-\\frac{93}{111}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+          "reconstructed": "\\frac{\\frac{93}{111}}{99}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{93}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}99",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{93}{99}",
+          "reconstructed": "\\frac{93}{99}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{11}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{111}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{117}{121{\\pm}123}",
+          "reconstructed": "\\frac{117}{121+123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{123}",
+          "reconstructed": "5\\frac{4}{123}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{121}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}121",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{117}{123}",
+          "reconstructed": "-\\frac{117}{123}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{117}{123}}",
+          "reconstructed": "0\\frac{117}{123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "hinh-hoc-print.pdf": {
+      "source_sha256": "b7d1b2f1daac9e8fa4ebada1935c544441c83e10e1ad20ac76b9380c16a4956a",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{41}{51}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2\\frac{1}{63}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{51}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}1^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{51^{2}}{63}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.81",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{75}{81}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}81",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{91}}",
+          "reconstructed": "3\\frac{2}{91}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{81}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{93}{111}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{93}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}99",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{93}{99}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{111}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{123}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{121}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}121",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{117}{123}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{117}{123}}",
+          "reconstructed": "0\\frac{117}{123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    }
+  },
+  "after_step5": {
+    "quang-hoc-export.pdf": {
+      "source_sha256": "ffb5cc73dc1cc99b3b31ff327116c5608b6c536116fe46f1d6d94b03b6a08967",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{47}{59}",
+          "reconstructed": "\\frac{47}{59}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "2{\\frac{1}{67}}",
+          "reconstructed": "2\\frac{1}{67}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+          "reconstructed": "\\frac{\\frac{47}{67}}{59}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{59}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{59^{2}}{67}",
+          "reconstructed": "(\\frac{59}{67})^{2}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.79",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{73}{79}",
+          "reconstructed": "\\frac{73}{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}79",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{83}}",
+          "reconstructed": "3\\frac{2}{83}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{79}",
+          "reconstructed": "v_{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{89}{101}}",
+          "reconstructed": "-\\frac{89}{101}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+          "reconstructed": "\\frac{\\frac{89}{101}}{97}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{89}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}97",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{89}{97}",
+          "reconstructed": "\\frac{89}{97}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{10}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{101}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{103}{107+109}",
+          "reconstructed": "\\frac{103}{107+109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{109}",
+          "reconstructed": "5\\frac{4}{109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{107}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}107",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{103}{109}}",
+          "reconstructed": "-\\frac{103}{109}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{103}{109}}",
+          "reconstructed": "0\\frac{103}{109}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "quang-hoc-print.pdf": {
+      "source_sha256": "c3a7bc86b6e2897dd60b20329813c7a3899185c4082741f17f80d5bbdc42b98a",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{47}{59}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2{\\frac{1}{67}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{59}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}9^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{59^{2}}{67}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.79",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{73}{79}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}79",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{83}}",
+          "reconstructed": "3\\frac{2}{83}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{79}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{89}{101}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{89}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}97",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{89}{97}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{101}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{103}{107+109}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{109}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{107}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}107",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{103}{109}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "0\\frac{103}{109}",
+          "reconstructed": "0\\frac{103}{109}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        }
+      }
+    },
+    "chuyen-dong-export.pdf": {
+      "source_sha256": "f834f0e50b182d25ab275f639f2232e9ff739ae07d7058bb12ec8391fdf02741",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{43}{53}",
+          "reconstructed": "\\frac{43}{53}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "2\\frac{1}{61}",
+          "reconstructed": "2\\frac{1}{61}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+          "reconstructed": "\\frac{\\frac{43}{61}}{53}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{53}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{53^{2}}{61}",
+          "reconstructed": "(\\frac{53}{61})^{2}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0003": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "-7{,}113",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{71}{113}",
+          "reconstructed": "\\frac{71}{113}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}113",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{127}}",
+          "reconstructed": "3\\frac{2}{127}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{113}",
+          "reconstructed": "v_{113}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{131}{139}",
+          "reconstructed": "-\\frac{131}{139}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+          "reconstructed": "\\frac{\\frac{131}{139}}{137}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{131}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}137",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{131}{137}",
+          "reconstructed": "\\frac{131}{137}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{13}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{139}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{149}{151{\\pm}157}",
+          "reconstructed": "\\frac{149}{151+157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{157}",
+          "reconstructed": "5\\frac{4}{157}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{151}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}151",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "-{\\frac{149}{157}}",
+          "reconstructed": "-\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{149}{157}}",
+          "reconstructed": "0\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "chuyen-dong-print.pdf": {
+      "source_sha256": "80bb314ae4ba410083ed03addf85dd0e077d35b2d597e141e0e5eb1123875f17",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{43}{53}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2\\frac{1}{61}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{53}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}3^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{53^{2}}{61}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.113",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{71}{113}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}113",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "3\\frac{2}{127}",
+          "reconstructed": "3\\frac{2}{127}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{113}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-\\frac{131}{139}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{131}{139}}{137}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{131}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}137",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{131}{137}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{139}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{149}{151+157}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{157}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{151}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}151",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{149}{157}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{149}{157}}",
+          "reconstructed": "0\\frac{149}{157}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "hinh-hoc-export.pdf": {
+      "source_sha256": "98a468bcfa5f84be41dcf7c71af50d2378682d679a8df9581a063b4f6e74eaf2",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{41}{51}",
+          "reconstructed": "\\frac{41}{51}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "2\\frac{1}{63}",
+          "reconstructed": "2\\frac{1}{63}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0006": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "m^{2}",
+          "reconstructed": "m^{2}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0007": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+          "reconstructed": "\\frac{\\frac{41}{63}}{51}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0001-formula-0009": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "m_{51}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0001-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{51^{2}}{63}",
+          "reconstructed": "(\\frac{51}{63})^{2}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.81",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{75}{81}",
+          "reconstructed": "\\frac{75}{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}81",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{91}}",
+          "reconstructed": "3\\frac{2}{91}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "v_{81}",
+          "reconstructed": "v_{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0002": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{93}{111}",
+          "reconstructed": "-\\frac{93}{111}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+          "reconstructed": "\\frac{\\frac{93}{111}}{99}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{93}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}99",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "\\frac{93}{99}",
+          "reconstructed": "\\frac{93}{99}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{11}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0003-formula-0011": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\gamma_{111}",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0004-formula-0002": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "\\frac{117}{121{\\pm}123}",
+          "reconstructed": "\\frac{117}{121+123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0004-formula-0004": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "5\\frac{4}{123}",
+          "reconstructed": "5\\frac{4}{123}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{121}}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}121",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "structures_match",
+          "review_state": "confirmed",
+          "raw_plusm": "-\\frac{117}{123}",
+          "reconstructed": "-\\frac{117}{123}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{117}{123}}",
+          "reconstructed": "0\\frac{117}{123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    },
+    "hinh-hoc-print.pdf": {
+      "source_sha256": "b7d1b2f1daac9e8fa4ebada1935c544441c83e10e1ad20ac76b9380c16a4956a",
+      "checks": {
+        "p0001-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{41}{51}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "2\\frac{1}{63}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m^{2}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0007": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0001-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "^{51}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0001-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\mathrm{i}1^{2}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0001-formula-0011": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{51^{2}}{63}",
+          "reconstructed": null,
+          "reason": "Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt."
+        },
+        "p0002-formula-0003": {
+          "status": "mismatch",
+          "review_state": "different",
+          "raw_plusm": "-7.81",
+          "reconstructed": null,
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt."
+        },
+        "p0002-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{75}{81}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0002-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\beta=7{,}81",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0002-formula-0007": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "3{\\frac{2}{91}}",
+          "reconstructed": "3\\frac{2}{91}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        },
+        "p0002-formula-0009": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "v_{81}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{93}{111}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0006": {
+          "status": "characters_match",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{93}",
+          "reconstructed": null,
+          "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."
+        },
+        "p0003-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "m_{5}=8{,}99",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{93}{99}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0003-formula-0010": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\gamma_{111}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0002": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0004": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "5\\frac{4}{123}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0006": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\sqrt{v^{121}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0007": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "\\delta=9{,}121",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ."
+        },
+        "p0004-formula-0008": {
+          "status": "unchecked",
+          "review_state": "image_required",
+          "raw_plusm": "-{\\frac{117}{123}}",
+          "reconstructed": null,
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph."
+        },
+        "p0004-formula-0010": {
+          "status": "structure_mismatch",
+          "review_state": "different",
+          "raw_plusm": "0{\\frac{117}{123}}",
+          "reconstructed": "0\\frac{117}{123}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh."
+        }
+      }
+    }
+  }
+}
