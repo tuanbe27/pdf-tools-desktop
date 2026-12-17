@@ -1,4 +1,5 @@
 mod ocr;
+mod pdf_text;
 #[cfg(windows)]
 mod resize;
 use base64::{engine::general_purpose::STANDARD, Engine};
@@ -102,19 +103,25 @@ fn generate_review(
     if !mixed { predictions.retain(|id,_| kind(id)!=Some("text")); }
     if !predictions.is_empty(){return Err(format!("{} unexpected prediction key(s) without a matching crop", predictions.len()).into())}
     if !meta.is_empty() { return Err("Dữ liệu soát không khớp danh sách vùng.".into()); }
-    let safe = json!({"demo":demo,"rows":rows,"suggestionReview":review_meta.is_some()}).to_string().replace('<',r"\u003c").replace('>',r"\u003e").replace('&',r"\u0026");
+    write_review_page(output,json!({"demo":demo,"rows":rows,"suggestionReview":review_meta.is_some()}))?;
+    println!("{} crops; {} nonempty predictions; {} missing/blank; demo={demo}", rows.len(),rows.len()-empty,empty);
+    Ok(())
+}
+fn write_review_page(output:&Path,data:serde_json::Value)->Result<()> {
+    let safe = data.to_string().replace('<',r"\u003c").replace('>',r"\u003e").replace('&',r"\u0026");
     let (head,tail)=PAGE.split_once("<!--DATA-->").ok_or("Missing template marker")?;
     let mut file=fs::OpenOptions::new().write(true).create_new(true).open(output)?;
     file.write_all(head.as_bytes())?;
     file.write_all(safe.as_bytes())?;
     file.write_all(tail.as_bytes())?;
     file.sync_all()?;
-    println!("{} crops; {} nonempty predictions; {} missing/blank; demo={demo}", rows.len(),rows.len()-empty,empty);
     Ok(())
 }
 fn main() -> Result<()> {
     let args:Vec<_>=env::args_os().skip(1).collect();
     match args.as_slice(){
+        [verb,input,out] if verb=="extract" => pdf_text::extract(input.as_ref(),out.as_ref()),
+        [verb,input] if verb=="--dev-lopdf-plain" => pdf_text::plain_dev(input.as_ref()),
         [verb,input,out,flags @ ..] if verb=="ocr-vie" => {
             let mut scan = false;
             let mut suggestions = false;
@@ -128,7 +135,7 @@ fn main() -> Result<()> {
         [verb,pred,crops,out] if verb=="review" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,true),
         [pred,crops,out] => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),false,false),
         [pred,crops,out,flag] if flag=="--demo" => generate(pred.as_ref(),crops.as_ref(),out.as_ref(),true,false),
-        _ => Err("Usage: gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] [--suggestions] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
+        _ => Err("Usage: gon-pdf-ocr extract input.pdf new-output-dir | gon-pdf-ocr ocr-vie input.png|crops-dir new-output-dir [--scan] [--suggestions] | gon-pdf-ocr review predictions.json crops-dir new-review.html".into()),
     }
 }
 

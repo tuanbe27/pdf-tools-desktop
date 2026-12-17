@@ -1,0 +1,451 @@
+//! Experimental extraction of horizontal PDF text. Coordinates describe glyph advances,
+//! not exact outlines. No OCR and no mutation of the input PDF.
+use crate::{read_bounded, Result};
+use lopdf::{content::Content, Dictionary, Document, Encoding, Object};
+use serde_json::json;
+use sha2::Digest;
+use std::{collections::BTreeMap, fs, io::Write, path::Path};
+
+type Rect = [f64; 4];
+type Matrix = [f64; 6];
+const ID: Matrix = [1., 0., 0., 1., 0., 0.];
+const FILE_LIMIT: u64 = 64 << 20;
+const GLYPH_LIMIT: usize = 50_000;
+const PAGE_LIMIT: usize = 200;
+const STREAM_LIMIT: usize = 16 << 20;
+const OP_LIMIT: usize = 100_000;
+fn xy(m: Matrix, x: f64, y: f64) -> (f64, f64) {
+    let [a,b,c,d,e,f] = m;
+    (a*x+c*y+e,b*x+d*y+f)
+}
+fn multiply(m:Matrix,n:Matrix)->Matrix {
+    let [a,b,c,d,_,_] = m;
+    let [p,q,r,s,t,u] = n;
+    let (x,y) = xy(m,t,u);
+    [a*p+c*q,b*p+d*q,a*r+c*s,b*r+d*s,x,y]
+}
+fn shift(m:Matrix,x:f64,y:f64)->Matrix { multiply(m,[1.,0.,0.,1.,x,y]) }
+fn number(o:&Object)->Option<f64>{
+    let x=f64::from(o.as_float().ok()?);
+    (x.is_finite() && x.abs()<=1e7).then_some(x)
+}
+fn numbers<const N:usize>(a:&[Object])->Option<[f64;N]>{
+    let mut v=[0.;N];
+    for (x,o) in v.iter_mut().zip(a.get(..N)?) {*x=number(o)?;}
+    Some(v)
+}
+fn pdf_name<'a>(f:&'a Dictionary,k:&[u8])->Option<&'a [u8]> { f.get(k).ok()?.as_name().ok() }
+fn pdf_num(f:&Dictionary,k:&[u8])->Option<f64>{number(f.get(k).ok()?)}
+fn pdf_dict<'a>(d:&'a Document,f:&'a Dictionary,k:&[u8])->Option<&'a Dictionary>{f.get_deref(k,d).ok()?.as_dict().ok()}
+fn union(a:Rect,b:Rect)->Rect {[a[0].min(b[0]),a[1].min(b[1]),a[2].max(b[2]),a[3].max(b[3])]}
+struct Geometry { media:Rect, rotate:i64, width:f64,height:f64 }
+impl Geometry {
+    fn new(doc:&Document,id:lopdf::ObjectId)->Option<Self>{
+        let get=|key:&[u8]|{
+            let mut parent=id;
+            for _ in 0..32 {
+                let o=doc.get_dictionary(parent).ok()?;
+                if let Ok(value)=o.get_deref(key,doc){return Some(value);}
+                parent=o.get(b"Parent").ok()?.as_reference().ok()?;
+            }
+            None
+        };
+        let box_for=|key:&[u8]|numbers::<4>(get(key)?.as_array().ok()?);
+        let media=box_for(b"MediaBox")?;
+        let rect=box_for(b"CropBox").map(|x|[x[0].max(media[0]),x[1].max(media[1]),x[2].min(media[2]),x[3].min(media[3])]).unwrap_or(media);
+        let rotate=get(b"Rotate").and_then(|r|r.as_i64().ok()).unwrap_or(0).rem_euclid(360);
+        let w=rect[2]-rect[0];
+        let h=rect[3]-rect[1];
+        if !(0.1..=20_000.).contains(&w)||!(0.1..=20_000.).contains(&h)||rotate%90!=0{return None;}
+        let (width,height)=if rotate%180==0 {(w,h)}else{(h,w)};
+        Some(Self{media:rect,rotate,width,height})
+    }
+    fn bbox(&self,m:Matrix,w:f64,b:f64,t:f64)->Option<Rect>{
+        let [l,bottom,r,top]=self.media;
+        let mut bbox=[f64::INFINITY,f64::INFINITY,f64::NEG_INFINITY,f64::NEG_INFINITY];
+        for (dx,dy) in [(0.,b),(w,b),(0.,t),(w,t)] {
+            let (x,y)=xy(m,dx,dy);
+            let (px,py)=match self.rotate{90=>(y-bottom,x-l),180=>(r-x,y-bottom),270=>(top-y,r-x),_=>(x-l,top-y)};
+            if !px.is_finite()||!py.is_finite(){return None;}
+            bbox=union(bbox,[px,py,px,py]);
+        }
+        for i in [0,2]{bbox[i]=bbox[i].clamp(0.,self.width);}
+        for i in [1,3]{bbox[i]=bbox[i].clamp(0.,self.height);}
+        (bbox[2]>bbox[0]&&bbox[3]>bbox[1]).then_some(bbox)
+    }
+}
+
+struct Font<'a>{
+    name:String,
+    to_unicode:bool,
+    cid:bool,
+    encoding:Option<Encoding<'a>>,
+    widths:BTreeMap<u32,f64>,
+    default_width:f64,
+    ascent:f64,
+    descent:f64,
+}
+impl<'a> Font<'a>{
+    fn from_pdf(doc:&'a Document,d:&'a Dictionary)->Self{
+        let cid=pdf_name(d,b"Subtype")==Some(b"Type0");
+        let to_unicode=d.has(b"ToUnicode");
+        let encoding=if to_unicode{
+            let mut clean=d.clone();
+            clean.remove(b"Encoding");
+            if bounded_cmap(doc,d) {
+                // Prefer an explicit ToUnicode over the simple font encoding.
+                match clean.get_font_encoding(doc){
+                    Ok(Encoding::UnicodeMapEncoding(map))=>Some(Encoding::UnicodeMapEncoding(map)),
+                    _=>None,
+                }
+            }else{None}
+        }else if !cid && (!d.has(b"Encoding")||pdf_name(d,b"Encoding").is_some()){
+            d.get_font_encoding(doc).ok()
+        }else{None};
+        let resolve=|o:&'a Object|if let Object::Reference(id)=o{doc.get_object(*id).ok()}else{Some(o)};
+        let descendant=d.get_deref(b"DescendantFonts",doc).ok().and_then(|o|o.as_array().ok())
+            .and_then(|a|a.first()).and_then(resolve).and_then(|o|o.as_dict().ok());
+        let metrics=descendant.unwrap_or(d);
+        let descriptor=pdf_dict(doc,metrics,b"FontDescriptor");
+        let mut widths=BTreeMap::new();
+        if cid {
+            if let Ok(w)=metrics.get_deref(b"W",doc).and_then(Object::as_array){
+                let mut i=w.iter();
+                while let (Some(start),Some(item))=(i.next(),i.next()){
+                    let Ok(start)=start.as_i64() else{break};
+                    if !(0..=65535).contains(&start){break;}
+                    if let Ok(array)=item.as_array(){
+                        for (k,item) in array.iter().take(65536-start as usize).enumerate(){
+                            if let Some(num)=number(item){widths.insert(start as u32+k as u32,num);}
+                        }
+                    }else{
+                        let (Ok(end),Some(num))=(item.as_i64(),i.next().and_then(number))else{break};
+                        if (start..=65535).contains(&end){for code in start..=end{widths.insert(code as u32,num);}}
+                    }
+                }
+            }
+        }else{
+            let start=pdf_num(d,b"FirstChar").unwrap_or(0.).clamp(0.,255.) as usize;
+            if let Ok(w)=d.get_deref(b"Widths",doc).and_then(Object::as_array){
+                for (i,o) in w.iter().take(256-start).enumerate(){if let Some(x)=number(o){widths.insert((start+i) as u32,x);}}
+            }
+        }
+        let font_name=pdf_name(d,b"BaseFont").or_else(||pdf_name(d,b"Name")).unwrap_or(b"?");
+        Self{
+            name:String::from_utf8_lossy(font_name).chars().take(160).collect(),
+            to_unicode,cid,encoding,widths,
+            default_width: if cid {pdf_num(metrics,b"DW").unwrap_or(1000.)}else{descriptor.and_then(|f|pdf_num(f,b"MissingWidth")).filter(|x|*x>0.).unwrap_or(500.)},
+            ascent:descriptor.and_then(|f|pdf_num(f,b"Ascent")).filter(|x|*x>0. && *x<3500.).unwrap_or(800.)/1000.,
+            descent:descriptor.and_then(|f|pdf_num(f,b"Descent")).filter(|x|*x<0. && *x> -3500.).unwrap_or(-200.)/1000.,
+        }
+    }
+    fn next(&self,bytes:&[u8])->(String,usize){
+        match &self.encoding{
+            Some(Encoding::UnicodeMapEncoding(map))=>{
+                let mut code=0;
+                for (i,b) in bytes.iter().take(4).enumerate(){
+                    code=code*256+u32::from(*b);
+                    if let Some(v)=map.get(code,(i+1)as u8){return (String::from_utf16_lossy(&v),i+1);}
+                }
+            }
+            Some(e @ Encoding::OneByteEncoding(_))=>{
+                return (Document::decode_text(e,&bytes[..1]).ok().filter(|s|!s.is_empty()).unwrap_or_else(||"�".into()),1)
+            }
+            _=>{}
+        }
+        ("�".into(), if self.cid{bytes.len().min(2)}else{1})
+    }
+}
+
+// Reject huge ranges before lopdf constructs its reverse CMap. Conservative:
+ // unsupported range syntax leaves the original code and a replacement glyph.
+fn bounded_cmap(doc:&Document,dict:&Dictionary)->bool{
+    let Ok(stream)=dict.get_deref(b"ToUnicode",doc).and_then(Object::as_stream) else{return false;};
+    let Ok(data)=stream.get_plain_content() else{return false;};
+    if data.len()>1<<20{return false;}
+    let Ok(text)=std::str::from_utf8(&data)else{return false;};
+    let mut total=0u32;
+    for section in text.split("beginbfrange").skip(1){
+        let Some((mut body,_))=section.split_once("endbfrange")else{return false;};
+        fn hex(input:&mut &str)->Option<u32>{
+            let (raw,tail)=input.trim_start().strip_prefix('<')?.split_once('>')?;
+            *input=tail;
+            u32::from_str_radix(raw.trim(),16).ok()
+        }
+        while !body.trim().is_empty(){
+            let (Some(start),Some(end))=(hex(&mut body),hex(&mut body))else{return false;};
+            let Some(size)=end.checked_sub(start).and_then(|n|n.checked_add(1))else{return false;};
+            total=total.saturating_add(size);
+            if total>65536{return false;}
+            if let Some(array)=body.trim_start().strip_prefix('['){
+                let Some((_,tail))=array.split_once(']')else{return false;};
+                body=tail;
+            }else{
+                let Some((_,tail))=body.trim_start().strip_prefix('<').and_then(|s|s.split_once('>'))else{return false;};
+                body=tail;
+            }
+        }
+    }
+    true
+}
+
+pub(crate) struct Glyph {
+    pub bbox_pt:Rect,
+    pub text:String,
+    pub font:String,
+    pub code_hex:String,
+    pub has_to_unicode:bool,
+    pub stream_index:usize,
+}
+pub(crate) struct Word {
+    pub bbox_pt:Rect,
+    pub text:String,
+    pub font:String,
+    pub glyphs:Vec<Glyph>,
+}
+pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>}
+
+#[derive(Clone)]
+struct State{
+    transform:Matrix,font:Vec<u8>, size:f64,space:f64,charspace:f64,scale:f64,rise:f64,leading:f64,
+}
+impl Default for State{
+    fn default()->Self{Self{transform:ID,font:vec![],size:0.,space:0.,charspace:0.,scale:1.,rise:0.,leading:0.}}
+}
+fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<Vec<Glyph>>{
+    let bytes=doc.get_page_content(id)?;
+    if bytes.len()>STREAM_LIMIT{return Err("Nội dung trang vượt giới hạn.".into());}
+    let ops=Content::decode(&bytes)?.operations;
+    if ops.len()>OP_LIMIT{return Err("Quá nhiều lệnh nội dung PDF.".into());}
+    let fonts=doc.get_page_fonts(id)?;
+    let mut cached=BTreeMap::new();
+    let mut s=State::default();
+    let mut stack=vec![];
+    let (mut tm,mut lm)=(ID,ID);
+    let mut active=false;
+    let mut glyphs=vec![];
+    let mut attempts=0usize;
+    for op in ops{
+        let a=&op.operands;
+        let n=|i:usize|a.get(i).and_then(number);
+        match op.operator.as_str(){
+            "q"=>{if stack.len()>=64{return Err("Quá nhiều lớp trạng thái PDF.".into());} stack.push(s.clone());}
+            "Q"=>{if let Some(old)=stack.pop(){s=old;}}
+            "cm"=>{if let Some(m)=numbers(a){s.transform=multiply(s.transform,m);}}
+            "BT"=>{tm=ID;lm=ID;active=true;}
+            "ET"=>active=false,
+            "Tf"=>{if let Some((name,size))=a.first().and_then(|x|x.as_name().ok()).zip(n(1)){s.font=name.to_vec();s.size=size;}}
+            "Ts"=>{if let Some(v)=n(0){s.rise=v;}}
+            "Tw"=>{if let Some(v)=n(0){s.space=v;}}
+            "Tc"=>{if let Some(v)=n(0){s.charspace=v;}}
+            "Tz"=>{if let Some(v)=n(0){s.scale=v/100.;}}
+            "TL"=>{if let Some(v)=n(0){s.leading=v;}}
+            "Tm"=>{if let Some(m)=numbers(a){lm=m;tm=m;}}
+            "Td"|"TD"=>{if let Some([x,y])=numbers(a){if op.operator=="TD"{s.leading=-y;}lm=shift(lm,x,y);tm=lm;}}
+            "T*"=>{lm=shift(lm,0.,-s.leading);tm=lm;}
+            "Tj"|"TJ"|"'"|"\"" if active=>{
+                if op.operator=="\""{if let Some(x)=n(0){s.space=x;}if let Some(x)=n(1){s.charspace=x;}}
+                if matches!(op.operator.as_str(),"'"|"\""){lm=shift(lm,0.,-s.leading);tm=lm;}
+                let Some(arg)=a.last()else{continue;};
+                let Some(f)=cached.entry(s.font.clone()).or_insert_with(||fonts.get(&s.font).map(|d|Font::from_pdf(doc,d)))else{continue;};
+                let items=arg.as_array().map(|a|a.as_slice()).unwrap_or_else(|_|std::slice::from_ref(arg));
+                for item in items{
+                    if let Some(v)=number(item){tm=shift(tm,-v*s.size*s.scale/1000.,0.);continue;}
+                    let Ok(mut bytes)=item.as_str()else{continue;};
+                    while !bytes.is_empty(){
+                        if attempts >= GLYPH_LIMIT || glyphs.len()>=remaining{return Err("Quá nhiều glyph để soát.".into());}
+                        attempts += 1;
+                        let (text,len)=f.next(bytes);
+                        let code=&bytes[..len];
+                        bytes=&bytes[len..];
+                        let idx=code.iter().fold(0,|n,&v|n*256+u32::from(v));
+                        let width=f.widths.get(&idx).copied().unwrap_or(f.default_width)*s.size*s.scale/1000.;
+                        // Combining glyphs can have zero advance yet still occupy visual space.
+                        let box_width=if width.abs()<0.001{s.size*s.scale*0.18}else{width};
+                        if let Some(bbox_pt)=g.bbox(multiply(s.transform,tm),box_width,s.rise+f.descent*s.size,s.rise+f.ascent*s.size){
+                            if glyphs.len()>=remaining{return Err("Quá nhiều glyph để soát.".into());}
+                            glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex:code.iter().map(|x|format!("{x:02x}")).collect(),has_to_unicode:f.to_unicode,stream_index:attempts-1});
+                        }
+                        let space=if code==b" "{s.space}else{0.};
+                        tm=shift(tm,width+(space+s.charspace)*s.scale,0.);
+                    }
+                }
+            }
+            _=>{}
+        }
+    }
+    Ok(glyphs)
+}
+fn mid(b:Rect)->f64{(b[1]+b[3])/2.}
+fn height(b:Rect)->f64{b[3]-b[1]}
+fn make_line(items:Vec<Glyph>)->Option<Line>{
+    let mut words:Vec<Word>=vec![];
+    let mut space=false;
+    for glyph in items{
+        if glyph.text.chars().all(char::is_whitespace){space=true;continue;}
+        if let Some(w)=words.last_mut(){
+            if !space && glyph.bbox_pt[0]-w.bbox_pt[2]<=0.19*height(glyph.bbox_pt){
+                w.text.push_str(&glyph.text);w.bbox_pt=union(w.bbox_pt,glyph.bbox_pt);w.glyphs.push(glyph);continue;
+            }
+        }
+        space=false;
+        words.push(Word{text:glyph.text.clone(),font:glyph.font.clone(),bbox_pt:glyph.bbox_pt,glyphs:vec![glyph]});
+    }
+    let bbox_pt=words.iter().map(|w|w.bbox_pt).reduce(union)?;
+    let text=words.iter().map(|w|w.text.as_str()).collect::<Vec<_>>().join(" ");
+    Some(Line{id:String::new(),bbox_pt,text,words})
+}
+fn reading_order(mut glyphs:Vec<Glyph>, page:u32, w:f64)->Result<Vec<Line>>{
+    glyphs.sort_by(|a,b|mid(a.bbox_pt).total_cmp(&mid(b.bbox_pt)));
+    let mut groups:Vec<(Rect,Vec<Glyph>)>=vec![];
+    for glyph in glyphs{
+        if let Some((b,row))=groups.last_mut(){
+            if (mid(glyph.bbox_pt)-mid(*b)).abs()<=height(*b).min(height(glyph.bbox_pt))*0.37{
+                *b=union(*b,glyph.bbox_pt);row.push(glyph);continue;
+            }
+        }
+        groups.push((glyph.bbox_pt,vec![glyph]));
+    }
+    let mut lines=vec![];
+    for (b,mut row) in groups{
+        row.sort_by(|a,b|a.bbox_pt[0].total_cmp(&b.bbox_pt[0]));
+        let mut current:Vec<Glyph>=vec![];
+        for glyph in row{
+            if current.last().is_some_and(|x|glyph.bbox_pt[0]-x.bbox_pt[2]>(height(b)*2.1).max(w*0.04)){
+                if let Some(line)=make_line(std::mem::take(&mut current)){lines.push(line);}
+            }
+            current.push(glyph);
+        }
+        if let Some(line)=make_line(current){lines.push(line);}
+    }
+    if lines.len()>crate::MAX_ROWS{return Err("Quá nhiều dòng trên trang.".into());}
+    let mut candidate=(0,0.);
+    for p in 38..=62{
+        let cut=w*f64::from(p)/100.;
+        let left:Vec<_>=lines.iter().filter(|x|x.bbox_pt[2]<cut-w*0.018).collect();
+        let right:Vec<_>=lines.iter().filter(|x|x.bbox_pt[0]>cut+w*0.018).collect();
+        let n=left.iter().filter(|l|right.iter().any(|r|(mid(l.bbox_pt)-mid(r.bbox_pt)).abs()<=height(l.bbox_pt)*1.8)).count();
+        if n>candidate.0 && left.len()>=2 && right.len()>=2{candidate=(n,cut);}
+    }
+    if candidate.0>=2{
+        let mut ordered=vec![];
+        let mut left=vec![];
+        let mut right=vec![];
+        for line in lines{
+            if line.bbox_pt[2]<candidate.1-w*0.012{left.push(line);}
+            else if line.bbox_pt[0]>candidate.1+w*0.012{right.push(line);}
+            else{ordered.append(&mut left);ordered.append(&mut right);ordered.push(line);}
+        }
+        ordered.append(&mut left);ordered.append(&mut right);lines=ordered;
+    }
+    for (i,line) in lines.iter_mut().enumerate(){line.id=format!("p{page:04}-text-{:04}",i+1);}
+    Ok(lines)
+}
+fn open_pdf(path:&Path)->Result<(Document,String)>{
+    let bytes=read_bounded(path,FILE_LIMIT).map_err(|_|"Không đọc được PDF hoặc PDF vượt 64 MiB.")?;
+    let source_sha = format!("{:x}", sha2::Sha256::digest(&bytes));
+    let doc=Document::load_mem(&bytes).map_err(|_|"Không đọc được cấu trúc PDF.")?;
+    if doc.is_encrypted(){return Err("Không hỗ trợ trích PDF được mã hóa.".into());}
+    Ok((doc,source_sha))
+}
+pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
+    let (doc,source_sha)=open_pdf(path)?;
+    let mut pages=vec![];
+    let mut remaining=GLYPH_LIMIT;
+    for (page,id) in doc.get_pages(){
+        if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
+        let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
+        let glyphs=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
+        remaining-=glyphs.len();
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines:reading_order(glyphs,page,geom.width)?});
+    }
+    Ok((pages,source_sha))
+}
+pub(crate) fn plain_dev(input:&Path)->Result<()>{
+    let (doc,_)=open_pdf(input)?;
+    let pages=doc.get_pages();
+    if pages.len()>PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
+    let rows:Vec<_>=pages.keys().map(|n|match doc.extract_text(&[*n]){
+        Ok(text)=>json!({"page":n,"text":text}),
+        Err(_)=>json!({"page":n,"error":"Không trích được lớp chữ."}),
+    }).collect();
+    println!("{}",json!({"pages":rows}));
+    Ok(())
+}
+pub(crate) fn extract(input:&Path,out:&Path)->Result<()>{let (pages,sha)=read(input)?;write_output(&pages,&sha,out)}
+pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
+    let row_hash=|key:&str|format!("{:x}",sha2::Sha256::digest(format!("{source_sha}:{key}").as_bytes()));
+    let mut rows=vec![];
+    let mut predictions=BTreeMap::new();
+    for p in pages{
+        if p.lines.is_empty(){
+            let key=format!("p{:04}-text-blank",p.page);
+            rows.push(json!({"id":key,"kind":"text","hash":row_hash(&key),"raw":null,"png":null,"informational":true,"sourceLabel":format!("Trang {} · không tìm thấy lớp chữ",p.page)}));
+        }
+        for l in &p.lines{
+            if rows.len()>=crate::MAX_ROWS || l.text.len()>16384{return Err("Quá nhiều dòng hoặc dòng quá dài để soát.".into());}
+            predictions.insert(l.id.clone(),l.text.as_str());
+            rows.push(json!({"id":l.id,"kind":"text","hash":row_hash(&l.id),"raw":l.text,"png":null,"sourceLabel":format!("Trang {} · lớp chữ PDF. Mở PDF nguồn để đối chiếu.",p.page)}));
+        }
+    }
+    if rows.is_empty()||rows.len()>crate::MAX_ROWS{return Err("Không có trang hoặc quá nhiều dòng để soát.".into());}
+    let predictions=serde_json::to_vec_pretty(&predictions)?;
+    if predictions.len()>crate::MAX_JSON as usize{return Err("Bản nháp quá lớn.".into());}
+    fs::create_dir(out).map_err(|_|"Hãy dùng thư mục kết quả mới, chưa tồn tại.")?;
+    fn put(path:&Path,bytes:&[u8])->Result<()>{
+        let mut file=fs::OpenOptions::new().create_new(true).write(true).open(path)?;
+        file.write_all(bytes)?;
+        file.sync_all()?;
+        Ok(())
+    }
+    put(&out.join("predictions.json"),&predictions)?;
+    let structured=pages.iter().map(|p|{
+        let lines=p.lines.iter().map(|l|{
+            let words=l.words.iter().map(|w|{
+                let glyphs=w.glyphs.iter().map(|g|json!({"bbox_pt":g.bbox_pt,"text":g.text,"font":g.font,
+                    "code_hex":g.code_hex,"has_to_unicode":g.has_to_unicode,"stream_index":g.stream_index})).collect::<Vec<_>>();
+                json!({"bbox_pt":w.bbox_pt,"text":w.text,"font":w.font,"glyphs":glyphs})
+            }).collect::<Vec<_>>();
+            json!({"id":l.id,"bbox_pt":l.bbox_pt,"text":l.text,"words":words})
+        }).collect::<Vec<_>>();
+        json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines})
+    }).collect::<Vec<_>>();
+    put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({"schema":1,"units":"pt-top-left","source_sha256":source_sha,"pages":structured}))?)?;
+    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true}))?;
+    Ok(())
+}
+
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn item(text: &str, x: f64, y: f64) -> Glyph {
+        Glyph{bbox_pt:[x,y,x+text.len() as f64*5.,y+10.],text:text.into(),
+            font:"DevFont".into(),code_hex:"41".into(),has_to_unicode:true,stream_index:0}
+    }
+    #[test]
+    fn normal_page_flip_and_rotate() {
+        let mut geom=Geometry{media:[10.,20.,610.,820.],rotate:0,width:600.,height:800.};
+        assert_eq!(geom.bbox(shift(ID,35.,90.),10.,-2.,8.),Some([25.,722.,35.,732.]));
+        geom.rotate=90;geom.width=800.;geom.height=600.;
+        assert_eq!(geom.bbox(shift(ID,35.,90.),10.,-2.,8.),Some([68.,25.,78.,35.]));
+    }
+    #[test]
+    fn interleaved_columns_read_column_then_column() {
+        let items=vec![item("Left first",50.,40.), item("Right first",320.,40.),
+            item("Left second",50.,58.), item("Right second",320.,58.)];
+        let actual=reading_order(items,8,620.).unwrap();
+        assert_eq!(actual.iter().map(|l|l.text.as_str()).collect::<Vec<_>>(),
+                   ["Left first","Left second","Right first","Right second"]);
+        assert_eq!(actual[0].id,"p0008-text-0001");
+    }
+    #[test]
+    fn one_column_stays_top_to_bottom() {
+        let items=vec![item("Last line",55.,100.),item("First line",70.,20.)];
+        let lines=reading_order(items,1,600.).unwrap();
+        assert_eq!(lines.iter().map(|l|l.text.as_str()).collect::<Vec<_>>(),
+                   ["First line","Last line"]);
+    }
+}
