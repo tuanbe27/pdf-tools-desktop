@@ -1,0 +1,35 @@
+{
+  "config_frozen_after": "f258e08a514fc5b6da441c28c3c2ea7456019f7b",
+  "holdout_commit": "bfa5f7406631a53e5b2a994e9d1feea340f03cdf",
+  "manifest_sha256": "6bd99d440e100ef9cd547591bfcfc788bb869b9ebdc7a238a39295baed793cb9",
+  "policy": "Một lượt suy luận từng loại, đủ 64 rõ và 64 scan mô phỏng. Không chọn cấu hình theo kết quả, không sửa dự đoán và không gộp Wilson giữa các ảnh cùng cặp.",
+  "text": {
+    "runtime": "Windows 11 build 26100 x64, Ryzen 7 8845HS, Node 24.13.1, Tesseract.js 7.0.0/core 7.0.0, một worker, PSM 6, vie integer 4.0.0 hiện tại",
+    "flags": [
+      "--scan",
+      "--suggestions"
+    ],
+    "ocr_exe_sha256": "8a72b677f1be6eb49001d26df2bc49ef941173edca1a73d9d2a0ce564af32b46",
+    "node_sha256": "e3be0545990c90995d7bf3a7af5d64af1f2e0fc1bbd9b79c27f7abc1e9676e50",
+    "traineddata_gzip_sha256": "a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e",
+    "metrics": [
+      "khớp cả dòng thô, Wilson 95%, CER",
+      "áp mọi gợi ý là mô phỏng chấm riêng, không suy luận lại",
+      "số gợi ý thủ công; không ảnh hưởng điểm"
+    ]
+  },
+  "formula": {
+    "runtime": "Rust Windows ORT CPU 1.32.0 intra 2/inter 1; Python PaddleX 3.3.13 CPU chuẩn bị tensor, tokenizer 0.22.2 giải mã, riêng khỏi đo RAM Windows.",
+    "model": "PP-FormulaNet-S FP32, --bench-dev-ort s-fp32",
+    "rationale": "S FP32 là cấu hình đã xác minh parity và nằm trong ngân sách 700 MiB / 5 s ở probe tensor Windows trên dev. +M FP32 vượt RAM, INT8 chưa đo Windows, FP16 không nạp được. Không định nghĩa đây là OCR đầu-cuối đã phát hành.",
+    "archive_images_only_sha256": "e13a9e7501880c44db361819e7d7260af42280354ab02195af153c4d11bf283e",
+    "export_onnx_sha256": "a588f558afc23177bfdbf533904f5a2e0c02f3065d850d5844de0cf470f7939d",
+    "ort_dll_sha256": "348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042",
+    "ort_probe_exe_sha256": "40b09cd487021dd30af6dcfe72bd543ac5f784461e1ee3b98bf6a2217ca0288a",
+    "metrics": [
+      "khớp token thô",
+      "khớp LaTeX chuẩn hóa bảo thủ",
+      "Wilson 95% riêng từng chất lượng"
+    ]
+  }
+}
