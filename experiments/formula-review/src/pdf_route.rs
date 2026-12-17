@@ -361,7 +361,7 @@ mod tests{
         assert_eq!(desired.len(),1);
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
-        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],route:Suspicious};
+        let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],route:Suspicious};
         let (source,reason,regions)=plan(&page);
         assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
         assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);

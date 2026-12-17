@@ -4,6 +4,9 @@ use crate::{read_bounded, Result};
 #[path = "legacy_pdf.rs"]
 mod legacy;
 use legacy::LegacyFont;
+#[path = "cmap_r5.rs"]
+mod cmap_r5;
+use cmap_r5::Cmap;
 use lopdf::{content::Content, Dictionary, Document, Encoding, Object};
 use serde_json::json;
 use sha2::Digest;
@@ -138,6 +141,8 @@ struct Font<'a>{
     cid:bool,
     legacy:Option<LegacyFont>,
     encoding:Option<Encoding<'a>>,
+    cmap:Option<Cmap>,
+    cmap_ref:Option<lopdf::ObjectId>,
     widths:BTreeMap<u32,f64>,
     default_width:f64,
     ascent:f64,
@@ -147,19 +152,15 @@ impl<'a> Font<'a>{
     fn from_pdf(doc:&'a Document,d:&'a Dictionary)->Self{
         let cid=pdf_name(d,b"Subtype")==Some(b"Type0");
         let to_unicode=d.has(b"ToUnicode");
-        let encoding=if to_unicode{
-            let mut clean=d.clone();
-            clean.remove(b"Encoding");
-            if bounded_cmap(doc,d) {
-                // Prefer an explicit ToUnicode over the simple font encoding.
-                match clean.get_font_encoding(doc){
-                    Ok(Encoding::UnicodeMapEncoding(map))=>Some(Encoding::UnicodeMapEncoding(map)),
-                    _=>None,
-                }
-            }else{None}
-        }else if !cid && (!d.has(b"Encoding")||pdf_name(d,b"Encoding").is_some()){
+        let cmap_ref=d.get(b"ToUnicode").ok().and_then(|v|v.as_reference().ok());
+        let cmap=if to_unicode {
+            Some(d.get_deref(b"ToUnicode",doc).ok().and_then(|v|v.as_stream().ok())
+                .and_then(|v|v.get_plain_content().ok())
+                .map_or_else(Cmap::bad,|data|Cmap::parse(&data)))
+        } else {None};
+        let encoding=if !to_unicode && !cid && (!d.has(b"Encoding")||pdf_name(d,b"Encoding").is_some()){
             d.get_font_encoding(doc).ok()
-        }else{None};
+        } else {None};
         let resolve=|o:&'a Object|if let Object::Reference(id)=o{doc.get_object(*id).ok()}else{Some(o)};
         let descendant=d.get_deref(b"DescendantFonts",doc).ok().and_then(|o|o.as_array().ok())
             .and_then(|a|a.first()).and_then(resolve).and_then(|o|o.as_dict().ok());
@@ -195,7 +196,7 @@ impl<'a> Font<'a>{
         // damaged CMap is also not permission to infer a different code page.
         let legacy=if !to_unicode && simple {LegacyFont::identify(&name)}else{None};
         Self{
-            name,to_unicode,cid,legacy,encoding,widths,
+            name,to_unicode,cid,legacy,encoding,cmap,cmap_ref,widths,
             default_width: if cid {pdf_num(metrics,b"DW").unwrap_or(1000.)}else{descriptor.and_then(|f|pdf_num(f,b"MissingWidth")).filter(|x|*x>0.).unwrap_or(500.)},
             ascent:descriptor.and_then(|f|pdf_num(f,b"Ascent")).filter(|x|*x>0. && *x<3500.).unwrap_or(800.)/1000.,
             descent:descriptor.and_then(|f|pdf_num(f,b"Descent")).filter(|x|*x<0. && *x> -3500.).unwrap_or(-200.)/1000.,
@@ -212,18 +213,15 @@ impl<'a> Font<'a>{
                 None=>("�".into(),1,TextRoute::BadCode),
             };
         }
+        if let Some(map)=&self.cmap {
+            let (mapped,width)=map.next(bytes,if self.cid{2}else{1});
+            return match mapped {
+                Some(value)=>(value.to_owned(),width,
+                    if usable_unicode(value){TextRoute::Native}else{TextRoute::BrokenCmap}),
+                None=>("�".into(),width,TextRoute::BrokenCmap),
+            };
+        }
         match &self.encoding{
-            Some(Encoding::UnicodeMapEncoding(map))=>{
-                let mut code=0;
-                for (i,b) in bytes.iter().take(4).enumerate(){
-                    code=code*256+u32::from(*b);
-                    if let Some(v)=map.get(code,(i+1)as u8){
-                        let text=String::from_utf16_lossy(&v);
-                        let route=if usable_unicode(&text){TextRoute::Native}else{TextRoute::BrokenCmap};
-                        return (text,i+1,route);
-                    }
-                }
-            }
             Some(e @ Encoding::OneByteEncoding(_))=>{
                 if let Some(text)=Document::decode_text(e,&bytes[..1]).ok().filter(|s|usable_unicode(s)){
                     return (text,1,TextRoute::Simple);
@@ -235,38 +233,6 @@ impl<'a> Font<'a>{
         let route=if self.to_unicode{TextRoute::BrokenCmap}else{TextRoute::MissingMap};
         ("�".into(), if self.cid{bytes.len().min(2)}else{1}, route)
     }
-}
-
-// Reject huge ranges before lopdf constructs its reverse CMap. Conservative:
- // unsupported range syntax leaves the original code and a replacement glyph.
-fn bounded_cmap(doc:&Document,dict:&Dictionary)->bool{
-    let Ok(stream)=dict.get_deref(b"ToUnicode",doc).and_then(Object::as_stream) else{return false;};
-    let Ok(data)=stream.get_plain_content() else{return false;};
-    if data.len()>1<<20{return false;}
-    let Ok(text)=std::str::from_utf8(&data)else{return false;};
-    let mut total=0u32;
-    for section in text.split("beginbfrange").skip(1){
-        let Some((mut body,_))=section.split_once("endbfrange")else{return false;};
-        fn hex(input:&mut &str)->Option<u32>{
-            let (raw,tail)=input.trim_start().strip_prefix('<')?.split_once('>')?;
-            *input=tail;
-            u32::from_str_radix(raw.trim(),16).ok()
-        }
-        while !body.trim().is_empty(){
-            let (Some(start),Some(end))=(hex(&mut body),hex(&mut body))else{return false;};
-            let Some(size)=end.checked_sub(start).and_then(|n|n.checked_add(1))else{return false;};
-            total=total.saturating_add(size);
-            if total>65536{return false;}
-            if let Some(array)=body.trim_start().strip_prefix('['){
-                let Some((_,tail))=array.split_once(']')else{return false;};
-                body=tail;
-            }else{
-                let Some((_,tail))=body.trim_start().strip_prefix('<').and_then(|s|s.split_once('>'))else{return false;};
-                body=tail;
-            }
-        }
-    }
-    true
 }
 
 pub(crate) struct Glyph {
@@ -286,7 +252,7 @@ pub(crate) struct Word {
     pub route:TextRoute,
 }
 pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute,pub images:Vec<Rect>,pub cmap_warnings:Vec<(String,usize)>}
 
 #[derive(Clone)]
 struct State{
@@ -295,7 +261,7 @@ struct State{
 impl Default for State{
     fn default()->Self{Self{transform:ID,font:vec![],size:0.,space:0.,charspace:0.,scale:1.,rise:0.,leading:0.}}
 }
-fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>)>{
+fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Result<(Vec<Glyph>,Vec<Rect>,Vec<(String,usize)>)>{
     let bytes=doc.get_page_content(id)?;
     if bytes.len()>STREAM_LIMIT{return Err("Nội dung trang vượt giới hạn.".into());}
     let ops=Content::decode(&bytes)?.operations;
@@ -399,7 +365,18 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
             _=>{}
         }
     }
-    Ok((glyphs,images))
+    let mut warnings=BTreeMap::new();
+    for (alias,font) in cached {
+        if let Some(f)=font {
+            if let Some(cmap)=&f.cmap {
+                if cmap.warnings>0 {
+                    let inline=if f.cmap_ref.is_none(){Some(alias)}else{None};
+                    warnings.insert((f.name,f.cmap_ref,inline),cmap.warnings);
+                }
+            }
+        }
+    }
+    Ok((glyphs,images,warnings.into_iter().map(|((font,_,_),count)|(font,count)).collect()))
 }
 fn mid(b:Rect)->f64{(b[1]+b[3])/2.}
 fn height(b:Rect)->f64{b[3]-b[1]}
@@ -507,11 +484,11 @@ pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
     for (page,id) in doc.get_pages(){
         if pages.len()>=PAGE_LIMIT{return Err("PDF vượt giới hạn 200 trang.".into());}
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
-        let (glyphs,images)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
+        let (glyphs,images,cmap_warnings)=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
         let lines=reading_order(glyphs,page,geom.width)?;
         let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images});
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route,images,cmap_warnings});
     }
     Ok((pages,source_sha))
 }
@@ -579,7 +556,10 @@ pub(crate) fn page_structure(p:&Page)->serde_json::Value{
                 "status":if l.route.source()=="ocr-text"{"pending-ocr"}else{"ready-text"}})
         }).collect::<Vec<_>>();
         json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines,
-            "source":p.route.source(),"routing_reason":p.route.reason()})
+                "source":p.route.source(),"routing_reason":p.route.reason(),
+            "cmap_warnings":p.cmap_warnings.iter().map(|(font,entries)|json!({
+                "font":font,"entries":entries,"reason":"Bỏ mục ToUnicode không hợp lệ; giữ các mục đọc được."
+            })).collect::<Vec<_>>()})
 }
 
 #[cfg(test)]
@@ -590,6 +570,17 @@ mod tests {
         Glyph{bbox_pt:[x,y,x+text.len() as f64*5.,y+10.],text:text.into(),
             font:"DevFont".into(),code_hex:"41".into(),has_to_unicode:true,stream_index:0,route:TextRoute::Native}
     }
+    #[test]
+    fn preserves_all_visible_glyphs_despite_six_bad_entries() {
+        let path=Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/r5-six-malformed-ranges.pdf");
+        let (pages,_)=read(&path).unwrap();
+        assert_eq!(pages.len(),1);
+        assert_eq!(pages[0].lines.iter().map(|l|l.text.as_str()).collect::<Vec<_>>(),
+            ["Van ban thu nghiem CMap."]);
+        assert_eq!(pages[0].route,TextRoute::Native);
+        assert_eq!(pages[0].cmap_warnings.iter().map(|(_,n)|n).sum::<usize>(),6);
+    }
+
     #[test]
     fn normal_page_flip_and_rotate() {
         let mut geom=Geometry{media:[10.,20.,610.,820.],rotate:0,width:600.,height:800.};
