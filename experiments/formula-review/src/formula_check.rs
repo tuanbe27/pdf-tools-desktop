@@ -112,6 +112,14 @@ fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'stat
         _=>"none",
     }
 }
+fn review_state(check:&Value, complete:bool, fragment:bool)->&'static str{
+    if fragment{return "image_required";}
+    match check["status"].as_str(){
+        Some("structures_match") if complete=>"confirmed",
+        Some("mismatch"|"structure_mismatch")=>"different",
+        _=>"image_required",
+    }
+}
 fn json_at(p:&Path, cap:u64)->Result<Value>{Ok(serde_json::from_slice(&crate::read_bounded(p,cap)?)?)}
 fn write_json(path:&Path,value:&Value)->Result<()>{
     let mut f=OpenOptions::new().write(true).create_new(true).open(path)?;
@@ -155,8 +163,15 @@ pub(crate) fn run(input:&Path,pred:&Path,out:&Path)->Result<()>{
             check["reconstructed"]=json!(rebuilt);
             let selected_source=use_structure(&mut check,rebuilt,raw);
             check["result_source"]=json!(selected_source);
+            let complete=r["missing_glyphs"].as_u64()==Some(0) && layer.is_some() && rebuilt.is_some();
+            let fragment=r["formula_fragment"].as_bool().unwrap_or(false);
+            let state=review_state(&check,complete,fragment);
+            check["review_state"]=json!(state);
+            if fragment {
+                check["reason"]=json!("Vùng công thức có thể bị tách. Phải so với ảnh trước khi duyệt.");
+            }
             let row=rows.iter_mut().find(|row|row["id"]==id && row["kind"]=="formula").ok_or("Thiếu hàng công thức cần soát.")?;
-            row["raw"]=json!(raw.filter(|s|!s.trim().is_empty()).or(rebuilt));
+            row["raw"]=json!(raw.filter(|s|!s.trim().is_empty()));
             row["formulaCheck"]=check.clone();
             if checks.insert(id,check).is_some(){return Err("Trùng mã công thức.".into());}
         }
@@ -183,6 +198,21 @@ mod tests{
         assert!(!q["warning"].as_bool().unwrap());
         assert_eq!(use_structure(&mut q,Some(r"\frac{1}{2}"),Some(r"\frac{2}{1}")),"plusm_disagrees");
         assert_eq!(q["warning"],true);
+    }
+    #[test]fn only_complete_structural_agreement_is_confirmed(){
+        assert_eq!(review_state(&json!({"status":"structures_match"}),true,false),"confirmed");
+        for status in ["characters_match","unchecked","reconstructed","plusm","no_prediction","unmatched_fragment"] {
+            assert_eq!(review_state(&json!({"status":status}),true,false),"image_required");
+        }
+        assert_eq!(review_state(&json!({"status":"structures_match"}),false,false),"image_required");
+        assert_eq!(review_state(&json!({"status":"structures_match"}),true,true),"image_required");
+        for status in ["mismatch","structure_mismatch"] {
+            assert_eq!(review_state(&json!({"status":status}),true,false),"different");
+        }
+        let mut q=compare(Some("25967"),Some(r"\frac{59^{2}}{67}"));
+        assert_eq!(review_state(&q,true,false),"image_required");
+        use_structure(&mut q,Some(r"(\frac{59}{67})^{2}"),Some(r"\frac{59^{2}}{67}"));
+        assert_eq!(review_state(&q,true,false),"different");
     }
     #[test]fn unmatched_and_greek(){
         assert_eq!(compare(None,Some("1"))["status"],"unchecked");

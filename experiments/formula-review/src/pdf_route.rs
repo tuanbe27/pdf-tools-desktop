@@ -452,11 +452,16 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
             }
             if let Some(text)=&r.text{predictions.insert(r.id.clone(),text.clone());}
             let hash=Sha256::digest(format!("{sha}:{}:{:?}:{:?}",r.id,r.bbox_pt,r.image).as_bytes());
-            reviews.push(json!({"id":r.id,"kind":if r.kind=="symbol"{"text"}else{r.kind},"raw":r.text,"hash":format!("{hash:x}"),
+            let mut review_row=json!({"id":r.id,"kind":if r.kind=="symbol"{"text"}else{r.kind},"raw":r.text,"hash":format!("{hash:x}"),
                 "png":null,"imageKey":key,"source":r.source,"routing_reason":r.routing_reason,
                 "informational":(r.kind=="text"&&r.text.is_none())||r.kind=="symbol",
                 "unknownSymbol":r.kind=="symbol",
-                "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)}));
+                "sourceLabel":format!("Trang {} · {} · {}",page.page,r.source,r.routing_reason)});
+            if formula_check && r.kind=="formula" {
+                review_row["formulaCheck"]=json!({"review_state":"image_required", "status":"no_prediction",
+                    "reason":"Chưa có kết quả kiểm chéo; phải so ảnh trước khi duyệt."});
+            }
+            reviews.push(review_row);
         }
         let mut entry=pdf_text::page_structure(page);
         entry["source"]=json!(source);
@@ -464,6 +469,7 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
         entry["regions"]=json!(finalized.into_iter().map(|(r,_)|{
             let mut row=r.json();
             if formula_check && r.kind=="formula"{
+                if r.missing_glyphs==1 && r.good_glyphs==0 {row["formula_fragment"]=json!(true);}
                 if let Some(encoded)=r.image.as_deref().and_then(|s|s.strip_prefix("crops/")).and_then(|s|s.strip_suffix(".png"))
                     .and_then(|key|image_data.get(key)){
                     if let Ok(bytes)=STANDARD.decode(encoded){

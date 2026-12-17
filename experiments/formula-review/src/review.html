@@ -23,6 +23,10 @@ textarea,pre{margin:0;font:17px/1.6 Consolas,monospace;padding:13px;min-height:1
 pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:vertical}
 mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .decision p{flex:1 0 200px;overflow-wrap:anywhere}#advice{margin:0 0 14px}#advice h2{margin-bottom:2px}#mixed-hint{margin:0 0 14px;padding:8px 12px;border:1px solid #d4dfe3;border-radius:9px}
+#compare-gate{display:flex;align-items:center;gap:8px;padding-top:8px}
+#compare-gate[hidden]{display:none}#compared{width:20px;height:20px}
+#formula-check[data-review="different"]{border:2px solid #a52c2c;background:#fff4f2;padding:8px;border-radius:8px;margin-bottom:8px}
+#formula-review-state{margin-bottom:5px;font-weight:700}#formula-check[data-review="different"] #formula-review-state{color:#a52c2c}
 #state{font-weight:600;color:#166457}#note{margin:10px 0;min-height:1.5em;color:#774611}#progress{font-size:16px}
 @media(max-width:660px){main{margin:20px auto;padding:0 12px}.grid{grid-template-columns:1fr;gap:12px}button,select{padding:8px 11px}textarea,pre{min-height:75px}#choice{width:100%}#accept{width:100%}}
 </style>
@@ -45,7 +49,8 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <div><label for="edited" id="label">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
 </div>
 <p id="mixed-hint" role="status" hidden></p>
-<div id="formula-check" hidden role="status"><p id="formula-check-note"></p><pre id="formula-check-layer"></pre></div>
+<div id="formula-check" hidden role="status"><strong id="formula-review-state"></strong><p id="formula-check-note"></p><pre id="formula-check-layer"></pre></div>
+<label id="compare-gate" hidden><input type="checkbox" id="compared"> Đã so với ảnh <small id="compare-help"></small></label>
 <div id="advice" hidden><h2>Gợi ý, chưa áp dụng</h2><p>Vàng: vùng máy chưa chắc hoặc có gợi ý sửa. Luôn đối chiếu ảnh.</p><div id="suggestions"></div></div>
 <div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
 <button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
@@ -62,8 +67,18 @@ const {demo,rows,suggestionReview=false,rasterImages={},pdfSourceNote=null}=JSON
 el('demo').hidden=!demo;
 el('pdf-export-note').hidden=!pdfSourceNote;
 el('pdf-export-note').textContent=pdfSourceNote??'';
-let index=0, dirty=false, imageReady=false;
-const draft=()=>rows.map(({id,hash,raw,informational})=>({id,hash,raw,edited:raw??'',checked:!!informational}));
+let index=0, dirty=false, imageReady=false, imageOpened=false;
+const usesStates=rows.some(r=>r.formulaCheck);
+const version=usesStates?3:suggestionReview?2:1;
+const originalState=r=>r.formulaCheck?.review_state;
+const draft=()=>rows.map(r=>{
+  const {id,hash,raw,informational}=r;
+  return {id,hash,raw,edited:raw??'',checked:!!informational,
+    ...(usesStates?{compared:false,reviewState:originalState(r)??null}:{})};
+});
+function required(r, record){
+  return !!r.formulaCheck && (originalState(r)!=='confirmed'||record.edited!==(record.raw??''));
+}
 const hasSpan=(s,n)=>s && Number.isInteger(s.start) && Number.isInteger(s.end) && 0<=s.start && s.start<s.end && s.end<=n;
 const available=rows.map((r)=>{
   const raw=r.raw??'';
@@ -97,7 +112,16 @@ const refresh=()=>{
   el('meter').max=records.length;el('meter').value=done;
   el('progress').textContent='Đã duyệt '+done+' / '+records.length;
   el('state').textContent=row().checked?'Đã duyệt':(row().edited!==(row().raw??'')?'Đã sửa · Chưa duyệt':'Chưa duyệt');
-  el('accept').disabled=!imageReady||!row().edited.trim()||row().checked;
+  const gate=required(rows[index],row());
+  el('compare-gate').hidden=!gate;
+  if(originalState(rows[index])==='confirmed'){
+    el('formula-review-state').textContent=gate?'Bắt buộc so ảnh (bản đã sửa)':'Đã xác nhận';
+    el('formula-check-note').textContent=gate?'Chỉ kết quả gốc đã được đối chiếu tự động. Bản đã sửa cần so ảnh.':rows[index].formulaCheck.reason;
+  }
+  el('compared').disabled=!imageReady||(!imageOpened&&!row().compared);
+  el('compared').checked=!!row().compared;
+  el('compare-help').textContent=imageOpened||row().compared?'':'(phóng to ảnh trước)';
+  el('accept').disabled=!imageReady||!row().edited.trim()||row().checked||(gate&&!row().compared);
   el('pending').disabled=done===records.length;
   el('export').disabled=done!==records.length||!imageReady||!rows.some(r=>!r.informational);
   el('reset').disabled=!!rows[index].informational||(!row().checked&&row().edited===(row().raw??''));
@@ -108,7 +132,7 @@ const refresh=()=>{
 records.forEach(()=>el('choice').add(new Option()));
 function show(i){
   index=i;
-  imageReady=false;
+  imageReady=false;imageOpened=false;
   const crop=el('crop');
   crop.classList.remove('zoom');crop.setAttribute('aria-pressed','false');
   el('warning').hidden=true;
@@ -120,19 +144,39 @@ function show(i){
   el('pdf-source').textContent=rows[i].sourceLabel??'';
   crop.parentElement.style.display=pdfText?'none':'';
   if(pdfText){crop.onload=null;crop.onerror=null;crop.removeAttribute('src');imageReady=true;}
-  else{crop.src='data:image/png;base64,'+image;}
+  else{
+    crop.src='data:image/png;base64,'+image;
+    if(crop.complete&&crop.naturalWidth>0)imageReady=true;
+  }
   renderReview();
   el('label').textContent=rows[i].kind==='text'?'Bản của bạn · Tiếng Việt':'Bản của bạn · LaTeX';
   el('edited').value=row().edited;
   el('edited').disabled=!!rows[i].informational;
   refresh();
 }
-el('crop').onclick=()=>el('crop').setAttribute('aria-pressed',String(el('crop').classList.toggle('zoom')));
+el('crop').onclick=()=>{
+  if(!imageReady)return;
+  const zoom=el('crop').classList.toggle('zoom');
+  el('crop').setAttribute('aria-pressed',String(zoom));
+  imageOpened ||= zoom;
+  refresh();
+};
+el('compared').onchange=e=>{
+  if(!required(rows[index],row())||!imageReady||(!imageOpened&&!row().compared)){refresh();return}
+  row().compared=e.target.checked;
+  if(!row().compared)row().checked=false;
+  dirty=true;refresh();
+};
 el('crop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el('crop').click()}};
 el('choice').onchange=e=>show(e.target.selectedIndex);
 el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('pending').onclick=jump;
 function change(edited){
-  row().edited=edited;row().checked=false;dirty=true;say('Có thay đổi chưa lưu.');refresh();
+  row().edited=edited;row().checked=false;
+  if(rows[index].formulaCheck){
+    row().compared=false;imageOpened=false;
+    el('crop').classList.remove('zoom');el('crop').setAttribute('aria-pressed','false');
+  }
+  dirty=true;say('Có thay đổi chưa lưu.');refresh();
   if(suggestionReview) updateAdvice();
 }
 function markRaw(raw, spans){
@@ -197,21 +241,25 @@ function renderReview(){
   const formulaCheck=rows[index].formulaCheck;
   el('formula-check').hidden=!formulaCheck;
   if(formulaCheck){
+    const state=originalState(rows[index]);
+    const labels={confirmed:'Đã xác nhận',image_required:'Bắt buộc so ảnh',different:'Lệch'};
+    el('formula-check').dataset.review=state??'image_required';
+    el('formula-review-state').textContent=labels[state]??labels.image_required;
     const missing=formulaCheck.missing?' Thiếu trong +M: '+formulaCheck.missing+'.':'';
-    el('formula-check-note').textContent=(formulaCheck.warning?'⚠ ':'')+formulaCheck.reason+missing;
+    el('formula-check-note').textContent=(state==='different'?'⚠ ':'')+formulaCheck.reason+missing;
     el('formula-check-layer').textContent=formulaCheck.reconstructed
       ?'Dựng từ lớp chữ PDF: '+formulaCheck.reconstructed
       :formulaCheck.pdf_characters?'Ký tự PDF (chưa sắp thành công thức): '+formulaCheck.pdf_characters:'';
-    if(formulaCheck.warning&&Array.isArray(formulaCheck.spans)){
+    if(state==='different'&&Array.isArray(formulaCheck.spans)){
       const spans=formulaCheck.spans.filter(s=>hasSpan(s,raw.length)).map(s=>({...s,reason:'Ký tự thừa theo số lần xuất hiện; vị trí có thể trùng ký tự khác.'}));
-      if(spans.length)markRaw(raw,spans);
+      if(spans.length)markRaw(raw,spans);else if(raw.length)markRaw(raw,[{start:0,end:raw.length,reason:'Cấu trúc có thể lệch; cần xem toàn vùng.'}]);
     }
   }
   if(suggestionReview) updateAdvice();
 }
 el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);
 el('reset').onclick=()=>{if(rows[index].informational)return;decisions[index]=available[index].choices.map(()=>'pending');change(row().raw??'');el('edited').value=row().edited};
-el('accept').onclick=()=>{if(rows[index].informational)return;row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
+el('accept').onclick=()=>{if(rows[index].informational||el('accept').disabled)return;row().checked=true;dirty=true;say('Có thay đổi chưa lưu.');refresh();jump()};
 function download(name,contents,type){
   const link=document.createElement('a');
   const url=URL.createObjectURL(new Blob([contents],{type}));
@@ -219,7 +267,7 @@ function download(name,contents,type){
   setTimeout(()=>URL.revokeObjectURL(url),30000);
   say('Đã yêu cầu tải tệp. Hãy kiểm tra thư mục tải xuống trước khi đóng.');
 }
-el('save').onclick=()=>{download('gon-pdf-draft.json',JSON.stringify({version:suggestionReview?2:1,demo,records:suggestionReview?records.map((_,i)=>report(i)):records},null,2),'application/json');dirty=false};
+el('save').onclick=()=>{download('gon-pdf-draft.json',JSON.stringify({version,demo,records:suggestionReview?records.map((_,i)=>report(i)):records},null,2),'application/json');dirty=false};
 el('format').querySelector('[value="tex"]').disabled=!rows.some(x=>x.kind==='formula');
 const detailed=el('format').querySelector('[value="review-json"]');detailed.hidden=!suggestionReview;detailed.disabled=!suggestionReview;
 el('export').onclick=()=>{
@@ -254,7 +302,7 @@ el('file').onchange=async e=>{
   try{
     if(file.size>16*1024*1024)throw Error();
     const d=JSON.parse(await file.text());
-    if(d.version!==(suggestionReview?2:1)||d.demo!==demo||!Array.isArray(d.records)||d.records.length!==rows.length)throw Error();
+    if(d.version!==version||d.demo!==demo||!Array.isArray(d.records)||d.records.length!==rows.length)throw Error();
     const next=draft(); const nextDecisions=available.map(({choices})=>choices.map(()=>'pending'));
     next.forEach((x,i)=>{
       const r=d.records[i];
@@ -267,6 +315,12 @@ el('file').onchange=async e=>{
           if(!['pending','accepted','rejected'].includes(s.decision)) throw Error();
           nextDecisions[i][j]=s.decision;
         });
+      }
+      if(usesStates){
+        if(r.reviewState!==x.reviewState||typeof r.compared!=='boolean'
+            ||(!rows[i].formulaCheck&&r.compared)
+            ||(r.checked&&required(rows[i],r)&&!r.compared))throw Error();
+        x.compared=r.compared;
       }
       x.edited=r.edited;x.checked=r.checked;
     });
