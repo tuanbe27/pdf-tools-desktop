@@ -15,7 +15,7 @@ button,select{cursor:pointer;font-weight:600;font-size:15px;min-height:44px}
 button:hover:not(:disabled){background:#edf5f5;border-color:#1a7267}
 button:disabled{opacity:.52;cursor:default}.primary,.primary:hover:not(:disabled){background:#136459;color:white;border-color:#136459}.primary:hover:not(:disabled){background:#104d45}
 :focus-visible{outline:3px solid #1b7bdb;outline-offset:3px}progress{width:100%;height:10px;accent-color:#167666}
-#demo,#warning{color:#88360c;background:#fff1d5;border-radius:8px;padding:8px 12px;margin-bottom:12px}
+#demo,#warning,#pdf-export-note{color:#88360c;background:#fff1d5;border-radius:8px;padding:8px 12px;margin-bottom:12px}
 .source{margin:18px 0;padding:18px 10px;border:1px solid #d4dfe3;border-radius:9px;min-height:120px;display:grid;place-items:center;overflow:auto}
 img{max-width:100%;cursor:zoom-in}img.zoom{max-width:none;width:155%;cursor:zoom-out}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px}.grid>div{min-width:0}
@@ -30,6 +30,7 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <div hidden id="demo">Dữ liệu giả lập để thử giao diện, không phải kết quả nhận dạng.</div>
 <strong>GỌN PDF &nbsp; / &nbsp; BẢN THỬ NGOẠI TUYẾN</strong>
 <div class="flex split"><h1>Soát kết quả OCR</h1><strong id="progress"></strong></div>
+<p hidden id="pdf-export-note" role="note"></p>
 <progress id="meter" aria-label="Số vùng đã duyệt"></progress>
 <section>
 <div class="flex split">
@@ -56,8 +57,10 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
-const {demo,rows,suggestionReview=false,rasterImages={}}=JSON.parse(el('source').textContent);
+const {demo,rows,suggestionReview=false,rasterImages={},pdfSourceNote=null}=JSON.parse(el('source').textContent);
 el('demo').hidden=!demo;
+el('pdf-export-note').hidden=!pdfSourceNote;
+el('pdf-export-note').textContent=pdfSourceNote??'';
 let index=0, dirty=false, imageReady=false;
 const draft=()=>rows.map(({id,hash,raw,informational})=>({id,hash,raw,edited:raw??'',checked:!!informational}));
 const hasSpan=(s,n)=>s && Number.isInteger(s.start) && Number.isInteger(s.end) && 0<=s.start && s.start<s.end && s.end<=n;
@@ -133,6 +136,12 @@ function change(edited){
 }
 function markRaw(raw, spans){
   const box=el('raw');box.replaceChildren();
+  if(rows[index].unknownSymbol){
+    const label=document.createElement('mark');
+    label.textContent='Ký hiệu chưa rõ';
+    box.append(label);
+    return;
+  }
   const bounds=[...new Set([0,raw.length,...spans.flatMap(s=>[s.start,s.end])])].sort((a,b)=>a-b);
   for(let i=1;i<bounds.length;i++){
     const a=bounds[i-1],b=bounds[i];
@@ -182,7 +191,7 @@ function renderReview(){
     'mixed-and-low-confidence':'Dòng có ký hiệu toán và nhiều ký tự có độ tin cậy thấp.'
   };
   hintBox.textContent=hint ? explanations[hint]+' Hãy so ảnh; nếu có biểu thức riêng, cân nhắc cắt thủ công để soát công thức. OCR Lab không tự tách hoặc đổi bộ nhận dạng.' : '';
-  if(raw.trim() && (range.length||choices.length)) markRaw(raw,[...range,...choices]);
+  if(rows[index].unknownSymbol || (raw.trim() && (range.length||choices.length))) markRaw(raw,[...range,...choices]);
   else el('raw').textContent=raw.trim()?raw:'Chưa có kết quả';
   if(suggestionReview) updateAdvice();
 }

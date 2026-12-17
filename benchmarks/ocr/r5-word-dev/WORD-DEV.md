@@ -31,7 +31,12 @@ vì hàng, nên 16/16 không có nghĩa là bố cục đúng.
 PDFium cũng có thể chèn dấu cách hoặc phân dòng khác; xem văn bản
 và hộp ký tự thô, không suy rộng điểm nhãn thành chất lượng bố cục.
 
-## Vì sao dừng sau DEV
+**Khuyến nghị cho tài liệu Word:** chọn **Lưu dưới dạng PDF** thay cho
+**Microsoft Print to PDF**. Đây chỉ là khuyến nghị cách xuất, không tự
+chỉnh nội dung dựa vào Producer/Creator. Cỡ mẫu DEV nhỏ: 16 nhãn chữ
+trên 2 trang mỗi tệp; không đại diện cho mọi Word hoặc máy in.
+
+## Vì sao đã dừng sau DEV
 
 - Không tái hiện sáu mục ToUnicode hỏng kiểu PyMuPDF trên hai kiểu xuất Word;
   đối chứng không chứng minh mọi CMap Word hợp lệ.
