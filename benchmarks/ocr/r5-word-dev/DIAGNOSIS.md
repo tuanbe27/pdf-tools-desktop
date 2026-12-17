@@ -68,9 +68,10 @@ không còn mục cho glyph bản thân có mã tốt.
   `--dev-lopdf-plain` trích được 8/8 trang, 0 U+FFFD
   (536/520/540/515/520/546/535/512 ký tự, gồm khoảng trắng/ngắt dòng).
   Không ghi đè mẫu, không lưu dự đoán đã sửa, không ghi bản PDF đối chứng vào Git.
-- Chưa chạy PDFium trên chính đầu vào này: chưa tìm thấy wrapper/DLL
-  cục bộ đã dùng ở R4; không tải lại trong chẩn đoán offline. MuPDF
-  không được tính là PDFium.
+- Đối chứng bổ sung sau khi tìm được PDFium offline (bước 1a):
+  PDFium 153.0.7999.0 đọc được chữ trên cả 8 trang của đúng PDF gốc,
+  0 U+FFFD. Đếm ký tự nội bộ theo trang: 528/512/532/507/512/538/527/504
+  (gồm các dấu phân tách). Không coi đây là số chữ khớp hoặc điểm bố cục.
 
 Kết luận: **lỗi định dạng có sẵn trong PDF PyMuPDF DEV**, còn cách
 bộ đọc bỏ cả bảng làm ảnh hưởng lan sang mọi glyph có nội dung tốt.
