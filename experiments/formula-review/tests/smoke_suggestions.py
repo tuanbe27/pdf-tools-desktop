@@ -35,6 +35,15 @@ def run(directory):
                 page.click(button)
             return event.value.path()
 
+        if "--manual-hint" in sys.argv:
+            select("H10-text-clear")
+            assert meta["H10-text-clear"]["manualReviewHint"] in {"mixed-symbols","mixed-and-low-confidence"}
+            assert page.locator("#mixed-hint").is_visible()
+            assert "không tự tách" in page.locator("#mixed-hint").inner_text()
+            assert page.input_value("#edited") == raw["H10-text-clear"]
+            select("H01-text-clear")
+            assert not meta["H01-text-clear"]["manualReviewHint"]
+            assert page.locator("#mixed-hint").is_hidden()
         select(NAME)
         assert page.locator("#advice").is_visible()
         assert page.locator("#raw").text_content() == raw[NAME]

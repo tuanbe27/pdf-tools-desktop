@@ -39,6 +39,8 @@ Tùy chọn này thêm phóng ảnh 1,5× bằng GDI+ high-quality bicubic; khô
 
 `--suggestions` bật màn soát gợi ý; có thể dùng không có `--scan`. Chữ màu nền vàng là nơi có gợi ý hoặc điểm ký tự thấp, không phải lỗi đã chắc chắn. Chọn **Áp dụng** hoặc **Bỏ qua**, kiểm tra trên ảnh, rồi mới duyệt. Không tự thay kết quả chữ. Bản nháp và định dạng **JSON soát chi tiết** lưu OCR thô, gợi ý và trạng thái duyệt; JSON cũ giữ nguyên. Xem [bảng điểm và giới hạn trên hai bộ dev](../../benchmarks/ocr/r3-text-b/README.md).
 
+Dòng trộn ký hiệu toán hoặc có nhiều ký tự chưa chắc có thể hiện nhắc so ảnh và cắt thủ công để soát công thức. Không tự phân vùng, đổi bộ nhận dạng hoặc sửa văn bản. Xem [bằng chứng replay bước F](../../benchmarks/ocr/r3-text-f/README.md).
+
 ## Benchmark OCR chữ mặc định, bản ZIP giải nén
 
 Windows x64, Ryzen 7 8845HS; Node v24.13.1, Tesseract.js + core 7.0.0, gói vi 1.0.0, dữ liệu 4.0.0 (SHA-256 `a2732b8e9f701e727dc7ad131581dad23b99c116465d2b5748416de26bde4c5e`). Một lượt trên [bộ ảnh đề tự soạn](../../benchmarks/ocr/README.md), không đọc đáp án khi nhận dạng.

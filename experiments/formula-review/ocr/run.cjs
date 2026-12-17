@@ -25,7 +25,10 @@ async function run() {
       const input = fs.readFileSync(file);
       const {data} = review ? await worker.recognize(input, {}, {text:true, blocks:true}) : await worker.recognize(input);
       outputs[id] = data.text;
-      if (review) reviewRows[id] = {suggestions:review.suggest(data.text), weak:review.lowConfidence(data.text,data.blocks)};
+      if (review) {
+        const weak=review.lowConfidence(data.text,data.blocks);
+        reviewRows[id] = {suggestions:review.suggest(data.text), weak, manualReviewHint:review.manualReviewHint(data.text,weak)};
+      }
       timings.push({id, ms:performance.now()-started});
     }
     peakBytes = Math.max(peakBytes, process.memoryUsage.rss());

@@ -5,6 +5,7 @@
 ## [Chưa phát hành]
 
 ### Thêm
+- OCR Lab: khi bật `--suggestions`, nhắc soát vùng trộn ký hiệu hoặc nhiều ký tự chưa chắc; không tự đổi engine, cắt ảnh hay sửa chữ.
 - OCR Lab: thử `--suggestions` để tô confidence thấp và soát gợi ý theo ngữ cảnh. Xuất JSON chi tiết, giữ nguyên OCR thô và mặc định.
 - `AGENTS.md`, `CLAUDE.md`, skill và subagent dự án trong `.claude/`.
 - `CONTRIBUTING.md`, `SECURITY.md`, mẫu PR, CI Windows, `.editorconfig`.

@@ -22,7 +22,7 @@ img{max-width:100%;cursor:zoom-in}img.zoom{max-width:none;width:155%;cursor:zoom
 textarea,pre{margin:0;font:17px/1.6 Consolas,monospace;padding:13px;min-height:115px;width:100%;overflow-wrap:anywhere;white-space:pre-wrap;display:block}
 pre{background:#f1f5f6;border-radius:9px}textarea{border-color:#579a91;resize:vertical}
 mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
-.decision p{flex:1 0 200px;overflow-wrap:anywhere}#advice{margin:0 0 14px}#advice h2{margin-bottom:2px}
+.decision p{flex:1 0 200px;overflow-wrap:anywhere}#advice{margin:0 0 14px}#advice h2{margin-bottom:2px}#mixed-hint{margin:0 0 14px;padding:8px 12px;border:1px solid #d4dfe3;border-radius:9px}
 #state{font-weight:600;color:#166457}#note{margin:10px 0;min-height:1.5em;color:#774611}#progress{font-size:16px}
 @media(max-width:660px){main{margin:20px auto;padding:0 12px}.grid{grid-template-columns:1fr;gap:12px}button,select{padding:8px 11px}textarea,pre{min-height:75px}#choice{width:100%}#accept{width:100%}}
 </style>
@@ -42,6 +42,7 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <div><h2>Máy đọc được</h2><pre id="raw"></pre></div>
 <div><label for="edited" id="label">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
 </div>
+<p id="mixed-hint" role="status" hidden></p>
 <div id="advice" hidden><h2>Gợi ý, chưa áp dụng</h2><p>Vàng: vùng máy chưa chắc hoặc có gợi ý sửa. Luôn đối chiếu ảnh.</p><div id="suggestions"></div></div>
 <div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
 <button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
@@ -68,7 +69,9 @@ const available=rows.map((r)=>{
     if(hasSpan(s,raw.length) && raw.slice(s.start,s.end)===s.from && typeof s.to==='string' && s.to.length<=32
         && typeof s.reason==='string' && s.reason.length<=160 && (!choices.length || choices.at(-1).end<=s.start)) choices.push(s);
   }
-  return {range,choices};
+  const hint=meta?.manualReviewHint;
+  const acceptedHint=['mixed-symbols','low-confidence','mixed-and-low-confidence'].includes(hint)?hint:null;
+  return {range,choices,hint:acceptedHint};
 });
 const project=(raw,choices)=>[...choices].reverse().reduce((s,c)=>s.slice(0,c.start)+c.to+s.slice(c.end),raw);
 let decisions=available.map(({choices})=>choices.map(()=>'pending'));
@@ -162,6 +165,15 @@ function renderReview(){
   const raw=row().raw??'';
   const {range,choices}=available[index];
   el('advice').hidden=!suggestionReview||!range.length&&!choices.length;
+  const hint=available[index].hint;
+  const hintBox=el('mixed-hint');
+  hintBox.hidden=!hint;
+  const explanations={
+    'mixed-symbols':'Dòng có dấu hiệu trộn chữ và ký hiệu toán.',
+    'low-confidence':'Nhiều ký tự có độ tin cậy thấp.',
+    'mixed-and-low-confidence':'Dòng có ký hiệu toán và nhiều ký tự có độ tin cậy thấp.'
+  };
+  hintBox.textContent=hint ? explanations[hint]+' Hãy so ảnh; nếu có biểu thức riêng, cân nhắc cắt thủ công để soát công thức. OCR Lab không tự tách hoặc đổi bộ nhận dạng.' : '';
   if(raw.trim() && (range.length||choices.length)) markRaw(raw,[...range,...choices]);
   else el('raw').textContent=raw.trim()?raw:'Chưa có kết quả';
   if(suggestionReview) updateAdvice();

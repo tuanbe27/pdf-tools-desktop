@@ -55,4 +55,22 @@ function lowConfidence(raw, blocks) {
       }
   return raw.slice(offset).trim() || spans.length>512 ? [] : spans;
 }
-module.exports={suggest,project,lowConfidence};
+function manualReviewHint(raw, weak) {
+  const printed = [...raw].filter(ch=>!/\s/u.test(ch)).length;
+  if (!printed) return null;
+  const characters = [...raw];
+  const mathish = characters.filter(ch=>/[\p{N}\p{Sm}\p{Script=Greek}()[\]{}^/*·]/u.test(ch)).length;
+  const operators = characters.filter(ch=>/[\p{Sm}=^/*·]/u.test(ch)).length;
+  const assignment = /[\p{L}\p{N}]\s*[=≤≥<>]\s*[\p{L}\p{N}]/u.test(raw);
+  const mathSymbol = /[\p{Script=Greek}√∫∑²³₀-₉]/u.test(raw);
+  const dense = assignment || (operators>=2 && mathish/printed>=0.25) ||
+    (mathSymbol && mathish>=3 && mathish/printed>=0.20);
+  // Weak spans already had to align to the unmodified Tesseract output.
+  const uncertain = weak.reduce((n,s)=>n+[...raw.slice(s.start,s.end)].length,0);
+  const low = uncertain>=3 && uncertain/printed>=0.18;
+  if (dense && low) return "mixed-and-low-confidence";
+  if (dense) return "mixed-symbols";
+  if (low) return "low-confidence";
+  return null;
+}
+module.exports={suggest,project,lowConfidence,manualReviewHint};

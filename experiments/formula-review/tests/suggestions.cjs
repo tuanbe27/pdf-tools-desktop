@@ -1,6 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
-const {suggest,project,lowConfidence} = require("../ocr/suggestions.cjs");
+const {suggest,project,lowConfidence,manualReviewHint} = require("../ocr/suggestions.cjs");
 function corrected(s){return project(s,suggest(s));}
 for (const [text,out] of [
   ["Đo điện trở 12 Q ở hai đầu.","Đo điện trở 12 Ω ở hai đầu."],
@@ -31,4 +31,11 @@ assert.deepEqual(lowConfidence("đơ\nmũ\n",makeBlocks(syms)),[
 assert.deepEqual(lowConfidence("đơ mũ x",makeBlocks(syms)),[]);
 assert.deepEqual(lowConfidence("đơ mữ",makeBlocks(syms)),[]);
 assert.equal(corrected("😀 3.5 km"),"😀 3,5 km");
-console.log("Gợi ý theo ngữ cảnh và căn confidence: đạt kiểm tra.");
+assert.equal(manualReviewHint("Cho điện trở R = 12 Ω.",[]),"mixed-symbols");
+assert.equal(manualReviewHint("x₁² + x₂² = 25",[]),"mixed-symbols");
+assert.equal(manualReviewHint("Thời gian là 4 s.",[]),null);
+assert.equal(manualReviewHint("Mã phiên bản 1.2.3.",[]),null);
+assert.equal(manualReviewHint("kém rõ",[{start:0,end:3}]),"low-confidence");
+assert.equal(manualReviewHint("x₁ = 25",[{start:0,end:2},{start:5,end:7}]),"mixed-and-low-confidence");
+assert.equal(manualReviewHint("  ",[]),null);
+console.log("Gợi ý theo ngữ cảnh, căn confidence và nhắc soát thủ công: đạt kiểm tra.");
