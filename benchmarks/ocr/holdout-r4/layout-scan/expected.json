@@ -1,0 +1,1684 @@
+{
+  "documents": [
+    {
+      "file": "benchmarks/ocr/holdout-r4/layout-scan/target/sealed/two-columns.pdf",
+      "sha256": "e69360623a76a1ffaeb76f8e6a0f5fd52df43da57f8243f12760e3dd2a43d9bd",
+      "retention": "local-only",
+      "group": "layout",
+      "pages": [
+        {
+          "page": 1,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                268.63,
+                86.7
+              ],
+              "text": "Sự thoát hơi quanh lá",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                161.28,
+                265.84,
+                214.2
+              ],
+              "text": "Đặt hai cốc nước giống nhau cạnh cửa\nsổ. Cốc thứ nhất có một cành lá; cốc thứ\nhai chỉ có nước.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                268.28,
+                258.26,
+                321.2
+              ],
+              "text": "Đánh dấu mực nước trước khi bắt đầu.\nSau mỗi giờ, đọc mực nước ngang với\nmắt để tránh nhìn lệch.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                49,
+                427,
+                280,
+                505
+              ],
+              "text": "Giờ Có lá Không lá\n1 82 mL 83 mL\n3 74 mL 81 mL",
+              "cells": [
+                [
+                  "Giờ",
+                  "Có lá",
+                  "Không lá"
+                ],
+                [
+                  "1",
+                  "82 mL",
+                  "83 mL"
+                ],
+                [
+                  "3",
+                  "74 mL",
+                  "81 mL"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                157.28,
+                543.08,
+                210.2
+              ],
+              "text": "Bọc miệng cả hai cốc bằng màng mỏng.\nChừa một lỗ vừa thân cành để giảm nước\nbay hơi trực tiếp.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                276.28,
+                539.04,
+                329.2
+              ],
+              "text": "So sánh lượng nước giảm sau ba giờ.\nNêu một yếu tố môi trường cần giữ giống\nnhau giữa hai cốc.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                319.0,
+                440.0,
+                547.0,
+                596.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                608.4,
+                491.69,
+                622.5
+              ],
+              "text": "Hình 1. Mực nước giảm theo thời gian.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  01",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                313.81,
+                86.7
+              ],
+              "text": "Sóng phản xạ ở mép khay",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                168.28,
+                272.22,
+                221.2
+              ],
+              "text": "Tạo một gợn ngắn ở mép trái khay nước.\nQuan sát gợn đi tới thanh gỗ đặt gần mép\nđối diện.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                275.28,
+                257.78,
+                328.2
+              ],
+              "text": "Vẽ lại hướng tới và hướng trở về bằng\nhai mũi tên. Đặt chúng chung một điểm\ntrên bề mặt thanh.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                49.0,
+                446.0,
+                277.0,
+                602.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                614.4,
+                226.14,
+                628.5
+              ],
+              "text": "Hình 2. Hai hướng đo của gợn phản xạ.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                164.28,
+                531.81,
+                217.2
+              ],
+              "text": "Xoay thanh gỗ sang góc khác rồi lặp lại.\nKhông thay đổi mực nước giữa hai lượt\nquan sát.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                283.28,
+                542.37,
+                336.2
+              ],
+              "text": "Đo góc so với đường vuông góc mặt gỗ.\nKiểm tra sự khác biệt có vượt quá độ chia\ncủa thước không.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                319,
+                438,
+                550,
+                516
+              ],
+              "text": "Lượt Góc tới Góc về\nA 24° 25°\nB 41° 40°",
+              "cells": [
+                [
+                  "Lượt",
+                  "Góc tới",
+                  "Góc về"
+                ],
+                [
+                  "A",
+                  "24°",
+                  "25°"
+                ],
+                [
+                  "B",
+                  "41°",
+                  "40°"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  02",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                276.19,
+                86.7
+              ],
+              "text": "Chọn vật liệu giữ nhiệt",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                175.28,
+                258.88,
+                228.2
+              ],
+              "text": "Rót nước ấm vào ba bình cùng kích\nthước. Chỉ khác lớp bọc bên ngoài: vải,\ngiấy hoặc để trần.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                282.28,
+                261.81,
+                335.2
+              ],
+              "text": "Đặt đầu nhiệt kế ở giữa phần nước.\nTránh để đầu đo chạm thành bình, vì số\nđọc sẽ thay đổi.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                49,
+                449,
+                280,
+                527
+              ],
+              "text": "Bình Lúc đầu Phút 8\nVải 47,0 °C 43,5 °C\nTrần 46,8 °C 39,1 °C",
+              "cells": [
+                [
+                  "Bình",
+                  "Lúc đầu",
+                  "Phút 8"
+                ],
+                [
+                  "Vải",
+                  "47,0 °C",
+                  "43,5 °C"
+                ],
+                [
+                  "Trần",
+                  "46,8 °C",
+                  "39,1 °C"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                171.28,
+                541.52,
+                224.2
+              ],
+              "text": "Chọn thời điểm đọc chung cho cả ba\nbình. Đợi nhiệt kế ổn định rồi mới viết vào\nphiếu theo dõi.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                290.28,
+                532.47,
+                343.2
+              ],
+              "text": "So sánh mức giảm nhiệt giữa các bình,\nkhông chỉ nhìn nhiệt độ cuối. Nêu vì sao\ncần làm như vậy.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                319.0,
+                440.0,
+                547.0,
+                596.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                608.4,
+                469.58,
+                622.5
+              ],
+              "text": "Hình 3. So sánh hai đường nguội.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  03",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                323.86,
+                86.7
+              ],
+              "text": "Đo chiều cao vật theo bóng",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                161.28,
+                272.51,
+                214.2
+              ],
+              "text": "Cắm một que thẳng đứng trên sân phẳng.\nDùng dây dọi kiểm tra que không nghiêng\nvề phía bóng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                268.28,
+                261.05,
+                321.2
+              ],
+              "text": "Đo từ chân que tới đầu bóng. Đánh dấu\nđầu bóng trước khi chuyển thước sang\nvật thứ hai.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                49.0,
+                446.0,
+                277.0,
+                602.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                614.4,
+                198.98,
+                628.5
+              ],
+              "text": "Hình 4. Dấu mốc ở các đầu bóng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                157.28,
+                543.67,
+                210.2
+              ],
+              "text": "Đo bóng cây ngay sau khi đo bóng que.\nNếu mây che nắng, chờ thấy rõ mép bóng\nrồi mới đo tiếp.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                276.28,
+                539.78,
+                329.2
+              ],
+              "text": "Giải thích vì sao có thể so sánh hai hình\ntam giác. Ghi riêng sai số nếu mặt sân có\nđộ dốc.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                319,
+                427,
+                550,
+                505
+              ],
+              "text": "Vật Bóng Cao\nQue 68 cm 52 cm\nCây 257 cm ?",
+              "cells": [
+                [
+                  "Vật",
+                  "Bóng",
+                  "Cao"
+                ],
+                [
+                  "Que",
+                  "68 cm",
+                  "52 cm"
+                ],
+                [
+                  "Cây",
+                  "257 cm",
+                  "?"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  04",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                278.34,
+                86.7
+              ],
+              "text": "Mức sáng qua tấm mờ",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                168.28,
+                273.79,
+                221.2
+              ],
+              "text": "Cố định một đèn và cảm biến trên giá. Đặt\nlần lượt các tấm mờ vào cùng một vị trí\ngiữa hai vật.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                275.28,
+                261.7,
+                328.2
+              ],
+              "text": "Che ánh sáng từ cửa lớp bằng một tấm\nbìa. Đo một lượt khi tắt đèn để biết mức\nnền của phòng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                49,
+                438,
+                280,
+                516
+              ],
+              "text": "Lớp Lượt 1 Lượt 2\n1 165 lx 171 lx\n3 99 lx 105 lx",
+              "cells": [
+                [
+                  "Lớp",
+                  "Lượt 1",
+                  "Lượt 2"
+                ],
+                [
+                  "1",
+                  "165 lx",
+                  "171 lx"
+                ],
+                [
+                  "3",
+                  "99 lx",
+                  "105 lx"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                164.28,
+                536.37,
+                217.2
+              ],
+              "text": "Không đổi hướng của cảm biến trong lúc\nthay tấm. Lấy ba số đọc cho mỗi độ dày\nđược chọn.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                283.28,
+                537.68,
+                336.2
+              ],
+              "text": "Nêu cách nhận biết một số đọc bất\nthường. Kiểm tra xem mức sáng có giảm\nđều khi thêm từng lớp.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                319.0,
+                440.0,
+                547.0,
+                596.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                608.4,
+                457.2,
+                622.5
+              ],
+              "text": "Hình 5. Mức sáng ở hai số lớp.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  05",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                308.99,
+                86.7
+              ],
+              "text": "Nước dâng trong ống hẹp",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                175.28,
+                262.25,
+                228.2
+              ],
+              "text": "Cắm hai ống thủy tinh sạch vào một đĩa\nnước màu. Hai ống có đường kính khác\nnhau và đều thẳng đứng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                282.28,
+                265.04,
+                335.2
+              ],
+              "text": "Chờ mặt nước ổn định trong cả hai ống.\nĐọc chiều cao từ mặt nước trong đĩa lên\nphần lõm của mặt cong.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                49.0,
+                446.0,
+                277.0,
+                602.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                614.4,
+                196.23,
+                628.5
+              ],
+              "text": "Hình 6. Hai mức nước trong ống.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                171.28,
+                523.08,
+                224.2
+              ],
+              "text": "Đo lại khi dùng một đĩa rộng hơn. Giữ\nkhoảng cách từ đầu dưới của ống đến\nđáy đĩa không đổi.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                290.28,
+                523.53,
+                343.2
+              ],
+              "text": "Dựa vào bảng để trả lời ống nào dâng\nnước cao hơn. Nêu một cách giảm sai\nlệch khi đọc thước.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                319,
+                449,
+                550,
+                527
+              ],
+              "text": "Ống Đường kính Nước dâng\nHẹp 2 mm 16 mm\nRộng 4 mm 9 mm",
+              "cells": [
+                [
+                  "Ống",
+                  "Đường kính",
+                  "Nước dâng"
+                ],
+                [
+                  "Hẹp",
+                  "2 mm",
+                  "16 mm"
+                ],
+                [
+                  "Rộng",
+                  "4 mm",
+                  "9 mm"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  06",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                321.19,
+                86.7
+              ],
+              "text": "Bước lấy mẫu của đồng hồ",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                161.28,
+                267.74,
+                214.2
+              ],
+              "text": "Quan sát một xe đồ chơi chạy giữa hai\nvạch. Đồng hồ thứ nhất chỉ ghi được đến\nmột phần mười giây.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                268.28,
+                267.03,
+                321.2
+              ],
+              "text": "Cho xe chạy năm lượt từ cùng một vạch.\nGhi số đo gốc, chưa làm tròn lần nữa\ntrong bảng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                49,
+                427,
+                280,
+                505
+              ],
+              "text": "Lượt Đồng hồ A Đồng hồ B\n2 2,8 s 2,77 s\n4 2,9 s 2,86 s",
+              "cells": [
+                [
+                  "Lượt",
+                  "Đồng hồ A",
+                  "Đồng hồ B"
+                ],
+                [
+                  "2",
+                  "2,8 s",
+                  "2,77 s"
+                ],
+                [
+                  "4",
+                  "2,9 s",
+                  "2,86 s"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                157.28,
+                540.36,
+                210.2
+              ],
+              "text": "Dùng một đồng hồ có độ chia nhỏ hơn để\nđo lại. Hai bạn thống nhất lúc xe đi qua\nvạch cuối.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                276.28,
+                539.15,
+                329.2
+              ],
+              "text": "Thảo luận chênh lệch do người bấm hay\ndo độ chia. Chọn cách viết kết quả không\nvượt khả năng đo.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                319.0,
+                440.0,
+                547.0,
+                596.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                608.4,
+                467.86,
+                622.5
+              ],
+              "text": "Hình 7. Các mốc thời gian đã ghi.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  07",
+              "source": "text-layer"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "text-layer",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                55.68,
+                293.12,
+                86.7
+              ],
+              "text": "Lực kéo trên đường dốc",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                168.28,
+                269.85,
+                221.2
+              ],
+              "text": "Gắn lực kế vào một xe nhỏ. Kéo chậm\ndọc theo máng và giữ dây gần song song\nvới mặt máng.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                275.28,
+                268.49,
+                328.2
+              ],
+              "text": "Đọc vạch lực kế khi xe chuyển động đều.\nGhi riêng giá trị ngay lúc xe bắt đầu\nchuyển động.",
+              "source": "text-layer"
+            },
+            {
+              "type": "image",
+              "bbox_pt": [
+                49.0,
+                446.0,
+                277.0,
+                602.0
+              ],
+              "source": "image"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                49,
+                614.4,
+                200.69,
+                628.5
+              ],
+              "text": "Hình 8. Hai mức lực kéo đo được.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                164.28,
+                531.16,
+                217.2
+              ],
+              "text": "Kê đầu máng cao hơn rồi thử lại. Giữ\nnguyên xe, lực kế và cách nối dây trong\ncả hai lượt.",
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                319,
+                283.28,
+                533.71,
+                336.2
+              ],
+              "text": "Mô tả ảnh hưởng của độ cao đầu máng.\nChỉ so sánh số đọc ở các đoạn xe đã\nchuyển động đều.",
+              "source": "text-layer"
+            },
+            {
+              "type": "table",
+              "bbox_pt": [
+                319,
+                438,
+                550,
+                516
+              ],
+              "text": "Máng Đầu máng Lực kéo\nA 7 cm 1,8 N\nB 12 cm 2,4 N",
+              "cells": [
+                [
+                  "Máng",
+                  "Đầu máng",
+                  "Lực kéo"
+                ],
+                [
+                  "A",
+                  "7 cm",
+                  "1,8 N"
+                ],
+                [
+                  "B",
+                  "12 cm",
+                  "2,4 N"
+                ]
+              ],
+              "source": "text-layer"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                48,
+                763.4,
+                146.98,
+                777.5
+              ],
+              "text": "Phiếu thực hành  ·  08",
+              "source": "text-layer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "layout-scan/simulated-scan.pdf",
+      "sha256": "d6eac95dea5fd51268045dbf7453daa302da1230f3d98de6d1348ec1f953b44b",
+      "retention": "tracked",
+      "group": "scan",
+      "pages": [
+        {
+          "page": 1,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                297.42,
+                102.05
+              ],
+              "text": "Tách cát khỏi nước đục",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                381.32,
+                195.9
+              ],
+              "text": "Chuẩn bị một phễu nhỏ, giấy lọc và hai cốc có nhãn.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                350.81,
+                260.9
+              ],
+              "text": "Khuấy cốc nước lẫn cát, rồi rót chậm vào phễu.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                331.26,
+                325.9
+              ],
+              "text": "Không để mực nước vượt mép của giấy lọc.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                352.39,
+                390.9
+              ],
+              "text": "Mô tả vật còn lại trên giấy và nước đi qua phễu.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                338.51,
+                455.9
+              ],
+              "text": "Nêu lí do một phần bột mịn vẫn có thể đi qua.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 01",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                304.9,
+                102.05
+              ],
+              "text": "Thử cân bằng với thước",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                366.38,
+                195.9
+              ],
+              "text": "Đặt tâm thước lên trên một giá hẹp có mặt phẳng.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                284.53,
+                260.9
+              ],
+              "text": "Treo hai túi hạt ở gần hai đầu thước.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                367.36,
+                325.9
+              ],
+              "text": "Thêm hạt từng ít một đến khi hai đầu ngang nhau.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                342.08,
+                390.9
+              ],
+              "text": "Ghi lại khoảng cách của các túi tới tâm thước.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                425.71,
+                455.9
+              ],
+              "text": "Giải thích vì sao số hạt hai bên không nhất thiết bằng nhau.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 02",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                273.06,
+                102.05
+              ],
+              "text": "Độ mở của chiếc kẹp",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                386.64,
+                195.9
+              ],
+              "text": "Dùng giấy kẻ ô để đánh dấu độ mở ban đầu của kẹp.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                371.24,
+                260.9
+              ],
+              "text": "Bóp nhẹ hai tay cầm và đọc số ô giữa hai đầu kẹp.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                339.12,
+                325.9
+              ],
+              "text": "Lặp lại ba lần với cùng một vị trí đặt ngón tay.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                415.51,
+                390.9
+              ],
+              "text": "Khoanh tròn số đo lớn nhất nhưng đừng bỏ hai số còn lại.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                423.37,
+                455.9
+              ],
+              "text": "Đề xuất một cách đo không cần nhìn trực tiếp vào đầu kẹp.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 03",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                313.83,
+                102.05
+              ],
+              "text": "Vẽ đường đi khi trời mưa",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                388.16,
+                195.9
+              ],
+              "text": "Trên tấm bìa dốc, chấm một giọt nước gần cạnh trên.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                335.15,
+                260.9
+              ],
+              "text": "Đánh dấu nơi giọt dừng lại trước khi bìa khô.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                383.29,
+                325.9
+              ],
+              "text": "Đổi góc của tấm bìa và tiếp tục với một giọt cùng cỡ.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                360.34,
+                390.9
+              ],
+              "text": "Mô tả vị trí giọt dừng theo chiều nghiêng của bìa.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                424.53,
+                455.9
+              ],
+              "text": "Giữ giấy thấm ở cạnh dưới để nước không tràn xuống bàn.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 04",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                255.25,
+                102.05
+              ],
+              "text": "Đếm lượt dao động",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                335.17,
+                195.9
+              ],
+              "text": "Treo một vòng kim loại nhỏ vào sợi chỉ mềm.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                335.42,
+                260.9
+              ],
+              "text": "Kéo vòng ra khỏi vị trí nghỉ một đoạn vừa đủ.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                385.8,
+                325.9
+              ],
+              "text": "Thả tay không đẩy và đếm khi vòng trở lại đúng mốc.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                434.62,
+                390.9
+              ],
+              "text": "Cần đo nhiều lượt để giảm ảnh hưởng của thao tác bấm giờ.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                342.07,
+                455.9
+              ],
+              "text": "Thử đổi chiều dài sợi chỉ rồi viết lại số đo mới.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 05",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                277.18,
+                102.05
+              ],
+              "text": "Vạch chia trên cốc đo",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                284.03,
+                195.9
+              ],
+              "text": "Đặt cốc đo rỗng trên mặt bàn phẳng.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                360.07,
+                260.9
+              ],
+              "text": "Rót nước đến ngay dưới một vạch chia rồi dừng.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                410.63,
+                325.9
+              ],
+              "text": "Hạ mắt xuống ngang mặt nước và nhìn phần lõm ở giữa.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                363.22,
+                390.9
+              ],
+              "text": "Đọc và ghi lại thể tích, kèm đơn vị trên thành cốc.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                360.95,
+                455.9
+              ],
+              "text": "So sánh với số đọc khi nhìn chếch từ trên xuống.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 06",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                307.91,
+                102.05
+              ],
+              "text": "Nhận ra tiếng vang ngắn",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                354.89,
+                195.9
+              ],
+              "text": "Đứng cách tấm vách phẳng một khoảng đã biết.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                350.03,
+                260.9
+              ],
+              "text": "Vỗ tay một lần; nghe tiếng trở lại sau tiếng đầu.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                397.26,
+                325.9
+              ],
+              "text": "Bước xa thêm rồi thử lại ở chỗ không có người qua lại.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                408.49,
+                390.9
+              ],
+              "text": "Mô tả thay đổi về khoảng ngắt giữa hai tiếng nghe được.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                370.22,
+                455.9
+              ],
+              "text": "Trao đổi xem tai có dễ tách hai tiếng ở cả hai vị trí.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 07",
+              "source": "ocr-text"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "width_pt": 595,
+          "height_pt": 842,
+          "source": "ocr-text",
+          "regions": [
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                69.62,
+                274.42,
+                102.05
+              ],
+              "text": "Mẫu khối lượng riêng",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                176.16,
+                301.81,
+                195.9
+              ],
+              "text": "Cân một khối sáp nhỏ đã được lau khô.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                241.16,
+                348.38,
+                260.9
+              ],
+              "text": "Nhấn khối sáp dưới nước bằng một que mảnh.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                306.16,
+                379.48,
+                325.9
+              ],
+              "text": "Đọc thể tích nước dâng thêm trước khi nhấc que ra.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                371.16,
+                361.25,
+                390.9
+              ],
+              "text": "Ghi cả khối lượng và thể tích với đơn vị phù hợp.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                436.16,
+                432.39,
+                455.9
+              ],
+              "text": "Giải thích vì sao cần đo riêng phần nước chiếm chỗ bởi que.",
+              "source": "ocr-text"
+            },
+            {
+              "type": "text",
+              "bbox_pt": [
+                56,
+                742.34,
+                144.68,
+                757.85
+              ],
+              "text": "Phiếu quan sát 08",
+              "source": "ocr-text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
