@@ -1,0 +1,718 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "text",
+  "groups": {
+    "text/clear": {
+      "n": 18,
+      "exact": 0,
+      "wrong": 18,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 0,
+        "superscript_subscript": 0,
+        "unit": 5,
+        "decimal": 3,
+        "whitespace": 18,
+        "vietnamese_diacritics": 10,
+        "other": 18
+      },
+      "normalized_error_groups": {
+        "greek": 0,
+        "superscript_subscript": 0,
+        "unit": 5,
+        "decimal": 3,
+        "whitespace": 18,
+        "vietnamese_diacritics": 10,
+        "other": 18
+      },
+      "edits": 848,
+      "chars": 1317,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        17.5879
+      ],
+      "cer_pct": 64.3888
+    },
+    "text/scan": {
+      "n": 18,
+      "exact": 0,
+      "wrong": 18,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 0,
+        "superscript_subscript": 0,
+        "unit": 6,
+        "decimal": 3,
+        "whitespace": 18,
+        "vietnamese_diacritics": 6,
+        "other": 18
+      },
+      "normalized_error_groups": {
+        "greek": 0,
+        "superscript_subscript": 0,
+        "unit": 6,
+        "decimal": 3,
+        "whitespace": 18,
+        "vietnamese_diacritics": 6,
+        "other": 18
+      },
+      "edits": 1017,
+      "chars": 1317,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        17.5879
+      ],
+      "cer_pct": 77.221
+    }
+  },
+  "cases": [
+    {
+      "id": "M01-text-clear",
+      "status": "wrong",
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây.",
+      "actual": "Quy mẫu số rồi tính tổng hai phân số\n",
+      "edits": 15,
+      "chars": 51,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M02-text-clear",
+      "status": "wrong",
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm.",
+      "actual": "móng bế vài nan on vuông aà - cm\n",
+      "edits": 61,
+      "chars": 84,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M03-text-clear",
+      "status": "wrong",
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba.",
+      "actual": "hi rồi tính giá trị của nó tại\n",
+      "edits": 29,
+      "chars": 59,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M04-text-clear",
+      "status": "wrong",
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử.",
+      "actual": "phân tích về trái thành nhân tớ II\n",
+      "edits": 43,
+      "chars": 70,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M05-text-clear",
+      "status": "wrong",
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau.",
+      "actual": "diều kiện sau nguyên thỏa mãn cả hai\n",
+      "edits": 25,
+      "chars": 52,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M06-text-clear",
+      "status": "wrong",
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả.",
+      "actual": "cm. Giữ nguyên số pi trong Kết quả, ÃY\n",
+      "edits": 46,
+      "chars": 76,
+      "error_groups": [
+        "decimal",
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M01-text-scan",
+      "status": "wrong",
+      "expected": "Quy đồng mẫu số rồi tính tổng hai phân số dưới đây.",
+      "actual": "ó ch mẫu số rồi tính tổng hai phân số\n",
+      "edits": 17,
+      "chars": 51,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M02-text-scan",
+      "status": "wrong",
+      "expected": "Tính độ dài cạnh huyền của tam giác vuông, biết hai cạnh góc vuông dài 6 cm và 8 cm.",
+      "actual": "mô, bá son, -ŸỎ\n",
+      "edits": 76,
+      "chars": 84,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M03-text-scan",
+      "status": "wrong",
+      "expected": "Thu gọn biểu thức rồi tính giá trị của nó tại x bằng âm ba.",
+      "actual": "4 ˆ¬ ae ga rồi tính giá trị của nó tại\n",
+      "edits": 28,
+      "chars": 59,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M04-text-scan",
+      "status": "wrong",
+      "expected": "Tìm nghiệm của phương trình bằng cách phân tích vế trái thành nhân tử.",
+      "actual": "loi ong con vo dong dua\n",
+      "edits": 58,
+      "chars": 70,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M05-text-scan",
+      "status": "wrong",
+      "expected": "Liệt kê các số nguyên thỏa mãn cả hai điều kiện sau.",
+      "actual": "x c nguyên thỏa mãn cả hai\n",
+      "edits": 27,
+      "chars": 52,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "M06-text-scan",
+      "status": "wrong",
+      "expected": "Tính diện tích hình tròn có bán kính 3,5 cm. Giữ nguyên số pi trong kết quả.",
+      "actual": "hd ôn vo So coi bu\n",
+      "edits": 65,
+      "chars": 76,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P01-text-clear",
+      "status": "wrong",
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây.",
+      "actual": "on tốc không đổi Tính vận tóc sau\n",
+      "edits": 56,
+      "chars": 87,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P02-text-clear",
+      "status": "wrong",
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng.",
+      "actual": "seo: s. Tính động năng của quà\n",
+      "edits": 57,
+      "chars": 82,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P03-text-clear",
+      "status": "wrong",
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa.",
+      "actual": "s 0cm 40 Ním, tính chủ đao động.\n",
+      "edits": 67,
+      "chars": 92,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P04-text-clear",
+      "status": "wrong",
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở.",
+      "actual": "Tìm cường 8 đồng đên Chạy qua điện\n",
+      "edits": 59,
+      "chars": 86,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P05-text-clear",
+      "status": "wrong",
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?",
+      "actual": "vi An s 6 He Bước sông dài bao,\n",
+      "edits": 60,
+      "chars": 87,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P06-text-clear",
+      "status": "wrong",
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI.",
+      "actual": "của năng lượng một phỏtôn rong hệ SI:\n",
+      "edits": 45,
+      "chars": 80,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P01-text-scan",
+      "status": "wrong",
+      "expected": "Một xe đạp khởi hành từ trạng thái nghỉ với gia tốc không đổi. Tính vận tốc sau 6 giây.",
+      "actual": "is, voi 2u êm e\n",
+      "edits": 80,
+      "chars": 87,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P02-text-scan",
+      "status": "wrong",
+      "expected": "Quả bóng có khối lượng 0,25 kg, bay với tốc độ 8 m/s. Tính động năng của quả bóng.",
+      "actual": "nhan 000000624\n",
+      "edits": 77,
+      "chars": 82,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P03-text-scan",
+      "status": "wrong",
+      "expected": "Vật nhỏ có khối lượng 0,4 kg gắn vào lò xo có độ cứng 40 N/m. Tính chu kì dao động điều hòa.",
+      "actual": "cô pin so Tnhh ng Ả hiệu\n",
+      "edits": 75,
+      "chars": 92,
+      "error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P04-text-scan",
+      "status": "wrong",
+      "expected": "Hiệu điện thế giữa hai đầu điện trở là 6 V. Tính cường độ dòng điện chạy qua điện trở.",
+      "actual": "Tìm công độ 8g độn chạy qua dện\n",
+      "edits": 61,
+      "chars": 86,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P05-text-scan",
+      "status": "wrong",
+      "expected": "Một sóng truyền trên dây với tốc độ 24 m/s và tần số 6 Hz. Bước sóng dài bao nhiêu mét?",
+      "actual": "me máng: G Hs, Bước sống đài bao\n",
+      "edits": 65,
+      "chars": 87,
+      "error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "P06-text-scan",
+      "status": "wrong",
+      "expected": "Biết tần số của ánh sáng, hãy viết đơn vị của năng lượng một phôtôn trong hệ SI.",
+      "actual": "Kvợn se hen duesriChi\n",
+      "edits": 71,
+      "chars": 80,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A01-text-clear",
+      "status": "wrong",
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số.",
+      "actual": "thức tước kh ng số II\n",
+      "edits": 50,
+      "chars": 64,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A02-text-clear",
+      "status": "wrong",
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho.",
+      "actual": "„ hàm số dư đây tc phản tực hàn\n",
+      "edits": 77,
+      "chars": 102,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A03-text-clear",
+      "status": "wrong",
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit.",
+      "actual": "phương tình gan II\n",
+      "edits": 45,
+      "chars": 59,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A04-text-clear",
+      "status": "wrong",
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ.",
+      "actual": "iu thực sau với mọi góc\n",
+      "edits": 46,
+      "chars": 68,
+      "error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "vietnamese_diacritics",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A05-text-clear",
+      "status": "wrong",
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực.",
+      "actual": "v. vn dưới dạng một đoạn trên\n",
+      "edits": 27,
+      "chars": 53,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A06-text-clear",
+      "status": "wrong",
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát.",
+      "actual": "cho bởi công thức tổng quát II\n",
+      "edits": 40,
+      "chars": 65,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A01-text-scan",
+      "status": "wrong",
+      "expected": "Tính giới hạn sau bằng cách rút gọn phân thức trước khi thay số.",
+      "actual": "lhnù ki ng Me Qui ưu\n",
+      "edits": 54,
+      "chars": 64,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A02-text-scan",
+      "status": "wrong",
+      "expected": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số dưới dấu tích phân, trục hoành và hai cận đã cho.",
+      "actual": "tị hìm ti svô đá tchphin tr hoành\n",
+      "edits": 77,
+      "chars": 102,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A03-text-scan",
+      "status": "wrong",
+      "expected": "Nêu điều kiện xác định trước khi giải phương trình lôgarit.",
+      "actual": "ng n I\n",
+      "edits": 54,
+      "chars": 59,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A04-text-scan",
+      "status": "wrong",
+      "expected": "Tính giá trị của biểu thức sau với mọi góc thực. Chú ý vị trí số mũ.",
+      "actual": "lên - an - . sau với mọi góc\n",
+      "edits": 47,
+      "chars": 68,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A05-text-scan",
+      "status": "wrong",
+      "expected": "Viết tập nghiệm dưới dạng một đoạn trên trục số thực.",
+      "actual": "êm 20ha dưới dạng một đoạn trên\n",
+      "edits": 27,
+      "chars": 53,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "A06-text-scan",
+      "status": "wrong",
+      "expected": "Tính số hạng thứ năm của dãy số được cho bởi công thức tổng quát.",
+      "actual": "ke coxodvk ben bi\n",
+      "edits": 58,
+      "chars": 65,
+      "error_groups": [
+        "other",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "whitespace"
+      ]
+    }
+  ],
+  "expected_sha256": "d799d8b51aa54edf7827d8bc6c13470374121a850b7ea4af086cfe0f397fcdee",
+  "predictions_sha256": "feab25035f0211ee969a7db3aa91ab90271d0fcc98fe5b1ec7d05a5d421f4841"
+}

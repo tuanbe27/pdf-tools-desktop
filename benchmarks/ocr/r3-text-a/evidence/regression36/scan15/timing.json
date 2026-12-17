@@ -1,0 +1,179 @@
+{
+  "config": {
+    "name": "scan15",
+    "psm": 6,
+    "spaces": 0,
+    "language": "vie",
+    "scale": 1.5,
+    "white_border_px": 0,
+    "threshold": 0,
+    "lexicon": false
+  },
+  "model_sha256": {
+    "vie": "164d9bed7e5a6444586d39434cc1adf4df976cfe23cffd6468e444c94703640a"
+  },
+  "engine": {
+    "tesseract.js": "7.0.0",
+    "tesseract.js-core": "7.0.0"
+  },
+  "node": "v24.13.1",
+  "os": {
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26100",
+    "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+    "ram_bytes": 15927148544
+  },
+  "worker_count": 1,
+  "rss_sample_ms": 25,
+  "sampled_node_peak_rss_bytes": 128405504,
+  "preprocess_ms": 308.8112,
+  "ready_ms": 151.90470000000002,
+  "total_ms": 2844.8743,
+  "timings": [
+    {
+      "id": "A01-text-clear",
+      "ms": 119.8478
+    },
+    {
+      "id": "A01-text-scan",
+      "ms": 55.60749999999996
+    },
+    {
+      "id": "A02-text-clear",
+      "ms": 110.1791
+    },
+    {
+      "id": "A02-text-scan",
+      "ms": 93.15249999999992
+    },
+    {
+      "id": "A03-text-clear",
+      "ms": 69.15640000000008
+    },
+    {
+      "id": "A03-text-scan",
+      "ms": 52.72569999999996
+    },
+    {
+      "id": "A04-text-clear",
+      "ms": 71.90480000000002
+    },
+    {
+      "id": "A04-text-scan",
+      "ms": 56.230800000000045
+    },
+    {
+      "id": "A05-text-clear",
+      "ms": 62.38200000000006
+    },
+    {
+      "id": "A05-text-scan",
+      "ms": 47.99429999999995
+    },
+    {
+      "id": "A06-text-clear",
+      "ms": 76.95580000000007
+    },
+    {
+      "id": "A06-text-scan",
+      "ms": 57.64149999999995
+    },
+    {
+      "id": "M01-text-clear",
+      "ms": 59.19699999999989
+    },
+    {
+      "id": "M01-text-scan",
+      "ms": 46.13969999999995
+    },
+    {
+      "id": "M02-text-clear",
+      "ms": 96.07109999999989
+    },
+    {
+      "id": "M02-text-scan",
+      "ms": 75.25680000000011
+    },
+    {
+      "id": "M03-text-clear",
+      "ms": 62.63850000000002
+    },
+    {
+      "id": "M03-text-scan",
+      "ms": 52.225799999999936
+    },
+    {
+      "id": "M04-text-clear",
+      "ms": 77.9090000000001
+    },
+    {
+      "id": "M04-text-scan",
+      "ms": 62.243799999999965
+    },
+    {
+      "id": "M05-text-clear",
+      "ms": 58.937599999999975
+    },
+    {
+      "id": "M05-text-scan",
+      "ms": 45.93560000000002
+    },
+    {
+      "id": "M06-text-clear",
+      "ms": 81.2967000000001
+    },
+    {
+      "id": "M06-text-scan",
+      "ms": 66.63210000000004
+    },
+    {
+      "id": "P01-text-clear",
+      "ms": 94.17489999999998
+    },
+    {
+      "id": "P01-text-scan",
+      "ms": 72.99409999999989
+    },
+    {
+      "id": "P02-text-clear",
+      "ms": 92.88889999999992
+    },
+    {
+      "id": "P02-text-scan",
+      "ms": 71.76580000000013
+    },
+    {
+      "id": "P03-text-clear",
+      "ms": 106.3092999999999
+    },
+    {
+      "id": "P03-text-scan",
+      "ms": 84.56750000000011
+    },
+    {
+      "id": "P04-text-clear",
+      "ms": 98.31849999999986
+    },
+    {
+      "id": "P04-text-scan",
+      "ms": 77.18190000000004
+    },
+    {
+      "id": "P05-text-clear",
+      "ms": 98.48509999999987
+    },
+    {
+      "id": "P05-text-scan",
+      "ms": 80.10040000000026
+    },
+    {
+      "id": "P06-text-clear",
+      "ms": 85.96300000000019
+    },
+    {
+      "id": "P06-text-scan",
+      "ms": 71.02520000000004
+    }
+  ]
+}
