@@ -92,7 +92,7 @@ fn structure_key(raw:&str)->String{
 }
 fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'static str{
     match (rebuilt,raw.filter(|s|!s.trim().is_empty())){
-        (Some(a),Some(b)) if structure_key(a)==structure_key(b)=>{
+        (Some(a),Some(b)) if check["status"]=="characters_match" && structure_key(a)==structure_key(b)=>{
             check["status"]=json!("structures_match");
             check["reason"]=json!("Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.");
             "both_agree"

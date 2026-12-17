@@ -43,6 +43,22 @@ impl Region {
 }
 fn union(a:Rect,b:Rect)->Rect{[a[0].min(b[0]),a[1].min(b[1]),a[2].max(b[2]),a[3].max(b[3])]}
 fn page_bounds(p:&Page)->Rect{[0.,0.,p.width_pt,p.height_pt]}
+fn formula_crop(box_pt:Rect,page:Rect,prose:&[Rect])->Rect{
+    let mut result=expanded(box_pt,page,8.);
+    for t in prose{
+        // Use native prose geometry only. Keep every pixel inside the formula
+        // box (including a real leading coefficient), regardless of neighbors.
+        if t[3]<=box_pt[1] || t[1]>=box_pt[3]{continue;}
+        if t[2]<=box_pt[0] && t[2]>result[0]{
+            result[0]=result[0].max((t[2]+0.5).max(box_pt[0]-2.).min(box_pt[0]));
+        }
+        if t[0]>=box_pt[2] && t[0]<result[2]{
+            result[2]=result[2].min((t[0]-0.5).min(box_pt[2]+2.).max(box_pt[2]));
+        }
+    }
+    result
+}
+
 fn expanded(r:Rect,p:Rect,pad:f64)->Rect{
     [(r[0]-pad).max(0.),(r[1]-pad).max(0.),(r[2]+pad).min(p[2]),(r[3]+pad).min(p[3])]
 }
@@ -350,11 +366,14 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
                 }
             }
         }
+        let prose:Vec<_>=if formula_check{regions.iter().filter(|r|r.kind=="text" && r.text.is_some())
+            .map(|r|r.bbox_pt).collect()}else{vec![]};
         for r in regions.iter_mut().filter(|r|r.needs_raster()){
             let full=page_bounds(page);
-            // Base-14 math fonts can lack widths; include an 8 pt raster guard without inflating detector IoU.
-            let padding=if r.kind=="formula"{8.}else{3.};
-            let (bytes,bounds)=pdf_raster::crop(&image,full,expanded(r.bbox_pt,full,padding))?;
+            // Keep default 8 pt math padding. In R6 shrink only sides with nearby native prose.
+            let wanted=if r.kind=="formula" && formula_check{formula_crop(r.bbox_pt,full,&prose)}
+                else{expanded(r.bbox_pt,full,if r.kind=="formula"{8.}else{3.})};
+            let (bytes,bounds)=pdf_raster::crop(&image,full,wanted)?;
             raster_size+=bytes.len();
             if raster_size>RASTER_LIMIT{return Err("Tổng ảnh soát vượt 32 MiB; hãy chia tài liệu.".into());}
             let file=format!("{}.png",r.id);
@@ -496,6 +515,15 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
 #[cfg(test)]
 mod tests{
     use super::*;
+    #[test]fn inline_crop_keeps_a_true_coefficient(){
+        let bounds=[50.,40.,72.,62.]; // leading digit starts at 50
+        let full=[0.,0.,200.,200.];
+        assert_eq!(formula_crop(bounds,full,&[]),[42.,32.,80.,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,39.,49.,51.],[73.,44.,98.,59.]]),[49.5,32.,72.5,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,7.,49.,16.]]),[42.,32.,80.,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,40.,50.,56.]]),[50.,32.,80.,70.]);
+    }
+
     #[test]
     fn measured_pixels_project_with_odd_dimensions_and_offsets() {
         let r=points([15.5,24.,55.5,54.],121,91,[0,13,121,91]).unwrap();
