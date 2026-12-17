@@ -86,9 +86,27 @@ pub(crate) fn compare(layer:Option<&str>,pred:Option<&str>)->Value{
 }
 
 fn structure_key(raw:&str)->String{
-    // Deliberately do not discard grouping, ±, comma, or an apparent coefficient.
-    raw.replace("\\dfrac","\\frac").replace("\\tfrac","\\frac")
-        .chars().filter(|c|!c.is_whitespace()&&*c!='~').collect()
+
+    // Only a wrapper around one complete simple fraction at the end of an
+    // expression is redundant here. Never strip a group used as a script,
+    // command argument, scope for a style, or group with a trailing script.
+    let key: String=raw.replace("\\dfrac","\\frac").replace("\\tfrac","\\frac")
+        .chars().filter(|c|!c.is_whitespace()&&*c!='~').collect();
+    fn wrapped_numeric_fraction(s:&str)->Option<&str>{
+        let body=s.strip_prefix('{')?.strip_suffix('}')?;
+        let (numerator,denominator)=body.strip_prefix("\\frac{")?.strip_suffix('}')?.split_once("}{")?;
+        if [numerator,denominator].iter().all(|s|!s.is_empty()&&s.bytes().all(|b|b.is_ascii_digit())){
+            Some(body)
+        }else{None}
+    }
+    if let Some(open)=key.find('{'){
+        let (prefix,rest)=key.split_at(open);
+        let number=prefix.strip_prefix('-').or_else(||prefix.strip_prefix('+')).unwrap_or(prefix);
+        if number.bytes().all(|b|b.is_ascii_digit()){
+            if let Some(body)=wrapped_numeric_fraction(rest){return format!("{prefix}{body}");}
+        }
+    }
+    key
 }
 fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'static str{
     match (rebuilt,raw.filter(|s|!s.trim().is_empty())){
@@ -197,6 +215,31 @@ mod tests{
         assert_eq!(q["spans"].as_array().map(Vec::len),Some(2));
         assert_eq!(compare(Some("225"),Some(r"2\frac{2}{5}"))["warning"],false);
         assert_eq!(compare(Some("225"),Some(r"\frac{2}{5}"))["missing"],"2");
+    }
+
+    #[test]fn terminal_numeric_fraction_wrapper_only(){
+        let rules=[
+            (r"2{\frac{1}{67}}",r"2\frac{1}{67}"),
+            (r"-{\frac{2}{3}}",r"-\frac{2}{3}"),
+            (r"0{\frac{103}{109}}",r"0\frac{103}{109}"),
+        ];
+        for (wrapped,bare) in rules {assert_eq!(structure_key(wrapped),structure_key(bare));}
+        let controls=[
+            (r"(\frac{2}{3})^4",r"\frac{2^4}{3}"),
+            (r"\frac{2^4}{3}",r"\frac{2}{3^4}"),
+            (r"x^{2{\frac{1}{3}}}",r"x^2\frac{1}{3}"),
+            (r"2{\frac{1}{3}}^4",r"(2\frac{1}{3})^4"),
+            (r"-{\frac{2}{3}}",r"+\frac{2}{3}"),
+            (r"\frac{2}{3{\pm}4}",r"\frac{2}{3+4}"),
+            (r"\frac{2,5}{3}",r"\frac{2.5}{3}"),
+            (r"\frac{\mathbf{2}}{3}",r"\frac{2}{3}"),
+            (r"\mathbf{v}",r"v"),
+            (r"2{\frac{1}{3}}",r"\frac{1}{3}"),
+            (r"\frac{1}{3}",r"\frac{3}{1}"),
+            (r"{\mathrm{\frac{2}{3}}}",r"\frac{2}{3}"),
+            (r"-{\frac{2}{3}}",r"\frac{-2}{3}"),
+        ];
+        for (a,b) in controls {assert_ne!(structure_key(a),structure_key(b),"{a} vs {b}");}
     }
     #[test]fn structural_difference_is_not_repaired(){
         let mut q=compare(Some("12"),Some(r"\frac{2}{1}"));

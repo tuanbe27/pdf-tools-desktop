@@ -87,3 +87,29 @@ khác, không mặc định là có thể bỏ qua (kể cả chữ đậm). “
 
 Mỗi bản Print còn có một lỗi sai nghĩa trong nhóm vùng tách, không nằm trong
 cột Lệch. Nguồn: `checks-qualified.json` và `score-qualified.json`.
+
+## Bước 6 · chỉ bỏ ngoặc nhóm thừa quanh phân số số nguyên
+
+Bỏ đúng một cặp ngoặc nhọn ngoài một phân số đơn ở cuối biểu thức;
+nếu có hệ số nguyên hoặc dấu đứng trước thì giữ nguyên. Không bỏ ngoặc
+của mũ/chỉ số, ngoặc tròn, dấu ±, dấu thập phân, chữ đậm hay `\\mathrm`.
+Không đổi raw hoặc điều kiện đủ glyph. Loại hướng bỏ định dạng chung:
+chữ đậm có thể đổi vectơ thành vô hướng. Không coi γ thiếu khỏi vùng
+đối chiếu là trình bày. Test đối chứng giữ phân biệt tử/mẫu, phạm vi mũ,
+dấu ±, dấu âm, dấu phẩy/chấm, chữ đậm và hệ số.
+
+| DEV | Cần soát trước → sau | Sai nghĩa / xác nhận sau | Đúng nhưng Lệch trước → sau |
+|---|---:|---:|---:|
+| Quang học · Lưu | 16 → 11/24 | 0/13 | 6/19 → 1/19 |
+| Quang học · Print | 23 → 22/24 | 0/2 | 1/20 → 0/20 |
+| Chuyển động · Lưu | 15 → 12/24 | 0/12 | 5/20 → 2/20 |
+| Chuyển động · Print | 23 → 22/24 | 0/2 | 1/20 → 0/20 |
+| Hình học · Lưu | 14 → 12/24 | 0/12 | 3/18 → 1/18 |
+| Hình học · Print | 24 → 22/24 | 0/2 | 2/20 → 0/20 |
+
+Cùng PDF, hộp, SHA ảnh và dự đoán +M R6. Chỉ chạy lại kiểm chéo offline trên
+cùng máy; không phải đo lại model. Điểm và Wilson trong `score-step6.json`.
+Đầu vào giữ nguyên; hash EXE bước 6:
+`b33ea446714d3d5a3b62ce20c880533bee284146bf11daa0b4bcd5b7b4202a49`.
+
+    python -B benchmarks/ocr/r7-dev/score_review.py score benchmarks/ocr/evidence/r7-dev-review/checks-step6.json OUT_MOI.json

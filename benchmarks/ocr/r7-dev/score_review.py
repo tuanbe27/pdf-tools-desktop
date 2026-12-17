@@ -53,7 +53,7 @@ def measure(input_path, output):
     saved = read(EVIDENCE / 'score.json')
     original = read(EVIDENCE / 'raw.json')
     phases = read(input_path)
-    assert set(phases) == {'after_step4', 'after_step5'}
+    assert set(phases) in ({'after_step4', 'after_step5'}, {'after_step5', 'after_step6'})
     result = {}
     for name, base in saved.items():
         models = original[name]['checks']
