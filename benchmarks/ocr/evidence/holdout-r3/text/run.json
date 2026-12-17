@@ -1,0 +1,9 @@
+{
+  "predictions_sha256": "2cec2f70d5074411c6abbe2de0c653504979b8930eaaf8f8ade92031a123e7e6",
+  "config_commit": "b1eee475a5e5a8dd8c75ba75b369905c6773d01f",
+  "inference_count": 1,
+  "cases": 128,
+  "preprocessing_ms": 687,
+  "started_utc": "2026-12-17T02:12:21.9246406Z",
+  "ocr_subprocess_ms": 6572
+}

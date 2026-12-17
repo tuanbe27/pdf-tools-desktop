@@ -1,0 +1,542 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "formula",
+  "groups": {
+    "formula/clear": {
+      "n": 16,
+      "exact": 0,
+      "wrong": 16,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 2,
+        "superscript_subscript": 2,
+        "unit": 0,
+        "decimal": 2,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 16
+      },
+      "normalized_error_groups": {
+        "greek": 3,
+        "superscript_subscript": 7,
+        "unit": 5,
+        "decimal": 4,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 12
+      },
+      "normalized_exact": 2,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        19.3608
+      ],
+      "normalized_exact_pct": 12.5,
+      "normalized_wilson95_pct": [
+        3.4977,
+        36.0228
+      ]
+    },
+    "formula/scan": {
+      "n": 16,
+      "exact": 0,
+      "wrong": 16,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 1,
+        "superscript_subscript": 4,
+        "unit": 1,
+        "decimal": 3,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 16
+      },
+      "normalized_error_groups": {
+        "greek": 4,
+        "superscript_subscript": 7,
+        "unit": 6,
+        "decimal": 4,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 13
+      },
+      "normalized_exact": 2,
+      "exact_pct": 0.0,
+      "exact_wilson95_pct": [
+        0.0,
+        19.3608
+      ],
+      "normalized_exact_pct": 12.5,
+      "normalized_wilson95_pct": [
+        3.4977,
+        36.0228
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "H01-formula-clear",
+      "status": "wrong",
+      "expected": "(-3)^{2}-4(-2)=17",
+      "actual": "(-3)^{2}\\!-\\!4(-2)\\!=\\!17",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "H01-formula-scan",
+      "status": "wrong",
+      "expected": "(-3)^{2}-4(-2)=17",
+      "actual": "(-3)^{2}-4(-2)\\!=\\!17",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "H02-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{2x+5}{x-1}\\geq\\frac{1}{3}",
+      "actual": "\\frac{2x+5}{x-1}\\!{\\geq}\\!{frac\\!{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H02-formula-scan",
+      "status": "wrong",
+      "expected": "\\frac{2x+5}{x-1}\\geq\\frac{1}{3}",
+      "actual": "\\textstyle{\\frac{2x+5}{x-1}}\\geq{\\frac{1}{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H03-formula-clear",
+      "status": "wrong",
+      "expected": "V=\\frac{4}{3}\\pi r^{3}",
+      "actual": "\\ V\\mathrm=\\ {{\\ }frac44}pi r^{3}",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H03-formula-scan",
+      "status": "wrong",
+      "expected": "V=\\frac{4}{3}\\pi r^{3}",
+      "actual": "\\scriptstyle{V=}\\ {{}^{4}\\pi r^{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H04-formula-clear",
+      "status": "wrong",
+      "expected": "\\angle ABC=42^{\\circ}",
+      "actual": "\\angle A B C==42^{\\circ}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    },
+    {
+      "id": "H04-formula-scan",
+      "status": "wrong",
+      "expected": "\\angle ABC=42^{\\circ}",
+      "actual": "\\angle A B C==42^{\\circ}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    },
+    {
+      "id": "H05-formula-clear",
+      "status": "wrong",
+      "expected": "x_{1,2}=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}",
+      "actual": "\\begin{array}{r}{x_{1,2}\\!=\\!\\frac{-b\\pm\\sqrt{b^{2}-4a c}}{2a}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H05-formula-scan",
+      "status": "wrong",
+      "expected": "x_{1,2}=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}",
+      "actual": "\\begin{array}{r}{{x_{1,2}}\\!=\\!\\frac{{-b\\pm\\sqrt{{b^{2}}-4a c}}}{{2a}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H06-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{-1}^{1}(3t^{2}-t)\\,\\mathrm dt",
+      "actual": "\\textstyle\\int_{-1}^{1}(3t^{2}\\ t\\ t)",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H06-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{-1}^{1}(3t^{2}-t)\\,\\mathrm dt",
+      "actual": "\\textstyle\\int_{-1}^{1}(3t^{2}-t)\\,\\mathrm{d}t",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H07-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{h\\to0}\\frac{\\sin(2h)}{h}=2",
+      "actual": "\\operatorname*{l i m}_{h\\to0}\\frac{\\sin(2h)}{h}\\!=\\!2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H07-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{h\\to0}\\frac{\\sin(2h)}{h}=2",
+      "actual": "\\operatorname*{l i m}_{h\\to0}\\frac{\\sin(2h)}{h}\\!=\\!2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H08-formula-clear",
+      "status": "wrong",
+      "expected": "\\sum_{n=1}^{5}(2n-1)=25",
+      "actual": "\\sum_{n=1}^{5}(2n-1)\\!=\\!25",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "H08-formula-scan",
+      "status": "wrong",
+      "expected": "\\sum_{n=1}^{5}(2n-1)=25",
+      "actual": "\\sum_{n=1}^{5}(2n-1)\\!=\\!25",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "H09-formula-clear",
+      "status": "wrong",
+      "expected": "p=\\rho gh=1{,}96\\times10^{4}\\,\\mathrm{Pa}",
+      "actual": "p\\,=\\,\\rho g h\\,=\\,1,96\\,\\times\\,10^{4}\\,\\mathrm{P a}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "H09-formula-scan",
+      "status": "wrong",
+      "expected": "p=\\rho gh=1{,}96\\times10^{4}\\,\\mathrm{Pa}",
+      "actual": "p\\,=\\,\\rho g h\\!=\\!1,\\ 6\\!\\times\\!10^{4}\\,\\mathrm{P a}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "greek",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H10-formula-clear",
+      "status": "wrong",
+      "expected": "U=12\\,\\mathrm{V},\\quad R=4\\,\\Omega,\\quad I=3\\,\\mathrm{A}",
+      "actual": "U\\!=\\!12\\,\\mathrm{V},\\ ~R\\!=\\!4\\,\\Omega,\\ \\ I\\!=\\!3\\,\\mathrm{A}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "H10-formula-scan",
+      "status": "wrong",
+      "expected": "U=12\\,\\mathrm{V},\\quad R=4\\,\\Omega,\\quad I=3\\,\\mathrm{A}",
+      "actual": "U\\!=\\!12\\,\\mathrm{V},\\ ~R\\!=\\!4\\Omega,\\ \\ I\\!=\\!3\\mathrm{A}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "H11-formula-clear",
+      "status": "wrong",
+      "expected": "L\\approx2{,}08\\times10^{-3}\\,\\mathrm{H}",
+      "actual": "L\\!\\approx\\!2\\ \\ \\!{,}08\\!\\times\\!10^{-3}\\,\\mathrm{H}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H11-formula-scan",
+      "status": "wrong",
+      "expected": "L\\approx2{,}08\\times10^{-3}\\,\\mathrm{H}",
+      "actual": "L\\,\\approx2,08\\,\\times1,^{-3}\\,\\mathrm{H}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other"
+      ]
+    },
+    {
+      "id": "H12-formula-clear",
+      "status": "wrong",
+      "expected": "E=\\frac{1}{2}CU^{2}=0{,}018\\,\\mathrm{J}",
+      "actual": "E\\!=\\!\\ \\!\\frac{1}{2}C U!\\ =\\!0\\!,\\!18\\mathrm{J}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H12-formula-scan",
+      "status": "wrong",
+      "expected": "E=\\frac{1}{2}CU^{2}=0{,}018\\,\\mathrm{J}",
+      "actual": "E\\!=\\!\\ \\!\\ {frac11}U^^{2}\\!=\\!0,\\!018\\!\\!\\!\\!\\!\\",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "H13-formula-clear",
+      "status": "wrong",
+      "expected": "\\left|\\frac{x+1}{x-3}\\right|<2",
+      "actual": "\\left\\lceil{\\frac{x+1}{x-3}}\\right\\rceil<2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H13-formula-scan",
+      "status": "wrong",
+      "expected": "\\left|\\frac{x+1}{x-3}\\right|<2",
+      "actual": "\\left|{\\frac{x+1}{x-3}}\\right|<2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "H14-formula-clear",
+      "status": "wrong",
+      "expected": "\\log_{3}(x^{2}-1)=2",
+      "actual": "\\log_{3}{(x^{2}-1)}}\\ {=}\\",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H14-formula-scan",
+      "status": "wrong",
+      "expected": "\\log_{3}(x^{2}-1)=2",
+      "actual": "\\log_{3}{(x^{2}-1)}}\\ {=}\\",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H15-formula-clear",
+      "status": "wrong",
+      "expected": "\\alpha\\ne\\beta,\\quad \\alpha+\\beta=\\frac{\\pi}{3}",
+      "actual": "\\alpha\\!\\neq\\!\\beta,\\:\\:\\:\\alpha\\!+\\!\\beta\\!=\\!\\frac{n}{3}",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "H15-formula-scan",
+      "status": "wrong",
+      "expected": "\\alpha\\ne\\beta,\\quad \\alpha+\\beta=\\frac{\\pi}{3}",
+      "actual": "\\alpha\\!\\neq\\!\\beta,\\ \\alpha\\\\!+\\!\\beta\\!=\\!\\frac{n}{3}",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "H16-formula-clear",
+      "status": "wrong",
+      "expected": "u_{n+1}=2u_{n}-\\frac{1}{n^{2}},\\quad u_{1}=1",
+      "actual": "u_{n\\,+\\,1}\\!=\\!2u_{n}\\!-\\!\\frac{1}{n^{2}},\\ ~u_{1\\in=\\ }\\,1",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "H16-formula-scan",
+      "status": "wrong",
+      "expected": "u_{n+1}=2u_{n}-\\frac{1}{n^{2}},\\quad u_{1}=1",
+      "actual": "u_{n+1\\\\!2}u_{n}\\!-\\!\\frac{1}{n^{2}},\\ \\ u_{1}\\!=\\!1",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    }
+  ],
+  "expected_sha256": "eb31af9395ae248a9259d24e2dd8b70dc1ca480878f3d3d6bcbbdf7c81a2464a",
+  "predictions_sha256": "b3b6f1ff91313045d2f3fab2ee63b92b4a4ccf1e91efa6745cd472a1f660813e"
+}

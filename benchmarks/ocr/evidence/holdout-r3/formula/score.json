@@ -1,0 +1,1800 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "formula",
+  "groups": {
+    "formula/clear": {
+      "n": 64,
+      "exact": 3,
+      "wrong": 61,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 0,
+        "superscript_subscript": 38,
+        "unit": 4,
+        "decimal": 5,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 55
+      },
+      "normalized_error_groups": {
+        "greek": 1,
+        "superscript_subscript": 16,
+        "unit": 11,
+        "decimal": 5,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 36
+      },
+      "normalized_exact": 24,
+      "exact_pct": 4.6875,
+      "exact_wilson95_pct": [
+        1.6069,
+        12.8997
+      ],
+      "normalized_exact_pct": 37.5,
+      "normalized_wilson95_pct": [
+        26.666,
+        49.7496
+      ]
+    },
+    "formula/scan": {
+      "n": 64,
+      "exact": 7,
+      "wrong": 57,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 1,
+        "superscript_subscript": 38,
+        "unit": 4,
+        "decimal": 5,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 53
+      },
+      "normalized_error_groups": {
+        "greek": 6,
+        "superscript_subscript": 24,
+        "unit": 15,
+        "decimal": 7,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 40
+      },
+      "normalized_exact": 20,
+      "exact_pct": 10.9375,
+      "exact_wilson95_pct": [
+        5.4001,
+        20.8986
+      ],
+      "normalized_exact_pct": 31.25,
+      "normalized_wilson95_pct": [
+        21.2311,
+        43.3923
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "R3F01-formula-clear",
+      "status": "exact",
+      "expected": "a_{7}=a_{4}+3r",
+      "actual": "a_{7}=a_{4}+3r",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F01-formula-scan",
+      "status": "exact",
+      "expected": "a_{7}=a_{4}+3r",
+      "actual": "a_{7}=a_{4}+3r",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F02-formula-clear",
+      "status": "wrong",
+      "expected": "b_{n+2}=4b_{n+1}-3b_n",
+      "actual": "b_{n\\,+\\,2}=4b_{n\\,+\\,1}-3b_{n}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F02-formula-scan",
+      "status": "wrong",
+      "expected": "b_{n+2}=4b_{n+1}-3b_n",
+      "actual": "b_{n\\,+\\,2}\\,=\\,4b_{n\\,+\\,1}-3,_{{n}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F03-formula-clear",
+      "status": "exact",
+      "expected": "p(3)=-2^{4}+5",
+      "actual": "p(3)=-2^{4}+5",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F03-formula-scan",
+      "status": "wrong",
+      "expected": "p(3)=-2^{4}+5",
+      "actual": "p(3)\\!=\\!-2^{4}+5",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F04-formula-clear",
+      "status": "wrong",
+      "expected": "q^{-3}=\\frac{1}{q^{3}}",
+      "actual": "q^{-3}\\!=\\!\\frac{1}{q^{3}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F04-formula-scan",
+      "status": "wrong",
+      "expected": "q^{-3}=\\frac{1}{q^{3}}",
+      "actual": "q^{-3}\\mathrm}{=}frac11{q q^{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F05-formula-clear",
+      "status": "wrong",
+      "expected": "(-5)^3+2^6=-61",
+      "actual": "(-5)^{3}+2^{6}=-61",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F05-formula-scan",
+      "status": "wrong",
+      "expected": "(-5)^3+2^6=-61",
+      "actual": "(-5)^{3}+2^{6}=,-61",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F06-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{7}{15}-\\frac{2}{9}=\\frac{11}{45}",
+      "actual": "{\\frac{7}{15}}-{\\frac{2}{9}}={\\frac{11}{45}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F06-formula-scan",
+      "status": "wrong",
+      "expected": "\\frac{7}{15}-\\frac{2}{9}=\\frac{11}{45}",
+      "actual": "\\begin{array}{r}{\\frac{7}{15}-\\frac{2}{9}=\\frac{11}{45}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F07-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{\\frac{5}{7}+1}{3}=\\frac{4}{7}",
+      "actual": "\\frac{^{5}}{\\frac{5}{7}}+1\\,=\\,\\frac{4}{7}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F07-formula-scan",
+      "status": "wrong",
+      "expected": "\\frac{\\frac{5}{7}+1}{3}=\\frac{4}{7}",
+      "actual": "\\frac{7+1}{3}=\\frac{4}{7}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F08-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{3k-8}{2k+9}=\\frac{4}{5}",
+      "actual": "\\frac\\{{3k-8}}{{2k+9}}\\ !\\\\!\\!{=}\\ \\!{\\frac{4}{5}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F08-formula-scan",
+      "status": "exact",
+      "expected": "\\frac{3k-8}{2k+9}=\\frac{4}{5}",
+      "actual": "\\frac{3k-8}{2k+9}=\\frac{4}{5}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F09-formula-clear",
+      "status": "wrong",
+      "expected": "\\sqrt{48}-\\sqrt{12}=2\\sqrt{3}",
+      "actual": "{\\sqrt{48\\,}}-{\\sqrt{12\\,}}=\\,2{\\sqrt{3\\ }}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F09-formula-scan",
+      "status": "wrong",
+      "expected": "\\sqrt{48}-\\sqrt{12}=2\\sqrt{3}",
+      "actual": "\\sqrt{48}-\\sqrt{\\,12\\,}=\\,2\\sqrt{\\ \\\\ 3}\\,",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F10-formula-clear",
+      "status": "exact",
+      "expected": "\\sqrt[3]{-125}=-5",
+      "actual": "\\sqrt[3]{-125}=-5",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F10-formula-scan",
+      "status": "exact",
+      "expected": "\\sqrt[3]{-125}=-5",
+      "actual": "\\sqrt[3]{-125}=-5",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F11-formula-clear",
+      "status": "wrong",
+      "expected": "\\sqrt{w^2+4w+4}=\\left|w+2\\right|",
+      "actual": "{sqrt\\,w^{2}+4w+4}=|w+2|",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F11-formula-scan",
+      "status": "wrong",
+      "expected": "\\sqrt{w^2+4w+4}=\\left|w+2\\right|",
+      "actual": "\\sqrt{w^{2}+4w+4}=|w+2|",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F12-formula-clear",
+      "status": "wrong",
+      "expected": "\\sqrt{\\frac{9}{11}}=\\frac{3}{\\sqrt{11}}",
+      "actual": "{\\sqrt{\\frac{9}{11}}}\\,=\\,{\\frac{3}{\\sqrt{11}}}\\,",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F12-formula-scan",
+      "status": "wrong",
+      "expected": "\\sqrt{\\frac{9}{11}}=\\frac{3}{\\sqrt{11}}",
+      "actual": "{\\sqrt{{frac{9}{11}}}}={\\frac{3}{\\sqrt{11}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F13-formula-clear",
+      "status": "wrong",
+      "expected": "\\Omega_2=5\\Omega_1+\\Delta\\Omega",
+      "actual": "\\Omega_{2}=5!\\Omega_{1}+\\Delta\\Omega",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F13-formula-scan",
+      "status": "wrong",
+      "expected": "\\Omega_2=5\\Omega_1+\\Delta\\Omega",
+      "actual": "\\Omega_{2}\\!=\\!5\\Omega_{1}+\\Delta\\Omega",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F14-formula-clear",
+      "status": "wrong",
+      "expected": "\\Delta\\theta=\\theta_3-\\theta_2",
+      "actual": "\\Delta\\theta\\!=\\!\\theta_{3}-\\theta_{2}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F14-formula-scan",
+      "status": "wrong",
+      "expected": "\\Delta\\theta=\\theta_3-\\theta_2",
+      "actual": "\\Delta\\theta\\!=\\!\\theta_{3}-\\theta_{2}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F15-formula-clear",
+      "status": "wrong",
+      "expected": "\\lambda=\\frac{c_0}{\\nu_2}",
+      "actual": "\\lambda\\!=\\!\\frac{c_{0}}{\\nu_{2}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F15-formula-scan",
+      "status": "wrong",
+      "expected": "\\lambda=\\frac{c_0}{\\nu_2}",
+      "actual": "\\lambda=\\frac{c_{0}}{\\nu{}_{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F16-formula-clear",
+      "status": "wrong",
+      "expected": "\\rho_2=\\frac{\\rho_1V_1+\\rho_0V_0}{V_1+V_0}",
+      "actual": "\\rho_{2}=\\frac{\\rho_{1}V_{1}+\\rho_{0}V_{0}}{V_{1}+V_{0}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F16-formula-scan",
+      "status": "wrong",
+      "expected": "\\rho_2=\\frac{\\rho_1V_1+\\rho_0V_0}{V_1+V_0}",
+      "actual": "\\begin{array}{r}{\\rho_{2}\\ {=}\\frac{\\rho_{1}V_{1}+\\rho_{0}V_{0}}{V_{1}+V_{0}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F17-formula-clear",
+      "status": "wrong",
+      "expected": "\\omega_0=\\sqrt{\\frac{\\kappa}{J}}",
+      "actual": "\\omega_{0}=\\sqrt{\\frac{\\kappa}{\\overline{{J}}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F17-formula-scan",
+      "status": "wrong",
+      "expected": "\\omega_0=\\sqrt{\\frac{\\kappa}{J}}",
+      "actual": "\\omega_{0}=\\sqrt{\\frac{\\kappa}{J}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F18-formula-clear",
+      "status": "wrong",
+      "expected": "\\beta_2=\\pi-\\alpha_1",
+      "actual": "\\beta_{2}=\\pi-\\alpha_{1}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F18-formula-scan",
+      "status": "wrong",
+      "expected": "\\beta_2=\\pi-\\alpha_1",
+      "actual": "\\beta_{2}=\\pi-\\alpha_{1}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F19-formula-clear",
+      "status": "wrong",
+      "expected": "\\eta=\\frac{\\mu_0-\\mu_1}{1+\\mu_0}",
+      "actual": "\\eta\\!=\\!\\frac{\\mu_{0}-\\mu_{1}}{1+\\mu_{0}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F19-formula-scan",
+      "status": "wrong",
+      "expected": "\\eta=\\frac{\\mu_0-\\mu_1}{1+\\mu_0}",
+      "actual": "\\begin{array}{r}{\\eta\\mathrm{{=}}\\frac{\\mu_{0}-mathrm\\mu_{1}}{1+\\mu_{0}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F20-formula-clear",
+      "status": "wrong",
+      "expected": "\\sin(2\\phi)=2\\sin\\phi\\cos\\phi",
+      "actual": "\\mathrm{s i n}(2\\phi)\\!=\\!2\\mathrm{s i n}\\phi\\mathrm{c o s}\\phi",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F20-formula-scan",
+      "status": "wrong",
+      "expected": "\\sin(2\\phi)=2\\sin\\phi\\cos\\phi",
+      "actual": "\\mathrm{s i n}(2\\phi)\\ {\\mathrm=}\\ \\mathrm{{}}2\\mathrm{s i n}\\,\\phi{\\mathrm{}mathrm c\\ o}\\,",
+      "normalized_exact": false,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F21-formula-clear",
+      "status": "wrong",
+      "expected": "r_0=6{,}28\\,\\mathrm{k}\\Omega",
+      "actual": "r_{0}\\!=\\!6,\\!28\\,\\mathrm{k}\\Omega",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F21-formula-scan",
+      "status": "wrong",
+      "expected": "r_0=6{,}28\\,\\mathrm{k}\\Omega",
+      "actual": "r_{0}\\ {=}66\\ {8}\\,\\mathrm{k}\\Omega",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "greek",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F22-formula-clear",
+      "status": "wrong",
+      "expected": "\\ell=14{,}72\\,\\mu\\mathrm{m}",
+      "actual": "\\ell\\!=\\!14,!2\\,\\mu\\mathrm{m}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F22-formula-scan",
+      "status": "wrong",
+      "expected": "\\ell=14{,}72\\,\\mu\\mathrm{m}",
+      "actual": "\\ell\\!=\\!14,!2\\,\\mu\\mathrm{m}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F23-formula-clear",
+      "status": "wrong",
+      "expected": "t_f=27{,}35\\,{}^\\circ\\mathrm{C}",
+      "actual": "t_{f}\\,{\\mathrm}=\\,27,35~^{\\circ}\\,\\mathrm{C}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F23-formula-scan",
+      "status": "wrong",
+      "expected": "t_f=27{,}35\\,{}^\\circ\\mathrm{C}",
+      "actual": "t{_{f}=27\\mathrm{,}35\\,^{\\circ}\\,\\mathrm{C}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F24-formula-clear",
+      "status": "wrong",
+      "expected": "c_p=845\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})",
+      "actual": "c_{p}\\,{=}\\,845\\,\\mathrm{J}/(\\mathrm{k g\\ \\ K)}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F24-formula-scan",
+      "status": "wrong",
+      "expected": "c_p=845\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})",
+      "actual": "c_{p}\\,{=}\\,845\\,\\mathrm\\{J{}}/(\\mathrm{k g}\\cdot\\mathrm{K})",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F25-formula-clear",
+      "status": "wrong",
+      "expected": "a_y=-0{,}94\\,\\mathrm{m}/\\mathrm{s}^2",
+      "actual": "a_{y}\\,{=}\\,0{,}94\\,\\mathrm{m/s^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F25-formula-scan",
+      "status": "wrong",
+      "expected": "a_y=-0{,}94\\,\\mathrm{m}/\\mathrm{s}^2",
+      "actual": "a_{y}\\,==\\ 0,94\\,\\mathrm{m}/\\mathrm{s}^{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F26-formula-clear",
+      "status": "wrong",
+      "expected": "P_0=3{,}08\\,\\mathrm{W}",
+      "actual": "P_{0}\\,{=}\\,3,\\!{,}8\\,\\mathrm{W}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F26-formula-scan",
+      "status": "wrong",
+      "expected": "P_0=3{,}08\\,\\mathrm{W}",
+      "actual": "P_{0}\\!=\\!3,08\\,\\mathrm{W}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "R3F27-formula-clear",
+      "status": "wrong",
+      "expected": "v_3=7{,}16\\,\\mathrm{km}/\\mathrm{h}",
+      "actual": "v_{3}\\,{=}\\,7,{16}\\,\\mathrm{k m/h}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other"
+      ]
+    },
+    {
+      "id": "R3F27-formula-scan",
+      "status": "wrong",
+      "expected": "v_3=7{,}16\\,\\mathrm{km}/\\mathrm{h}",
+      "actual": "v_{3}\\ {=}\\ 7{,}16\\,\\mathrm{k m/h/}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F28-formula-clear",
+      "status": "wrong",
+      "expected": "A_2=0{,}037\\,\\mathrm{m}^2",
+      "actual": "A_{2}\\,{=}\\,0,7\\ \\mathrm{m^^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F28-formula-scan",
+      "status": "wrong",
+      "expected": "A_2=0{,}037\\,\\mathrm{m}^2",
+      "actual": "A_{2}\\,=\\,0,037\\,\\mathrm{m^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "decimal",
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "decimal",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F29-formula-clear",
+      "status": "wrong",
+      "expected": "U_2=I_1R_4",
+      "actual": "U_{2}=I_{1}R_{4}",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F29-formula-scan",
+      "status": "wrong",
+      "expected": "U_2=I_1R_4",
+      "actual": "U{_2}=I_{1}R{_{4}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F30-formula-clear",
+      "status": "wrong",
+      "expected": "R_{\\mathrm{eq}}=\\frac{R_3R_5}{R_3+R_5}",
+      "actual": "\\ \\ R\\!{\\ =}\\\\frac\\{R{}}{R R_{3}}{R_{3}+R_{5}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F30-formula-scan",
+      "status": "wrong",
+      "expected": "R_{\\mathrm{eq}}=\\frac{R_3R_5}{R_3+R_5}",
+      "actual": "\\begin{array}{r}{R_{\\mathrm{e q}}\\!=\\!\\frac{R_{3}R_{5}}{R_{3}+R_{5}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F31-formula-clear",
+      "status": "wrong",
+      "expected": "T_2=\\frac{2\\pi}{\\omega_3}",
+      "actual": "T_{2}\\!=\\!\\frac{2\\pi}{\\omega_{3}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F31-formula-scan",
+      "status": "wrong",
+      "expected": "T_2=\\frac{2\\pi}{\\omega_3}",
+      "actual": "\\begin{array}{r}{T_{2}\\!=\\!\\frac{2\\pi}{\\omega_{3}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F32-formula-clear",
+      "status": "wrong",
+      "expected": "u(t)=U_0\\cos(\\omega_1t+\\phi_0)",
+      "actual": "u(t)\\!=\\!U_{0}\\mathrm{c o s}(\\omega_{1}t+\\phi_{0})",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F32-formula-scan",
+      "status": "wrong",
+      "expected": "u(t)=U_0\\cos(\\omega_1t+\\phi_0)",
+      "actual": "{u}(t)={U_{0}}{\\operatorname{c o s}}(\\omega_{1}t+{\\phi_{0}})",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F33-formula-clear",
+      "status": "wrong",
+      "expected": "\\vec{p}+\\vec{q}=\\vec{r}",
+      "actual": "{\\vec{p}}+{\\vec{q}}={\\vec{r}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F33-formula-scan",
+      "status": "exact",
+      "expected": "\\vec{p}+\\vec{q}=\\vec{r}",
+      "actual": "\\vec{p}+\\vec{q}=\\vec{r}",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F34-formula-clear",
+      "status": "wrong",
+      "expected": "\\vec{u}\\cdot\\vec{v}=\\left|\\vec{u}\\right|\\left|\\vec{v}\\right|\\cos\\gamma",
+      "actual": "\\vec{u}\\cdot\\vec{v}\\!=\\!|\\vec{u}||\\vec{v}|\\!\\cos\\gamma",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F34-formula-scan",
+      "status": "wrong",
+      "expected": "\\vec{u}\\cdot\\vec{v}=\\left|\\vec{u}\\right|\\left|\\vec{v}\\right|\\cos\\gamma",
+      "actual": "\\vec{u}\\!\\cdot\\!\\vec{v}\\!=\\!|vec u|\\vec{v}|\\!\\cos\\gamma",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F35-formula-clear",
+      "status": "wrong",
+      "expected": "\\overrightarrow{PQ}=2\\overrightarrow{PR}-\\overrightarrow{PS}",
+      "actual": "\\overrightarrow{P Q}\\!=\\!2\\overrightarrow{P R}-\\overrightarrow{P S}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F35-formula-scan",
+      "status": "exact",
+      "expected": "\\overrightarrow{PQ}=2\\overrightarrow{PR}-\\overrightarrow{PS}",
+      "actual": "\\overrightarrow{P Q}=2\\overrightarrow{P R}-\\overrightarrow{P S}",
+      "normalized_exact": false,
+      "error_groups": [],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F36-formula-clear",
+      "status": "wrong",
+      "expected": "\\vec{a}=\\frac{\\vec{v}_3-\\vec{v}_1}{t_3-t_1}",
+      "actual": "\\vec{a}\\!=\\!\\frac{\\vec{v}_{3}-\\vec{v}_{1}}{t_{3}-t_{1}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F36-formula-scan",
+      "status": "wrong",
+      "expected": "\\vec{a}=\\frac{\\vec{v}_3-\\vec{v}_1}{t_3-t_1}",
+      "actual": "\\vec{a}\\mathrm{}{{=}}\\frac{{vec{v v}}_{3}\\mathrm{}{{-}}{vec{v}}_{1}}{{t}_{3}\\mathrm{}{{-}}{t t}_{1}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F37-formula-clear",
+      "status": "wrong",
+      "expected": "\\vec{F}=m_2\\vec{a}_2",
+      "actual": "\\scriptstyle{\\vec{F}}=m_{2}\\vec{a}_{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F37-formula-scan",
+      "status": "wrong",
+      "expected": "\\vec{F}=m_2\\vec{a}_2",
+      "actual": "\\stackrel{\\tri}{F}=!!!!m_{2}\\vec{a}_{2}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F38-formula-clear",
+      "status": "wrong",
+      "expected": "\\left|\\vec{AB}\\right|=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}",
+      "actual": "\\left|\\vec{A B}\\right|=\\sqrt{\\left(x_{B}-x_{A}\\right)^{2}+(y_{B}-y_{A})^{2}}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F38-formula-scan",
+      "status": "wrong",
+      "expected": "\\left|\\vec{AB}\\right|=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}",
+      "actual": "\\left|\\vec{A B}\\right|=\\sqrt{\\ x_{B}-x_{A})^{2}+(y_{B}-y_{A})^{2}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F39-formula-clear",
+      "status": "wrong",
+      "expected": "\\hat{e}_1\\cdot\\hat{e}_2=0",
+      "actual": "\\hat{e}_{1}\\cdot\\hat{e}_{2}=0",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F39-formula-scan",
+      "status": "wrong",
+      "expected": "\\hat{e}_1\\cdot\\hat{e}_2=0",
+      "actual": "\\hat{e}_{1}\\cdot\\hat{e}_{2}=0",
+      "normalized_exact": true,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F40-formula-clear",
+      "status": "wrong",
+      "expected": "\\vec{z}=(4,-3,7)",
+      "actual": "\\vec{z}=(4,\\,-\\,,3,7)",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F40-formula-scan",
+      "status": "wrong",
+      "expected": "\\vec{z}=(4,-3,7)",
+      "actual": "\\vec{z}\\,=\\,(4,\\,-3,7)",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F41-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{s\\to 4}\\frac{s^2-16}{s-4}=8",
+      "actual": "{\\underset*{s\\to4}{\\operatorname*{l i m}_{s\\to4}}}{frac s{-16}}s-8\\,8",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F41-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{s\\to 4}\\frac{s^2-16}{s-4}=8",
+      "actual": "\\underset{s\\to4}{\\operatorname*{l i m}_{s\\to4}}\\frac{s^{2}-16}{s-4}=8",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F42-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{h\\to 0}\\frac{(2+h)^3-8}{h}=12",
+      "actual": "\\operatorname*{l i m}_{h\\to0}\\!{\\underset{h\\to0}{\\overset{(2+h)^{3}\\,-\\,8}{h}}}\\!=\\!12",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F42-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{h\\to 0}\\frac{(2+h)^3-8}{h}=12",
+      "actual": "\\operatorname*{l i m}_{h\\to0}\\!{\\frac{(2+h)^{3}-8}{h}}\\!=\\!12",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F43-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{n\\to\\infty}\\frac{3n+7}{4n-2}=\\frac{3}{4}",
+      "actual": "\\operatorname*{l i m}_{n\\to\\infty}{\\textstyle{\\frac{3n+7}{4n-2}}}={\\textstyle{\\frac{3}{4}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F43-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{n\\to\\infty}\\frac{3n+7}{4n-2}=\\frac{3}{4}",
+      "actual": "\\operatorname*{l i m}_{n\\to\\infty}\\ scriptstyle{\\frac{3n+7}{4n-2}}=\\scriptstyle{\\frac{3}{4}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F44-formula-clear",
+      "status": "wrong",
+      "expected": "\\lim_{r\\to 2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "actual": "\\operatorname*{l i m}_{r\\to2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F44-formula-scan",
+      "status": "wrong",
+      "expected": "\\lim_{r\\to 2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "actual": "\\operatorname*{l i m}_{r\\to2}\\frac{\\sqrt{r+2}-2}{r-2}=\\frac{1}{4}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F45-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{1}^{3}(2x+1)\\,dx=10",
+      "actual": "\\int_{1}^{3}(2x+1)\\,d x\\!=\\!10",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F45-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{1}^{3}(2x+1)\\,dx=10",
+      "actual": "\\int_{1}^{3}(2x+1)\\,d x\\!=\\!10",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F46-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{0}^{\\pi}\\sin t\\,dt=2",
+      "actual": "\\int_{0}^{\\pi}\\!t\\,d t\\,=\\,2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F46-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{0}^{\\pi}\\sin t\\,dt=2",
+      "actual": "\\int_{0}^{\\pi}\\sin t\\,d t\\,=\\,2",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F47-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{-2}^{-1}y^2\\,dy=\\frac{7}{3}",
+      "actual": "\\int_{-2}^{-1}\\!y^{2}\\,d y\\!=\\!{\\frac{7}{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F47-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{-2}^{-1}y^2\\,dy=\\frac{7}{3}",
+      "actual": "\\int_{-2}^{-1}y^{2}\\,d y\\ {\\stackrel{?}{=}}\\ {\\frac{7}{3}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F48-formula-clear",
+      "status": "wrong",
+      "expected": "\\int_{2}^{5}\\frac{du}{u}=\\log\\frac{5}{2}",
+      "actual": "\\begin{array}{r}{\\int_{2}^{5}\\!\\!{\\frac{d u}{u}}=\\!\\log{\\frac{5}{2}}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F48-formula-scan",
+      "status": "wrong",
+      "expected": "\\int_{2}^{5}\\frac{du}{u}=\\log\\frac{5}{2}",
+      "actual": "\\int_{2}^{5}\\!\\!\\frac{d u}{u}\\!=\\!\\log\\frac{5}{2}",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F49-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{d}{dt}(4t^3-t)=12t^2-1",
+      "actual": "\\begin{array}{r}{\\frac{d}{d t}\\big4t\\big(4t^{3}-t\\big)\\,{=}\\,12t^{2}-1}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F49-formula-scan",
+      "status": "wrong",
+      "expected": "\\frac{d}{dt}(4t^3-t)=12t^2-1",
+      "actual": "\\textstyle{\\frac{d}{d t}(4t^{3}-t)\\!=\\!12t^{2}-1}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F50-formula-clear",
+      "status": "wrong",
+      "expected": "\\sum_{j=1}^{4}(3j-1)=26",
+      "actual": "\\sum_{j=1}^{4}(3j-1)\\!=\\!26",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F50-formula-scan",
+      "status": "wrong",
+      "expected": "\\sum_{j=1}^{4}(3j-1)=26",
+      "actual": "\\sum_{j=1}^{4}(3j-1)\\!=\\!26",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F51-formula-clear",
+      "status": "wrong",
+      "expected": "\\prod_{m=2}^{5}m=120",
+      "actual": "\\prod_{m=2}^{5}m\\!=\\!120",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F51-formula-scan",
+      "status": "exact",
+      "expected": "\\prod_{m=2}^{5}m=120",
+      "actual": "\\prod_{m=2}^{5}m=120",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F52-formula-clear",
+      "status": "wrong",
+      "expected": "\\log_5(125)-\\log_5(5)=2",
+      "actual": "\\log_{5}\\left(125\\right)-\\log_{5}\\left(5\\right)\\!=\\!2",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F52-formula-scan",
+      "status": "wrong",
+      "expected": "\\log_5(125)-\\log_5(5)=2",
+      "actual": "\\operatorname{l o g}_{5}\\left(125\\right)-\\operatorname{l o g}_{5}\\left(5\\right)\\mathrm{{=}}2",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F53-formula-clear",
+      "status": "wrong",
+      "expected": "g(x)=\\frac{x^2-7x+12}{x-4}",
+      "actual": "\\ (x)\\,{=}\\,{\\frac{x^{2}-7x+12}{x-4}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F53-formula-scan",
+      "status": "wrong",
+      "expected": "g(x)=\\frac{x^2-7x+12}{x-4}",
+      "actual": "\\begin{array}{r}{g(x)\\ {=}\\ frac x{}^{2}-7x+12}{--4}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F54-formula-clear",
+      "status": "wrong",
+      "expected": "(x-6)(x+3)=x^2-3x-18",
+      "actual": "(x-6)(x+3)\\,=\\,x^{2}-3x-18",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F54-formula-scan",
+      "status": "wrong",
+      "expected": "(x-6)(x+3)=x^2-3x-18",
+      "actual": "(x-6)(x+3)=,\\ x^{2}-3x-18",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F55-formula-clear",
+      "status": "wrong",
+      "expected": "\\left(x-\\frac{2}{3}\\right)^2=\\frac{25}{9}",
+      "actual": "\\left(x-{\\textstyle\\ \\frac{2}{3}}\\right)\\,^{2}={\\textstyle\\frac{25}{9}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F55-formula-scan",
+      "status": "wrong",
+      "expected": "\\left(x-\\frac{2}{3}\\right)^2=\\frac{25}{9}",
+      "actual": "\\begin array}{r}{\\big(x-\\frac{2}{3}\\big)^{2}=\\frac{25}{9}}\\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F56-formula-clear",
+      "status": "wrong",
+      "expected": "u_0^2-v_0^2=(u_0-v_0)(u_0+v_0)",
+      "actual": "u_{0}^{2}-v_{0}^{2}\\!=\\!(u_{0}-v_{0})\\ u_{0}+v_{0})",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3F56-formula-scan",
+      "status": "wrong",
+      "expected": "u_0^2-v_0^2=(u_0-v_0)(u_0+v_0)",
+      "actual": "u_{0}^{2}-v_{0}^{2}\\!=\\!(u_{0}-v_{0})(u_{0}+v_{0})",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F57-formula-clear",
+      "status": "wrong",
+      "expected": "\\left|z-7\\right|\\leq 3",
+      "actual": "|z-7|\\leq3",
+      "normalized_exact": true,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F57-formula-scan",
+      "status": "wrong",
+      "expected": "\\left|z-7\\right|\\leq 3",
+      "actual": "\\vert{z--7}\\vert\\leq3",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F58-formula-clear",
+      "status": "wrong",
+      "expected": "\\frac{2-y}{y+6}>0",
+      "actual": "\\frac\\{{2-y}}{{y+6}}>0",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F58-formula-scan",
+      "status": "exact",
+      "expected": "\\frac{2-y}{y+6}>0",
+      "actual": "\\frac{2-y}{y+6}>0",
+      "normalized_exact": true,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F59-formula-clear",
+      "status": "wrong",
+      "expected": "\\cos^2\\psi-\\sin^2\\psi=\\cos(2\\psi)",
+      "actual": "\\cos^{2}\\psi-\\sin^{2}\\psi\\!=\\!\\cos\\!(2\\psi)",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F59-formula-scan",
+      "status": "wrong",
+      "expected": "\\cos^2\\psi-\\sin^2\\psi=\\cos(2\\psi)",
+      "actual": "\\cos^{2}\\psi-\\sin^{2}\\psi\\!=\\!\\cos(2\\psi)",
+      "normalized_exact": true,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3F60-formula-clear",
+      "status": "wrong",
+      "expected": "V=\\frac{\\pi d_3^2 h_2}{4}",
+      "actual": "{V\\==}\\frac{\\pi d_{3}^{2}h_{2}}{4}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F60-formula-scan",
+      "status": "wrong",
+      "expected": "V=\\frac{\\pi d_3^2 h_2}{4}",
+      "actual": "\\ =\\frac{\\pi d_{3}^{2}h_{2}}{4}",
+      "normalized_exact": false,
+      "error_groups": [
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other",
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F61-formula-clear",
+      "status": "wrong",
+      "expected": "\\begin{cases}3u-v=4\\\\2u+v=6\\end{cases}",
+      "actual": "\\left\\{\\begin{array}{l l}{{3u-v\\!=\\!4}}\\\\ {{2u+v\\!=\\!6}}\\end{array}\\right.",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F61-formula-scan",
+      "status": "wrong",
+      "expected": "\\begin{cases}3u-v=4\\\\2u+v=6\\end{cases}",
+      "actual": "\\left\\{\\begin{matrix}{3u-v=4}\\\\ {2u+v=6}\\\\ \\end{matrix}\\right.",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F62-formula-clear",
+      "status": "wrong",
+      "expected": "\\begin{cases}p+4q=1\\\\2p-q=9\\end{cases}",
+      "actual": "\\left\\{\\begin{array}{l l}{p{p+4q\\ =-1}}\\\\ {{2p-q=9}}\\end{array}\\right.",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F62-formula-scan",
+      "status": "wrong",
+      "expected": "\\begin{cases}p+4q=1\\\\2p-q=9\\end{cases}",
+      "actual": "\\ ^{{\\ p+4q==1}}_{\\{{2p-q=9}}}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F63-formula-clear",
+      "status": "wrong",
+      "expected": "\\begin{cases}5x-2y=11\\\\x+3y=-1\\end{cases}",
+      "actual": "\\ \\!{\\,\\ x^{5x-2y\\ {1}\\ 1}}\\ {\\,x+3y\\ -1}}\\end{{,}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F63-formula-scan",
+      "status": "wrong",
+      "expected": "\\begin{cases}5x-2y=11\\\\x+3y=-1\\end{cases}",
+      "actual": "\\{^{5x-2y=11}}\\\\ {^{5x+3y=-1}}\\\\ \\end{array}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3F64-formula-clear",
+      "status": "wrong",
+      "expected": "\\begin{cases}2m+n=1\\\\4m-3n=7\\end{cases}",
+      "actual": "\\left\\{\\begin{array}{l l}{{2m+n=1}}\\\\ {{4m-3n=7}}\\end{array}\\right.",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    },
+    {
+      "id": "R3F64-formula-scan",
+      "status": "wrong",
+      "expected": "\\begin{cases}2m+n=1\\\\4m-3n=7\\end{cases}",
+      "actual": "\\ \\{{\\\\{matrixmatrix{{2m+n=1}}}}\\ }\\\\ {{{4m-3n=7}}}\\end{{{}",
+      "normalized_exact": false,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    }
+  ],
+  "expected_sha256": "6bd99d440e100ef9cd547591bfcfc788bb869b9ebdc7a238a39295baed793cb9",
+  "predictions_sha256": "b439caec3ce2db9c6b2179c77239531552923ba13b155bb77b077e1bf80c44c8"
+}

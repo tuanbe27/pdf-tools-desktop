@@ -1,0 +1,12 @@
+{
+  "tokens_timing_sha256": "efdca507179949b8d6cd4887cb088de8836122699cc5b2c939eebb2307b35f5d",
+  "predictions_sha256": "b439caec3ce2db9c6b2179c77239531552923ba13b155bb77b077e1bf80c44c8",
+  "config_commit": "b1eee475a5e5a8dd8c75ba75b369905c6773d01f",
+  "decoder_wall_s": 5.202,
+  "inference_count": 1,
+  "cases": 128,
+  "windows_peak_working_set_bytes": 663166976,
+  "preprocessor_wall_s": 2.839,
+  "windows_load_ms": 757.5491,
+  "tensors_zip_sha256": "2117c46de91f6edbaf7d8f89d37c9dcd81d4adeac01cfd40a565ad6818c34303"
+}

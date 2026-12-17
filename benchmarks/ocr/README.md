@@ -51,3 +51,5 @@ node baseline-vie.cjs "duong-dan-thu-muc-ocr" > output.json
 Chỉ cần `generate.py` khi muốn dựng lại đề. Chạy trên bản sao riêng vì nó ghi lại dữ liệu mẫu. Đã dùng ReportLab 4.4.9, Pillow 13.0.0, pypdf 6.21.4, pypdfium2 5.13.0 và DejaVu Sans 2.37. Chạy `python generate.py "duong-dan/DejaVuSans.ttf"`. Tạo lại hoặc đổi phiên bản có thể làm thay đổi ảnh: phải đo lại, không ghép kết quả cũ với mẫu mới.
 
 Đề tự soạn, không chứa hồ sơ cá nhân hay tài liệu bên ngoài. Phông [DejaVu Sans](https://dejavu-fonts.github.io/) được nhúng một phần vào PDF gốc. Thông báo bản quyền của phông lấy từ chính tệp TTF, xem `FONT-LICENSE.txt`. Không kèm tệp phông hoặc mô hình OCR.
+
+Xem [vòng 3 và các bộ dev](ROUND-3.md); [holdout khóa](holdout-r3/README.md) không được dùng để chọn tham số.

@@ -1,0 +1,800 @@
+{
+  "R3T01-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T01-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T02-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T02-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T03-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 48,
+        "end": 50,
+        "confidence": 93
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T03-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T04-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T04-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T05-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T05-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T06-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T06-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T07-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T07-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T08-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T08-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T09-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T09-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T10-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T10-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T11-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T11-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T12-text-clear": {
+    "suggestions": [
+      {
+        "start": 27,
+        "end": 29,
+        "from": "um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T12-text-scan": {
+    "suggestions": [
+      {
+        "start": 27,
+        "end": 29,
+        "from": "um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [
+      {
+        "start": 27,
+        "end": 28,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T13-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T13-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T14-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T14-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T15-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T15-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T16-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T16-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T17-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T17-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 13,
+        "end": 14,
+        "confidence": 89
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T18-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T18-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T19-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T19-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T20-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T20-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T21-text-clear": {
+    "suggestions": [
+      {
+        "start": 36,
+        "end": 38,
+        "from": "Um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [
+      {
+        "start": 36,
+        "end": 37,
+        "confidence": 91
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T21-text-scan": {
+    "suggestions": [
+      {
+        "start": 36,
+        "end": 38,
+        "from": "um",
+        "to": "µm",
+        "reason": "Có thể là micromét; đối chiếu ảnh."
+      }
+    ],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T22-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T22-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 40,
+        "end": 42,
+        "confidence": 84
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T23-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 8,
+        "end": 9,
+        "confidence": 85
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T23-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 8,
+        "end": 9,
+        "confidence": 90
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T24-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T24-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 13,
+        "end": 14,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T25-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T25-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T26-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T26-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T27-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T27-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T28-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T28-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T29-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T29-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T30-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 31,
+        "end": 32,
+        "confidence": 90
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T30-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 31,
+        "end": 32,
+        "confidence": 94
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T31-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T31-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T32-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T32-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T33-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T33-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T34-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T34-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T35-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 24,
+        "end": 25,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T35-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 24,
+        "end": 25,
+        "confidence": 90
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T36-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 34,
+        "end": 35,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T36-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T37-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T37-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T38-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T38-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T39-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T39-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T40-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T40-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T41-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T41-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T42-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T42-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T43-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T43-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T44-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T44-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T45-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T45-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T46-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T46-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T47-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T47-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T48-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T48-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T49-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T49-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T50-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T50-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T51-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 35,
+        "end": 36,
+        "confidence": 92
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T51-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 35,
+        "end": 36,
+        "confidence": 94
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T52-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T52-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T53-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T53-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T54-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 13,
+        "end": 14,
+        "confidence": 91
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T54-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 13,
+        "end": 14,
+        "confidence": 93
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T55-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T55-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T56-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T56-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 39,
+        "end": 40,
+        "confidence": 91
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T57-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T57-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T58-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T58-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T59-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T59-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T60-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T60-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T61-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 39,
+        "end": 40,
+        "confidence": 90
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T61-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T62-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T62-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T63-text-clear": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 49,
+        "end": 50,
+        "confidence": 85
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T63-text-scan": {
+    "suggestions": [],
+    "weak": [
+      {
+        "start": 49,
+        "end": 50,
+        "confidence": 94
+      }
+    ],
+    "manualReviewHint": null
+  },
+  "R3T64-text-clear": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  },
+  "R3T64-text-scan": {
+    "suggestions": [],
+    "weak": [],
+    "manualReviewHint": null
+  }
+}

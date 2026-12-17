@@ -1,0 +1,1582 @@
+{
+  "version": "gon-ocr-2",
+  "scope": "text",
+  "groups": {
+    "text/clear": {
+      "n": 64,
+      "exact": 39,
+      "wrong": 25,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 13,
+        "superscript_subscript": 9,
+        "unit": 6,
+        "decimal": 0,
+        "whitespace": 1,
+        "vietnamese_diacritics": 0,
+        "other": 4
+      },
+      "normalized_error_groups": {
+        "greek": 13,
+        "superscript_subscript": 9,
+        "unit": 6,
+        "decimal": 0,
+        "whitespace": 1,
+        "vietnamese_diacritics": 0,
+        "other": 4
+      },
+      "edits": 30,
+      "chars": 3091,
+      "exact_pct": 60.9375,
+      "exact_wilson95_pct": [
+        48.6919,
+        71.9444
+      ],
+      "cer_pct": 0.9706
+    },
+    "text/scan": {
+      "n": 64,
+      "exact": 40,
+      "wrong": 24,
+      "empty": 0,
+      "missing": 0,
+      "error_groups": {
+        "greek": 13,
+        "superscript_subscript": 9,
+        "unit": 5,
+        "decimal": 0,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 4
+      },
+      "normalized_error_groups": {
+        "greek": 13,
+        "superscript_subscript": 9,
+        "unit": 5,
+        "decimal": 0,
+        "whitespace": 0,
+        "vietnamese_diacritics": 0,
+        "other": 4
+      },
+      "edits": 30,
+      "chars": 3091,
+      "exact_pct": 62.5,
+      "exact_wilson95_pct": [
+        50.2504,
+        73.334
+      ],
+      "cer_pct": 0.9706
+    }
+  },
+  "cases": [
+    {
+      "id": "R3T01-text-clear",
+      "status": "exact",
+      "expected": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.",
+      "actual": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T01-text-scan",
+      "status": "exact",
+      "expected": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.",
+      "actual": "Dòng điện qua cuộn dây đạt 0,48 A khi khóa đóng.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T02-text-clear",
+      "status": "exact",
+      "expected": "Biên độ góc ban đầu của con lắc là 12°.",
+      "actual": "Biên độ góc ban đầu của con lắc là 12°.\n",
+      "edits": 0,
+      "chars": 39,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T02-text-scan",
+      "status": "exact",
+      "expected": "Biên độ góc ban đầu của con lắc là 12°.",
+      "actual": "Biên độ góc ban đầu của con lắc là 12°.\n",
+      "edits": 0,
+      "chars": 39,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T03-text-clear",
+      "status": "wrong",
+      "expected": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 kJ.",
+      "actual": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 KJ.\n",
+      "edits": 1,
+      "chars": 51,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3T03-text-scan",
+      "status": "exact",
+      "expected": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 kJ.",
+      "actual": "Nhiệt lượng truyền vào nước trong 18 s bằng 2,7 kJ.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T04-text-clear",
+      "status": "exact",
+      "expected": "Hai vật có cùng thể tích nhưng mật độ khác nhau.",
+      "actual": "Hai vật có cùng thể tích nhưng mật độ khác nhau.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T04-text-scan",
+      "status": "exact",
+      "expected": "Hai vật có cùng thể tích nhưng mật độ khác nhau.",
+      "actual": "Hai vật có cùng thể tích nhưng mật độ khác nhau.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T05-text-clear",
+      "status": "exact",
+      "expected": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.",
+      "actual": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.\n",
+      "edits": 0,
+      "chars": 42,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T05-text-scan",
+      "status": "exact",
+      "expected": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.",
+      "actual": "Vạch chia nhỏ nhất của ống đong là 0,2 mL.\n",
+      "edits": 0,
+      "chars": 42,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T06-text-clear",
+      "status": "exact",
+      "expected": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.",
+      "actual": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T06-text-scan",
+      "status": "exact",
+      "expected": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.",
+      "actual": "Đồ thị mới cắt trục tung tại điểm có tung độ âm.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T07-text-clear",
+      "status": "exact",
+      "expected": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.",
+      "actual": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T07-text-scan",
+      "status": "exact",
+      "expected": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.",
+      "actual": "Đo chiều dài sợi chỉ bằng thước có chia đến milimét.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T08-text-clear",
+      "status": "exact",
+      "expected": "Số đo lần thứ ba chênh với trung bình không quá 0,06.",
+      "actual": "Số đo lần thứ ba chênh với trung bình không quá 0,06.\n",
+      "edits": 0,
+      "chars": 53,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T08-text-scan",
+      "status": "exact",
+      "expected": "Số đo lần thứ ba chênh với trung bình không quá 0,06.",
+      "actual": "Số đo lần thứ ba chênh với trung bình không quá 0,06.\n",
+      "edits": 0,
+      "chars": 53,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T09-text-clear",
+      "status": "exact",
+      "expected": "Chọn góc tới 37° và đo góc phản xạ tương ứng.",
+      "actual": "Chọn góc tới 37° và đo góc phản xạ tương ứng.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T09-text-scan",
+      "status": "exact",
+      "expected": "Chọn góc tới 37° và đo góc phản xạ tương ứng.",
+      "actual": "Chọn góc tới 37° và đo góc phản xạ tương ứng.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T10-text-clear",
+      "status": "wrong",
+      "expected": "Điện trở của dây đồng tăng thêm 1,25 Ω sau khi nung.",
+      "actual": "Điện trở của dây đồng tăng thêm 1,25 9 sau khi nung.\n",
+      "edits": 1,
+      "chars": 52,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T10-text-scan",
+      "status": "wrong",
+      "expected": "Điện trở của dây đồng tăng thêm 1,25 Ω sau khi nung.",
+      "actual": "Điện trở của dây đồng tăng thêm 1,25 9 sau khi nung.\n",
+      "edits": 1,
+      "chars": 52,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T11-text-clear",
+      "status": "wrong",
+      "expected": "Dùng thang 8 kΩ để đo hai điện trở mắc nối tiếp.",
+      "actual": "Dùng thang 8 k9 để đo hai điện trở mắc nối tiếp.\n",
+      "edits": 1,
+      "chars": 48,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T11-text-scan",
+      "status": "wrong",
+      "expected": "Dùng thang 8 kΩ để đo hai điện trở mắc nối tiếp.",
+      "actual": "Dùng thang 8 k9 để đo hai điện trở mắc nối tiếp.\n",
+      "edits": 1,
+      "chars": 48,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T12-text-clear",
+      "status": "exact",
+      "expected": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.",
+      "actual": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.\n",
+      "edits": 0,
+      "chars": 46,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T12-text-scan",
+      "status": "exact",
+      "expected": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.",
+      "actual": "Bề dày lá kim loại là 18,4 µm tại vị trí giữa.\n",
+      "edits": 0,
+      "chars": 46,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T13-text-clear",
+      "status": "exact",
+      "expected": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.",
+      "actual": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T13-text-scan",
+      "status": "exact",
+      "expected": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.",
+      "actual": "Nước trong nhiệt kế giảm từ 42,6 °C xuống 39,1 °C.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T14-text-clear",
+      "status": "wrong",
+      "expected": "Tấm mẫu có nhiệt dung riêng 530 J/(kg·K).",
+      "actual": "Tấm mẫu có nhiệt dung riêng 530 J/(kg-K).\n",
+      "edits": 1,
+      "chars": 41,
+      "error_groups": [
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T14-text-scan",
+      "status": "wrong",
+      "expected": "Tấm mẫu có nhiệt dung riêng 530 J/(kg·K).",
+      "actual": "Tấm mẫu có nhiệt dung riêng 530 J/(kg:K).\n",
+      "edits": 1,
+      "chars": 41,
+      "error_groups": [
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T15-text-clear",
+      "status": "wrong",
+      "expected": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s².",
+      "actual": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s?.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T15-text-scan",
+      "status": "wrong",
+      "expected": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s².",
+      "actual": "Vật bắt đầu chuyển động với gia tốc 1,8 m/s?.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T16-text-clear",
+      "status": "wrong",
+      "expected": "Điểm x₁ có hoành độ −1,75 trên đồ thị đã vẽ.",
+      "actual": "Điểm x: có hoành độ -1,75 trên đồ thị đã vẽ.\n",
+      "edits": 2,
+      "chars": 44,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T16-text-scan",
+      "status": "wrong",
+      "expected": "Điểm x₁ có hoành độ −1,75 trên đồ thị đã vẽ.",
+      "actual": "Điểm x: có hoành độ -1,75 trên đồ thị đã vẽ.\n",
+      "edits": 2,
+      "chars": 44,
+      "error_groups": [
+        "other",
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "other",
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T17-text-clear",
+      "status": "wrong",
+      "expected": "Các giá trị x₂ và x₃ cách nhau 0,45 đơn vị.",
+      "actual": "Các giá trị x2 và xs cách nhau 0,45 đơn vị.\n",
+      "edits": 2,
+      "chars": 43,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T17-text-scan",
+      "status": "wrong",
+      "expected": "Các giá trị x₂ và x₃ cách nhau 0,45 đơn vị.",
+      "actual": "Các giá trị x2 và xs cách nhau 0,45 đơn vị.\n",
+      "edits": 2,
+      "chars": 43,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T18-text-clear",
+      "status": "wrong",
+      "expected": "Khi Δt tăng gấp đôi, hãy giữ vận tốc ban đầu.",
+      "actual": "Khi At tăng gấp đôi, hãy giữ vận tốc ban đầu.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T18-text-scan",
+      "status": "wrong",
+      "expected": "Khi Δt tăng gấp đôi, hãy giữ vận tốc ban đầu.",
+      "actual": "Khi At tăng gấp đôi, hãy giữ vận tốc ban đầu.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T19-text-clear",
+      "status": "wrong",
+      "expected": "Tính ΔT sau khi đổ 0,4 L nước vào bình cách nhiệt.",
+      "actual": "Tính AT sau khi đổ 0,4 L nước vào bình cách nhiệt.\n",
+      "edits": 1,
+      "chars": 50,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T19-text-scan",
+      "status": "wrong",
+      "expected": "Tính ΔT sau khi đổ 0,4 L nước vào bình cách nhiệt.",
+      "actual": "Tính AT sau khi đổ 0,4 L nước vào bình cách nhiệt.\n",
+      "edits": 1,
+      "chars": 50,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T20-text-clear",
+      "status": "wrong",
+      "expected": "Ký hiệu ρ là khối lượng riêng của dung dịch.",
+      "actual": "Ký hiệu p là khối lượng riêng của dung dịch.\n",
+      "edits": 1,
+      "chars": 44,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T20-text-scan",
+      "status": "wrong",
+      "expected": "Ký hiệu ρ là khối lượng riêng của dung dịch.",
+      "actual": "Ký hiệu p là khối lượng riêng của dung dịch.\n",
+      "edits": 1,
+      "chars": 44,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T21-text-clear",
+      "status": "wrong",
+      "expected": "Điều chỉnh bước sóng λ cho gần 0,64 µm.",
+      "actual": "Điều chỉnh bước sóng À cho gần 0,64 µm.\n",
+      "edits": 1,
+      "chars": 39,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T21-text-scan",
+      "status": "wrong",
+      "expected": "Điều chỉnh bước sóng λ cho gần 0,64 µm.",
+      "actual": "Điều chỉnh bước sóng À cho gần 0,64 µm.\n",
+      "edits": 1,
+      "chars": 39,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T22-text-clear",
+      "status": "wrong",
+      "expected": "Với chu kì đã biết, hãy tính tần số góc ω.",
+      "actual": "Với chu kì đã biết, hãy tính tần số góc g.\n",
+      "edits": 1,
+      "chars": 42,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T22-text-scan",
+      "status": "wrong",
+      "expected": "Với chu kì đã biết, hãy tính tần số góc ω.",
+      "actual": "Với chu kì đã biết, hãy tính tần số góc do).\n",
+      "edits": 3,
+      "chars": 42,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "R3T23-text-clear",
+      "status": "wrong",
+      "expected": "Hãy lấy π bằng 3,1416 trong phép tính chu vi.",
+      "actual": "Hãy lấy Tt bằng 3,1416 trong phép tính chu vi.\n",
+      "edits": 2,
+      "chars": 45,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "R3T23-text-scan",
+      "status": "wrong",
+      "expected": "Hãy lấy π bằng 3,1416 trong phép tính chu vi.",
+      "actual": "Hãy lấy tt bằng 3,1416 trong phép tính chu vi.\n",
+      "edits": 2,
+      "chars": 45,
+      "error_groups": [
+        "greek",
+        "other"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "other"
+      ]
+    },
+    {
+      "id": "R3T24-text-clear",
+      "status": "wrong",
+      "expected": "Góc lệch pha φ đổi dấu khi hoán đổi hai tín hiệu.",
+      "actual": "Góc lệch pha œ đổi dấu khi hoán đổi hai tín hiệu.\n",
+      "edits": 1,
+      "chars": 49,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T24-text-scan",
+      "status": "wrong",
+      "expected": "Góc lệch pha φ đổi dấu khi hoán đổi hai tín hiệu.",
+      "actual": "Góc lệch pha ø đổi dấu khi hoán đổi hai tín hiệu.\n",
+      "edits": 1,
+      "chars": 49,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T25-text-clear",
+      "status": "wrong",
+      "expected": "Chọn giá trị β thỏa mãn cả hai điều kiện.",
+      "actual": "Chọn giá trị B thỏa mãn cả hai điều kiện.\n",
+      "edits": 1,
+      "chars": 41,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T25-text-scan",
+      "status": "wrong",
+      "expected": "Chọn giá trị β thỏa mãn cả hai điều kiện.",
+      "actual": "Chọn giá trị B thỏa mãn cả hai điều kiện.\n",
+      "edits": 1,
+      "chars": 41,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T26-text-clear",
+      "status": "exact",
+      "expected": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.",
+      "actual": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.\n",
+      "edits": 0,
+      "chars": 64,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T26-text-scan",
+      "status": "exact",
+      "expected": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.",
+      "actual": "Tìm số nguyên gần căn bậc hai của 51 nhất mà không cần máy tính.\n",
+      "edits": 0,
+      "chars": 64,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T27-text-clear",
+      "status": "exact",
+      "expected": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?",
+      "actual": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T27-text-scan",
+      "status": "exact",
+      "expected": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?",
+      "actual": "Khi chiều cao tăng 4,8 cm, thể tích tăng bao nhiêu?\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T28-text-clear",
+      "status": "exact",
+      "expected": "Xác định hướng của vectơ từ A đến trung điểm BC.",
+      "actual": "Xác định hướng của vectơ từ A đến trung điểm BC.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T28-text-scan",
+      "status": "exact",
+      "expected": "Xác định hướng của vectơ từ A đến trung điểm BC.",
+      "actual": "Xác định hướng của vectơ từ A đến trung điểm BC.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T29-text-clear",
+      "status": "exact",
+      "expected": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.",
+      "actual": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T29-text-scan",
+      "status": "exact",
+      "expected": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.",
+      "actual": "Gốc tọa độ đặt tại chân dốc, chiều dương hướng lên.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T30-text-clear",
+      "status": "wrong",
+      "expected": "Hãy kiểm tra đáp số có đơn vị N·m hay không.",
+      "actual": "Hãy kiểm tra đáp số có đơn vị N:m hay không.\n",
+      "edits": 1,
+      "chars": 44,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3T30-text-scan",
+      "status": "wrong",
+      "expected": "Hãy kiểm tra đáp số có đơn vị N·m hay không.",
+      "actual": "Hãy kiểm tra đáp số có đơn vị N-m hay không.\n",
+      "edits": 1,
+      "chars": 44,
+      "error_groups": [
+        "other"
+      ],
+      "normalized_error_groups": [
+        "other"
+      ]
+    },
+    {
+      "id": "R3T31-text-clear",
+      "status": "exact",
+      "expected": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?",
+      "actual": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?\n",
+      "edits": 0,
+      "chars": 54,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T31-text-scan",
+      "status": "exact",
+      "expected": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?",
+      "actual": "Khoảng thời gian 2,35 phút được đổi ra bao nhiêu giây?\n",
+      "edits": 0,
+      "chars": 54,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T32-text-clear",
+      "status": "exact",
+      "expected": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.",
+      "actual": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T32-text-scan",
+      "status": "exact",
+      "expected": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.",
+      "actual": "Cân đọc 0,095 kg khi vật treo hoàn toàn trong nước.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T33-text-clear",
+      "status": "exact",
+      "expected": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.",
+      "actual": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.\n",
+      "edits": 0,
+      "chars": 47,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T33-text-scan",
+      "status": "exact",
+      "expected": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.",
+      "actual": "Nhiệt độ môi trường là 24,8 °C vào lúc bắt đầu.\n",
+      "edits": 0,
+      "chars": 47,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T34-text-clear",
+      "status": "exact",
+      "expected": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.",
+      "actual": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T34-text-scan",
+      "status": "exact",
+      "expected": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.",
+      "actual": "Bán kính ngoài và bán kính trong lệch nhau 3,2 mm.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T35-text-clear",
+      "status": "wrong",
+      "expected": "Dây có tiết diện 0,62 mm² và chiều dài 1,4 m.",
+      "actual": "Dây có tiết diện 0,62 mm? và chiều dài 1,4m.\n",
+      "edits": 2,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript",
+        "whitespace"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript",
+        "whitespace"
+      ]
+    },
+    {
+      "id": "R3T35-text-scan",
+      "status": "wrong",
+      "expected": "Dây có tiết diện 0,62 mm² và chiều dài 1,4 m.",
+      "actual": "Dây có tiết diện 0,62 mm? và chiều dài 1,4 m.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T36-text-clear",
+      "status": "wrong",
+      "expected": "Thể tích của khối hộp chênh 0,75 cm³ giữa hai lần đo.",
+      "actual": "Thể tích của khối hộp chênh 0,75 cm giữa hai lần đo.\n",
+      "edits": 1,
+      "chars": 53,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T36-text-scan",
+      "status": "wrong",
+      "expected": "Thể tích của khối hộp chênh 0,75 cm³ giữa hai lần đo.",
+      "actual": "Thể tích của khối hộp chênh 0,75 cm? giữa hai lần đo.\n",
+      "edits": 1,
+      "chars": 53,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T37-text-clear",
+      "status": "exact",
+      "expected": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.",
+      "actual": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.\n",
+      "edits": 0,
+      "chars": 49,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T37-text-scan",
+      "status": "exact",
+      "expected": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.",
+      "actual": "Từ hóa thanh sắt trong 0,8 s trước khi ngắt điện.\n",
+      "edits": 0,
+      "chars": 49,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T38-text-clear",
+      "status": "exact",
+      "expected": "Bình kín giữ áp suất ở mức 98,7 kPa.",
+      "actual": "Bình kín giữ áp suất ở mức 98,7 kPa.\n",
+      "edits": 0,
+      "chars": 36,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T38-text-scan",
+      "status": "exact",
+      "expected": "Bình kín giữ áp suất ở mức 98,7 kPa.",
+      "actual": "Bình kín giữ áp suất ở mức 98,7 kPa.\n",
+      "edits": 0,
+      "chars": 36,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T39-text-clear",
+      "status": "exact",
+      "expected": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.",
+      "actual": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.\n",
+      "edits": 0,
+      "chars": 47,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T39-text-scan",
+      "status": "exact",
+      "expected": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.",
+      "actual": "Đặt quả cầu cách gương 16,5 cm và quan sát ảnh.\n",
+      "edits": 0,
+      "chars": 47,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T40-text-clear",
+      "status": "exact",
+      "expected": "Nêu một cách ước lượng sai số cho phép đo này.",
+      "actual": "Nêu một cách ước lượng sai số cho phép đo này.\n",
+      "edits": 0,
+      "chars": 46,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T40-text-scan",
+      "status": "exact",
+      "expected": "Nêu một cách ước lượng sai số cho phép đo này.",
+      "actual": "Nêu một cách ước lượng sai số cho phép đo này.\n",
+      "edits": 0,
+      "chars": 46,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T41-text-clear",
+      "status": "wrong",
+      "expected": "Vẽ tiếp tuyến tại điểm u₀ rồi so sánh độ dốc.",
+      "actual": "Vẽ tiếp tuyến tại điểm uo rồi so sánh độ dốc.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T41-text-scan",
+      "status": "wrong",
+      "expected": "Vẽ tiếp tuyến tại điểm u₀ rồi so sánh độ dốc.",
+      "actual": "Vẽ tiếp tuyến tại điểm uo rồi so sánh độ dốc.\n",
+      "edits": 1,
+      "chars": 45,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T42-text-clear",
+      "status": "exact",
+      "expected": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.",
+      "actual": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T42-text-scan",
+      "status": "exact",
+      "expected": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.",
+      "actual": "Tìm tỉ số của hai cạnh ngắn nhất trong tam giác.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T43-text-clear",
+      "status": "exact",
+      "expected": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.",
+      "actual": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.\n",
+      "edits": 0,
+      "chars": 57,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T43-text-scan",
+      "status": "exact",
+      "expected": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.",
+      "actual": "Trình bày một cách khác để chứng minh ba điểm thẳng hàng.\n",
+      "edits": 0,
+      "chars": 57,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T44-text-clear",
+      "status": "exact",
+      "expected": "Tách hệ phương trình thành hai phương trình dễ thế.",
+      "actual": "Tách hệ phương trình thành hai phương trình dễ thế.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T44-text-scan",
+      "status": "exact",
+      "expected": "Tách hệ phương trình thành hai phương trình dễ thế.",
+      "actual": "Tách hệ phương trình thành hai phương trình dễ thế.\n",
+      "edits": 0,
+      "chars": 51,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T45-text-clear",
+      "status": "exact",
+      "expected": "So sánh tích hai nghiệm với hệ số tự do của đa thức.",
+      "actual": "So sánh tích hai nghiệm với hệ số tự do của đa thức.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T45-text-scan",
+      "status": "exact",
+      "expected": "So sánh tích hai nghiệm với hệ số tự do của đa thức.",
+      "actual": "So sánh tích hai nghiệm với hệ số tự do của đa thức.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T46-text-clear",
+      "status": "exact",
+      "expected": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.",
+      "actual": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.\n",
+      "edits": 0,
+      "chars": 57,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T46-text-scan",
+      "status": "exact",
+      "expected": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.",
+      "actual": "Nhân cả hai vế với số âm và kiểm tra chiều bất đẳng thức.\n",
+      "edits": 0,
+      "chars": 57,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T47-text-clear",
+      "status": "exact",
+      "expected": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.",
+      "actual": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T47-text-scan",
+      "status": "exact",
+      "expected": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.",
+      "actual": "Chia đoạn từ 0,7 đến 2,1 thành bốn phần bằng nhau.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T48-text-clear",
+      "status": "exact",
+      "expected": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.",
+      "actual": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.\n",
+      "edits": 0,
+      "chars": 59,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T48-text-scan",
+      "status": "exact",
+      "expected": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.",
+      "actual": "Trong mặt phẳng, vectơ pháp tuyến vuông góc với tiếp tuyến.\n",
+      "edits": 0,
+      "chars": 59,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T49-text-clear",
+      "status": "exact",
+      "expected": "Đưa phân số về mẫu dương rồi mới cộng hai số.",
+      "actual": "Đưa phân số về mẫu dương rồi mới cộng hai số.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T49-text-scan",
+      "status": "exact",
+      "expected": "Đưa phân số về mẫu dương rồi mới cộng hai số.",
+      "actual": "Đưa phân số về mẫu dương rồi mới cộng hai số.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T50-text-clear",
+      "status": "exact",
+      "expected": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.",
+      "actual": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.\n",
+      "edits": 0,
+      "chars": 62,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T50-text-scan",
+      "status": "exact",
+      "expected": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.",
+      "actual": "Đường thẳng qua trung điểm không nhất thiết song song với đáy.\n",
+      "edits": 0,
+      "chars": 62,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T51-text-clear",
+      "status": "wrong",
+      "expected": "Biểu diễn biên độ A₀ theo biên độ A₁ đã đo.",
+      "actual": "Biểu diễn biên độ Ao theo biên độ Ai đã đo.\n",
+      "edits": 2,
+      "chars": 43,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T51-text-scan",
+      "status": "wrong",
+      "expected": "Biểu diễn biên độ A₀ theo biên độ A₁ đã đo.",
+      "actual": "Biểu diễn biên độ Ao theo biên độ A: đã đo.\n",
+      "edits": 2,
+      "chars": 43,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T52-text-clear",
+      "status": "exact",
+      "expected": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.",
+      "actual": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.\n",
+      "edits": 0,
+      "chars": 44,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T52-text-scan",
+      "status": "exact",
+      "expected": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.",
+      "actual": "Hai tín hiệu lệch nhau 0,15 ms ở vạch chuẩn.\n",
+      "edits": 0,
+      "chars": 44,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T53-text-clear",
+      "status": "exact",
+      "expected": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.",
+      "actual": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.\n",
+      "edits": 0,
+      "chars": 53,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T53-text-scan",
+      "status": "exact",
+      "expected": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.",
+      "actual": "Đèn tiêu thụ công suất 7,8 W trong thời gian ổn định.\n",
+      "edits": 0,
+      "chars": 53,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T54-text-clear",
+      "status": "wrong",
+      "expected": "Hệ số ma sát µ ghi ở góc phải của bảng đo.",
+      "actual": "Hệ số ma sát u ghi ở góc phải của bảng đo.\n",
+      "edits": 1,
+      "chars": 42,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T54-text-scan",
+      "status": "wrong",
+      "expected": "Hệ số ma sát µ ghi ở góc phải của bảng đo.",
+      "actual": "Hệ số ma sát u ghi ở góc phải của bảng đo.\n",
+      "edits": 1,
+      "chars": 42,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T55-text-clear",
+      "status": "exact",
+      "expected": "Viết 0,0035 km thành mét rồi tính diện tích.",
+      "actual": "Viết 0,0035 km thành mét rồi tính diện tích.\n",
+      "edits": 0,
+      "chars": 44,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T55-text-scan",
+      "status": "exact",
+      "expected": "Viết 0,0035 km thành mét rồi tính diện tích.",
+      "actual": "Viết 0,0035 km thành mét rồi tính diện tích.\n",
+      "edits": 0,
+      "chars": 44,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T56-text-clear",
+      "status": "wrong",
+      "expected": "Nút điều chỉnh tăng dòng điện thêm 250 µA mỗi nấc.",
+      "actual": "Nút điều chỉnh tăng dòng điện thêm 250 uA mỗi nấc.\n",
+      "edits": 1,
+      "chars": 50,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T56-text-scan",
+      "status": "wrong",
+      "expected": "Nút điều chỉnh tăng dòng điện thêm 250 µA mỗi nấc.",
+      "actual": "Nút điều chỉnh tăng dòng điện thêm 250 nA mỗi nấc.\n",
+      "edits": 1,
+      "chars": 50,
+      "error_groups": [
+        "greek"
+      ],
+      "normalized_error_groups": [
+        "greek"
+      ]
+    },
+    {
+      "id": "R3T57-text-clear",
+      "status": "exact",
+      "expected": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.",
+      "actual": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T57-text-scan",
+      "status": "exact",
+      "expected": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.",
+      "actual": "Mô tả sự biến thiên của tốc độ khi lực kéo giảm.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T58-text-clear",
+      "status": "exact",
+      "expected": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.",
+      "actual": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T58-text-scan",
+      "status": "exact",
+      "expected": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.",
+      "actual": "Đánh dấu đoạn ứng với 6,05 m/s trên trục dọc.\n",
+      "edits": 0,
+      "chars": 45,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T59-text-clear",
+      "status": "wrong",
+      "expected": "Khối lượng riêng 1,12 g/cm³ được ghi cho dung dịch B.",
+      "actual": "Khối lượng riêng 1,12 g/cm$ được ghi cho dung dịch B.\n",
+      "edits": 1,
+      "chars": 53,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T59-text-scan",
+      "status": "wrong",
+      "expected": "Khối lượng riêng 1,12 g/cm³ được ghi cho dung dịch B.",
+      "actual": "Khối lượng riêng 1,12 g/cm° được ghi cho dung dịch B.\n",
+      "edits": 1,
+      "chars": 53,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T60-text-clear",
+      "status": "exact",
+      "expected": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.",
+      "actual": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T60-text-scan",
+      "status": "exact",
+      "expected": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.",
+      "actual": "Chu kì dao động được đo giữa hai đỉnh liên tiếp.\n",
+      "edits": 0,
+      "chars": 48,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T61-text-clear",
+      "status": "wrong",
+      "expected": "Hiệu điện thế đo ở hai đầu điện trở 2 kΩ cần đổi sang V.",
+      "actual": "Hiệu điện thế đo ở hai đầu điện trở 2 k9 cần đổi sang V.\n",
+      "edits": 1,
+      "chars": 56,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T61-text-scan",
+      "status": "wrong",
+      "expected": "Hiệu điện thế đo ở hai đầu điện trở 2 kΩ cần đổi sang V.",
+      "actual": "Hiệu điện thế đo ở hai đầu điện trở 2 kO cần đổi sang V.\n",
+      "edits": 1,
+      "chars": 56,
+      "error_groups": [
+        "greek",
+        "unit"
+      ],
+      "normalized_error_groups": [
+        "greek",
+        "unit"
+      ]
+    },
+    {
+      "id": "R3T62-text-clear",
+      "status": "exact",
+      "expected": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.",
+      "actual": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T62-text-scan",
+      "status": "exact",
+      "expected": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.",
+      "actual": "Một bước tịnh tiến gồm 0,9 cm ngang và 1,6 cm dọc.\n",
+      "edits": 0,
+      "chars": 50,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T63-text-clear",
+      "status": "wrong",
+      "expected": "Quan sát hướng chuyển động ngay trước thời điểm t₂.",
+      "actual": "Quan sát hướng chuyển động ngay trước thời điểm ts.\n",
+      "edits": 1,
+      "chars": 51,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T63-text-scan",
+      "status": "wrong",
+      "expected": "Quan sát hướng chuyển động ngay trước thời điểm t₂.",
+      "actual": "Quan sát hướng chuyển động ngay trước thời điểm ts.\n",
+      "edits": 1,
+      "chars": 51,
+      "error_groups": [
+        "superscript_subscript"
+      ],
+      "normalized_error_groups": [
+        "superscript_subscript"
+      ]
+    },
+    {
+      "id": "R3T64-text-clear",
+      "status": "exact",
+      "expected": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.",
+      "actual": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    },
+    {
+      "id": "R3T64-text-scan",
+      "status": "exact",
+      "expected": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.",
+      "actual": "Xếp ba kết quả đo độ dài theo thứ tự từ nhỏ đến lớn.\n",
+      "edits": 0,
+      "chars": 52,
+      "error_groups": [],
+      "normalized_error_groups": []
+    }
+  ],
+  "expected_sha256": "6bd99d440e100ef9cd547591bfcfc788bb869b9ebdc7a238a39295baed793cb9",
+  "predictions_sha256": "831debdd83b7cdec9af9b452cd79748a30f706b09990b63aabe38f8000dcba25"
+}
