@@ -224,6 +224,12 @@ fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
     assign_ids(page.page,&mut merged);
     (source,reason,merged)
 }
+fn region_glyphs(p:&Page,b:Rect)->Vec<&pdf_text::Glyph>{
+    p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs).filter(|g|{
+        let r=g.bbox_pt;let x=(r[0]+r[2])*0.5;let y=midpoint_y(r);
+        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&!g.text.trim().is_empty()
+    }).collect()
+}
 fn assign_ids(page:u32,regions:&mut [Region]){
     for (i,r) in regions.iter_mut().enumerate(){r.id=format!("p{page:04}-{}-{:04}",r.kind,i+1);}
 }
@@ -275,7 +281,7 @@ fn own_peak()->Option<usize>{
     let mut data=PROCESS_MEMORY_COUNTERS{cb:n,..Default::default()};
     unsafe {GetProcessMemoryInfo(GetCurrentProcess(),&mut data,n).ok().map(|_|data.PeakWorkingSetSize)}
 }
-pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
+pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
     use std::os::windows::fs::OpenOptionsExt;
     let start=Instant::now();
     // Permit additional readers (including WinRT), not writers or replacement while the review is built.
@@ -414,7 +420,23 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         let mut entry=pdf_text::page_structure(page);
         entry["source"]=json!(source);
         entry["routing_reason"]=json!(reason);
-        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|r.json()).collect::<Vec<_>>());
+        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|{
+            let mut row=r.json();
+            if formula_check && r.kind=="formula"{
+                if let Some(encoded)=r.image.as_deref().and_then(|s|s.strip_prefix("crops/")).and_then(|s|s.strip_suffix(".png"))
+                    .and_then(|key|image_data.get(key)){
+                    if let Ok(bytes)=STANDARD.decode(encoded){
+                        row["crop_sha256"]=json!(format!("{:x}",Sha256::digest(bytes)));
+                    }
+                }
+                let glyphs=region_glyphs(page,r.bbox_pt);
+                if !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
+                    && glyphs.iter().all(|g|valid(g.route)){
+                    row["formula_layer"]=json!(glyphs.iter().map(|g|g.text.as_str()).collect::<String>());
+                }
+            }
+            row
+        }).collect::<Vec<_>>());
         result.push(entry);
         let raster=page_raster_ms.iter().find(|v|v["page"].as_u64()==Some(u64::from(page.page)))
             .and_then(|v|v["raster_and_crop_ms"].as_f64()).unwrap_or(0.);
@@ -430,8 +452,13 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({
         "schema":2,"units":"pt-top-left","source_sha256":sha,"render_dpi":pdf_raster::DPI,"pages":result
     }))?)?;
-    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":reviews,
-        "pdfTextReview":true,"pdfSourceNote":pdf_text::review_note(&pages),"rasterImages":image_data}))?;
+    let mut review=json!({"demo":false,"rows":reviews,
+        "pdfTextReview":true,"pdfSourceNote":pdf_text::review_note(&pages),"rasterImages":image_data});
+    if formula_check{
+        review["source_sha256"]=json!(sha);
+        put(&out.join("formula-review-data.json"),&serde_json::to_vec(&review)?)?;
+    }
+    crate::write_review_page(&out.join("review.html"),review)?;
     put(&out.join("route-timing.json"),&serde_json::to_vec_pretty(&json!({
         "extract_ms":extract_ms,"raster_ms":render_ms,"ocr_wall_ms":ocr_wall_ms,
         "elapsed_ms":ms(start),"formula_candidates":formula_count,"ocr_requests":ocr_count,

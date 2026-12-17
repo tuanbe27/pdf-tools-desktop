@@ -207,13 +207,16 @@ pub(crate) fn worker(model:&OsStr,input:&Path,out:&Path)->Result<()>{
     let init_ms=ms(init.elapsed());
     let mut predictions=BTreeMap::new();
     let mut tokens=BTreeMap::new();
+    let mut crop_hashes=BTreeMap::new();
     let mut samples=Vec::new();
     let mut limit=(peak()?>MAX_PEAK).then_some("RAM đỉnh vượt 1,6 GiB khi nạp mô hình.");
     for (id,png) in images{
         if limit.is_some(){break;}
         let start=Instant::now();
         let _png=locked(&png,false)?;
-        let pixels=formula_codec::prepare_png(&crate::read_bounded(&png, crate::MAX_PNG)?)?;
+        let bytes=crate::read_bounded(&png,crate::MAX_PNG)?;
+        let hash=format!("{:x}",Sha256::digest(&bytes));
+        let pixels=formula_codec::prepare_png(&bytes)?;
         if pixels.len()!=384*384 || pixels.iter().any(|x|!x.is_finite()){
             return Err("Tensor vùng PNG không đúng kích thước hoặc chứa số không hợp lệ.".into());
         }
@@ -235,6 +238,7 @@ pub(crate) fn worker(model:&OsStr,input:&Path,out:&Path)->Result<()>{
         samples.push(json!({"id":id,"prepare_ms":ms(prepare),"infer_ms":ms(inferred),
             "decode_ms":ms(decoded),"total_ms":ms(elapsed),"peak_working_set_bytes":used}));
         predictions.insert(id.clone(),latex);
+        crop_hashes.insert(id.clone(),hash);
         tokens.insert(id,native.to_vec());
     }
     let final_peak=peak()?;
@@ -242,7 +246,7 @@ pub(crate) fn worker(model:&OsStr,input:&Path,out:&Path)->Result<()>{
     let result=json!({"variant":m.0,"dll_sha256":DLL_SHA,"model_sha256":m.3,"vocab_sha256":VOCAB_SHA,
         "verify_ms":verify_ms,"init_ms":init_ms,"startup_ram_bytes":available,
         "peak_working_set_bytes":final_peak,"budget_ok":limit.is_none(),"budget_failure":limit,
-        "samples":samples,"tokens":tokens,"predictions":predictions});
+        "samples":samples,"tokens":tokens,"predictions":predictions,"crop_sha256":crop_hashes});
     let mut file=OpenOptions::new().write(true).create_new(true).open(out)?;
     serde_json::to_writer_pretty(&mut file,&result)?;
     file.write_all(b"\n")?;

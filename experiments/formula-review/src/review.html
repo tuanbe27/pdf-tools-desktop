@@ -45,6 +45,7 @@ mark{background:#ffea8a;color:#312800}.decision{display:flex;gap:8px;flex-wrap:w
 <div><label for="edited" id="label">Bản của bạn · LaTeX</label><textarea spellcheck="false" autocomplete="off" id="edited" rows="3"></textarea></div>
 </div>
 <p id="mixed-hint" role="status" hidden></p>
+<div id="formula-check" hidden role="status"><p id="formula-check-note"></p><pre id="formula-check-layer"></pre></div>
 <div id="advice" hidden><h2>Gợi ý, chưa áp dụng</h2><p>Vàng: vùng máy chưa chắc hoặc có gợi ý sửa. Luôn đối chiếu ảnh.</p><div id="suggestions"></div></div>
 <div class="flex split"><div class="flex"><button id="reset">Hoàn tác sửa</button><span id="state" role="status"></span></div>
 <button id="accept" class="primary">Duyệt và tiếp tục →</button></div>
@@ -193,6 +194,17 @@ function renderReview(){
   hintBox.textContent=hint ? explanations[hint]+' Hãy so ảnh; nếu có biểu thức riêng, cân nhắc cắt thủ công để soát công thức. OCR Lab không tự tách hoặc đổi bộ nhận dạng.' : '';
   if(rows[index].unknownSymbol || (raw.trim() && (range.length||choices.length))) markRaw(raw,[...range,...choices]);
   else el('raw').textContent=raw.trim()?raw:'Chưa có kết quả';
+  const formulaCheck=rows[index].formulaCheck;
+  el('formula-check').hidden=!formulaCheck;
+  if(formulaCheck){
+    const missing=formulaCheck.missing?' Thiếu trong +M: '+formulaCheck.missing+'.':'';
+    el('formula-check-note').textContent=(formulaCheck.warning?'⚠ ':'')+formulaCheck.reason+missing;
+    el('formula-check-layer').textContent=formulaCheck.pdf_characters?'Ký tự PDF (chưa sắp thành công thức): '+formulaCheck.pdf_characters:'';
+    if(formulaCheck.warning&&Array.isArray(formulaCheck.spans)){
+      const spans=formulaCheck.spans.filter(s=>hasSpan(s,raw.length)).map(s=>({...s,reason:'Ký tự thừa theo số lần xuất hiện; vị trí có thể trùng ký tự khác.'}));
+      if(spans.length)markRaw(raw,spans);
+    }
+  }
   if(suggestionReview) updateAdvice();
 }
 el('edited').maxLength=16384; el('edited').oninput=e=>change(e.target.value);

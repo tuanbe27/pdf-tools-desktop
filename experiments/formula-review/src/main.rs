@@ -4,6 +4,7 @@ mod formula_codec;
 #[cfg(all(windows,feature="formula-ort"))]
 mod formula_worker;
 mod pdf_text;
+mod formula_check;
 #[cfg(windows)]
 mod pdf_raster;
 #[cfg(windows)]
@@ -135,7 +136,10 @@ fn main() -> Result<()> {
         #[cfg(not(all(windows,feature="formula-ort")))]
         [verb,_,_,_] if verb=="formula-plusm" => Err("Chế độ công thức cần bản OCR Lab Windows được build với feature formula-ort.".into()),
         #[cfg(windows)]
-        [verb,input,out,flag] if verb=="extract" && flag=="--route" => pdf_route::run(input.as_ref(),out.as_ref()),
+        [verb,input,out,flag] if verb=="extract" && flag=="--route" => pdf_route::run(input.as_ref(),out.as_ref(),false),
+        #[cfg(windows)]
+        [verb,input,out,route,check] if verb=="extract" && route=="--route" && check=="--formula-check" => pdf_route::run(input.as_ref(),out.as_ref(),true),
+        [verb,layout,plusm,out] if verb=="formula-check" => formula_check::run(layout.as_ref(),plusm.as_ref(),out.as_ref()),
         #[cfg(not(windows))]
         [verb,_,_,flag] if verb=="extract" && flag=="--route" => Err("Định tuyến và OCR PDF yêu cầu Windows.".into()),
         [verb,input,out] if verb=="extract" => pdf_text::extract(input.as_ref(),out.as_ref()),
