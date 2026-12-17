@@ -1,0 +1,84 @@
+[
+  {
+    "page": 1,
+    "group": "tcvn3",
+    "source": "text-layer-converted",
+    "text": [
+      "ÁP SUẤT CỦA Ê TÔ",
+      "Phẫu diện đổi độ dốc.",
+      "Ứng xử ở điểm gió."
+    ],
+    "reason_token": null
+  },
+  {
+    "page": 2,
+    "group": "vni",
+    "source": "text-layer-converted",
+    "text": [
+      "Ỵ VÀ Ĩ LÀ CHỮ HOA",
+      "Nhịp gõ ở bậc gỗ.",
+      "gắng giữ đề cũ."
+    ],
+    "reason_token": null
+  },
+  {
+    "page": 3,
+    "group": "explicit-unicode",
+    "source": "text-layer",
+    "text": [
+      "Ắ Ω"
+    ],
+    "reason_token": "ToUnicode hợp lệ"
+  },
+  {
+    "page": 4,
+    "group": "cmap-damaged",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "ToUnicode hỏng"
+  },
+  {
+    "page": 5,
+    "group": "cid-unmapped",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "Không có ánh xạ"
+  },
+  {
+    "page": 6,
+    "group": "mojibake",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "sai bảng mã"
+  },
+  {
+    "page": 7,
+    "group": "vni-stray-tail",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "byte không hợp lệ"
+  },
+  {
+    "page": 8,
+    "group": "blank",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "Không tìm thấy lớp chữ"
+  },
+  {
+    "page": 9,
+    "group": "vni-separated-tail",
+    "source": "ocr-text",
+    "text": null,
+    "reason_token": "byte không hợp lệ"
+  },
+  {
+    "page": 10,
+    "group": "unambiguous-ascii",
+    "source": "text-layer",
+    "text": [
+      "AC circuit."
+    ],
+    "reason_token": null
+  }
+]

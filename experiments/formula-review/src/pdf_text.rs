@@ -1,6 +1,9 @@
 //! Experimental extraction of horizontal PDF text. Coordinates describe glyph advances,
 //! not exact outlines. No OCR and no mutation of the input PDF.
 use crate::{read_bounded, Result};
+#[path = "legacy_pdf.rs"]
+mod legacy;
+use legacy::LegacyFont;
 use lopdf::{content::Content, Dictionary, Document, Encoding, Object};
 use serde_json::json;
 use sha2::Digest;
@@ -75,10 +78,65 @@ impl Geometry {
     }
 }
 
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub(crate) enum TextRoute {
+    Native,
+    Simple,
+    Tcvn3,
+    Vni,
+    MixedLegacy,
+    MissingLayer,
+    MissingMap,
+    BrokenCmap,
+    BadCode,
+    Suspicious,
+}
+impl TextRoute {
+    pub(crate) fn source(self) -> &'static str {
+        match self {
+            Self::Native | Self::Simple => "text-layer",
+            Self::Tcvn3 | Self::Vni | Self::MixedLegacy => "text-layer-converted",
+            _ => "ocr-text",
+        }
+    }
+    pub(crate) fn reason(self) -> &'static str {
+        match self {
+            Self::Native => "Lớp chữ có ánh xạ ToUnicode hợp lệ cho ký tự.",
+            Self::Simple => "Đọc từ mã chữ đơn của PDF, không cần OCR.",
+            Self::Tcvn3 => "Đổi byte TCVN3 sang tiếng Việt Unicode.",
+            Self::Vni => "Đổi byte VNI Windows sang tiếng Việt Unicode.",
+            Self::MixedLegacy => "Lớp chữ gồm các vùng đã đổi từ TCVN3 và VNI.",
+            Self::MissingLayer => "Không tìm thấy lớp chữ dùng được; chờ OCR.",
+            Self::MissingMap => "Không có ánh xạ Unicode hoặc bảng mã đáng tin cậy; chờ OCR.",
+            Self::BrokenCmap => "ToUnicode hỏng, thiếu ánh xạ hoặc trả về ký tự không dùng được; chờ OCR.",
+            Self::BadCode => "Có byte không hợp lệ trong bảng mã chữ của phông; chờ OCR.",
+            Self::Suspicious => "Lớp chữ có dấu hiệu sai bảng mã; chờ OCR.",
+        }
+    }
+    fn merge(self, other: Self) -> Self {
+        if self.source() == "ocr-text" { return self; }
+        if other.source() == "ocr-text" { return other; }
+        match (self, other) {
+            (Self::Tcvn3, Self::Vni) | (Self::Vni, Self::Tcvn3)
+            | (Self::MixedLegacy, _) | (_, Self::MixedLegacy) => Self::MixedLegacy,
+            (Self::Tcvn3, _) | (_, Self::Tcvn3) => Self::Tcvn3,
+            (Self::Vni, _) | (_, Self::Vni) => Self::Vni,
+            (Self::Simple, _) | (_, Self::Simple) => Self::Simple,
+            _ => Self::Native,
+        }
+    }
+}
+
+fn usable_unicode(text: &str) -> bool {
+    !text.is_empty() && text.chars().all(|ch| !ch.is_control()
+        && !matches!(ch, '�' | '\u{e000}'..='\u{f8ff}' | '\u{f0000}'..='\u{ffffd}' | '\u{100000}'..='\u{10fffd}'))
+}
+
 struct Font<'a>{
     name:String,
     to_unicode:bool,
     cid:bool,
+    legacy:Option<LegacyFont>,
     encoding:Option<Encoding<'a>>,
     widths:BTreeMap<u32,f64>,
     default_width:f64,
@@ -131,29 +189,51 @@ impl<'a> Font<'a>{
             }
         }
         let font_name=pdf_name(d,b"BaseFont").or_else(||pdf_name(d,b"Name")).unwrap_or(b"?");
+        let name:String=String::from_utf8_lossy(font_name).chars().take(160).collect();
+        let simple=matches!(pdf_name(d,b"Subtype"),Some(b"TrueType"|b"Type1"|b"MMType1"|b"Type3"));
+        // A PDF /Type0 CID is not an original legacy byte. A present but
+        // damaged CMap is also not permission to infer a different code page.
+        let legacy=if !to_unicode && simple {LegacyFont::identify(&name)}else{None};
         Self{
-            name:String::from_utf8_lossy(font_name).chars().take(160).collect(),
-            to_unicode,cid,encoding,widths,
+            name,to_unicode,cid,legacy,encoding,widths,
             default_width: if cid {pdf_num(metrics,b"DW").unwrap_or(1000.)}else{descriptor.and_then(|f|pdf_num(f,b"MissingWidth")).filter(|x|*x>0.).unwrap_or(500.)},
             ascent:descriptor.and_then(|f|pdf_num(f,b"Ascent")).filter(|x|*x>0. && *x<3500.).unwrap_or(800.)/1000.,
             descent:descriptor.and_then(|f|pdf_num(f,b"Descent")).filter(|x|*x<0. && *x> -3500.).unwrap_or(-200.)/1000.,
         }
     }
-    fn next(&self,bytes:&[u8])->(String,usize){
+    fn next(&self,bytes:&[u8])->(String,usize,TextRoute){
+        if let Some(legacy)=self.legacy {
+            let route=match legacy {
+                LegacyFont::Tcvn3{..}=>TextRoute::Tcvn3,
+                LegacyFont::Vni=>TextRoute::Vni,
+            };
+            return match legacy.single(bytes[0]) {
+                Some(ch)=>(ch.to_string(),1,route),
+                None=>("�".into(),1,TextRoute::BadCode),
+            };
+        }
         match &self.encoding{
             Some(Encoding::UnicodeMapEncoding(map))=>{
                 let mut code=0;
                 for (i,b) in bytes.iter().take(4).enumerate(){
                     code=code*256+u32::from(*b);
-                    if let Some(v)=map.get(code,(i+1)as u8){return (String::from_utf16_lossy(&v),i+1);}
+                    if let Some(v)=map.get(code,(i+1)as u8){
+                        let text=String::from_utf16_lossy(&v);
+                        let route=if usable_unicode(&text){TextRoute::Native}else{TextRoute::BrokenCmap};
+                        return (text,i+1,route);
+                    }
                 }
             }
             Some(e @ Encoding::OneByteEncoding(_))=>{
-                return (Document::decode_text(e,&bytes[..1]).ok().filter(|s|!s.is_empty()).unwrap_or_else(||"�".into()),1)
+                if let Some(text)=Document::decode_text(e,&bytes[..1]).ok().filter(|s|usable_unicode(s)){
+                    return (text,1,TextRoute::Simple);
+                }
+                return ("�".into(),1,TextRoute::BadCode);
             }
             _=>{}
         }
-        ("�".into(), if self.cid{bytes.len().min(2)}else{1})
+        let route=if self.to_unicode{TextRoute::BrokenCmap}else{TextRoute::MissingMap};
+        ("�".into(), if self.cid{bytes.len().min(2)}else{1}, route)
     }
 }
 
@@ -196,15 +276,17 @@ pub(crate) struct Glyph {
     pub code_hex:String,
     pub has_to_unicode:bool,
     pub stream_index:usize,
+    pub route:TextRoute,
 }
 pub(crate) struct Word {
     pub bbox_pt:Rect,
     pub text:String,
     pub font:String,
     pub glyphs:Vec<Glyph>,
+    pub route:TextRoute,
 }
-pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>}
-pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>}
+pub(crate) struct Line {pub id:String,pub bbox_pt:Rect,pub text:String,pub words:Vec<Word>,pub route:TextRoute}
+pub(crate) struct Page {pub page:u32,pub width_pt:f64,pub height_pt:f64,pub lines:Vec<Line>,pub route:TextRoute}
 
 #[derive(Clone)]
 struct State{
@@ -250,13 +332,20 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
                 let Some(arg)=a.last()else{continue;};
                 let Some(f)=cached.entry(s.font.clone()).or_insert_with(||fonts.get(&s.font).map(|d|Font::from_pdf(doc,d)))else{continue;};
                 let items=arg.as_array().map(|a|a.as_slice()).unwrap_or_else(|_|std::slice::from_ref(arg));
+                let mut pending_vni:Option<(u8,usize)>=None;
                 for item in items{
-                    if let Some(v)=number(item){tm=shift(tm,-v*s.size*s.scale/1000.,0.);continue;}
+                    if let Some(v)=number(item){
+                        // Adjacent TJ fragments may split a VNI pair. A
+                        // substantial kerning move is not evidence of a pair.
+                        if v.abs()>120. {pending_vni=None;}
+                        tm=shift(tm,-v*s.size*s.scale/1000.,0.);
+                        continue;
+                    }
                     let Ok(mut bytes)=item.as_str()else{continue;};
                     while !bytes.is_empty(){
                         if attempts >= GLYPH_LIMIT || glyphs.len()>=remaining{return Err("Quá nhiều glyph để soát.".into());}
                         attempts += 1;
-                        let (text,len)=f.next(bytes);
+                        let (text,len,route)=f.next(bytes);
                         let code=&bytes[..len];
                         bytes=&bytes[len..];
                         let idx=code.iter().fold(0,|n,&v|n*256+u32::from(v));
@@ -265,8 +354,28 @@ fn decode_page(doc:&Document,id:lopdf::ObjectId,g:&Geometry,remaining:usize)->Re
                         let box_width=if width.abs()<0.001{s.size*s.scale*0.18}else{width};
                         if let Some(bbox_pt)=g.bbox(multiply(s.transform,tm),box_width,s.rise+f.descent*s.size,s.rise+f.ascent*s.size){
                             if glyphs.len()>=remaining{return Err("Quá nhiều glyph để soát.".into());}
-                            glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex:code.iter().map(|x|format!("{x:02x}")).collect(),has_to_unicode:f.to_unicode,stream_index:attempts-1});
-                        }
+                            let code_hex:String=code.iter().map(|x|format!("{x:02x}")).collect();
+                            let vni=f.legacy==Some(LegacyFont::Vni);
+                            let pair=pending_vni.take().and_then(|(first,index)|{
+                                LegacyFont::vni_pair(first,code[0]).map(|ch|(ch,index))
+                            });
+                            if vni {
+                                if let Some((ch,index))=pair{
+                                    let last:&mut Glyph=&mut glyphs[index];
+                                    last.text=ch.to_string();
+                                    last.code_hex.push_str(&code_hex);
+                                    // Keep the base box: zero-advance overlay
+                                    // geometry is not a separate word. The
+                                    // PDF widths below still apply per byte.
+                                }else{
+                                    let index=glyphs.len();
+                                    glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex,has_to_unicode:false,stream_index:attempts-1,route});
+                                    pending_vni=Some((code[0],index));
+                                }
+                            }else{
+                                glyphs.push(Glyph{bbox_pt,text,font:f.name.clone(),code_hex,has_to_unicode:f.to_unicode,stream_index:attempts-1,route});
+                            }
+                        }else{pending_vni=None;}
                         let space=if code==b" "{s.space}else{0.};
                         tm=shift(tm,width+(space+s.charspace)*s.scale,0.);
                     }
@@ -286,15 +395,42 @@ fn make_line(items:Vec<Glyph>)->Option<Line>{
         if glyph.text.chars().all(char::is_whitespace){space=true;continue;}
         if let Some(w)=words.last_mut(){
             if !space && glyph.bbox_pt[0]-w.bbox_pt[2]<=0.19*height(glyph.bbox_pt){
-                w.text.push_str(&glyph.text);w.bbox_pt=union(w.bbox_pt,glyph.bbox_pt);w.glyphs.push(glyph);continue;
+                w.text.push_str(&glyph.text);
+                w.bbox_pt=union(w.bbox_pt,glyph.bbox_pt);
+                w.route=w.route.merge(glyph.route);
+                w.glyphs.push(glyph);
+                continue;
             }
         }
         space=false;
-        words.push(Word{text:glyph.text.clone(),font:glyph.font.clone(),bbox_pt:glyph.bbox_pt,glyphs:vec![glyph]});
+        words.push(Word{text:glyph.text.clone(),font:glyph.font.clone(),bbox_pt:glyph.bbox_pt,route:glyph.route,glyphs:vec![glyph]});
     }
     let bbox_pt=words.iter().map(|w|w.bbox_pt).reduce(union)?;
     let text=words.iter().map(|w|w.text.as_str()).collect::<Vec<_>>().join(" ");
-    Some(Line{id:String::new(),bbox_pt,text,words})
+    let route=words.iter().map(|w|w.route).reduce(TextRoute::merge)?;
+    let route=if route==TextRoute::Simple && suspicious_simple_text(&words) {
+        TextRoute::Suspicious
+    }else{route};
+    Some(Line{id:String::new(),bbox_pt,text,words,route})
+}
+// Look only at text from an explicit simple code page, not a valid
+// ToUnicode run. This is a flag, never a guessed conversion. The repeated
+// mixed-case signature avoids flagging a single ordinary word or acronym.
+fn suspicious_simple_text(words:&[Word])->bool{
+    let entirely_unverified=|w:&&Word|w.glyphs.iter().all(|g|g.route==TextRoute::Simple);
+    let mut mixed_words=0;
+    for word in words.iter().filter(entirely_unverified){
+        if ["áº","á»","â€","ï»¿"].iter().any(|mark|word.text.contains(mark)){
+            return true;
+        }
+        let chars:Vec<_>=word.text.chars().collect();
+        if chars.windows(3).any(|t|t[0].is_lowercase() && t[1].is_uppercase()
+            && !t[1].is_ascii() && (t[2].is_lowercase() || t[2].is_ascii_punctuation())){
+            mixed_words+=1;
+            if mixed_words>=2{return true;}
+        }
+    }
+    false
 }
 fn reading_order(mut glyphs:Vec<Glyph>, page:u32, w:f64)->Result<Vec<Line>>{
     glyphs.sort_by(|a,b|mid(a.bbox_pt).total_cmp(&mid(b.bbox_pt)));
@@ -358,7 +494,9 @@ pub(crate) fn read(path:&Path)->Result<(Vec<Page>,String)>{
         let geom=Geometry::new(&doc,id).ok_or("Khung trang hoặc góc xoay PDF không hợp lệ.")?;
         let glyphs=decode_page(&doc,id,&geom,remaining).map_err(|_|"Không đọc được lớp chữ hoặc trang vượt giới hạn xử lý.")?;
         remaining-=glyphs.len();
-        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines:reading_order(glyphs,page,geom.width)?});
+        let lines=reading_order(glyphs,page,geom.width)?;
+        let route=lines.iter().map(|l|l.route).reduce(TextRoute::merge).unwrap_or(TextRoute::MissingLayer);
+        pages.push(Page{page,width_pt:geom.width,height_pt:geom.height,lines,route});
     }
     Ok((pages,source_sha))
 }
@@ -381,12 +519,17 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
     for p in pages{
         if p.lines.is_empty(){
             let key=format!("p{:04}-text-blank",p.page);
-            rows.push(json!({"id":key,"kind":"text","hash":row_hash(&key),"raw":null,"png":null,"informational":true,"sourceLabel":format!("Trang {} · không tìm thấy lớp chữ",p.page)}));
+            rows.push(json!({"id":key,"kind":"text","hash":row_hash(&key),"raw":null,"png":null,"informational":true,
+                "source":p.route.source(),"routing_reason":p.route.reason(),
+                "sourceLabel":format!("Trang {} · {}",p.page,p.route.reason())}));
         }
         for l in &p.lines{
             if rows.len()>=crate::MAX_ROWS || l.text.len()>16384{return Err("Quá nhiều dòng hoặc dòng quá dài để soát.".into());}
             predictions.insert(l.id.clone(),l.text.as_str());
-            rows.push(json!({"id":l.id,"kind":"text","hash":row_hash(&l.id),"raw":l.text,"png":null,"sourceLabel":format!("Trang {} · lớp chữ PDF. Mở PDF nguồn để đối chiếu.",p.page)}));
+            let pending=l.route.source()=="ocr-text";
+            rows.push(json!({"id":l.id,"kind":"text","hash":row_hash(&l.id),"raw":(!pending).then_some(l.text.as_str()),
+                "png":null,"informational":pending,"source":l.route.source(),"routing_reason":l.route.reason(),
+                "sourceLabel":format!("Trang {} · {} Mở PDF nguồn để đối chiếu.",p.page,l.route.reason())}));
         }
     }
     if rows.is_empty()||rows.len()>crate::MAX_ROWS{return Err("Không có trang hoặc quá nhiều dòng để soát.".into());}
@@ -404,12 +547,17 @@ pub(crate) fn write_output(pages:&[Page],source_sha:&str,out:&Path)->Result<()>{
         let lines=p.lines.iter().map(|l|{
             let words=l.words.iter().map(|w|{
                 let glyphs=w.glyphs.iter().map(|g|json!({"bbox_pt":g.bbox_pt,"text":g.text,"font":g.font,
-                    "code_hex":g.code_hex,"has_to_unicode":g.has_to_unicode,"stream_index":g.stream_index})).collect::<Vec<_>>();
-                json!({"bbox_pt":w.bbox_pt,"text":w.text,"font":w.font,"glyphs":glyphs})
+                    "code_hex":g.code_hex,"has_to_unicode":g.has_to_unicode,"stream_index":g.stream_index,
+                    "source":g.route.source(),"routing_reason":g.route.reason()})).collect::<Vec<_>>();
+                json!({"bbox_pt":w.bbox_pt,"text":w.text,"font":w.font,"glyphs":glyphs,
+                    "source":w.route.source(),"routing_reason":w.route.reason()})
             }).collect::<Vec<_>>();
-            json!({"id":l.id,"bbox_pt":l.bbox_pt,"text":l.text,"words":words})
+            json!({"id":l.id,"bbox_pt":l.bbox_pt,"text":l.text,"words":words,
+                "source":l.route.source(),"routing_reason":l.route.reason(),
+                "status":if l.route.source()=="ocr-text"{"pending-ocr"}else{"ready-text"}})
         }).collect::<Vec<_>>();
-        json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines})
+        json!({"page":p.page,"width_pt":p.width_pt,"height_pt":p.height_pt,"lines":lines,
+            "source":p.route.source(),"routing_reason":p.route.reason()})
     }).collect::<Vec<_>>();
     put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({"schema":1,"units":"pt-top-left","source_sha256":source_sha,"pages":structured}))?)?;
     crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":rows,"pdfTextReview":true}))?;
@@ -423,7 +571,7 @@ mod tests {
 
     fn item(text: &str, x: f64, y: f64) -> Glyph {
         Glyph{bbox_pt:[x,y,x+text.len() as f64*5.,y+10.],text:text.into(),
-            font:"DevFont".into(),code_hex:"41".into(),has_to_unicode:true,stream_index:0}
+            font:"DevFont".into(),code_hex:"41".into(),has_to_unicode:true,stream_index:0,route:TextRoute::Native}
     }
     #[test]
     fn normal_page_flip_and_rotate() {

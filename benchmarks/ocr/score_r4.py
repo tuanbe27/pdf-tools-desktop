@@ -118,6 +118,8 @@ def evaluate(refdoc, actual, judgements=None):
         predicted = measured.get(n)
         ref = get_regions(expected)
         got = [] if predicted is None else get_regions(predicted)
+        # Flagged source bytes are diagnostics, not an OCR prediction.
+        got = [row for row in got if row.get("status") != "pending-ocr"]
         if predicted and any(abs(expected[k] - predicted[k]) > 1 for k in ("width_pt", "height_pt")):
             raise ValueError(f"Trang {n}: hệ tọa độ hoặc kích thước khác PDF chuẩn.")
         want_source = expected.get("source")

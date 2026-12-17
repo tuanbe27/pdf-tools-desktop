@@ -41,6 +41,13 @@ class ScoringTest(unittest.TestCase):
         self.assertEqual(score["text_exact"]["correct"], 1)
         self.assertEqual(score["page_source"]["correct"], 0)
 
+    def test_pending_region_is_not_a_prediction(self):
+        line = region("text", [10, 10, 200, 50], text="abc")
+        skipped = {**line, "status":"pending-ocr"}
+        score = evaluate(ref([line]), result([skipped]))
+        self.assertEqual(score["text_exact"]["correct"], 0)
+        self.assertEqual(score["text_cer"]["edits"], 3)
+
     def test_hallucinated_line_charged_and_missing_page(self):
         reference = ref([region("text", [10, 10, 200, 50], text="abc")])
         pred = result([region("text", [210, 210, 280, 230], text="xyz")])

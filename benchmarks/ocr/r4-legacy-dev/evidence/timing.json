@@ -1,0 +1,45 @@
+{
+  "source_sha256": "270a469c081b806ec9cacabb6bb5fe66bb60a520a0986a2ca0ff7b336f178ded",
+  "os": "Windows-11-10.0.26100-SP0",
+  "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "python": "3.12.10",
+  "scope": "Windows child process for whole 10-page CLI extract including reading and output",
+  "candidate": {
+    "executable_sha256": "724862f0653dcaaeffeabbfd07499bf07f8c5e0081aeba7eb08c82ea208f00f6",
+    "runs": [
+      {
+        "wall_ms_process": 179.4008,
+        "absolute_peak_working_set_bytes": 9093120
+      },
+      {
+        "wall_ms_process": 23.5219,
+        "absolute_peak_working_set_bytes": 9105408
+      },
+      {
+        "wall_ms_process": 24.8187,
+        "absolute_peak_working_set_bytes": 9129984
+      }
+    ],
+    "p50_ms": 24.8187,
+    "p95_ms_nearest_rank": 179.4008
+  },
+  "baseline": {
+    "executable_sha256": "619c31a2152c46b424f96d893822183838c4cb95b50419085a2a1e9139549e9f",
+    "runs": [
+      {
+        "wall_ms_process": 135.1848,
+        "absolute_peak_working_set_bytes": 9011200
+      },
+      {
+        "wall_ms_process": 24.3658,
+        "absolute_peak_working_set_bytes": 8957952
+      },
+      {
+        "wall_ms_process": 23.9514,
+        "absolute_peak_working_set_bytes": 9039872
+      }
+    ],
+    "p50_ms": 24.3658,
+    "p95_ms_nearest_rank": 135.1848
+  }
+}
