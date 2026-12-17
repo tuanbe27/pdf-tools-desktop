@@ -1,0 +1,5726 @@
+{
+  "quang-hoc-export.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 218,
+      "pct": 15.1376
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 21,
+        "total": 24,
+        "pct": 87.5,
+        "wilson95_pct": [
+          68.9961,
+          95.6557
+        ]
+      },
+      "recall": {
+        "correct": 21,
+        "total": 24,
+        "pct": 87.5,
+        "wilson95_pct": [
+          68.9961,
+          95.6557
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "safe_normalized": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "plusm_token": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 11,
+        "total": 24,
+        "pct": 45.8333,
+        "wilson95_pct": [
+          27.8913,
+          64.9251
+        ]
+      },
+      "meaning_changes_warning": 1,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 1,
+        "total": 2,
+        "pct": 50.0,
+        "wilson95_pct": [
+          9.4531,
+          90.5469
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 6,
+        "total": 19,
+        "pct": 31.5789,
+        "wilson95_pct": [
+          15.3644,
+          53.9896
+        ]
+      },
+      "missing_or_not_run": 3,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 8,
+        "plusm_disagrees": 5,
+        "none": 3,
+        "plusm": 8
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 3,
+          "total": 9,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            12.0584,
+            64.5798
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 6,
+          "plusm_disagrees": 3,
+          "none": 2,
+          "plusm": 1
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 3,
+          "total": 10,
+          "pct": 30.0,
+          "wilson95_pct": [
+            10.7791,
+            60.3222
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 2,
+          "plusm": 7,
+          "plusm_disagrees": 2,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 55,
+          "pct": 30.9091
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 53,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 49,
+          "pct": 32.6531
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "quang-hoc-1-m0",
+        "expected": "\\frac{47}{59}",
+        "actual": "\\frac{47}{59}",
+        "raw_plusm": "\\frac{47}{59}",
+        "rebuilt": "\\frac{47}{59}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-1-m1",
+        "expected": "2\\frac{1}{67}",
+        "actual": "2{\\frac{1}{67}}",
+        "raw_plusm": "2{\\frac{1}{67}}",
+        "rebuilt": "2\\frac{1}{67}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-1-m3",
+        "expected": "\\frac{\\frac{47}{67}}{59}",
+        "actual": "\\frac{\\frac{47}{67}}{59}",
+        "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+        "rebuilt": "\\frac{\\frac{47}{67}}{59}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-1-m4",
+        "expected": "m_{59}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "quang-hoc-1-m5",
+        "expected": "\\frac{59}{67}^{2}",
+        "actual": "\\frac{59^{2}}{67}",
+        "raw_plusm": "\\frac{59^{2}}{67}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m0",
+        "expected": "-7,79",
+        "actual": "-7.79",
+        "raw_plusm": "-7.79",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m1",
+        "expected": "\\frac{73}{79}",
+        "actual": "\\frac{73}{79}",
+        "raw_plusm": "\\frac{73}{79}",
+        "rebuilt": "\\frac{73}{79}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-2-m2",
+        "expected": "\\beta=7,79",
+        "actual": "\\beta=7{,}79",
+        "raw_plusm": "\\beta=7{,}79",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m3",
+        "expected": "3\\frac{2}{83}",
+        "actual": "3{\\frac{2}{83}}",
+        "raw_plusm": "3{\\frac{2}{83}}",
+        "rebuilt": "3\\frac{2}{83}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "quang-hoc-2-m5",
+        "expected": "v_{79}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "quang-hoc-3-m0",
+        "expected": "-\\frac{89}{101}",
+        "actual": "-{\\frac{89}{101}}",
+        "raw_plusm": "-{\\frac{89}{101}}",
+        "rebuilt": "-\\frac{89}{101}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-3-m1",
+        "expected": "\\frac{\\frac{89}{101}}{97}",
+        "actual": "\\frac{\\frac{89}{101}}{97}",
+        "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+        "rebuilt": "\\frac{\\frac{89}{101}}{97}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-3-m2",
+        "expected": "\\sqrt{89}",
+        "actual": "\\sqrt{89}",
+        "raw_plusm": "\\sqrt{89}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m3",
+        "expected": "m_{5}=8,97",
+        "actual": "m_{5}=8{,}97",
+        "raw_plusm": "m_{5}=8{,}97",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m4",
+        "expected": "\\frac{89}{97}",
+        "actual": "\\frac{89}{97}",
+        "raw_plusm": "\\frac{89}{97}",
+        "rebuilt": "\\frac{89}{97}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-3-m5",
+        "expected": "\\gamma_{101}",
+        "actual": "\\gamma_{101}",
+        "raw_plusm": "\\gamma_{101}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m0",
+        "expected": "\\frac{103}{107+109}",
+        "actual": "\\frac{103}{107+109}",
+        "raw_plusm": "\\frac{103}{107+109}",
+        "rebuilt": "\\frac{103}{107+109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-4-m1",
+        "expected": "5\\frac{4}{109}",
+        "actual": "5\\frac{4}{109}",
+        "raw_plusm": "5\\frac{4}{109}",
+        "rebuilt": "5\\frac{4}{109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "quang-hoc-4-m2",
+        "expected": "\\sqrt{v^{107}}",
+        "actual": "\\sqrt{v^{107}}",
+        "raw_plusm": "\\sqrt{v^{107}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m3",
+        "expected": "\\delta=9,107",
+        "actual": "\\delta=9{,}107",
+        "raw_plusm": "\\delta=9{,}107",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m4",
+        "expected": "-\\frac{103}{109}",
+        "actual": "-{\\frac{103}{109}}",
+        "raw_plusm": "-{\\frac{103}{109}}",
+        "rebuilt": "-\\frac{103}{109}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-4-m5",
+        "expected": "0\\frac{103}{109}",
+        "actual": "0{\\frac{103}{109}}",
+        "raw_plusm": "0{\\frac{103}{109}}",
+        "rebuilt": "0\\frac{103}{109}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.3300018310547,
+          516.4068534574509,
+          236.4400017886609,
+          524.4548934192658
+        ],
+        "nearest_formula_iou": 0.36944920554381544,
+        "nearest_formula_id": "quang-hoc-1-m4",
+        "prediction": {
+          "extra": [
+            {
+              "char": "m",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "59",
+          "raw_plusm": "m_{59}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "spans": [
+            {
+              "char": "m",
+              "end": 1,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        }
+      },
+      {
+        "id": "p0002-formula-0009",
+        "page": 2,
+        "bbox_pt": [
+          298.3699951171875,
+          597.7398363676072,
+          313.3599999576062,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.49776403333970254,
+        "nearest_formula_id": "quang-hoc-2-m5",
+        "prediction": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "𝑣79",
+          "raw_plusm": "v_{79}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "v_{79}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false
+        }
+      },
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.3299865722656,
+          597.7398363676072,
+          302.1259865522385,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2327425836971328,
+        "nearest_formula_id": "quang-hoc-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{10}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 485.0647000130266,
+        "elapsed_ms": 310.6581,
+        "extract_ms": 7.9351,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 140.25579999999997,
+            "assemble_ms": 0.527,
+            "extract_ms": 1.2712,
+            "page": 1,
+            "plan_ms": 0.041100000000000005,
+            "raster_ms": 138.41649999999998
+          },
+          {
+            "active_excludes_shared_ocr_ms": 38.302,
+            "assemble_ms": 0.4138,
+            "extract_ms": 1.0413,
+            "page": 2,
+            "plan_ms": 0.0216,
+            "raster_ms": 36.8253
+          },
+          {
+            "active_excludes_shared_ocr_ms": 40.9594,
+            "assemble_ms": 0.491,
+            "extract_ms": 1.9666000000000001,
+            "page": 3,
+            "plan_ms": 0.0204,
+            "raster_ms": 38.4814
+          },
+          {
+            "active_excludes_shared_ocr_ms": 38.4707,
+            "assemble_ms": 0.5142,
+            "extract_ms": 1.081,
+            "page": 4,
+            "plan_ms": 0.0168,
+            "raster_ms": 36.8587
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 138.41649999999998
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 36.8253
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 38.4814
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 36.8587
+          }
+        ],
+        "peak_parent_working_set_bytes": 83636224,
+        "raster_ms": 251.3343,
+        "rasterized_bytes": 37538
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 11708.205199975055
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 29.07950000371784
+      },
+      "model_verify_ms": 299.6519,
+      "model_init_ms": 1005.1304000000001,
+      "max_child_ws_bytes": 1034907648,
+      "warm_n": 24,
+      "warm_median_ms": 424.95935000000003,
+      "warm_p95_ms": 477.4815,
+      "warm_max_ms": 478.16700000000003
+    }
+  },
+  "quang-hoc-print.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 218,
+      "pct": 15.1376
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      },
+      "recall": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 2,
+        "pct": 100.0,
+        "wilson95_pct": [
+          34.238,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 20,
+        "pct": 5.0,
+        "wilson95_pct": [
+          0.8881,
+          23.6131
+        ]
+      },
+      "missing_or_not_run": 2,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 19,
+        "none": 2,
+        "plusm_disagrees": 2,
+        "both_agree": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 9,
+        "sources": {
+          "plusm": 10,
+          "none": 2
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 7,
+        "sources": {
+          "plusm": 9,
+          "plusm_disagrees": 2,
+          "both_agree": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 55,
+          "pct": 30.9091
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 61,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 53,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 49,
+          "pct": 32.6531
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "quang-hoc-1-m0",
+        "expected": "\\frac{47}{59}",
+        "actual": "\\frac{47}{59}",
+        "raw_plusm": "\\frac{47}{59}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-1-m1",
+        "expected": "2\\frac{1}{67}",
+        "actual": "2{\\frac{1}{67}}",
+        "raw_plusm": "2{\\frac{1}{67}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-1-m3",
+        "expected": "\\frac{\\frac{47}{67}}{59}",
+        "actual": "\\frac{\\frac{47}{67}}{59}",
+        "raw_plusm": "\\frac{\\frac{47}{67}}{59}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-1-m4",
+        "expected": "m_{59}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "quang-hoc-1-m5",
+        "expected": "\\frac{59}{67}^{2}",
+        "actual": "\\frac{59^{2}}{67}",
+        "raw_plusm": "\\frac{59^{2}}{67}",
+        "rebuilt": "\\frac{59}{67}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-2-m0",
+        "expected": "-7,79",
+        "actual": "-7.79",
+        "raw_plusm": "-7.79",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m1",
+        "expected": "\\frac{73}{79}",
+        "actual": "\\frac{73}{79}",
+        "raw_plusm": "\\frac{73}{79}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m2",
+        "expected": "\\beta=7,79",
+        "actual": "\\beta=7{,}79",
+        "raw_plusm": "\\beta=7{,}79",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-2-m3",
+        "expected": "3\\frac{2}{83}",
+        "actual": "3{\\frac{2}{83}}",
+        "raw_plusm": "3{\\frac{2}{83}}",
+        "rebuilt": "3\\frac{2}{83}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "quang-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "quang-hoc-2-m5",
+        "expected": "v_{79}",
+        "actual": "v_{79}",
+        "raw_plusm": "v_{79}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m0",
+        "expected": "-\\frac{89}{101}",
+        "actual": "-{\\frac{89}{101}}",
+        "raw_plusm": "-{\\frac{89}{101}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m1",
+        "expected": "\\frac{\\frac{89}{101}}{97}",
+        "actual": "\\frac{\\frac{89}{101}}{97}",
+        "raw_plusm": "\\frac{\\frac{89}{101}}{97}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m2",
+        "expected": "\\sqrt{89}",
+        "actual": "\\sqrt{89}",
+        "raw_plusm": "\\sqrt{89}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m3",
+        "expected": "m_{5}=8,97",
+        "actual": "m_{5}=8{,}97",
+        "raw_plusm": "m_{5}=8{,}97",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m4",
+        "expected": "\\frac{89}{97}",
+        "actual": "\\frac{89}{97}",
+        "raw_plusm": "\\frac{89}{97}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-3-m5",
+        "expected": "\\gamma_{101}",
+        "actual": "\\gamma_{101}",
+        "raw_plusm": "\\gamma_{101}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m0",
+        "expected": "\\frac{103}{107+109}",
+        "actual": "\\frac{103}{107+109}",
+        "raw_plusm": "\\frac{103}{107+109}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m1",
+        "expected": "5\\frac{4}{109}",
+        "actual": "5\\frac{4}{109}",
+        "raw_plusm": "5\\frac{4}{109}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m2",
+        "expected": "\\sqrt{v^{107}}",
+        "actual": "\\sqrt{v^{107}}",
+        "raw_plusm": "\\sqrt{v^{107}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m3",
+        "expected": "\\delta=9,107",
+        "actual": "\\delta=9{,}107",
+        "raw_plusm": "\\delta=9{,}107",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m4",
+        "expected": "-\\frac{103}{109}",
+        "actual": "-{\\frac{103}{109}}",
+        "raw_plusm": "-{\\frac{103}{109}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "quang-hoc-4-m5",
+        "expected": "0\\frac{103}{109}",
+        "actual": "0\\frac{103}{109}",
+        "raw_plusm": "0\\frac{103}{109}",
+        "rebuilt": "0\\frac{103}{109}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.2800064086914,
+          516.3647404625416,
+          236.3448991270295,
+          524.3814909539223
+        ],
+        "nearest_formula_iou": 0.3776299499319221,
+        "nearest_formula_id": "quang-hoc-1-m4",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "^{59}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      },
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "quang-hoc-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}9^{2}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 346.00129997124895,
+        "elapsed_ms": 310.8415,
+        "extract_ms": 12.434199999999999,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 148.67140000000003,
+            "assemble_ms": 0.5361,
+            "extract_ms": 2.5949,
+            "page": 1,
+            "plan_ms": 0.0252,
+            "raster_ms": 145.51520000000002
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.56490000000001,
+            "assemble_ms": 0.43629999999999997,
+            "extract_ms": 2.2649,
+            "page": 2,
+            "plan_ms": 0.015099999999999999,
+            "raster_ms": 36.848600000000005
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.90809999999999,
+            "assemble_ms": 0.4969,
+            "extract_ms": 3.0244,
+            "page": 3,
+            "plan_ms": 0.0166,
+            "raster_ms": 38.3702
+          },
+          {
+            "active_excludes_shared_ocr_ms": 38.9913,
+            "assemble_ms": 0.5738,
+            "extract_ms": 2.0547,
+            "page": 4,
+            "plan_ms": 0.012700000000000001,
+            "raster_ms": 36.350100000000005
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 145.51520000000002
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 36.848600000000005
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 38.3702
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 36.350100000000005
+          }
+        ],
+        "peak_parent_working_set_bytes": 81936384,
+        "raster_ms": 257.9853,
+        "rasterized_bytes": 41027
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 11861.921400006395
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 23.76800001366064
+      },
+      "model_verify_ms": 302.9777,
+      "model_init_ms": 1054.8156,
+      "max_child_ws_bytes": 1034780672,
+      "warm_n": 24,
+      "warm_median_ms": 437.081,
+      "warm_p95_ms": 476.0852,
+      "warm_max_ms": 486.4851
+    }
+  },
+  "chuyen-dong-export.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 240,
+      "pct": 13.75
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      },
+      "recall": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "safe_normalized": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 14,
+        "total": 24,
+        "pct": 58.3333,
+        "wilson95_pct": [
+          38.8347,
+          75.5324
+        ]
+      },
+      "plusm_token": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "meaning_changes_warning": 1,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 1,
+        "total": 2,
+        "pct": 50.0,
+        "wilson95_pct": [
+          9.4531,
+          90.5469
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 5,
+        "total": 20,
+        "pct": 25.0,
+        "wilson95_pct": [
+          11.1862,
+          46.8701
+        ]
+      },
+      "missing_or_not_run": 2,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 9,
+        "none": 2,
+        "plusm": 8,
+        "plusm_disagrees": 5
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 2,
+          "total": 9,
+          "pct": 22.2222,
+          "wilson95_pct": [
+            6.3225,
+            54.7411
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 6,
+          "none": 2,
+          "plusm": 1,
+          "plusm_disagrees": 3
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 3,
+          "total": 11,
+          "pct": 27.2727,
+          "wilson95_pct": [
+            9.7461,
+            56.5645
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 3,
+          "plusm": 7,
+          "plusm_disagrees": 2
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 61,
+          "pct": 27.8689
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 57,
+          "pct": 28.0702
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "chuyen-dong-1-m0",
+        "expected": "\\frac{43}{53}",
+        "actual": "\\frac{43}{53}",
+        "raw_plusm": "\\frac{43}{53}",
+        "rebuilt": "\\frac{43}{53}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-1-m1",
+        "expected": "2\\frac{1}{61}",
+        "actual": "2\\frac{1}{61}",
+        "raw_plusm": "2\\frac{1}{61}",
+        "rebuilt": "2\\frac{1}{61}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-1-m3",
+        "expected": "\\frac{\\frac{43}{61}}{53}",
+        "actual": "\\frac{\\frac{43}{61}}{53}",
+        "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+        "rebuilt": "\\frac{\\frac{43}{61}}{53}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-1-m4",
+        "expected": "m_{53}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "chuyen-dong-1-m5",
+        "expected": "\\frac{53}{61}^{2}",
+        "actual": "\\frac{53^{2}}{61}",
+        "raw_plusm": "\\frac{53^{2}}{61}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m0",
+        "expected": "-7,113",
+        "actual": "-7{,}113",
+        "raw_plusm": "-7{,}113",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m1",
+        "expected": "\\frac{71}{113}",
+        "actual": "\\frac{71}{113}",
+        "raw_plusm": "\\frac{71}{113}",
+        "rebuilt": "\\frac{71}{113}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-2-m2",
+        "expected": "\\beta=7,113",
+        "actual": "\\beta=7{,}113",
+        "raw_plusm": "\\beta=7{,}113",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m3",
+        "expected": "3\\frac{2}{127}",
+        "actual": "3{\\frac{2}{127}}",
+        "raw_plusm": "3{\\frac{2}{127}}",
+        "rebuilt": "3\\frac{2}{127}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "chuyen-dong-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "chuyen-dong-2-m5",
+        "expected": "v_{113}",
+        "actual": "v_{113}",
+        "raw_plusm": "v_{113}",
+        "rebuilt": "v_{113}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-3-m0",
+        "expected": "-\\frac{131}{139}",
+        "actual": "-\\frac{131}{139}",
+        "raw_plusm": "-\\frac{131}{139}",
+        "rebuilt": "-\\frac{131}{139}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-3-m1",
+        "expected": "\\frac{\\frac{131}{139}}{137}",
+        "actual": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+        "raw_plusm": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+        "rebuilt": "\\frac{\\frac{131}{139}}{137}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "chuyen-dong-3-m2",
+        "expected": "\\sqrt{131}",
+        "actual": "\\sqrt{131}",
+        "raw_plusm": "\\sqrt{131}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m3",
+        "expected": "m_{5}=8,137",
+        "actual": "m_{5}=8{,}137",
+        "raw_plusm": "m_{5}=8{,}137",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m4",
+        "expected": "\\frac{131}{137}",
+        "actual": "\\frac{131}{137}",
+        "raw_plusm": "\\frac{131}{137}",
+        "rebuilt": "\\frac{131}{137}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-3-m5",
+        "expected": "\\gamma_{139}",
+        "actual": "\\gamma_{139}",
+        "raw_plusm": "\\gamma_{139}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m0",
+        "expected": "\\frac{149}{151+157}",
+        "actual": "\\frac{149}{151{\\pm}157}",
+        "raw_plusm": "\\frac{149}{151{\\pm}157}",
+        "rebuilt": "\\frac{149}{151+157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "chuyen-dong-4-m1",
+        "expected": "5\\frac{4}{157}",
+        "actual": "5\\frac{4}{157}",
+        "raw_plusm": "5\\frac{4}{157}",
+        "rebuilt": "5\\frac{4}{157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-4-m2",
+        "expected": "\\sqrt{v^{151}}",
+        "actual": "\\sqrt{v^{151}}",
+        "raw_plusm": "\\sqrt{v^{151}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m3",
+        "expected": "\\delta=9,151",
+        "actual": "\\delta=9{,}151",
+        "raw_plusm": "\\delta=9{,}151",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m4",
+        "expected": "-\\frac{149}{157}",
+        "actual": "-{\\frac{149}{157}}",
+        "raw_plusm": "-{\\frac{149}{157}}",
+        "rebuilt": "-\\frac{149}{157}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "chuyen-dong-4-m5",
+        "expected": "0\\frac{149}{157}",
+        "actual": "0{\\frac{149}{157}}",
+        "raw_plusm": "0{\\frac{149}{157}}",
+        "rebuilt": "0\\frac{149}{157}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.3300018310547,
+          516.4068534574509,
+          236.6651217875928,
+          524.4548934192658
+        ],
+        "nearest_formula_iou": 0.3648266213342394,
+        "nearest_formula_id": "chuyen-dong-1-m4",
+        "prediction": {
+          "extra": [
+            {
+              "char": "m",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "53",
+          "raw_plusm": "m_{53}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "spans": [
+            {
+              "char": "m",
+              "end": 1,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        }
+      },
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.45001220703125,
+          597.7398363676072,
+          302.2460121870041,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.23949747002035768,
+        "nearest_formula_id": "chuyen-dong-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{13}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 350.64379998948425,
+        "elapsed_ms": 315.4052,
+        "extract_ms": 7.960399999999999,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 142.0157,
+            "assemble_ms": 0.5580999999999999,
+            "extract_ms": 1.2393,
+            "page": 1,
+            "plan_ms": 0.0237,
+            "raster_ms": 140.1946
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.81479999999999,
+            "assemble_ms": 0.4614,
+            "extract_ms": 1.1434,
+            "page": 2,
+            "plan_ms": 0.0177,
+            "raster_ms": 38.192299999999996
+          },
+          {
+            "active_excludes_shared_ocr_ms": 40.190400000000004,
+            "assemble_ms": 0.5296,
+            "extract_ms": 1.9350999999999998,
+            "page": 3,
+            "plan_ms": 0.017,
+            "raster_ms": 37.7087
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.2247,
+            "assemble_ms": 0.5069,
+            "extract_ms": 1.1829,
+            "page": 4,
+            "plan_ms": 0.0111,
+            "raster_ms": 39.523799999999994
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 140.1946
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 38.192299999999996
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 37.7087
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 39.523799999999994
+          }
+        ],
+        "peak_parent_working_set_bytes": 83378176,
+        "raster_ms": 256.31350000000003,
+        "rasterized_bytes": 36231
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 12365.320899989456
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 25.80360003048554
+      },
+      "model_verify_ms": 302.623,
+      "model_init_ms": 1089.9907,
+      "max_child_ws_bytes": 1035157504,
+      "warm_n": 24,
+      "warm_median_ms": 440.93985,
+      "warm_p95_ms": 506.56809999999996,
+      "warm_max_ms": 611.6524
+    }
+  },
+  "chuyen-dong-print.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 240,
+      "pct": 13.75
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      },
+      "recall": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 15,
+        "total": 24,
+        "pct": 62.5,
+        "wilson95_pct": [
+          42.71,
+          78.8406
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 2,
+        "pct": 100.0,
+        "wilson95_pct": [
+          34.238,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 1,
+        "total": 20,
+        "pct": 5.0,
+        "wilson95_pct": [
+          0.8881,
+          23.6131
+        ]
+      },
+      "missing_or_not_run": 2,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 19,
+        "none": 2,
+        "plusm_disagrees": 2,
+        "both_agree": 1
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 9,
+        "sources": {
+          "plusm": 10,
+          "none": 2
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 7,
+          "total": 12,
+          "pct": 58.3333,
+          "wilson95_pct": [
+            31.9511,
+            80.674
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 1,
+          "total": 11,
+          "pct": 9.0909,
+          "wilson95_pct": [
+            1.6232,
+            37.7358
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 7,
+        "sources": {
+          "plusm": 9,
+          "plusm_disagrees": 2,
+          "both_agree": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 61,
+          "pct": 27.8689
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 65,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 57,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 57,
+          "pct": 28.0702
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "chuyen-dong-1-m0",
+        "expected": "\\frac{43}{53}",
+        "actual": "\\frac{43}{53}",
+        "raw_plusm": "\\frac{43}{53}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-1-m1",
+        "expected": "2\\frac{1}{61}",
+        "actual": "2\\frac{1}{61}",
+        "raw_plusm": "2\\frac{1}{61}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-1-m3",
+        "expected": "\\frac{\\frac{43}{61}}{53}",
+        "actual": "\\frac{\\frac{43}{61}}{53}",
+        "raw_plusm": "\\frac{\\frac{43}{61}}{53}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-1-m4",
+        "expected": "m_{53}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "chuyen-dong-1-m5",
+        "expected": "\\frac{53}{61}^{2}",
+        "actual": "\\frac{53^{2}}{61}",
+        "raw_plusm": "\\frac{53^{2}}{61}",
+        "rebuilt": "\\frac{53}{61}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "chuyen-dong-2-m0",
+        "expected": "-7,113",
+        "actual": "-7.113",
+        "raw_plusm": "-7.113",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m1",
+        "expected": "\\frac{71}{113}",
+        "actual": "\\frac{71}{113}",
+        "raw_plusm": "\\frac{71}{113}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m2",
+        "expected": "\\beta=7,113",
+        "actual": "\\beta=7{,}113",
+        "raw_plusm": "\\beta=7{,}113",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-2-m3",
+        "expected": "3\\frac{2}{127}",
+        "actual": "3\\frac{2}{127}",
+        "raw_plusm": "3\\frac{2}{127}",
+        "rebuilt": "3\\frac{2}{127}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "chuyen-dong-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "chuyen-dong-2-m5",
+        "expected": "v_{113}",
+        "actual": "v_{113}",
+        "raw_plusm": "v_{113}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m0",
+        "expected": "-\\frac{131}{139}",
+        "actual": "-\\frac{131}{139}",
+        "raw_plusm": "-\\frac{131}{139}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m1",
+        "expected": "\\frac{\\frac{131}{139}}{137}",
+        "actual": "\\frac{\\frac{131}{139}}{137}",
+        "raw_plusm": "\\frac{\\frac{131}{139}}{137}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m2",
+        "expected": "\\sqrt{131}",
+        "actual": "\\sqrt{131}",
+        "raw_plusm": "\\sqrt{131}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m3",
+        "expected": "m_{5}=8,137",
+        "actual": "m_{5}=8{,}137",
+        "raw_plusm": "m_{5}=8{,}137",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m4",
+        "expected": "\\frac{131}{137}",
+        "actual": "\\frac{131}{137}",
+        "raw_plusm": "\\frac{131}{137}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-3-m5",
+        "expected": "\\gamma_{139}",
+        "actual": "\\gamma_{139}",
+        "raw_plusm": "\\gamma_{139}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m0",
+        "expected": "\\frac{149}{151+157}",
+        "actual": "\\frac{149}{151+157}",
+        "raw_plusm": "\\frac{149}{151+157}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m1",
+        "expected": "5\\frac{4}{157}",
+        "actual": "5\\frac{4}{157}",
+        "raw_plusm": "5\\frac{4}{157}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m2",
+        "expected": "\\sqrt{v^{151}}",
+        "actual": "\\sqrt{v^{151}}",
+        "raw_plusm": "\\sqrt{v^{151}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m3",
+        "expected": "\\delta=9,151",
+        "actual": "\\delta=9{,}151",
+        "raw_plusm": "\\delta=9{,}151",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m4",
+        "expected": "-\\frac{149}{157}",
+        "actual": "-{\\frac{149}{157}}",
+        "raw_plusm": "-{\\frac{149}{157}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "chuyen-dong-4-m5",
+        "expected": "0\\frac{149}{157}",
+        "actual": "0{\\frac{149}{157}}",
+        "raw_plusm": "0{\\frac{149}{157}}",
+        "rebuilt": "0\\frac{149}{157}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.2800064086914,
+          516.3647404625416,
+          236.56156805922896,
+          524.3814909539223
+        ],
+        "nearest_formula_iou": 0.35272866893845267,
+        "nearest_formula_id": "chuyen-dong-1-m4",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "^{53}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      },
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "chuyen-dong-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}3^{2}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 338.3357999846339,
+        "elapsed_ms": 303.6725,
+        "extract_ms": 11.867799999999999,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 139.0174,
+            "assemble_ms": 1.044,
+            "extract_ms": 2.4007,
+            "page": 1,
+            "plan_ms": 0.0253,
+            "raster_ms": 135.5474
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.7673,
+            "assemble_ms": 0.6015,
+            "extract_ms": 2.3086,
+            "page": 2,
+            "plan_ms": 0.017,
+            "raster_ms": 38.840199999999996
+          },
+          {
+            "active_excludes_shared_ocr_ms": 42.9651,
+            "assemble_ms": 0.5661,
+            "extract_ms": 2.806,
+            "page": 3,
+            "plan_ms": 0.0148,
+            "raster_ms": 39.5782
+          },
+          {
+            "active_excludes_shared_ocr_ms": 38.7572,
+            "assemble_ms": 0.5387000000000001,
+            "extract_ms": 2.0184,
+            "page": 4,
+            "plan_ms": 0.0122,
+            "raster_ms": 36.1879
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 135.5474
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 38.840199999999996
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 39.5782
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 36.1879
+          }
+        ],
+        "peak_parent_working_set_bytes": 82100224,
+        "raster_ms": 250.81019999999998,
+        "rasterized_bytes": 40477
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 11960.070199973416
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 24.5662999805063
+      },
+      "model_verify_ms": 305.62129999999996,
+      "model_init_ms": 1016.8036000000001,
+      "max_child_ws_bytes": 1034903552,
+      "warm_n": 24,
+      "warm_median_ms": 435.88505,
+      "warm_p95_ms": 480.7604,
+      "warm_max_ms": 519.6036
+    }
+  },
+  "hinh-hoc-export.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 234,
+      "pct": 14.1026
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 21,
+        "total": 24,
+        "pct": 87.5,
+        "wilson95_pct": [
+          68.9961,
+          95.6557
+        ]
+      },
+      "recall": {
+        "correct": 21,
+        "total": 24,
+        "pct": 87.5,
+        "wilson95_pct": [
+          68.9961,
+          95.6557
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "plusm_token": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 13,
+        "total": 24,
+        "pct": 54.1667,
+        "wilson95_pct": [
+          35.0749,
+          72.1087
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 1,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 3,
+        "pct": 66.6667,
+        "wilson95_pct": [
+          20.766,
+          93.8508
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 3,
+        "total": 18,
+        "pct": 16.6667,
+        "wilson95_pct": [
+          5.8366,
+          39.222
+        ]
+      },
+      "missing_or_not_run": 3,
+      "unreviewed": 0,
+      "unchecked": 2,
+      "sources": {
+        "both_agree": 10,
+        "none": 3,
+        "plusm": 8,
+        "plusm_disagrees": 3
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 9,
+          "total": 12,
+          "pct": 75.0,
+          "wilson95_pct": [
+            46.7695,
+            91.1058
+          ]
+        },
+        "plusm_token": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 8,
+          "total": 12,
+          "pct": 66.6667,
+          "wilson95_pct": [
+            39.0622,
+            86.188
+          ]
+        },
+        "meaning_changes_warning": 2,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 2,
+          "total": 2,
+          "pct": 100.0,
+          "wilson95_pct": [
+            34.238,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 8,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.4408
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 0,
+        "sources": {
+          "both_agree": 8,
+          "none": 2,
+          "plusm": 1,
+          "plusm_disagrees": 1
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 4,
+          "total": 12,
+          "pct": 33.3333,
+          "wilson95_pct": [
+            13.812,
+            60.9378
+          ]
+        },
+        "plusm_token": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 5,
+          "total": 12,
+          "pct": 41.6667,
+          "wilson95_pct": [
+            19.326,
+            68.0489
+          ]
+        },
+        "meaning_changes_warning": 0,
+        "meaning_changes_no_warning": 1,
+        "meaning_warning_rate": {
+          "correct": 0,
+          "total": 1,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            79.3451
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 3,
+          "total": 10,
+          "pct": 30.0,
+          "wilson95_pct": [
+            10.7791,
+            60.3222
+          ]
+        },
+        "missing_or_not_run": 1,
+        "unreviewed": 0,
+        "unchecked": 2,
+        "sources": {
+          "both_agree": 2,
+          "plusm": 7,
+          "plusm_disagrees": 2,
+          "none": 1
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 62,
+          "pct": 27.4194
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 54,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 60,
+          "pct": 26.6667
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "hinh-hoc-1-m0",
+        "expected": "\\frac{41}{51}",
+        "actual": "\\frac{41}{51}",
+        "raw_plusm": "\\frac{41}{51}",
+        "rebuilt": "\\frac{41}{51}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-1-m1",
+        "expected": "2\\frac{1}{63}",
+        "actual": "2\\frac{1}{63}",
+        "raw_plusm": "2\\frac{1}{63}",
+        "rebuilt": "2\\frac{1}{63}",
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": "m^{2}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-1-m3",
+        "expected": "\\frac{\\frac{41}{63}}{51}",
+        "actual": "\\frac{\\frac{41}{63}}{51}",
+        "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+        "rebuilt": "\\frac{\\frac{41}{63}}{51}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-1-m4",
+        "expected": "m_{51}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "hinh-hoc-1-m5",
+        "expected": "\\frac{51}{63}^{2}",
+        "actual": "\\frac{51^{2}}{63}",
+        "raw_plusm": "\\frac{51^{2}}{63}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m0",
+        "expected": "-7,81",
+        "actual": "-7.81",
+        "raw_plusm": "-7.81",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m1",
+        "expected": "\\frac{75}{81}",
+        "actual": "\\frac{75}{81}",
+        "raw_plusm": "\\frac{75}{81}",
+        "rebuilt": "\\frac{75}{81}",
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-2-m2",
+        "expected": "\\beta=7,81",
+        "actual": "\\beta=7{,}81",
+        "raw_plusm": "\\beta=7{,}81",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m3",
+        "expected": "3\\frac{2}{91}",
+        "actual": "3{\\frac{2}{91}}",
+        "raw_plusm": "3{\\frac{2}{91}}",
+        "rebuilt": "3\\frac{2}{91}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "hinh-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "hinh-hoc-2-m5",
+        "expected": "v_{81}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "hinh-hoc-3-m0",
+        "expected": "-\\frac{93}{111}",
+        "actual": "-\\frac{93}{111}",
+        "raw_plusm": "-\\frac{93}{111}",
+        "rebuilt": "-\\frac{93}{111}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-3-m1",
+        "expected": "\\frac{\\frac{93}{111}}{99}",
+        "actual": "\\frac{\\frac{93}{111}}{99}",
+        "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+        "rebuilt": "\\frac{\\frac{93}{111}}{99}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-3-m2",
+        "expected": "\\sqrt{93}",
+        "actual": "\\sqrt{93}",
+        "raw_plusm": "\\sqrt{93}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m3",
+        "expected": "m_{5}=8,99",
+        "actual": "m_{5}=8{,}99",
+        "raw_plusm": "m_{5}=8{,}99",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m4",
+        "expected": "\\frac{93}{99}",
+        "actual": "\\frac{93}{99}",
+        "raw_plusm": "\\frac{93}{99}",
+        "rebuilt": "\\frac{93}{99}",
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-3-m5",
+        "expected": "\\gamma_{111}",
+        "actual": "\\gamma_{111}",
+        "raw_plusm": "\\gamma_{111}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0011",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m0",
+        "expected": "\\frac{117}{121+123}",
+        "actual": "\\frac{117}{121{\\pm}123}",
+        "raw_plusm": "\\frac{117}{121{\\pm}123}",
+        "rebuilt": "\\frac{117}{121+123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "hinh-hoc-4-m1",
+        "expected": "5\\frac{4}{123}",
+        "actual": "5\\frac{4}{123}",
+        "raw_plusm": "5\\frac{4}{123}",
+        "rebuilt": "5\\frac{4}{123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-4-m2",
+        "expected": "\\sqrt{v^{121}}",
+        "actual": "\\sqrt{v^{121}}",
+        "raw_plusm": "\\sqrt{v^{121}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m3",
+        "expected": "\\delta=9,121",
+        "actual": "\\delta=9{,}121",
+        "raw_plusm": "\\delta=9{,}121",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m4",
+        "expected": "-\\frac{117}{123}",
+        "actual": "-\\frac{117}{123}",
+        "raw_plusm": "-\\frac{117}{123}",
+        "rebuilt": "-\\frac{117}{123}",
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": true,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "structures_match",
+        "judgement": "exact",
+        "result_source": "both_agree"
+      },
+      {
+        "id": "hinh-hoc-4-m5",
+        "expected": "0\\frac{117}{123}",
+        "actual": "0{\\frac{117}{123}}",
+        "raw_plusm": "0{\\frac{117}{123}}",
+        "rebuilt": "0\\frac{117}{123}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.3300018310547,
+          516.4068534574509,
+          236.6651217875928,
+          524.4548934192658
+        ],
+        "nearest_formula_iou": 0.3648266213342394,
+        "nearest_formula_id": "hinh-hoc-1-m4",
+        "prediction": {
+          "extra": [
+            {
+              "char": "m",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "51",
+          "raw_plusm": "m_{51}",
+          "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "spans": [
+            {
+              "char": "m",
+              "end": 1,
+              "start": 0
+            }
+          ],
+          "status": "mismatch",
+          "warning": true
+        }
+      },
+      {
+        "id": "p0002-formula-0009",
+        "page": 2,
+        "bbox_pt": [
+          298.25,
+          597.7398363676072,
+          313.46512483935055,
+          610.4048751087189
+        ],
+        "nearest_formula_iou": 0.49039921446132295,
+        "nearest_formula_id": "hinh-hoc-2-m5",
+        "prediction": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "𝑣81",
+          "raw_plusm": "v_{81}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "v_{81}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false
+        }
+      },
+      {
+        "id": "p0003-formula-0010",
+        "page": 3,
+        "bbox_pt": [
+          296.3299865722656,
+          597.7398363676072,
+          302.1259865522385,
+          608.790876329422
+        ],
+        "nearest_formula_iou": 0.2327425836971328,
+        "nearest_formula_id": "hinh-hoc-3-m5",
+        "prediction": {
+          "pdf_characters": "𝛾",
+          "raw_plusm": "\\gamma_{11}",
+          "reason": "Chưa kiểm chéo: có ký hiệu hoặc lệnh LaTeX chưa hỗ trợ.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 343.3936999645084,
+        "elapsed_ms": 309.35360000000003,
+        "extract_ms": 7.6243,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 137.5801,
+            "assemble_ms": 0.5590999999999999,
+            "extract_ms": 1.1461999999999999,
+            "page": 1,
+            "plan_ms": 0.0241,
+            "raster_ms": 135.8507
+          },
+          {
+            "active_excludes_shared_ocr_ms": 36.4478,
+            "assemble_ms": 0.4482,
+            "extract_ms": 1.1156,
+            "page": 2,
+            "plan_ms": 0.0202,
+            "raster_ms": 34.8638
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.814,
+            "assemble_ms": 0.47869999999999996,
+            "extract_ms": 1.9212,
+            "page": 3,
+            "plan_ms": 0.016,
+            "raster_ms": 39.3981
+          },
+          {
+            "active_excludes_shared_ocr_ms": 38.9244,
+            "assemble_ms": 0.4848,
+            "extract_ms": 1.0296,
+            "page": 4,
+            "plan_ms": 0.0108,
+            "raster_ms": 37.3992
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 135.8507
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 34.8638
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 39.3981
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 37.3992
+          }
+        ],
+        "peak_parent_working_set_bytes": 83349504,
+        "raster_ms": 248.1729,
+        "rasterized_bytes": 34985
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 12080.798999988474
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 27.547099976800382
+      },
+      "model_verify_ms": 301.3648,
+      "model_init_ms": 1187.4968999999999,
+      "max_child_ws_bytes": 1034711040,
+      "warm_n": 24,
+      "warm_median_ms": 430.81785,
+      "warm_p95_ms": 487.8301,
+      "warm_max_ms": 502.8709
+    }
+  },
+  "hinh-hoc-print.pdf": {
+    "text_exact": {
+      "correct": 14,
+      "total": 16,
+      "pct": 87.5,
+      "wilson95_pct": [
+        63.9772,
+        96.5023
+      ]
+    },
+    "text_cer": {
+      "edits": 33,
+      "chars": 234,
+      "pct": 14.1026
+    },
+    "page_source": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100.0,
+      "wilson95_pct": [
+        51.0109,
+        100.0
+      ]
+    },
+    "formula_detection": {
+      "min_iou": 0.5,
+      "precision": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      },
+      "recall": {
+        "correct": 22,
+        "total": 24,
+        "pct": 91.6667,
+        "wilson95_pct": [
+          74.1512,
+          97.6841
+        ]
+      }
+    },
+    "text_error_groups": {
+      "other": 2,
+      "whitespace": 2
+    },
+    "formula": {
+      "token": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "safe_normalized": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "rebuilt_safe_normalized": {
+        "correct": 2,
+        "total": 24,
+        "pct": 8.3333,
+        "wilson95_pct": [
+          2.3159,
+          25.8488
+        ]
+      },
+      "plusm_token": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "plusm_safe_normalized": {
+        "correct": 12,
+        "total": 24,
+        "pct": 50.0,
+        "wilson95_pct": [
+          31.4274,
+          68.5726
+        ]
+      },
+      "meaning_changes_warning": 2,
+      "meaning_changes_no_warning": 0,
+      "meaning_warning_rate": {
+        "correct": 2,
+        "total": 2,
+        "pct": 100.0,
+        "wilson95_pct": [
+          34.238,
+          100.0
+        ]
+      },
+      "false_warning_rate": {
+        "correct": 2,
+        "total": 20,
+        "pct": 10.0,
+        "wilson95_pct": [
+          2.7866,
+          30.1034
+        ]
+      },
+      "missing_or_not_run": 2,
+      "unreviewed": 0,
+      "unchecked": 16,
+      "sources": {
+        "plusm": 19,
+        "none": 2,
+        "plusm_disagrees": 3
+      }
+    },
+    "by_placement": {
+      "inline": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 0,
+          "total": 12,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            24.2494
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 0,
+          "total": 9,
+          "pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            29.9145
+          ]
+        },
+        "missing_or_not_run": 2,
+        "unreviewed": 0,
+        "unchecked": 9,
+        "sources": {
+          "plusm": 10,
+          "none": 2
+        }
+      },
+      "display": {
+        "token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "rebuilt_safe_normalized": {
+          "correct": 2,
+          "total": 12,
+          "pct": 16.6667,
+          "wilson95_pct": [
+            4.6965,
+            44.8031
+          ]
+        },
+        "plusm_token": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "plusm_safe_normalized": {
+          "correct": 6,
+          "total": 12,
+          "pct": 50.0,
+          "wilson95_pct": [
+            25.3782,
+            74.6218
+          ]
+        },
+        "meaning_changes_warning": 1,
+        "meaning_changes_no_warning": 0,
+        "meaning_warning_rate": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        },
+        "false_warning_rate": {
+          "correct": 2,
+          "total": 11,
+          "pct": 18.1818,
+          "wilson95_pct": [
+            5.1368,
+            47.6981
+          ]
+        },
+        "missing_or_not_run": 0,
+        "unreviewed": 0,
+        "unchecked": 7,
+        "sources": {
+          "plusm": 9,
+          "plusm_disagrees": 3
+        }
+      }
+    },
+    "by_font": {
+      "Arial": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 17,
+          "chars": 62,
+          "pct": 27.4194
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Calibri": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 58,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "JetBrains Mono": {
+        "text_exact": {
+          "correct": 4,
+          "total": 4,
+          "pct": 100.0,
+          "wilson95_pct": [
+            51.0109,
+            100.0
+          ]
+        },
+        "text_cer": {
+          "edits": 0,
+          "chars": 54,
+          "pct": 0.0
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      },
+      "Times New Roman": {
+        "text_exact": {
+          "correct": 3,
+          "total": 4,
+          "pct": 75.0,
+          "wilson95_pct": [
+            30.0642,
+            95.4413
+          ]
+        },
+        "text_cer": {
+          "edits": 16,
+          "chars": 60,
+          "pct": 26.6667
+        },
+        "page_source": {
+          "correct": 1,
+          "total": 1,
+          "pct": 100.0,
+          "wilson95_pct": [
+            20.6549,
+            100.0
+          ]
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "hinh-hoc-1-m0",
+        "expected": "\\frac{41}{51}",
+        "actual": "\\frac{41}{51}",
+        "raw_plusm": "\\frac{41}{51}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0002",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-1-m1",
+        "expected": "2\\frac{1}{63}",
+        "actual": "2\\frac{1}{63}",
+        "raw_plusm": "2\\frac{1}{63}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0001-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-1-m2",
+        "expected": "m^{2}",
+        "actual": "m^{2}",
+        "raw_plusm": "m^{2}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-1-m3",
+        "expected": "\\frac{\\frac{41}{63}}{51}",
+        "actual": "\\frac{\\frac{41}{63}}{51}",
+        "raw_plusm": "\\frac{\\frac{41}{63}}{51}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0007",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-1-m4",
+        "expected": "m_{51}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "hinh-hoc-1-m5",
+        "expected": "\\frac{51}{63}^{2}",
+        "actual": "\\frac{51^{2}}{63}",
+        "raw_plusm": "\\frac{51^{2}}{63}",
+        "rebuilt": "\\frac{51}{63}",
+        "placement": "display",
+        "raw_region_id": "p0001-formula-0011",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "changed",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "hinh-hoc-2-m0",
+        "expected": "-7,81",
+        "actual": "-7.81",
+        "raw_plusm": "-7.81",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0003",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "mismatch",
+        "judgement": "changed",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m1",
+        "expected": "\\frac{75}{81}",
+        "actual": "\\frac{75}{81}",
+        "raw_plusm": "\\frac{75}{81}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0002-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m2",
+        "expected": "\\beta=7,81",
+        "actual": "\\beta=7{,}81",
+        "raw_plusm": "\\beta=7{,}81",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0006",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-2-m3",
+        "expected": "3\\frac{2}{91}",
+        "actual": "3{\\frac{2}{91}}",
+        "raw_plusm": "3{\\frac{2}{91}}",
+        "rebuilt": "3\\frac{2}{91}",
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      },
+      {
+        "id": "hinh-hoc-2-m4",
+        "expected": "\\vec{v}",
+        "actual": null,
+        "raw_plusm": null,
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": null,
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": null,
+        "judgement": "missing",
+        "result_source": "none"
+      },
+      {
+        "id": "hinh-hoc-2-m5",
+        "expected": "v_{81}",
+        "actual": "v_{81}",
+        "raw_plusm": "v_{81}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0002-formula-0009",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m0",
+        "expected": "-\\frac{93}{111}",
+        "actual": "-{\\frac{93}{111}}",
+        "raw_plusm": "-{\\frac{93}{111}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m1",
+        "expected": "\\frac{\\frac{93}{111}}{99}",
+        "actual": "\\frac{\\frac{93}{111}}{99}",
+        "raw_plusm": "\\frac{\\frac{93}{111}}{99}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m2",
+        "expected": "\\sqrt{93}",
+        "actual": "\\sqrt{93}",
+        "raw_plusm": "\\sqrt{93}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "characters_match",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m3",
+        "expected": "m_{5}=8,99",
+        "actual": "m_{5}=8{,}99",
+        "raw_plusm": "m_{5}=8{,}99",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m4",
+        "expected": "\\frac{93}{99}",
+        "actual": "\\frac{93}{99}",
+        "raw_plusm": "\\frac{93}{99}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0003-formula-0008",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-3-m5",
+        "expected": "\\gamma_{111}",
+        "actual": "\\gamma_{111}",
+        "raw_plusm": "\\gamma_{111}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0003-formula-0010",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m0",
+        "expected": "\\frac{117}{121+123}",
+        "actual": "\\frac{117}{121{\\scriptstyle+}123}",
+        "raw_plusm": "\\frac{117}{121{\\scriptstyle+}123}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0002",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m1",
+        "expected": "5\\frac{4}{123}",
+        "actual": "5\\frac{4}{123}",
+        "raw_plusm": "5\\frac{4}{123}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0004",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m2",
+        "expected": "\\sqrt{v^{121}}",
+        "actual": "\\sqrt{v^{121}}",
+        "raw_plusm": "\\sqrt{v^{121}}",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0006",
+        "token": true,
+        "normalized": true,
+        "built_normalized": false,
+        "plusm_token": true,
+        "plusm_normalized": true,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "exact",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m3",
+        "expected": "\\delta=9,121",
+        "actual": "\\delta=9{,}121",
+        "raw_plusm": "\\delta=9{,}121",
+        "rebuilt": null,
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0007",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m4",
+        "expected": "-\\frac{117}{123}",
+        "actual": "-{\\frac{117}{123}}",
+        "raw_plusm": "-{\\frac{117}{123}}",
+        "rebuilt": null,
+        "placement": "inline",
+        "raw_region_id": "p0004-formula-0008",
+        "token": false,
+        "normalized": false,
+        "built_normalized": false,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": false,
+        "status": "unchecked",
+        "judgement": "equivalent",
+        "result_source": "plusm"
+      },
+      {
+        "id": "hinh-hoc-4-m5",
+        "expected": "0\\frac{117}{123}",
+        "actual": "0{\\frac{117}{123}}",
+        "raw_plusm": "0{\\frac{117}{123}}",
+        "rebuilt": "0\\frac{117}{123}",
+        "placement": "display",
+        "raw_region_id": "p0004-formula-0010",
+        "token": false,
+        "normalized": false,
+        "built_normalized": true,
+        "plusm_token": false,
+        "plusm_normalized": false,
+        "warning": true,
+        "status": "structure_mismatch",
+        "judgement": "equivalent",
+        "result_source": "plusm_disagrees"
+      }
+    ],
+    "unmatched_candidates": [
+      {
+        "id": "p0001-formula-0009",
+        "page": 1,
+        "bbox_pt": [
+          227.2800064086914,
+          516.3647404625416,
+          236.56156805922896,
+          524.3814909539223
+        ],
+        "nearest_formula_iou": 0.37305605244740114,
+        "nearest_formula_id": "hinh-hoc-1-m4",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "^{51}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      },
+      {
+        "id": "p0001-formula-0010",
+        "page": 1,
+        "bbox_pt": [
+          309.59999084472656,
+          586.4447422935963,
+          314.2383109488487,
+          594.4614927849769
+        ],
+        "nearest_formula_iou": 0.06372698436375086,
+        "nearest_formula_id": "hinh-hoc-1-m5",
+        "prediction": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathrm{i}1^{2}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false
+        }
+      }
+    ],
+    "timing": {
+      "route": {
+        "exit_code": 0,
+        "wall_ms": 342.77360001578927,
+        "elapsed_ms": 306.5466,
+        "extract_ms": 13.1688,
+        "formula_candidates": 24,
+        "ocr_requests": 0,
+        "ocr_wall_ms": 0.0,
+        "page_active": [
+          {
+            "active_excludes_shared_ocr_ms": 139.3037,
+            "assemble_ms": 0.784,
+            "extract_ms": 2.8287999999999998,
+            "page": 1,
+            "plan_ms": 0.029,
+            "raster_ms": 135.6619
+          },
+          {
+            "active_excludes_shared_ocr_ms": 39.31420000000001,
+            "assemble_ms": 0.6449999999999999,
+            "extract_ms": 2.4329,
+            "page": 2,
+            "plan_ms": 0.0185,
+            "raster_ms": 36.217800000000004
+          },
+          {
+            "active_excludes_shared_ocr_ms": 41.91,
+            "assemble_ms": 0.7216,
+            "extract_ms": 3.1785,
+            "page": 3,
+            "plan_ms": 0.016,
+            "raster_ms": 37.9939
+          },
+          {
+            "active_excludes_shared_ocr_ms": 40.3948,
+            "assemble_ms": 0.7849,
+            "extract_ms": 2.1813000000000002,
+            "page": 4,
+            "plan_ms": 0.0132,
+            "raster_ms": 37.4154
+          }
+        ],
+        "page_raster": [
+          {
+            "page": 1,
+            "raster_and_crop_ms": 135.6619
+          },
+          {
+            "page": 2,
+            "raster_and_crop_ms": 36.217800000000004
+          },
+          {
+            "page": 3,
+            "raster_and_crop_ms": 37.9939
+          },
+          {
+            "page": 4,
+            "raster_and_crop_ms": 37.4154
+          }
+        ],
+        "peak_parent_working_set_bytes": 81678336,
+        "raster_ms": 248.0828,
+        "rasterized_bytes": 38613
+      },
+      "formula": {
+        "exit_code": 0,
+        "wall_ms": 11900.664599961601
+      },
+      "check": {
+        "exit_code": 0,
+        "wall_ms": 24.995199986733496
+      },
+      "model_verify_ms": 300.616,
+      "model_init_ms": 1066.2761999999998,
+      "max_child_ws_bytes": 1034850304,
+      "warm_n": 24,
+      "warm_median_ms": 428.53139999999996,
+      "warm_p95_ms": 487.70390000000003,
+      "warm_max_ms": 531.9028
+    }
+  }
+}

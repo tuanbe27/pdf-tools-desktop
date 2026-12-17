@@ -1,5 +1,14 @@
 # Nhật ký thay đổi
 
+## OCR Lab · Vòng 6 (thử nghiệm, chưa phát hành)
+
+- Sau cờ, kiểm chéo ký tự của +M với lớp chữ, gắn SHA-256 ảnh, hiện
+  cảnh báo và bản dựng riêng nếu nhận diện được cấu trúc; không sửa
+  LaTeX thô. Thu lề ảnh cạnh chữ, không đổi chế độ mặc định hay app 0.1.
+- [Holdout R6](benchmarks/ocr/ROUND-6.md) chưa đạt mục tiêu an toàn:
+  lỗi phạm vi số mũ còn lọt, kể cả khi tập ký tự khớp. Không phát hành.
+
+
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/). Ghi kèm tên ZIP và SHA-256 khi có bản đóng gói.
 
 ## [Chưa phát hành]
