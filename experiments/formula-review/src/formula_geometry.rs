@@ -91,6 +91,9 @@ fn script(items:&[&Glyph])->Option<String>{
     Some(format!("{base}{op}{{{exp}}}"))
 }
 pub(crate) fn rebuild(glyphs:&[&Glyph],rules:&[Rect],bounds:Rect)->Option<String>{
+    if glyphs.iter().any(|g| !matches!(g.route.source(),"text-layer"|"text-layer-converted")) {
+        return None;
+    }
     if glyphs.len()<2||glyphs.len()>64||glyphs.iter().any(|g|!g.math||atom(g).is_none()){return None;}
     let bars:Vec<_>=rules.iter().copied().filter(|b|b[1]>bounds[1]&&b[3]<bounds[3]&&h_overlap(*b,bounds)>0.&&viable(glyphs,b)).collect();
     if bars.len()>2{return None;}
@@ -114,6 +117,17 @@ mod tests{
         assert_eq!(rebuild(&[&n,&d,&lower],&bars,[8.,1.,16.,33.]).as_deref(),Some(r"\frac{\frac{1}{3}}{5}"));
         let unparsed=g("√",[4.,3.,8.,21.]);
         assert!(rebuild(&[&unparsed,&n,&d],&[bar],[4.,1.,16.,21.]).is_none());
+    }
+    #[test]fn rejects_unmapped_even_if_the_placeholder_looks_valid() {
+        let n=g("5",[10.,1.,15.,8.]);
+        let d=g("7",[10.,13.,15.,19.]);
+        let mut bad=g("2",[15.,0.,17.,6.]);
+        bad.route=TextRoute::MissingMap;
+        let bar=[10.,9.,15.5,10.];
+        assert!(rebuild(&[&n,&d],&[bar],[10.,1.,16.,19.]).is_some());
+        assert!(rebuild(&[&n,&d,&bad],&[bar],[10.,0.,17.,19.]).is_none());
+        let unknown=g("√",[8.,2.,10.,12.]);
+        assert!(rebuild(&[&n,&d,&unknown],&[bar],[8.,1.,16.,19.]).is_none());
     }
     #[test]fn raised_and_lowered(){
         let (x,t,d)=(g("x",[4.,9.,11.,20.]),g("2",[11.,5.,15.,12.]),g("3",[11.,16.,15.,23.]));

@@ -262,10 +262,19 @@ fn merge_script_pairs(page:&Page,items:&mut Vec<Region>){
         i+=1;
     }
 }
+// A script split into a neighboring box must also block the larger box.
+fn possible_detached_script(base:Rect,tail:Rect)->bool {
+    let h=base[3]-base[1];
+    let t=tail[3]-tail[1];
+    h>0. && t>0. && t<=h*0.72
+        && tail[0]>=base[2]-t*0.32 && tail[0]<=base[2]+t*0.65
+        && (midpoint_y(tail)-midpoint_y(base)).abs()>=h*0.28
+        && tail[1]<=base[3]+t*0.55 && tail[3]>=base[1]-t*0.55
+}
 fn region_glyphs(p:&Page,b:Rect)->Vec<&pdf_text::Glyph>{
     p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs).filter(|g|{
         let r=g.bbox_pt;let x=(r[0]+r[2])*0.5;let y=midpoint_y(r);
-        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&!g.text.trim().is_empty()
+        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&(!valid(g.route)||!g.text.trim().is_empty())
     }).collect()
 }
 fn assign_ids(page:u32,regions:&mut [Region]){
@@ -466,10 +475,15 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
         let mut entry=pdf_text::page_structure(page);
         entry["source"]=json!(source);
         entry["routing_reason"]=json!(reason);
-        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|{
+        let fragments:Vec<_>=finalized.iter().enumerate().map(|(i,(r,_))| formula_check && r.kind=="formula" && (
+            (r.missing_glyphs==1 && r.good_glyphs==0) ||
+            finalized.iter().enumerate().any(|(j,(other,_))| i!=j && other.kind=="formula" &&
+                (possible_detached_script(r.bbox_pt,other.bbox_pt)||possible_detached_script(other.bbox_pt,r.bbox_pt)))
+        )).collect();
+        entry["regions"]=json!(finalized.into_iter().zip(fragments).map(|((r,_),fragment)|{
             let mut row=r.json();
             if formula_check && r.kind=="formula"{
-                if r.missing_glyphs==1 && r.good_glyphs==0 {row["formula_fragment"]=json!(true);}
+                if fragment {row["formula_fragment"]=json!(true);}
                 if let Some(encoded)=r.image.as_deref().and_then(|s|s.strip_prefix("crops/")).and_then(|s|s.strip_suffix(".png"))
                     .and_then(|key|image_data.get(key)){
                     if let Ok(bytes)=STANDARD.decode(encoded){
@@ -477,7 +491,7 @@ pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
                     }
                 }
                 let glyphs=region_glyphs(page,r.bbox_pt);
-                if !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
+                if !fragment && !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
                     && glyphs.iter().all(|g|valid(g.route)){
                     row["formula_layer"]=json!(glyphs.iter().map(|g|g.text.as_str()).collect::<String>());
                     if let Some(latex)=crate::formula_geometry::rebuild(&glyphs,&page.horizontal_rules,r.bbox_pt){
@@ -562,6 +576,15 @@ mod tests{
         assert!(density("R = U÷I"));
         assert!(!density("A long note that mentions current at 5 m/s²"));
         assert!(!density("Ω"));
+    }
+    #[test]
+    fn print_fraction_cannot_ignore_the_adjacent_unmapped_exponent() {
+        // Relative placement as in DEV Print, independent synthetic shape.
+        let body=[40.,40.,52.,67.];
+        assert!(possible_detached_script(body,[52.,37.,56.6,45.]));
+        assert!(possible_detached_script(body,[52.,64.,56.6,71.]));
+        assert!(!possible_detached_script(body,[52.,49.,56.6,57.]));
+        assert!(!possible_detached_script(body,[68.,37.,72.6,45.]));
     }
     #[test]
     fn preserves_asymmetric_formula_stack_only() {
