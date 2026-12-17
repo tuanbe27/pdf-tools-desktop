@@ -84,12 +84,35 @@ def score_doc(meta,raw,form,name):
    'symbol_expected':sum(q['kind']=='symbol' for p in meta['pages'] for q in p['regions']),
    'symbol_review_region_count':len(symbols),'fraction_meaning':meaning,
    'fraction_meaning_counts':dict(collections.Counter(m['verdict'] for m in meaning))}
+def apply_meaning_review(summary, review):
+ # Join only exact matched raw predictions; stale or duplicated review is an error.
+ cases={m['id']:m for m in summary['fraction_meaning']}
+ if review['compared_outputs']!=sum(bool(m['actual']) for m in cases.values()):
+  raise ValueError('Meaning review output count mismatch')
+ seen=set()
+ for row in review['reviewed']:
+  key=row['id']; case=cases.get(key)
+  if (key in seen or case is None or not case['actual'] or
+      row['expected']!=case['expected'] or row['actual']!=case['actual'] or
+      row['verdict']!='confirmed_meaning_change' or not row.get('reason')):
+   raise ValueError(f'Meaning review does not match raw case {key}')
+  seen.add(key)
+  case.update(verdict='confirmed_meaning_change',reason=row['reason'])
+ counts=dict(collections.Counter(m['verdict'] for m in cases.values()))
+ if len(seen)!=review['confirmed_meaning_changes'] or counts.get('unchanged',0)!=review['unchanged_value']:
+  raise ValueError('Meaning review verdict count mismatch')
+ summary['fraction_meaning_counts']=counts
+ summary['confirmed_meaning_changes']=len(seen)
 def score_once(evidence,output):
  files=read(MANIFEST)['files']; logs=read(evidence/'raw-regions.json'); form=read(evidence/'plusm-int8.json') if (evidence/'plusm-int8.json').exists() else {}
+ review_path=evidence/'meaning-review.json'
+ review=read(review_path) if review_path.is_file() else None
+ if review is not None and review.keys()!=files.keys():raise ValueError('Meaning review PDF set mismatch')
  result={}
  for n,meta in files.items():
   raw=logs[n];result[n]=score_doc(meta,raw,form,n)
   x=result[n]
+  if review is not None:apply_meaning_review(x,review[n])
   print(n,x['text_exact'],x['page_source'],x['formula_detection'],x['formula_safe_normalized_exact'],x['fraction_meaning_counts'],flush=True)
  write(output,result)
 def run(runtime,source,evidence):

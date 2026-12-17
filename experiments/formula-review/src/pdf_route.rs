@@ -43,6 +43,22 @@ impl Region {
 }
 fn union(a:Rect,b:Rect)->Rect{[a[0].min(b[0]),a[1].min(b[1]),a[2].max(b[2]),a[3].max(b[3])]}
 fn page_bounds(p:&Page)->Rect{[0.,0.,p.width_pt,p.height_pt]}
+fn formula_crop(box_pt:Rect,page:Rect,prose:&[Rect])->Rect{
+    let mut result=expanded(box_pt,page,8.);
+    for t in prose{
+        // Use native prose geometry only. Keep every pixel inside the formula
+        // box (including a real leading coefficient), regardless of neighbors.
+        if t[3]<=box_pt[1] || t[1]>=box_pt[3]{continue;}
+        if t[2]<=box_pt[0] && t[2]>result[0]{
+            result[0]=result[0].max((t[2]+0.5).max(box_pt[0]-2.).min(box_pt[0]));
+        }
+        if t[0]>=box_pt[2] && t[0]<result[2]{
+            result[2]=result[2].min((t[0]-0.5).min(box_pt[2]+2.).max(box_pt[2]));
+        }
+    }
+    result
+}
+
 fn expanded(r:Rect,p:Rect,pad:f64)->Rect{
     [(r[0]-pad).max(0.),(r[1]-pad).max(0.),(r[2]+pad).min(p[2]),(r[3]+pad).min(p[3])]
 }
@@ -122,7 +138,7 @@ fn append_line(result:&mut Vec<Region>,l:&Line,bars:&[Rect]){
 pub(crate) fn withheld_formula_boxes(p:&Page)->Vec<Rect>{
     if !p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs)
         .any(|g|g.math&&!valid(g.route)){return Vec::new();}
-    plan(p).2.into_iter().filter(|r|r.kind=="formula"&&r.missing_glyphs>0).map(|r|r.bbox_pt).collect()
+    plan(p,false).2.into_iter().filter(|r|r.kind=="formula"&&r.missing_glyphs>0).map(|r|r.bbox_pt).collect()
 }
 fn formula_col(a:Rect,b:Rect)->bool{
     let overlap=a[2].min(b[2])-a[0].max(b[0]);
@@ -175,7 +191,7 @@ fn fuse_fraction_bars(regions:&mut Vec<Region>,page:&Page){
         regions.insert(insertion,region);
     }
 }
-fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
+fn plan(page:&Page,formula_check:bool)->(&'static str,&'static str,Vec<Region>){
     let mut regions=Vec::new();
     for line in &page.lines {append_line(&mut regions,line,&page.horizontal_rules);}
     // Numerator, denominator and raised glyphs can occupy distinct baselines in the source.
@@ -195,6 +211,7 @@ fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
         merged.push(r);
     }
     fuse_fraction_bars(&mut merged,page);
+    if formula_check { merge_script_pairs(page,&mut merged); }
     let has_good=merged.iter().any(|r|matches!(r.source,"text-layer"|"text-layer-converted"));
     let has_math=merged.iter().any(|r|r.kind=="formula");
     let only_symbols=!merged.is_empty()&&merged.iter().all(|r|r.source=="symbol-review");
@@ -223,6 +240,33 @@ fn plan(page:&Page)->(&'static str,&'static str,Vec<Region>){
     }
     assign_ids(page.page,&mut merged);
     (source,reason,merged)
+}
+fn merge_script_pairs(page:&Page,items:&mut Vec<Region>){
+    let mut i=0;
+    while i+1<items.len(){
+        let a=&items[i];let b=&items[i+1];let bounds=union(a.bbox_pt,b.bbox_pt);
+        if a.kind=="formula"&&b.kind=="formula"
+            && (a.bbox_pt[0]-b.bbox_pt[0]).abs()<18.
+            && !page.horizontal_rules.iter().any(|r| r[1]>bounds[1]&&r[3]<bounds[3]&&overlap_x(*r,bounds)>0.){
+            let glyphs=region_glyphs(page,bounds);
+            let missing=a.missing_glyphs+b.missing_glyphs;
+            if glyphs.len()==a.good_glyphs+b.good_glyphs+missing
+                && (if missing==0{crate::formula_geometry::rebuild(&glyphs,&[],bounds).is_some()}
+                    else{crate::formula_geometry::script_candidate(&glyphs)}){
+                let b=items.remove(i+1);items[i].bbox_pt=bounds;items[i].good_glyphs+=b.good_glyphs;
+                items[i].missing_glyphs=missing;
+                if missing>0{items[i].routing_reason=FORMULA_UNMAPPED;}
+                continue;
+            }
+        }
+        i+=1;
+    }
+}
+fn region_glyphs(p:&Page,b:Rect)->Vec<&pdf_text::Glyph>{
+    p.lines.iter().flat_map(|l|&l.words).flat_map(|w|&w.glyphs).filter(|g|{
+        let r=g.bbox_pt;let x=(r[0]+r[2])*0.5;let y=midpoint_y(r);
+        x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&!g.text.trim().is_empty()
+    }).collect()
 }
 fn assign_ids(page:u32,regions:&mut [Region]){
     for (i,r) in regions.iter_mut().enumerate(){r.id=format!("p{page:04}-{}-{:04}",r.kind,i+1);}
@@ -275,7 +319,7 @@ fn own_peak()->Option<usize>{
     let mut data=PROCESS_MEMORY_COUNTERS{cb:n,..Default::default()};
     unsafe {GetProcessMemoryInfo(GetCurrentProcess(),&mut data,n).ok().map(|_|data.PeakWorkingSetSize)}
 }
-pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
+pub(crate) fn run(input:&Path,out:&Path,formula_check:bool)->Result<()>{
     use std::os::windows::fs::OpenOptionsExt;
     let start=Instant::now();
     // Permit additional readers (including WinRT), not writers or replacement while the review is built.
@@ -286,7 +330,7 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     if pages.is_empty(){return Err("PDF không có trang để định tuyến.".into());}
     let mut page_plan_ms=Vec::new();
     let mut planned:Vec<_>=pages.iter().map(|p| {
-        let ts=Instant::now();let result=plan(p);page_plan_ms.push(ms(ts));result
+        let ts=Instant::now();let result=plan(p,formula_check);page_plan_ms.push(ms(ts));result
     }).collect();
     let total_jobs=planned.iter().flat_map(|x|&x.2).filter(|x|x.needs_raster()).count();
     if total_jobs>JOB_LIMIT{return Err("Quá nhiều vùng cần raster cùng lúc; hãy chia tài liệu thành tệp nhỏ hơn.".into());}
@@ -322,11 +366,14 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
                 }
             }
         }
+        let prose:Vec<_>=if formula_check{regions.iter().filter(|r|r.kind=="text" && r.text.is_some())
+            .map(|r|r.bbox_pt).collect()}else{vec![]};
         for r in regions.iter_mut().filter(|r|r.needs_raster()){
             let full=page_bounds(page);
-            // Base-14 math fonts can lack widths; include an 8 pt raster guard without inflating detector IoU.
-            let padding=if r.kind=="formula"{8.}else{3.};
-            let (bytes,bounds)=pdf_raster::crop(&image,full,expanded(r.bbox_pt,full,padding))?;
+            // Keep default 8 pt math padding. In R6 shrink only sides with nearby native prose.
+            let wanted=if r.kind=="formula" && formula_check{formula_crop(r.bbox_pt,full,&prose)}
+                else{expanded(r.bbox_pt,full,if r.kind=="formula"{8.}else{3.})};
+            let (bytes,bounds)=pdf_raster::crop(&image,full,wanted)?;
             raster_size+=bytes.len();
             if raster_size>RASTER_LIMIT{return Err("Tổng ảnh soát vượt 32 MiB; hãy chia tài liệu.".into());}
             let file=format!("{}.png",r.id);
@@ -414,7 +461,26 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
         let mut entry=pdf_text::page_structure(page);
         entry["source"]=json!(source);
         entry["routing_reason"]=json!(reason);
-        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|r.json()).collect::<Vec<_>>());
+        entry["regions"]=json!(finalized.into_iter().map(|(r,_)|{
+            let mut row=r.json();
+            if formula_check && r.kind=="formula"{
+                if let Some(encoded)=r.image.as_deref().and_then(|s|s.strip_prefix("crops/")).and_then(|s|s.strip_suffix(".png"))
+                    .and_then(|key|image_data.get(key)){
+                    if let Ok(bytes)=STANDARD.decode(encoded){
+                        row["crop_sha256"]=json!(format!("{:x}",Sha256::digest(bytes)));
+                    }
+                }
+                let glyphs=region_glyphs(page,r.bbox_pt);
+                if !glyphs.is_empty() && r.missing_glyphs==0 && glyphs.len()==r.good_glyphs
+                    && glyphs.iter().all(|g|valid(g.route)){
+                    row["formula_layer"]=json!(glyphs.iter().map(|g|g.text.as_str()).collect::<String>());
+                    if let Some(latex)=crate::formula_geometry::rebuild(&glyphs,&page.horizontal_rules,r.bbox_pt){
+                        row["formula_rebuilt"]=json!(latex);
+                    }
+                }
+            }
+            row
+        }).collect::<Vec<_>>());
         result.push(entry);
         let raster=page_raster_ms.iter().find(|v|v["page"].as_u64()==Some(u64::from(page.page)))
             .and_then(|v|v["raster_and_crop_ms"].as_f64()).unwrap_or(0.);
@@ -430,8 +496,13 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
     put(&out.join("layout.json"),&serde_json::to_vec_pretty(&json!({
         "schema":2,"units":"pt-top-left","source_sha256":sha,"render_dpi":pdf_raster::DPI,"pages":result
     }))?)?;
-    crate::write_review_page(&out.join("review.html"),json!({"demo":false,"rows":reviews,
-        "pdfTextReview":true,"pdfSourceNote":pdf_text::review_note(&pages),"rasterImages":image_data}))?;
+    let mut review=json!({"demo":false,"rows":reviews,
+        "pdfTextReview":true,"pdfSourceNote":pdf_text::review_note(&pages),"rasterImages":image_data});
+    if formula_check{
+        review["source_sha256"]=json!(sha);
+        put(&out.join("formula-review-data.json"),&serde_json::to_vec(&review)?)?;
+    }
+    crate::write_review_page(&out.join("review.html"),review)?;
     put(&out.join("route-timing.json"),&serde_json::to_vec_pretty(&json!({
         "extract_ms":extract_ms,"raster_ms":render_ms,"ocr_wall_ms":ocr_wall_ms,
         "elapsed_ms":ms(start),"formula_candidates":formula_count,"ocr_requests":ocr_count,
@@ -444,6 +515,15 @@ pub(crate) fn run(input:&Path,out:&Path)->Result<()>{
 #[cfg(test)]
 mod tests{
     use super::*;
+    #[test]fn inline_crop_keeps_a_true_coefficient(){
+        let bounds=[50.,40.,72.,62.]; // leading digit starts at 50
+        let full=[0.,0.,200.,200.];
+        assert_eq!(formula_crop(bounds,full,&[]),[42.,32.,80.,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,39.,49.,51.],[73.,44.,98.,59.]]),[49.5,32.,72.5,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,7.,49.,16.]]),[42.,32.,80.,70.]);
+        assert_eq!(formula_crop(bounds,full,&[[37.,40.,50.,56.]]),[50.,32.,80.,70.]);
+    }
+
     #[test]
     fn measured_pixels_project_with_odd_dimensions_and_offsets() {
         let r=points([15.5,24.,55.5,54.],121,91,[0,13,121,91]).unwrap();
@@ -463,7 +543,7 @@ mod tests{
         assert_eq!(desired[0].source,"ocr-text");
         assert_eq!(desired[0].routing_reason,Suspicious.reason());
         let page=Page{page:1,width_pt:420.,height_pt:595.,lines:vec![line],images:vec![],cmap_warnings:vec![],print_to_pdf:false,horizontal_rules:vec![],extract_ms:0.,route:Suspicious};
-        let (source,reason,regions)=plan(&page);
+        let (source,reason,regions)=plan(&page,false);
         assert_eq!((source,reason),("ocr-text",Suspicious.reason()));
         assert_eq!(regions[0].bbox_pt,[0.,0.,420.,595.]);
     }

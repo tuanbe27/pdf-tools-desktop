@@ -1,0 +1,494 @@
+{
+  "free-export.pdf": {
+    "errors": 4,
+    "correct": 4,
+    "unclassified": 0,
+    "warnings_errors": 4,
+    "warnings_correct": 0,
+    "unchecked": 0,
+    "checks": {
+      "p0001-formula-0012": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1316",
+        "raw_plusm": "\\frac{13}{16}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{13}{16}"
+      },
+      "p0002-formula-0006": {
+        "extra": [
+          {
+            "char": "1",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "821",
+        "raw_plusm": "1\\quad{\\frac{8}{21}}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "1",
+            "end": 1,
+            "start": 0
+          },
+          {
+            "char": "1",
+            "end": 18,
+            "start": 17
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{8}{21}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0003-formula-0011": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1124",
+        "raw_plusm": "\\frac{11}{24}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{11}{24}"
+      },
+      "p0004-formula-0006": {
+        "extra": [
+          {
+            "char": "1",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "518",
+        "raw_plusm": "1\\frac{5}{18}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "1",
+            "end": 1,
+            "start": 0
+          },
+          {
+            "char": "1",
+            "end": 11,
+            "start": 10
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{5}{18}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0005-formula-0006": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1729",
+        "raw_plusm": "\\frac{17}{29}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{17}{29}"
+      },
+      "p0006-formula-0006": {
+        "extra": [
+          {
+            "char": "1",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "1231",
+        "raw_plusm": "1\\frac{12}{31}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "1",
+            "end": 1,
+            "start": 0
+          },
+          {
+            "char": "1",
+            "end": 8,
+            "start": 7
+          },
+          {
+            "char": "1",
+            "end": 13,
+            "start": 12
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{12}{31}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0007-formula-0005": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1934",
+        "raw_plusm": "\\frac{19}{34}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{19}{34}"
+      },
+      "p0008-formula-0005": {
+        "extra": [
+          {
+            "char": "1",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "2337",
+        "raw_plusm": "1\\frac{23}{37}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "1",
+            "end": 1,
+            "start": 0
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{23}{37}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      }
+    }
+  },
+  "free-print.pdf": {
+    "errors": 4,
+    "correct": 4,
+    "unclassified": 0,
+    "warnings_errors": 0,
+    "warnings_correct": 0,
+    "unchecked": 4,
+    "checks": {
+      "p0001-formula-0012": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1316",
+        "raw_plusm": "\\frac{13}{16}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{13}{16}"
+      },
+      "p0002-formula-0006": {
+        "pdf_characters": null,
+        "raw_plusm": "1\\frac{8}{21}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{8}{21}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0003-formula-0012": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1124",
+        "raw_plusm": "\\frac{11}{24}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{11}{24}"
+      },
+      "p0004-formula-0006": {
+        "pdf_characters": null,
+        "raw_plusm": "1\\frac{5}{18}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{5}{18}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0005-formula-0006": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1729",
+        "raw_plusm": "\\frac{17}{29}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{17}{29}"
+      },
+      "p0006-formula-0006": {
+        "pdf_characters": null,
+        "raw_plusm": "1\\frac{12}{31}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{12}{31}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0007-formula-0005": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1934",
+        "raw_plusm": "\\frac{19}{34}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{19}{34}"
+      },
+      "p0008-formula-0005": {
+        "pdf_characters": null,
+        "raw_plusm": "1\\frac{23}{37}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{23}{37}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      }
+    }
+  },
+  "windows-export.pdf": {
+    "errors": 4,
+    "correct": 4,
+    "unclassified": 0,
+    "warnings_errors": 4,
+    "warnings_correct": 0,
+    "unchecked": 0,
+    "checks": {
+      "p0001-formula-0010": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1316",
+        "raw_plusm": "\\frac{13}{16}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{13}{16}"
+      },
+      "p0002-formula-0005": {
+        "extra": [
+          {
+            "char": "g",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "821",
+        "raw_plusm": "\\mathbf{g}\\frac{8}{21}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "g",
+            "end": 9,
+            "start": 8
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{8}{21}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0003-formula-0011": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1124",
+        "raw_plusm": "\\frac{11}{24}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{11}{24}"
+      },
+      "p0004-formula-0006": {
+        "extra": [
+          {
+            "char": "g",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "518",
+        "raw_plusm": "\\mathbf{g}\\frac{5}{18}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "g",
+            "end": 9,
+            "start": 8
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{5}{18}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0005-formula-0006": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1729",
+        "raw_plusm": "\\frac{17}{29}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{17}{29}"
+      },
+      "p0006-formula-0005": {
+        "extra": [
+          {
+            "char": "g",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "1231",
+        "raw_plusm": "\\mathbf{g}\\frac{12}{31}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "g",
+            "end": 9,
+            "start": 8
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{12}{31}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0007-formula-0005": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1934",
+        "raw_plusm": "\\frac{19}{34}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{19}{34}"
+      },
+      "p0008-formula-0005": {
+        "extra": [
+          {
+            "char": "g",
+            "count": 1
+          }
+        ],
+        "missing": "",
+        "pdf_characters": "2337",
+        "raw_plusm": "\\mathbf{g}\\frac{23}{37}",
+        "reason": "Ký tự +M lệch lớp chữ PDF. Đối chiếu ảnh trước khi duyệt.",
+        "spans": [
+          {
+            "char": "g",
+            "end": 9,
+            "start": 8
+          }
+        ],
+        "status": "mismatch",
+        "warning": true,
+        "expected_dev": "\\frac{23}{37}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      }
+    }
+  },
+  "windows-print.pdf": {
+    "errors": 4,
+    "correct": 4,
+    "unclassified": 0,
+    "warnings_errors": 0,
+    "warnings_correct": 0,
+    "unchecked": 4,
+    "checks": {
+      "p0001-formula-0010": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1316",
+        "raw_plusm": "\\frac{13}{16}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{13}{16}"
+      },
+      "p0002-formula-0005": {
+        "pdf_characters": null,
+        "raw_plusm": "\\mathbf{g}\\frac{8}{21}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{8}{21}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0003-formula-0012": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1124",
+        "raw_plusm": "\\frac{11}{24}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{11}{24}"
+      },
+      "p0004-formula-0006": {
+        "pdf_characters": null,
+        "raw_plusm": "\\mathbf{g}\\frac{5}{18}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{5}{18}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0005-formula-0006": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1729",
+        "raw_plusm": "\\frac{17}{29}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{17}{29}"
+      },
+      "p0006-formula-0005": {
+        "pdf_characters": null,
+        "raw_plusm": "\\mathbf{g}\\frac{12}{31}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{12}{31}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      },
+      "p0007-formula-0005": {
+        "extra": [],
+        "missing": "",
+        "pdf_characters": "1934",
+        "raw_plusm": "\\frac{19}{34}",
+        "reason": "Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán.",
+        "spans": [],
+        "status": "characters_match",
+        "warning": false,
+        "expected_dev": "\\frac{19}{34}"
+      },
+      "p0008-formula-0005": {
+        "pdf_characters": null,
+        "raw_plusm": "\\mathbf{g}\\frac{23}{37}",
+        "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+        "status": "unchecked",
+        "warning": false,
+        "expected_dev": "\\frac{23}{37}",
+        "meaning_dev": "confirmed_prefix_insertion"
+      }
+    }
+  }
+}

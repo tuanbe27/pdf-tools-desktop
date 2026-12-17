@@ -1,0 +1,338 @@
+{
+  "quang-hoc-export.pdf": {
+    "quang-hoc-1-m5": {
+      "expected": "\\frac{59}{67}^{2}",
+      "actual": "\\frac{59^{2}}{67}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "quang-hoc-2-m0": {
+      "expected": "-7,79",
+      "actual": "-7.79",
+      "verdict": "changed",
+      "reason": "Chuyển dấu phẩy thập phân tiếng Việt sang dấu chấm, không giữ ký hiệu nguồn."
+    },
+    "quang-hoc-1-m1": {
+      "expected": "2\\frac{1}{67}",
+      "actual": "2{\\frac{1}{67}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-2-m2": {
+      "expected": "\\beta=7,79",
+      "actual": "\\beta=7{,}79",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-2-m3": {
+      "expected": "3\\frac{2}{83}",
+      "actual": "3{\\frac{2}{83}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-3-m0": {
+      "expected": "-\\frac{89}{101}",
+      "actual": "-{\\frac{89}{101}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-3-m3": {
+      "expected": "m_{5}=8,97",
+      "actual": "m_{5}=8{,}97",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-4-m3": {
+      "expected": "\\delta=9,107",
+      "actual": "\\delta=9{,}107",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-4-m4": {
+      "expected": "-\\frac{103}{109}",
+      "actual": "-{\\frac{103}{109}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-4-m5": {
+      "expected": "0\\frac{103}{109}",
+      "actual": "0{\\frac{103}{109}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  },
+  "quang-hoc-print.pdf": {
+    "quang-hoc-1-m5": {
+      "expected": "\\frac{59}{67}^{2}",
+      "actual": "\\frac{59^{2}}{67}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "quang-hoc-2-m0": {
+      "expected": "-7,79",
+      "actual": "-7.79",
+      "verdict": "changed",
+      "reason": "Chuyển dấu phẩy thập phân tiếng Việt sang dấu chấm, không giữ ký hiệu nguồn."
+    },
+    "quang-hoc-1-m1": {
+      "expected": "2\\frac{1}{67}",
+      "actual": "2{\\frac{1}{67}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-2-m2": {
+      "expected": "\\beta=7,79",
+      "actual": "\\beta=7{,}79",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-2-m3": {
+      "expected": "3\\frac{2}{83}",
+      "actual": "3{\\frac{2}{83}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-3-m0": {
+      "expected": "-\\frac{89}{101}",
+      "actual": "-{\\frac{89}{101}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "quang-hoc-3-m3": {
+      "expected": "m_{5}=8,97",
+      "actual": "m_{5}=8{,}97",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-4-m3": {
+      "expected": "\\delta=9,107",
+      "actual": "\\delta=9{,}107",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "quang-hoc-4-m4": {
+      "expected": "-\\frac{103}{109}",
+      "actual": "-{\\frac{103}{109}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  },
+  "chuyen-dong-export.pdf": {
+    "chuyen-dong-1-m5": {
+      "expected": "\\frac{53}{61}^{2}",
+      "actual": "\\frac{53^{2}}{61}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "chuyen-dong-4-m0": {
+      "expected": "\\frac{149}{151+157}",
+      "actual": "\\frac{149}{151{\\pm}157}",
+      "verdict": "changed",
+      "reason": "Đổi phép cộng trong mẫu thành cộng/trừ."
+    },
+    "chuyen-dong-2-m0": {
+      "expected": "-7,113",
+      "actual": "-7{,}113",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-2-m2": {
+      "expected": "\\beta=7,113",
+      "actual": "\\beta=7{,}113",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-2-m3": {
+      "expected": "3\\frac{2}{127}",
+      "actual": "3{\\frac{2}{127}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "chuyen-dong-3-m1": {
+      "expected": "\\frac{\\frac{131}{139}}{137}",
+      "actual": "\\frac{\\frac{\\mathbf{131}}{\\mathbf{139}}}{\\mathbf{137}}",
+      "verdict": "equivalent",
+      "reason": "Chỉ đổi độ đậm của chữ số, không đổi giá trị hay cấu trúc lồng."
+    },
+    "chuyen-dong-3-m3": {
+      "expected": "m_{5}=8,137",
+      "actual": "m_{5}=8{,}137",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-4-m3": {
+      "expected": "\\delta=9,151",
+      "actual": "\\delta=9{,}151",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-4-m4": {
+      "expected": "-\\frac{149}{157}",
+      "actual": "-{\\frac{149}{157}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "chuyen-dong-4-m5": {
+      "expected": "0\\frac{149}{157}",
+      "actual": "0{\\frac{149}{157}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  },
+  "chuyen-dong-print.pdf": {
+    "chuyen-dong-1-m5": {
+      "expected": "\\frac{53}{61}^{2}",
+      "actual": "\\frac{53^{2}}{61}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "chuyen-dong-2-m0": {
+      "expected": "-7,113",
+      "actual": "-7.113",
+      "verdict": "changed",
+      "reason": "Chuyển dấu phẩy thập phân tiếng Việt sang dấu chấm, không giữ ký hiệu nguồn."
+    },
+    "chuyen-dong-2-m2": {
+      "expected": "\\beta=7,113",
+      "actual": "\\beta=7{,}113",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-3-m3": {
+      "expected": "m_{5}=8,137",
+      "actual": "m_{5}=8{,}137",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-4-m3": {
+      "expected": "\\delta=9,151",
+      "actual": "\\delta=9{,}151",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "chuyen-dong-4-m4": {
+      "expected": "-\\frac{149}{157}",
+      "actual": "-{\\frac{149}{157}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "chuyen-dong-4-m5": {
+      "expected": "0\\frac{149}{157}",
+      "actual": "0{\\frac{149}{157}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  },
+  "hinh-hoc-export.pdf": {
+    "hinh-hoc-1-m5": {
+      "expected": "\\frac{51}{63}^{2}",
+      "actual": "\\frac{51^{2}}{63}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "hinh-hoc-2-m0": {
+      "expected": "-7,81",
+      "actual": "-7.81",
+      "verdict": "changed",
+      "reason": "Chuyển dấu phẩy thập phân tiếng Việt sang dấu chấm, không giữ ký hiệu nguồn."
+    },
+    "hinh-hoc-4-m0": {
+      "expected": "\\frac{117}{121+123}",
+      "actual": "\\frac{117}{121{\\pm}123}",
+      "verdict": "changed",
+      "reason": "Đổi phép cộng trong mẫu thành cộng/trừ."
+    },
+    "hinh-hoc-2-m2": {
+      "expected": "\\beta=7,81",
+      "actual": "\\beta=7{,}81",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-2-m3": {
+      "expected": "3\\frac{2}{91}",
+      "actual": "3{\\frac{2}{91}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "hinh-hoc-3-m3": {
+      "expected": "m_{5}=8,99",
+      "actual": "m_{5}=8{,}99",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-4-m3": {
+      "expected": "\\delta=9,121",
+      "actual": "\\delta=9{,}121",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-4-m5": {
+      "expected": "0\\frac{117}{123}",
+      "actual": "0{\\frac{117}{123}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  },
+  "hinh-hoc-print.pdf": {
+    "hinh-hoc-1-m5": {
+      "expected": "\\frac{51}{63}^{2}",
+      "actual": "\\frac{51^{2}}{63}",
+      "verdict": "changed",
+      "reason": "Chuyển mũ 2 từ cả phân số sang chỉ tử số; giá trị thay đổi."
+    },
+    "hinh-hoc-2-m0": {
+      "expected": "-7,81",
+      "actual": "-7.81",
+      "verdict": "changed",
+      "reason": "Chuyển dấu phẩy thập phân tiếng Việt sang dấu chấm, không giữ ký hiệu nguồn."
+    },
+    "hinh-hoc-2-m2": {
+      "expected": "\\beta=7,81",
+      "actual": "\\beta=7{,}81",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-2-m3": {
+      "expected": "3\\frac{2}{91}",
+      "actual": "3{\\frac{2}{91}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "hinh-hoc-3-m0": {
+      "expected": "-\\frac{93}{111}",
+      "actual": "-{\\frac{93}{111}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "hinh-hoc-3-m3": {
+      "expected": "m_{5}=8,99",
+      "actual": "m_{5}=8{,}99",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-4-m0": {
+      "expected": "\\frac{117}{121+123}",
+      "actual": "\\frac{117}{121{\\scriptstyle+}123}",
+      "verdict": "equivalent",
+      "reason": "Dấu cộng giữ nguyên; chỉ đổi cỡ trình bày ở dấu cộng."
+    },
+    "hinh-hoc-4-m3": {
+      "expected": "\\delta=9,121",
+      "actual": "\\delta=9{,}121",
+      "verdict": "equivalent",
+      "reason": "Dấu phẩy thập phân giữ nguyên, chỉ thêm nhóm LaTeX."
+    },
+    "hinh-hoc-4-m4": {
+      "expected": "-\\frac{117}{123}",
+      "actual": "-{\\frac{117}{123}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    },
+    "hinh-hoc-4-m5": {
+      "expected": "0\\frac{117}{123}",
+      "actual": "0{\\frac{117}{123}}",
+      "verdict": "equivalent",
+      "reason": "Ngoặc nhóm không đổi thành phần của phân số, dấu hoặc số đứng trước."
+    }
+  }
+}
