@@ -199,7 +199,9 @@ function renderReview(){
   if(formulaCheck){
     const missing=formulaCheck.missing?' Thiếu trong +M: '+formulaCheck.missing+'.':'';
     el('formula-check-note').textContent=(formulaCheck.warning?'⚠ ':'')+formulaCheck.reason+missing;
-    el('formula-check-layer').textContent=formulaCheck.pdf_characters?'Ký tự PDF (chưa sắp thành công thức): '+formulaCheck.pdf_characters:'';
+    el('formula-check-layer').textContent=formulaCheck.reconstructed
+      ?'Dựng từ lớp chữ PDF: '+formulaCheck.reconstructed
+      :formulaCheck.pdf_characters?'Ký tự PDF (chưa sắp thành công thức): '+formulaCheck.pdf_characters:'';
     if(formulaCheck.warning&&Array.isArray(formulaCheck.spans)){
       const spans=formulaCheck.spans.filter(s=>hasSpan(s,raw.length)).map(s=>({...s,reason:'Ký tự thừa theo số lần xuất hiện; vị trí có thể trùng ký tự khác.'}));
       if(spans.length)markRaw(raw,spans);

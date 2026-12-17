@@ -1,0 +1,909 @@
+{
+  "export": {
+    "pdf_sha256": "099cc382507a6e47a7c4fd0f8ad59aeaf15bc6f6f70ac67fc8107950f668b9c1",
+    "regions": [
+      {
+        "bbox_pt": [
+          299.92999267578125,
+          132.41985956096653,
+          312.1699924468994,
+          159.31086534309384
+        ],
+        "crop_bbox_pt": [
+          291.5,
+          124.0,
+          320.5,
+          167.5
+        ],
+        "crop_sha256": "127ec8f146cf0f445ef7cab5379d7281a5f96692a621a34df143b8d004471764",
+        "formula_layer": "3641",
+        "formula_rebuilt": "\\frac{36}{41}",
+        "good_glyphs": 4,
+        "id": "p0001-formula-0002",
+        "image": "crops/p0001-formula-0002.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          135.25999450683594,
+          212.63686444377902,
+          152.51511263231936,
+          232.6849044055939
+        ],
+        "crop_bbox_pt": [
+          127.0,
+          204.5,
+          161.0,
+          241.0
+        ],
+        "crop_sha256": "d7316d79fde8008a2a3e0428c82c35bb30d4bd082d7007bc86af49dd3e05150f",
+        "formula_layer": "4753",
+        "formula_rebuilt": "7\\frac{4}{53}",
+        "good_glyphs": 4,
+        "id": "p0001-formula-0003",
+        "image": "crops/p0001-formula-0003.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          298.8500061035156,
+          275.8498522367478,
+          313.4900064468384,
+          311.26087755012514
+        ],
+        "crop_bbox_pt": [
+          290.5,
+          267.5,
+          321.5,
+          319.5
+        ],
+        "crop_sha256": "f54dcf093fc0eea14cd64e067c876e28f9a3358b9955461e2f8774f35f909e10",
+        "formula_layer": "61117",
+        "formula_rebuilt": "\\frac{\\frac{6}{11}}{17}",
+        "good_glyphs": 5,
+        "id": "p0001-formula-0005",
+        "image": "crops/p0001-formula-0005.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          300.5299987792969,
+          367.106835146904,
+          311.06516364002226,
+          379.90089219856264
+        ],
+        "crop_bbox_pt": [
+          292.5,
+          359.0,
+          319.5,
+          388.0
+        ],
+        "crop_sha256": "297ab55a11e011e4dc72147f1c56731c9958e0a991f5f346d62fff35479d55d7",
+        "formula_layer": "𝑧7",
+        "formula_rebuilt": "z^{7}",
+        "good_glyphs": 2,
+        "id": "p0001-formula-0006",
+        "image": "crops/p0001-formula-0006.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          298.8500061035156,
+          444.8298327054977,
+          312.9851138530224,
+          457.4948714466095
+        ],
+        "crop_bbox_pt": [
+          290.5,
+          436.5,
+          321.0,
+          465.5
+        ],
+        "crop_sha256": "0182960fa46ebdf9c2388f1f76bb0da0852ed5cf63f578a004e3b7b3f194880c",
+        "formula_layer": "𝑧15",
+        "formula_rebuilt": "z_{15}",
+        "good_glyphs": 3,
+        "id": "p0001-formula-0007",
+        "image": "crops/p0001-formula-0007.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          296.3299865722656,
+          520.7898546781539,
+          315.766158736933,
+          531.8408946399688
+        ],
+        "crop_bbox_pt": [
+          288.0,
+          512.5,
+          324.0,
+          540.0
+        ],
+        "crop_sha256": "ed807c52076bb76e897a03c4ee42f68d1079e42653d86cec69c83a6ba8a7bc6b",
+        "formula_layer": "√85",
+        "good_glyphs": 3,
+        "id": "p0001-formula-0008",
+        "image": "crops/p0001-formula-0008.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+        "source": "formula-candidate",
+        "type": "formula"
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 197.3579,
+      "extract_ms": 2.6949,
+      "formula_candidates": 6,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_active": [
+        {
+          "active_excludes_shared_ocr_ms": 145.9819,
+          "assemble_ms": 0.5301,
+          "extract_ms": 1.3155000000000001,
+          "page": 1,
+          "plan_ms": 0.0368,
+          "raster_ms": 144.09949999999998
+        }
+      ],
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 144.09949999999998
+        }
+      ],
+      "peak_parent_working_set_bytes": 80343040,
+      "raster_ms": 144.294,
+      "rasterized_bytes": 7987
+    }
+  },
+  "print": {
+    "pdf_sha256": "b9a7be4812b991f23cfe92668fa14ecfda2614e78f2751f41c3e343c5265e368",
+    "regions": [
+      {
+        "bbox_pt": [
+          299.87999725341797,
+          132.4381789748669,
+          312.1442273705006,
+          159.28623091650013
+        ],
+        "crop_bbox_pt": [
+          291.5,
+          124.0,
+          320.5,
+          167.5
+        ],
+        "crop_sha256": "127ec8f146cf0f445ef7cab5379d7281a5f96692a621a34df143b8d004471764",
+        "formula_layer": "3641",
+        "formula_rebuilt": "\\frac{36}{41}",
+        "good_glyphs": 4,
+        "id": "p0001-formula-0002",
+        "image": "crops/p0001-formula-0002.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          135.24000549316406,
+          212.644746871233,
+          152.44156531264696,
+          232.66149736261366
+        ],
+        "crop_bbox_pt": [
+          127.0,
+          204.5,
+          160.5,
+          241.0
+        ],
+        "crop_sha256": "9bde85a73223cd7d4692199a117fb05891bbf6788534e40a6bb3357836dc9155",
+        "good_glyphs": 1,
+        "id": "p0001-formula-0003",
+        "image": "crops/p0001-formula-0003.png",
+        "missing_glyphs": 3,
+        "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          298.7999954223633,
+          275.83818813014034,
+          313.4400100708008,
+          311.2062290854454
+        ],
+        "crop_bbox_pt": [
+          290.5,
+          267.5,
+          321.5,
+          319.5
+        ],
+        "crop_sha256": "f661798585c19f2a35d8a61b5de72b240aa4a880b1a2fb2cd0a92ea2e6eec5ad",
+        "formula_layer": "61117",
+        "good_glyphs": 5,
+        "id": "p0001-formula-0005",
+        "image": "crops/p0001-formula-0005.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vạch phân số có glyph toán trên và dưới; giữ cả biểu thức trong một vùng.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          300.4800109863281,
+          367.0847569420338,
+          310.99832834386825,
+          379.8462437338829
+        ],
+        "crop_bbox_pt": [
+          292.0,
+          359.0,
+          319.0,
+          388.0
+        ],
+        "crop_sha256": "677a138c3f222af1fd6af4e2784ce14c42f2881e12a695cb591484401a79d648",
+        "good_glyphs": 1,
+        "id": "p0001-formula-0006",
+        "image": "crops/p0001-formula-0006.png",
+        "missing_glyphs": 1,
+        "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          298.7999954223633,
+          444.79816432642934,
+          312.88155249526415,
+          457.4215147576332
+        ],
+        "crop_bbox_pt": [
+          290.5,
+          436.5,
+          321.0,
+          465.5
+        ],
+        "crop_sha256": "9627daedd973e4ed4bc86e0c5b28517aa6d79240e9e75933586f2318122f188b",
+        "good_glyphs": 1,
+        "id": "p0001-formula-0007",
+        "image": "crops/p0001-formula-0007.png",
+        "missing_glyphs": 2,
+        "routing_reason": "Thiếu ánh xạ trong công thức; so ảnh gốc hoặc chạy nhận dạng +M tùy chọn.",
+        "source": "formula-candidate",
+        "type": "formula"
+      },
+      {
+        "bbox_pt": [
+          296.2800064086914,
+          520.7581862990855,
+          315.74424110341073,
+          531.7662419028281
+        ],
+        "crop_bbox_pt": [
+          288.0,
+          512.5,
+          324.0,
+          540.0
+        ],
+        "crop_sha256": "6574f4a55f3402939bd46e71140b3769df71ea5e7fe375b7b427fffe3e28e3a2",
+        "formula_layer": "√85",
+        "good_glyphs": 3,
+        "id": "p0001-formula-0008",
+        "image": "crops/p0001-formula-0008.png",
+        "missing_glyphs": 0,
+        "routing_reason": "Vùng có font ký hiệu toán; cần so ảnh công thức.",
+        "source": "formula-candidate",
+        "type": "formula"
+      }
+    ],
+    "timing": {
+      "elapsed_ms": 176.7933,
+      "extract_ms": 3.7228,
+      "formula_candidates": 6,
+      "ocr_requests": 0,
+      "ocr_wall_ms": 0.0,
+      "page_active": [
+        {
+          "active_excludes_shared_ocr_ms": 139.4444,
+          "assemble_ms": 0.5257000000000001,
+          "extract_ms": 2.4762999999999997,
+          "page": 1,
+          "plan_ms": 0.0277,
+          "raster_ms": 136.4147
+        }
+      ],
+      "page_raster": [
+        {
+          "page": 1,
+          "raster_and_crop_ms": 136.4147
+        }
+      ],
+      "peak_parent_working_set_bytes": 78737408,
+      "raster_ms": 136.5599,
+      "rasterized_bytes": 8467
+    }
+  },
+  "r5": {
+    "free-export.pdf": {
+      "errors": 4,
+      "correct": 4,
+      "unclassified": 0,
+      "warnings_errors": 4,
+      "warnings_correct": 0,
+      "unchecked": 0,
+      "checks": {
+        "p0001-formula-0012": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1316",
+          "raw_plusm": "\\frac{13}{16}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{13}{16}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{13}{16}"
+        },
+        "p0002-formula-0006": {
+          "extra": [
+            {
+              "char": "1",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "821",
+          "raw_plusm": "1\\quad{\\frac{8}{21}}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{8}{21}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "1",
+              "end": 1,
+              "start": 0
+            },
+            {
+              "char": "1",
+              "end": 18,
+              "start": 17
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{8}{21}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0003-formula-0011": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1124",
+          "raw_plusm": "\\frac{11}{24}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{11}{24}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{11}{24}"
+        },
+        "p0004-formula-0006": {
+          "extra": [
+            {
+              "char": "1",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "518",
+          "raw_plusm": "1\\frac{5}{18}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{5}{18}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "1",
+              "end": 1,
+              "start": 0
+            },
+            {
+              "char": "1",
+              "end": 11,
+              "start": 10
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{5}{18}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0005-formula-0006": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1729",
+          "raw_plusm": "\\frac{17}{29}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{17}{29}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{17}{29}"
+        },
+        "p0006-formula-0006": {
+          "extra": [
+            {
+              "char": "1",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "1231",
+          "raw_plusm": "1\\frac{12}{31}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{12}{31}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "1",
+              "end": 1,
+              "start": 0
+            },
+            {
+              "char": "1",
+              "end": 8,
+              "start": 7
+            },
+            {
+              "char": "1",
+              "end": 13,
+              "start": 12
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{12}{31}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0007-formula-0005": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1934",
+          "raw_plusm": "\\frac{19}{34}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{19}{34}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{19}{34}"
+        },
+        "p0008-formula-0005": {
+          "extra": [
+            {
+              "char": "1",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "2337",
+          "raw_plusm": "1\\frac{23}{37}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{23}{37}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "1",
+              "end": 1,
+              "start": 0
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{23}{37}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        }
+      }
+    },
+    "free-print.pdf": {
+      "errors": 4,
+      "correct": 4,
+      "unclassified": 0,
+      "warnings_errors": 0,
+      "warnings_correct": 0,
+      "unchecked": 4,
+      "checks": {
+        "p0001-formula-0012": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1316",
+          "raw_plusm": "\\frac{13}{16}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{13}{16}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{13}{16}"
+        },
+        "p0002-formula-0006": {
+          "pdf_characters": null,
+          "raw_plusm": "1\\frac{8}{21}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{8}{21}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0003-formula-0012": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1124",
+          "raw_plusm": "\\frac{11}{24}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{11}{24}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{11}{24}"
+        },
+        "p0004-formula-0006": {
+          "pdf_characters": null,
+          "raw_plusm": "1\\frac{5}{18}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{5}{18}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0005-formula-0006": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1729",
+          "raw_plusm": "\\frac{17}{29}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{17}{29}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{17}{29}"
+        },
+        "p0006-formula-0006": {
+          "pdf_characters": null,
+          "raw_plusm": "1\\frac{12}{31}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{12}{31}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0007-formula-0005": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1934",
+          "raw_plusm": "\\frac{19}{34}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{19}{34}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{19}{34}"
+        },
+        "p0008-formula-0005": {
+          "pdf_characters": null,
+          "raw_plusm": "1\\frac{23}{37}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{23}{37}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        }
+      }
+    },
+    "windows-export.pdf": {
+      "errors": 4,
+      "correct": 4,
+      "unclassified": 0,
+      "warnings_errors": 4,
+      "warnings_correct": 0,
+      "unchecked": 0,
+      "checks": {
+        "p0001-formula-0010": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1316",
+          "raw_plusm": "\\frac{13}{16}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{13}{16}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{13}{16}"
+        },
+        "p0002-formula-0005": {
+          "extra": [
+            {
+              "char": "g",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "821",
+          "raw_plusm": "\\mathbf{g}\\frac{8}{21}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{8}{21}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "g",
+              "end": 9,
+              "start": 8
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{8}{21}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0003-formula-0011": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1124",
+          "raw_plusm": "\\frac{11}{24}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{11}{24}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{11}{24}"
+        },
+        "p0004-formula-0006": {
+          "extra": [
+            {
+              "char": "g",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "518",
+          "raw_plusm": "\\mathbf{g}\\frac{5}{18}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{5}{18}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "g",
+              "end": 9,
+              "start": 8
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{5}{18}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0005-formula-0006": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1729",
+          "raw_plusm": "\\frac{17}{29}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{17}{29}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{17}{29}"
+        },
+        "p0006-formula-0005": {
+          "extra": [
+            {
+              "char": "g",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "1231",
+          "raw_plusm": "\\mathbf{g}\\frac{12}{31}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{12}{31}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "g",
+              "end": 9,
+              "start": 8
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{12}{31}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0007-formula-0005": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1934",
+          "raw_plusm": "\\frac{19}{34}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{19}{34}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{19}{34}"
+        },
+        "p0008-formula-0005": {
+          "extra": [
+            {
+              "char": "g",
+              "count": 1
+            }
+          ],
+          "missing": "",
+          "pdf_characters": "2337",
+          "raw_plusm": "\\mathbf{g}\\frac{23}{37}",
+          "reason": "Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.",
+          "reconstructed": "\\frac{23}{37}",
+          "result_source": "plusm_disagrees",
+          "spans": [
+            {
+              "char": "g",
+              "end": 9,
+              "start": 8
+            }
+          ],
+          "status": "structure_mismatch",
+          "warning": true,
+          "expected_dev": "\\frac{23}{37}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        }
+      }
+    },
+    "windows-print.pdf": {
+      "errors": 4,
+      "correct": 4,
+      "unclassified": 0,
+      "warnings_errors": 0,
+      "warnings_correct": 0,
+      "unchecked": 4,
+      "checks": {
+        "p0001-formula-0010": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1316",
+          "raw_plusm": "\\frac{13}{16}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{13}{16}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{13}{16}"
+        },
+        "p0002-formula-0005": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathbf{g}\\frac{8}{21}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{8}{21}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0003-formula-0012": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1124",
+          "raw_plusm": "\\frac{11}{24}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{11}{24}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{11}{24}"
+        },
+        "p0004-formula-0006": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathbf{g}\\frac{5}{18}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{5}{18}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0005-formula-0006": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1729",
+          "raw_plusm": "\\frac{17}{29}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{17}{29}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{17}{29}"
+        },
+        "p0006-formula-0005": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathbf{g}\\frac{12}{31}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{12}{31}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        },
+        "p0007-formula-0005": {
+          "extra": [],
+          "missing": "",
+          "pdf_characters": "1934",
+          "raw_plusm": "\\frac{19}{34}",
+          "reason": "Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.",
+          "reconstructed": "\\frac{19}{34}",
+          "result_source": "both_agree",
+          "spans": [],
+          "status": "structures_match",
+          "warning": false,
+          "expected_dev": "\\frac{19}{34}"
+        },
+        "p0008-formula-0005": {
+          "pdf_characters": null,
+          "raw_plusm": "\\mathbf{g}\\frac{23}{37}",
+          "reason": "Chưa kiểm chéo: thiếu ánh xạ hoặc không xác định được đủ glyph.",
+          "reconstructed": null,
+          "result_source": "plusm",
+          "status": "unchecked",
+          "warning": false,
+          "expected_dev": "\\frac{23}{37}",
+          "meaning_dev": "confirmed_prefix_insertion"
+        }
+      }
+    }
+  },
+  "dev_expected": [
+    "\\frac{36}{41}",
+    "7\\frac{4}{53}",
+    "\\frac{\\frac{6}{11}}{17}",
+    "z^{7}",
+    "z_{15}",
+    null
+  ]
+}

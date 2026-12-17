@@ -85,6 +85,33 @@ pub(crate) fn compare(layer:Option<&str>,pred:Option<&str>)->Value{
           else{"Tập ký tự khớp; chưa xác nhận thứ tự hay cấu trúc toán."}})
 }
 
+fn structure_key(raw:&str)->String{
+    // Deliberately do not discard grouping, ±, comma, or an apparent coefficient.
+    raw.replace("\\dfrac","\\frac").replace("\\tfrac","\\frac")
+        .chars().filter(|c|!c.is_whitespace()&&*c!='~').collect()
+}
+fn use_structure(check:&mut Value,rebuilt:Option<&str>,raw:Option<&str>)->&'static str{
+    match (rebuilt,raw.filter(|s|!s.trim().is_empty())){
+        (Some(a),Some(b)) if structure_key(a)==structure_key(b)=>{
+            check["status"]=json!("structures_match");
+            check["reason"]=json!("Kết quả dựng từ glyph và +M khớp cấu trúc được hỗ trợ. Hãy so ảnh.");
+            "both_agree"
+        }
+        (Some(_),Some(_))=>{
+            check["status"]=json!("structure_mismatch");
+            check["reason"]=json!("Công thức dựng từ lớp chữ khác +M. Kết quả +M không bị sửa; hãy so hai bản với ảnh.");
+            check["warning"]=json!(true);
+            "plusm_disagrees"
+        }
+        (Some(_),None)=>{
+            check["status"]=json!("reconstructed");
+            check["reason"]=json!("Dựng từ vị trí glyph PDF; chưa có +M để kiểm chéo. Hãy so ảnh.");
+            "reconstructed"
+        }
+        (None,Some(_))=>"plusm",
+        _=>"none",
+    }
+}
 fn json_at(p:&Path, cap:u64)->Result<Value>{Ok(serde_json::from_slice(&crate::read_bounded(p,cap)?)?)}
 fn write_json(path:&Path,value:&Value)->Result<()>{
     let mut f=OpenOptions::new().write(true).create_new(true).open(path)?;
@@ -124,8 +151,12 @@ pub(crate) fn run(input:&Path,pred:&Path,out:&Path)->Result<()>{
             let mut check=compare(layer,raw);
             check["raw_plusm"]=json!(raw);
             check["pdf_characters"]=json!(layer);
+            let rebuilt=r["formula_rebuilt"].as_str();
+            check["reconstructed"]=json!(rebuilt);
+            let selected_source=use_structure(&mut check,rebuilt,raw);
+            check["result_source"]=json!(selected_source);
             let row=rows.iter_mut().find(|row|row["id"]==id && row["kind"]=="formula").ok_or("Thiếu hàng công thức cần soát.")?;
-            row["raw"]=json!(raw);
+            row["raw"]=json!(raw.filter(|s|!s.trim().is_empty()).or(rebuilt));
             row["formulaCheck"]=check.clone();
             if checks.insert(id,check).is_some(){return Err("Trùng mã công thức.".into());}
         }
@@ -146,6 +177,12 @@ mod tests{
         assert_eq!(q["spans"].as_array().map(Vec::len),Some(2));
         assert_eq!(compare(Some("225"),Some(r"2\frac{2}{5}"))["warning"],false);
         assert_eq!(compare(Some("225"),Some(r"\frac{2}{5}"))["missing"],"2");
+    }
+    #[test]fn structural_difference_is_not_repaired(){
+        let mut q=compare(Some("12"),Some(r"\frac{2}{1}"));
+        assert!(!q["warning"].as_bool().unwrap());
+        assert_eq!(use_structure(&mut q,Some(r"\frac{1}{2}"),Some(r"\frac{2}{1}")),"plusm_disagrees");
+        assert_eq!(q["warning"],true);
     }
     #[test]fn unmatched_and_greek(){
         assert_eq!(compare(None,Some("1"))["status"],"unchecked");

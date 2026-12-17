@@ -6,6 +6,8 @@ mod formula_worker;
 mod pdf_text;
 mod formula_check;
 #[cfg(windows)]
+mod formula_geometry;
+#[cfg(windows)]
 mod pdf_raster;
 #[cfg(windows)]
 mod pdf_route;
