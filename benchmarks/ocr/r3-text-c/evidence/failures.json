@@ -1,0 +1,19 @@
+{
+  "auto/initial-float": {
+    "dev_sets": ["regression36", "stem32"],
+    "exit": 1,
+    "error": "RuntimeError: Aborted(missing function: _ZN9tesseract13DotProductSSEEPKfS1_i)",
+    "prediction_files": 0
+  },
+  "probe/tesseract-core-relaxedsimd": {
+    "sample_count": 1,
+    "exit": 1,
+    "error": "RuntimeError: Aborted(missing function: _ZN9tesseract13DotProductSSEEPKfS1_i)",
+    "prediction_files": 0
+  },
+  "missing_local_candidate": {
+    "exit": 1,
+    "error": "ENOENT for fixed local finetuned-int/vie.traineddata",
+    "output_created": false
+  }
+}

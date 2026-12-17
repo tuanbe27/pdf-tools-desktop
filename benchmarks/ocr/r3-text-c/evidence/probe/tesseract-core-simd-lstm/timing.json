@@ -1,0 +1,43 @@
+{
+  "config": {
+    "name": "scan15",
+    "psm": 6,
+    "spaces": 0,
+    "language": "vie",
+    "scale": 1.5,
+    "white_border_px": 0,
+    "threshold": 0,
+    "lexicon": false
+  },
+  "model_variant": "initial-float",
+  "model_bytes": {
+    "vie": 12435550
+  },
+  "model_sha256": {
+    "vie": "b6b49293d95d0b6dbd8780174627e82c75be957b6f4ed9862155540d6b00bb45"
+  },
+  "engine": {
+    "tesseract.js": "7.0.0",
+    "tesseract.js-core": "7.0.0"
+  },
+  "node": "v24.13.1",
+  "os": {
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26100",
+    "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+    "ram_bytes": 15927148544
+  },
+  "worker_count": 1,
+  "rss_sample_ms": 25,
+  "sampled_node_peak_rss_bytes": 126902272,
+  "preprocess_ms": 481.811,
+  "ready_ms": 138.6259,
+  "total_ms": 323.48699999999997,
+  "timings": [
+    {
+      "id": "A01-text-clear",
+      "ms": 184.14390000000003
+    }
+  ]
+}

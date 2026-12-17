@@ -3,7 +3,9 @@ param(
   [Parameter(Mandatory=$true)][string]$Runtime,
   [Parameter(Mandatory=$true)][string]$Models,
   [Parameter(Mandatory=$true)][string]$NewOutput,
-  [string]$Python = 'python'
+  [string]$Python = 'python',
+  [ValidateSet('current-int','initial-float','finetuned-int')][string]$ModelVariant,
+  [ValidatePattern('^[a-f0-9]{64}$')][string]$TrainedSha
 )
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
@@ -60,6 +62,7 @@ foreach($set in $sets){
   $files=@(Get-ChildItem -LiteralPath $set.Folder -File | Where-Object {$_.Extension -eq '.png' -and $_.BaseName -match $set.Pattern} | Sort-Object Name)
   if($files.Count -ne $set.Count){throw "Thiếu hoặc thừa ảnh dev: $($set.Name)."}
   foreach($p in $preset){
+    if($ModelVariant -and $p[0] -ne 'scan15'){continue}
     $config=[ordered]@{name=$p[0];psm=$p[1];spaces=$p[2];language=$p[3];scale=$p[4];white_border_px=$p[5];threshold=$p[6];lexicon=$p[7]}
     $job=Join-Path $scratch "$($set.Name)-$($config.name)"
     [IO.Directory]::CreateDirectory($job) | Out-Null
@@ -77,7 +80,8 @@ foreach($set in $sets){
     $input=[ordered]@{config=$config;items=$items;preprocessingMs=$timer.Elapsed.TotalMilliseconds}
     [IO.File]::WriteAllText($man,($input|ConvertTo-Json -Depth 4),$utf8)
     $out=Join-Path $setOut $config.name
-    & $NodeExe (Join-Path $PSScriptRoot 'run.cjs') $man $out $Models $Runtime
+    $variantArgs=if($ModelVariant){ @($ModelVariant,$TrainedSha) }else{ @() }
+    & $NodeExe (Join-Path $PSScriptRoot 'run.cjs') $man $out $Models $Runtime @variantArgs
     if($LASTEXITCODE){
       Write-Warning "Không chạy được $($set.Name)/$($config.name): $LASTEXITCODE."
       continue
