@@ -117,7 +117,7 @@ Bạn tiếp tục dự án Gọn PDF trong repo GitHub riêng tuanbe27/pdf-tool
 
 TRỌNG TÂM VÒNG 5 (đã đính chính, xem đầu phiếu): mẫu bố cục r4 là PyMuPDF, không phải Word; 6 mục ToUnicode sai làm lopdf bỏ cả bảng. Đọc ToUnicode khoan dung theo từng mục, thu hẹp để glyph hỏng chỉ ảnh hưởng chính nó, và đo PDF Word thật theo hai cách xuất trước khi kết luận Word có lỗi hay không. Sau đó cải thiện phát hiện vùng công thức (ưu tiên recall).
 
-Bước 0 và bước 1 đã commit trên nhánh ocr-r5-word-pdf; làm tiếp trên nhánh đó theo thứ tự 1a → 1b → 2 → 3 → 7, mỗi bước một commit. Bước 1a chỉ đo, chưa sửa code. Holdout r5 phải được commit (nhãn + SHA-256) ở bước 2, TRƯỚC khi sửa bộ đọc, và chỉ chạy một lần ở bước 7. Holdout r4 nay là bộ dev.
+Bước 0 và bước 1 đã commit trên nhánh ocr-r5-word-pdf; làm tiếp trên nhánh đó theo thứ tự 1a → 1b → 2 → 3 → 4 → 5 → 6 → 7, mỗi bước một commit. Bước 1a chỉ đo, chưa sửa code. Holdout r5 phải được commit (nhãn + SHA-256) ở bước 2, TRƯỚC khi sửa bộ đọc, và chỉ chạy một lần ở bước 7. Holdout r4 nay là bộ dev.
 
 CẤM: gọi mạng/API cloud/OpenCode; sửa tay dự đoán; chọn ngưỡng hay viết quy tắc theo holdout r5; commit EXE, ZIP, ONNX, DLL, traineddata, font Windows, PDF nhúng font Windows, tài liệu hay dữ liệu học sinh thật. Không đổi mặc định EXE và app Gọn PDF 0.1.
 
