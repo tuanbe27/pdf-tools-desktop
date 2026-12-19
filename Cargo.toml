@@ -5,6 +5,7 @@ edition = "2021"
 description = "Gọn PDF: offline Windows PDF page tools"
 repository = "https://github.com/tuanbe27/pdf-tools-desktop"
 publish = false
+license = "MIT"
 
 [dependencies]
 anyhow = "1.0"

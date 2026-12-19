@@ -1,6 +1,6 @@
 # Nguồn và giấy phép phông cho bộ mẫu
 
-Giấy phép dưới đây áp dụng **riêng cho phông/thư viện bên thứ ba**, không thay đổi quyết định mọi quyền được bảo lưu đối với kho Gọn PDF. Repo chỉ chứa ảnh PNG render, nhãn tự viết và mã dựng; không chứa font, mô hình hoặc bản dựng.
+Giấy phép dưới đây áp dụng **riêng cho phông/thư viện bên thứ ba**, không thay đổi giấy phép MIT của phần mã và nhãn tự soạn trong kho Gọn PDF. Repo chỉ chứa ảnh PNG render, nhãn tự viết và mã dựng; không chứa font, mô hình hoặc bản dựng.
 
 - **Noto Serif variable** (Noto Project Authors), SIL Open Font License 1.1. [Tệp phông và OFL tại revision cố định](https://github.com/google/fonts/tree/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoserif), kiểm ngày 17/12/2026. Dùng `NotoSerif[wdth,wght].ttf` có SHA-256 `4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713`. Tệp OFL ở cùng revision có SHA-256 `cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a`.
 - **Computer Modern / BaKoMa** đi kèm Matplotlib 3.10.3. [BaKoMa Fonts Licence tại tag](https://github.com/matplotlib/matplotlib/blob/v3.10.3/LICENSE/LICENSE_BAKOMA), [MathText và fontset Computer Modern](https://matplotlib.org/3.10.3/users/explain/text/mathtext.html), kiểm ngày 17/12/2026. Những tệp `cm*.ttf` thực tế dùng có SHA-256 trong `expected.json`; script từ chối dùng phông thay thế. Không cần cài TeX hoặc phông hệ thống.

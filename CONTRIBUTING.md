@@ -28,4 +28,4 @@ Windows x64, Rust stable, target `x86_64-pc-windows-gnu` để đóng gói (buil
 
 ## Giấy phép đóng góp
 
-Repo **chưa có giấy phép mã nguồn mở**: bản quyền © 2026 tuanbe27, mọi quyền được bảo lưu (quyết định ngày 17/12/2026). Hiện chưa nhận đóng góp từ người ngoài. Nếu sau này mở repo, giấy phép dự kiến là GPL-3.0 (hoặc AGPL-3.0 nếu có bản web) và người đóng góp sẽ cần ký thỏa thuận chuyển quyền (CLA) để chủ repo giữ được quyền phát hành bản thương mại.
+Repo công khai theo [giấy phép MIT](LICENSE) (quyết định ngày 19/12/2026, thay cho hướng GPL-3.0 + CLA ghi ngày 17/12). Đóng góp gửi vào repo được hiểu là phát hành theo cùng giấy phép MIT.

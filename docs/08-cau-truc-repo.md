@@ -52,10 +52,10 @@ Dời thư mục phải sửa đường dẫn trong docs, README, script đóng 
 
 ## Checklist trước khi đổi repo sang public
 
-Quyết định hiện tại (17/12/2026): **giữ bản quyền, repo private, chưa thêm LICENSE**. Khi mở, dự kiến GPL-3.0 (AGPL-3.0 nếu có bản web) cho mã, CC BY 4.0 cho bộ benchmark.
+Quyết định hiện tại (19/12/2026): **repo public, giấy phép MIT** cho mã và bộ benchmark tự soạn (thay quyết định 17/12 giữ private, dự kiến GPL-3.0). Font và thư viện bên thứ ba giữ giấy phép riêng.
 
 
-- [ ] Chọn giấy phép và thêm `LICENSE` (mã) + ghi giấy phép riêng cho dữ liệu benchmark nếu khác; cập nhật trường `license` trong hai `Cargo.toml`.
+- [x] Chọn giấy phép và thêm `LICENSE` (mã) + ghi giấy phép riêng cho dữ liệu benchmark nếu khác; cập nhật trường `license` trong hai `Cargo.toml`.
 - [ ] Chạy subagent `license-auditor` (hoặc tự làm theo nội dung của nó): phụ thuộc Rust/npm, font DejaVu, `tessdata-LICENSE.txt`, không có font Windows.
 - [ ] Rà lịch sử: `git log --all --stat` không có ZIP, EXE, `.env`, ảnh thật từng bị commit; email tác giả là địa chỉ noreply (đã đúng tại commit `705dea1`).
 - [ ] Tìm đường dẫn máy cá nhân trong tệp được theo dõi: `git grep -n "C:\\\\Users\|D:\\\\projects"`.

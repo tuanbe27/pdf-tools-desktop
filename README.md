@@ -39,7 +39,7 @@ Windows x64; cargo build --release --locked. Máy phải có bộ linker của R
 
 ## Bản quyền
 
-© 2026 tuanbe27. Mọi quyền được bảo lưu. Repo chưa có giấy phép mã nguồn mở; không sao chép, phân phối hay dùng lại mã khi chưa được đồng ý. Phần mềm bên thứ ba đi kèm giữ giấy phép riêng (xem `THIRD-PARTY.txt` trong gói).
+© 2026 tuanbe27. Mã nguồn phát hành theo [giấy phép MIT](LICENSE). Phần mềm, font và model bên thứ ba đi kèm giữ giấy phép riêng (xem `THIRD-PARTY.txt` trong gói và `license-sources/`).
 
 ## Cấu trúc và đóng góp
 
