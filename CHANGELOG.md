@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## OCR Lab · Vòng 8 (thử nghiệm, tạm dừng)
+
+- Script đóng gói lấy thông báo giấy phép Rust theo đúng target và
+  feature của bản build; thêm `-FormulaOrt` cho gói thử có công thức,
+  không kèm model hay DLL. Gói mặc định không đổi.
+- Chưa đo MathType; hướng OCR công thức tạm dừng
+  ([ROUND-8](benchmarks/ocr/ROUND-8.md)).
+
 ## OCR Lab · Vòng 7 (thử nghiệm, chưa phát hành)
 
 - Khi bật kiểm công thức: “Đã xác nhận”, “Bắt buộc so ảnh” hoặc
