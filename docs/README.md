@@ -12,6 +12,7 @@
 | Góp ý về giao diện, chưa đổi mã | [06 · Đọc đề và sắp trang](06-giao-dien.md) |
 | Thiết kế OCR Toán–Lý và cách báo số đo | [07 · Hướng OCR và benchmark](07-huong-ocr-toan-ly.md) |
 | Hiểu thư mục, tệp agent, chuẩn bị công khai repo | [08 · Cấu trúc repo](08-cau-truc-repo.md) |
+| Chuyển đề sang văn bản bằng Google, lưu ý font .VnTime/VNI | [09 · Chuyển bằng Google](09-convert-bang-google.md) |
 | Giao việc vòng 3 tăng độ chính xác OCR | [Phiếu việc OCR vòng 3](phieu-gpt-tang-do-chinh-xac-ocr.md) |
 | Quy tắc cho người đóng góp và agent | [AGENTS.md](../AGENTS.md), [CONTRIBUTING.md](../CONTRIBUTING.md) |
 
