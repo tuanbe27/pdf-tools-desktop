@@ -15,3 +15,12 @@ nguyên thử chỉ ở target/ (không phát hành). Lệnh kiểm độc lập
     python -B experiments/formula-review/tests/package_notices.py ZIP EXE --formula-ort
 
 Trạng thái MathType: chưa đo; chờ tài liệu tự soạn và người soạn duyệt nhãn.
+
+## Trạng thái 19/12/2026 · tạm dừng
+
+Hướng OCR công thức tạm dừng sau bước 0. Chưa dựng tài liệu MathType
+theo [SPEC](r8-dev/SPEC.md), chưa chạy engine, chưa có số đo nào cho
+MathType; không suy kết quả R7 sang MathType. Giữ nguyên mặc định OCR
+Lab và app Gọn PDF 0.1. Muốn làm tiếp thì bắt đầu từ SPEC: dựng hai
+tài liệu DEV tự soạn, người soạn duyệt nhãn, rồi mới khóa holdout.
+
